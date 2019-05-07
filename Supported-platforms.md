@@ -19,6 +19,7 @@ CHAILOVE 		chailove
 COLECO			bluemsx
 DOOM			prboom
 DREAMCAST 		REICASTSA, reicast
+DS			drastic(need to install it by user)
 FLASHBACK 		reminiscence
 GAMEANDWATCH		gw
 GB			gambatte, mgba, tgbdual, gearboy, sameboy
@@ -36,6 +37,7 @@ NEOCD			libneocd,fbalpha
 NES			fceumm,nestopia
 NGP			mednafen_ngp
 NGPC			mednafen_ngp
+OPENBOR			openbor
 ODYSSEY 		o2em
 PC			dosbox
 PCENGINE 		mednafen_pce_fast, mednafen_supergrafx
