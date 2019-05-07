@@ -5,7 +5,7 @@ This is an incomplete list of supported platforms and the emulators/cores to run
 3DO			4do 
 AMIGA			amiberry, puae, uae4arm
 AMSTRADCPC 		cap32,crocods
-ARCADE			AdvMame, fba4arm,fbalpha,mame2003_plus,mame2010,mame2015
+ARCADE			AdvMame, fba4arm, fbalpha, mame2003_plus, mame2010, mame2015
 ATARI26000 		stella2014
 ATARI5200 		atari800
 ATARI7800 		prosystem
@@ -19,6 +19,8 @@ CHAILOVE 		chailove
 COLECO			bluemsx
 DOOM			prboom
 DREAMCAST 		REICASTSA, reicast
+FAMICOM			fceumm, nestopia
+FDS			fceumm, nestopia
 FLASHBACK 		reminiscence
 GAMEANDWATCH		gw
 GB			gambatte, mgba, tgbdual, gearboy, sameboy
@@ -49,9 +51,10 @@ RICKDANGEROUS		xrick
 SCUMMVM 		scummvm
 SEGA32X 		picodrive
 SEGACD			genesis_plus_gx, picodrive
+SFC			snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x
 SG-1000 		genesis_plus_gx
 SGFX			mednafen_pce_fast, mednafen_supergrafx
-SNES			snes9x2002,snes9x2005,snes9x2005_plus,snes9x2010,snes9x
+SNES			snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x
 TG16			mednafen_pce_fast, mednafen_supergrafx
 TG16CD			mednafen_pce_fast, mednafen_supergrafx
 UZEBOX			uzem
