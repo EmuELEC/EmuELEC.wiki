@@ -19,8 +19,8 @@ CHAILOVE 		chailove
 COLECO			bluemsx
 DOOM			prboom
 DREAMCAST 		REICASTSA, reicast
-FAMICOM			fceumm, nestopia
-FDS			fceumm, nestopia
+FAMICOM			fceumm, nestopia, quicknes
+FDS			fceumm, nestopia, quicknes
 FLASHBACK 		reminiscence
 GAMEANDWATCH		gw
 GB			gambatte, mgba, tgbdual, gearboy, sameboy
