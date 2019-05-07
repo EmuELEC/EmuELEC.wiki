@@ -19,7 +19,6 @@ CHAILOVE 		chailove
 COLECO			bluemsx
 DOOM			prboom
 DREAMCAST 		REICASTSA, reicast
-DS			drastic(need to install it by user)
 FLASHBACK 		reminiscence
 GAMEANDWATCH		gw
 GB			gambatte, mgba, tgbdual, gearboy, sameboy
@@ -32,6 +31,7 @@ JAGUAR			yabause, virtualjaguar
 MEGADRIVE 		genesis_plus_gx, picodrive
 MSX			bluemsx
 N64			m64p, mupen64plus, mupen64plus_next, parallel_n64
+NDS			drastic(needs to be installed by user)
 NECPC-98 		nekop2, np2kai
 NEOCD			libneocd,fbalpha
 NES			fceumm,nestopia
