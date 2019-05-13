@@ -33,18 +33,18 @@ JAGUAR			yabause, virtualjaguar
 MEGADRIVE 		genesis_plus_gx, picodrive
 MSX			bluemsx
 N64			m64p, mupen64plus, mupen64plus_next, parallel_n64
-NDS			drastic(needs to be installed by user)
+NDS			drastic* (needs to be installed by user)
 NECPC-98 		nekop2, np2kai
 NEOCD			libneocd,fbalpha
 NES			fceumm,nestopia
 NGP			mednafen_ngp
 NGPC			mednafen_ngp
-OPENBOR			openbor
+OPENBOR			openbor*
 ODYSSEY 		o2em
 PC			dosbox
 PCENGINE 		mednafen_pce_fast, mednafen_supergrafx
 PCFX			mednafen_pcfx
-PSP			PPSSPPSDL, ppsspp
+PSP			PPSSPPSDL*, ppsspp
 PSX			pcsx_rearmed
 QUAKE			tyrquake
 RICKDANGEROUS		xrick
@@ -72,4 +72,6 @@ ZXSPECTRUM 		fuse
 # vice_xvic  
 #NDS = melonds  
 #KARAOKE = pocketcdg  
+
+* Does not run on S912/PK7 boards
 ```
