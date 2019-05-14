@@ -29,7 +29,7 @@ GBC			gambatte, mgba, tgbdual, gearboy, sameboy
 GENESIS 		genesis_plus_gx, picodrive
 GME			gme
 INTELLIVISION		freeintv
-JAGUAR			yabause, virtualjaguar
+JAGUAR			virtualjaguar
 MEGADRIVE 		genesis_plus_gx, picodrive
 MSX			bluemsx
 N64			m64p, mupen64plus, mupen64plus_next, parallel_n64
@@ -48,6 +48,7 @@ PSP			PPSSPPSDL*, ppsspp
 PSX			pcsx_rearmed
 QUAKE			tyrquake
 RICKDANGEROUS		xrick
+SATURN			yabause
 SCUMMVM 		scummvm
 SEGA32X 		picodrive
 SEGACD			genesis_plus_gx, picodrive
