@@ -18,7 +18,7 @@ CAVESTORY 		nxengine
 CHAILOVE 		chailove
 COLECO			bluemsx
 DOOM			prboom
-DREAMCAST 		REICASTSA, reicast
+DREAMCAST 		REICASTSA, reicast**
 FAMICOM			fceumm, nestopia, quicknes
 FDS			fceumm, nestopia, quicknes
 FLASHBACK 		reminiscence
@@ -75,4 +75,5 @@ ZXSPECTRUM 		fuse
 #KARAOKE = pocketcdg  
 
 * Does not run on S912/PK7 boards
+** Only works on Odroid N2
 ```
