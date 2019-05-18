@@ -10,7 +10,9 @@ Need help?
 
 Before asking for help you at least need to provide as much information as possible, Box model, dmesg log, etc, etc.
 
-You can provide logs by either running "emueleclogs.sh" via SSH and use the resulting URL or alternatively you need to go to pastebin.com and post all of these files if they are available:
+I made it even easier to provide logs starting with 2.5.3, all you need to do is select "10 - Force Update" from the "Retropie" menu in Emulationstation and it will give you an url with all the required logs. 
+
+You can also provide logs by either running "emueleclogs.sh" via SSH and use the resulting URL or alternatively you need to go to pastebin.com and post all of these files if they are available:
 
 /storage/.emulationstation/es_*
 /storage/retroarch.log
