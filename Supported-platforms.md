@@ -13,6 +13,7 @@ ATARI800 		atari800
 ATARILYNX 		handy, mednafen_lynx
 ATARIST 		hatari
 BASH_LAUNCHER		bash_launher
+COMMODORE 64		vice_x64
 CANONBALL 		cannonball
 CAVESTORY 		nxengine
 CHAILOVE 		chailove
@@ -68,7 +69,6 @@ ZXSPECTRUM 		fuse
   
 # I am not 100% certain what these emulate, or they are now disabled.  
 # vice_x128  
-# vice_x64  
 # vice_xplus4  
 # vice_xvic  
 #NDS = melonds  
