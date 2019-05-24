@@ -75,5 +75,5 @@ ZXSPECTRUM 		fuse
 #KARAOKE = pocketcdg  
 
 * Does not run on S912/PK7 boards
-** Only works on Odroid N2
+** Does not work if roms are in a FAT32 drive
 ```
