@@ -13,10 +13,10 @@ ATARI800 		atari800
 ATARILYNX 		handy, mednafen_lynx
 ATARIST 		hatari
 BASH_LAUNCHER		bash_launher
-COMMODORE 16/Plus4	vice_xplus4
-COMMODORE 64		vice_x64
-COMMODORE 128		vice_x128
-COMMODORE VIC 20	vice_xvic
+C16/Plus4		vice_xplus4
+C64			vice_x64
+C128			vice_x128
+CVIC20			vice_xvic
 CANONBALL 		cannonball
 CAVESTORY 		nxengine
 CHAILOVE 		chailove
