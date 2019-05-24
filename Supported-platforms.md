@@ -5,7 +5,7 @@ This is an incomplete list of supported platforms and the emulators/cores to run
 3DO			4do 
 AMIGA			amiberry, puae, uae4arm
 AMSTRADCPC 		cap32,crocods
-ARCADE			AdvMame, fba4arm, fbalpha, mame2003_plus, mame2010, mame2015
+ARCADE			AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015
 ATARI26000 		stella2014
 ATARI5200 		atari800
 ATARI7800 		prosystem
@@ -39,7 +39,7 @@ MSX			bluemsx
 N64			m64p, mupen64plus, mupen64plus_next, parallel_n64
 NDS			drastic* (needs to be installed by user)
 NECPC-98 		nekop2, np2kai
-NEOCD			libneocd,fbalpha
+NEOCD			libneocd,fbneo
 NES			fceumm,nestopia
 NGP			mednafen_ngp
 NGPC			mednafen_ngp
