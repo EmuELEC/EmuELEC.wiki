@@ -13,8 +13,10 @@ ATARI800 		atari800
 ATARILYNX 		handy, mednafen_lynx
 ATARIST 		hatari
 BASH_LAUNCHER		bash_launher
+COMMODORE 16/Plus4	vice_xplus4
 COMMODORE 64		vice_x64
 COMMODORE 128		vice_x128
+COMMODORE VIC 20	vice_xvic
 CANONBALL 		cannonball
 CAVESTORY 		nxengine
 CHAILOVE 		chailove
@@ -68,12 +70,6 @@ X68000			px68k
 ZX81			81
 ZXSPECTRUM 		fuse
   
-# I am not 100% certain what these emulate, or they are now disabled.  
-# vice_xplus4  
-# vice_xvic  
-#NDS = melonds  
-#KARAOKE = pocketcdg  
-
 * Does not run on S912/PK7 boards
 ** Does not work if roms are in a FAT32 drive
 ```
