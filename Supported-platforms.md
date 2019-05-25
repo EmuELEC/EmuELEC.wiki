@@ -1,4 +1,7 @@
-This is an incomplete list of supported platforms and the emulators/cores to run them, it will be updated regularly.   
+This is an incomplete list of supported platforms and the emulators/cores to run them, it will be updated regularly.
+
+Note that because of lack of time, not all of these platforms have been thoroughly tested, help is always appreciated if you want to test them and report back!
+   
 ```
 # platform		core
 2048			2048
