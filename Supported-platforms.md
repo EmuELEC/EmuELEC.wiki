@@ -67,7 +67,7 @@ X68000			px68k
 ZX81			81
 ZXSPECTRUM 		fuse
   
-Platforms that are included but do not run very well on EmuELEC and probably never will.
+Platforms that are included but not supported as the do not run very well on EmuELEC and probably never will.
 
 JAGUAR			virtualjaguar
 SATURN			yabause
