@@ -2,7 +2,6 @@ This is an incomplete list of supported platforms and the emulators/cores to run
 ```
 # platform		core
 2048			2048
-3DO			4do 
 AMIGA			amiberry, puae, uae4arm
 AMSTRADCPC 		cap32,crocods
 ARCADE			AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015
@@ -33,7 +32,6 @@ GBC			gambatte, mgba, tgbdual, gearboy, sameboy
 GENESIS 		genesis_plus_gx, picodrive
 GME			gme
 INTELLIVISION		freeintv
-JAGUAR			virtualjaguar
 MEGADRIVE 		genesis_plus_gx, picodrive
 MSX			bluemsx
 N64			m64p, mupen64plus, mupen64plus_next, parallel_n64
@@ -52,7 +50,6 @@ PSP			PPSSPPSDL*, ppsspp
 PSX			pcsx_rearmed
 QUAKE			tyrquake
 RICKDANGEROUS		xrick
-SATURN			yabause
 SCUMMVM 		scummvm
 SEGA32X 		picodrive
 SEGACD			genesis_plus_gx, picodrive
@@ -70,6 +67,12 @@ X68000			px68k
 ZX81			81
 ZXSPECTRUM 		fuse
   
+Platforms that are included but do not run very well on EmuELEC and probably never will.
+
+JAGUAR			virtualjaguar
+SATURN			yabause
+3DO			4do 
+
 * Does not run on S912/PK7 boards
 ** Does not work if roms are in a FAT32 drive
 ```
