@@ -74,9 +74,9 @@ X68000|px68k
  
 Platforms that are included but not supported as the do not run very well on EmuELEC and probably never will.
 
-JAGUAR virtualjaguar
-SATURN yabause
-3DO 4do 
+JAGUAR virtualjaguar  
+SATURN yabause  
+3DO 4do   
 
 *Does not run on S912/PK7 boards  
 ** Does not work if roms are in a FAT32 drive
