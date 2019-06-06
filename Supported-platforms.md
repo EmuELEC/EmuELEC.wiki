@@ -2,80 +2,81 @@ This is an incomplete list of supported platforms and the emulators/cores to run
 
 Note that because of lack of time, not all of these platforms have been thoroughly tested, help is always appreciated if you want to test them and report back!
    
-```
-# platform		core
-2048			2048
-AMIGA			amiberry, puae, uae4arm
-AMSTRADCPC 		cap32,crocods
-ARCADE			AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015
-ATARI26000 		stella2014
-ATARI5200 		atari800
-ATARI7800 		prosystem
-ATARI800 		atari800
-ATARILYNX 		handy, mednafen_lynx
-ATARIST 		hatari
-BASH_LAUNCHER		bash_launher
-C16/Plus4		vice_xplus4
-C64			vice_x64
-C128			vice_x128
-CVIC20			vice_xvic
-CANONBALL 		cannonball
-CAVESTORY 		nxengine
-CHAILOVE 		chailove
-COLECO			bluemsx
-DOOM			prboom
-DREAMCAST 		REICASTSA, reicast**
-FAMICOM			fceumm, nestopia, quicknes
-FDS			fceumm, nestopia, quicknes
-FLASHBACK 		reminiscence
-GAMEANDWATCH		gw
-GB			gambatte, mgba, tgbdual, gearboy, sameboy
-GBA			mgba, gpsp, vba_next, vbam
-GBC			gambatte, mgba, tgbdual, gearboy, sameboy
-GENESIS 		genesis_plus_gx, picodrive
-GME			gme
-INTELLIVISION		freeintv
-MEGADRIVE 		genesis_plus_gx, picodrive
-MSX			bluemsx
-N64			m64p, mupen64plus, mupen64plus_next, parallel_n64
-NDS			drastic* (needs to be installed by user)
-NECPC-98 		nekop2, np2kai
-NEOCD			libneocd,fbneo
-NES			fceumm,nestopia
-NGP			mednafen_ngp
-NGPC			mednafen_ngp
-OPENBOR			openbor*
-ODYSSEY 		o2em
-PC			dosbox
-PCENGINE 		mednafen_pce_fast, mednafen_supergrafx
-PCFX			mednafen_pcfx
-PSP			PPSSPPSDL*, ppsspp
-PSX			pcsx_rearmed
-QUAKE			tyrquake
-RICKDANGEROUS		xrick
-SCUMMVM 		scummvm
-SEGA32X 		picodrive
-SEGACD			genesis_plus_gx, picodrive
-SFC			snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x
-SG-1000 		genesis_plus_gx
-SGFX			mednafen_pce_fast, mednafen_supergrafx
-SNES			snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x
-TG16			mednafen_pce_fast, mednafen_supergrafx
-TG16CD			mednafen_pce_fast, mednafen_supergrafx
-UZEBOX			uzem
-VECTREX 		vecx
-VIRTUALBOY 		mednafen_vb
-WONDERSWAN 		mednafen_wswan
-X68000			px68k
-ZX81			81
-ZXSPECTRUM 		fuse
-  
+
+| Platform  |  Core/Emu  | ROM Path  |
+|---|---|---|
+|2048   | 2048  |  |
+AMIGA|amiberry, puae, uae4arm|amiga|
+AMSTRADCPC|cap32,crocods|amstradcpc|
+ARCADE|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|arcade, mame|
+ATARI26000|stella2014|atari2600|
+ATARI5200|atari800|atari5200|
+ATARI7800|prosystem|atari7800|
+ATARI800|atari800|atari800|
+ATARILYNX|handy, mednafen_lynx|atarilynx|
+ATARIST|hatari|atarist|
+BASH_LAUNCHER|bash_launher
+C16/Plus4|vice_xplus4
+C64|vice_x64|c64
+C128|vice_x128
+CVIC20|vice_xvic
+CANONBALL|cannonball
+CAVESTORY|nxengine
+CHAILOVE|chailove
+COLECO|bluemsx|coleco
+DOOM|prboom
+DREAMCAST|REICASTSA, flycast**|dreamcast
+FAMICOM|fceumm, nestopia, quicknes|famicom
+FDS|fceumm, nestopia, quicknes|fds
+FLASHBACK|reminiscence
+GAMEANDWATCH|gw
+GB|gambatte, mgba, tgbdual, gearboy, sameboy|gb
+GBA|mgba, gpsp, vba_next, vbam|gba
+GBC|gambatte, mgba, tgbdual, gearboy, sameboy|gbc
+GENESIS|genesis_plus_gx, picodrive|genesis
+GME|gme
+INTELLIVISION|freeintv|intellivision
+MEGADRIVE|genesis_plus_gx, picodrive|megadrive
+MSX|bluemsx|msx
+N64|m64p, mupen64plus, mupen64plus_next, parallel_n64|n64
+NDS|drastic* (needs to be installed by user)|nds
+NECPC-98|nekop2, np2kai
+NEOCD|libneocd,fbneo|neocd
+NES|fceumm,nestopia|nes
+NGP|mednafen_ngp|ngp
+NGPC|mednafen_ngp|ngpc
+OPENBOR|openbor*|openbor
+ODYSSEY|o2em
+PC|dosbox
+PCENGINE|mednafen_pce_fast, mednafen_supergrafx
+PCFX|mednafen_pcfx
+PSP|PPSSPPSDL*, ppsspp
+PSX|pcsx_rearmed
+QUAKE|tyrquake
+RICKDANGEROUS|xrick
+SCUMMVM|scummvm
+SEGA32X|picodrive
+SEGACD|genesis_plus_gx, picodrive
+SFC|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x
+SG-1000|genesis_plus_gx
+SGFX|mednafen_pce_fast, mednafen_supergrafx
+SNES|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x
+TG16|mednafen_pce_fast, mednafen_supergrafx
+TG16CD|mednafen_pce_fast, mednafen_supergrafx
+UZEBOX|uzem
+VECTREX|vecx
+VIRTUALBOY|mednafen_vb
+WONDERSWAN|mednafen_wswan
+X68000|px68k
+|ZX81|81||
+|ZXSPECTRUM|fuse||
+ 
+ 
 Platforms that are included but not supported as the do not run very well on EmuELEC and probably never will.
 
-JAGUAR			virtualjaguar
-SATURN			yabause
-3DO			4do 
+JAGUAR virtualjaguar
+SATURN yabause
+3DO 4do 
 
-* Does not run on S912/PK7 boards
+*Does not run on S912/PK7 boards  
 ** Does not work if roms are in a FAT32 drive
-```
