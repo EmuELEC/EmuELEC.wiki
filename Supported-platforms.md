@@ -15,7 +15,7 @@ ATARI7800|prosystem|atari7800|
 ATARI800|atari800|atari800|
 ATARILYNX|handy, mednafen_lynx|atarilynx|
 ATARIST|hatari|atarist|
-BASH_LAUNCHER|bash_launher
+BASH_LAUNCHER|bash_launcher
 C16/Plus4|vice_xplus4
 C64|vice_x64|c64
 C128|vice_x128
@@ -29,7 +29,7 @@ DREAMCAST|REICASTSA, flycast**|dreamcast
 FAMICOM|fceumm, nestopia, quicknes|famicom
 FDS|fceumm, nestopia, quicknes|fds
 FLASHBACK|reminiscence
-GAMEANDWATCH|gw
+GAMEANDWATCH|gw|gw
 GB|gambatte, mgba, tgbdual, gearboy, sameboy|gb
 GBA|mgba, gpsp, vba_next, vbam|gba
 GBC|gambatte, mgba, tgbdual, gearboy, sameboy|gbc
@@ -47,26 +47,26 @@ NGP|mednafen_ngp|ngp
 NGPC|mednafen_ngp|ngpc
 OPENBOR|openbor*|openbor
 ODYSSEY|o2em
-PC|dosbox
-PCENGINE|mednafen_pce_fast, mednafen_supergrafx
-PCFX|mednafen_pcfx
-PSP|PPSSPPSDL*, ppsspp
-PSX|pcsx_rearmed
+PC|dosbox|pc
+PCENGINE|mednafen_pce_fast, mednafen_supergrafx|pcengine
+PCFX|mednafen_pcfx|pcfx
+PSP|PPSSPPSDL*, ppsspp|psp
+PSX|pcsx_rearmed|psx
 QUAKE|tyrquake
 RICKDANGEROUS|xrick
-SCUMMVM|scummvm
-SEGA32X|picodrive
-SEGACD|genesis_plus_gx, picodrive
-SFC|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x
-SG-1000|genesis_plus_gx
-SGFX|mednafen_pce_fast, mednafen_supergrafx
-SNES|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x
-TG16|mednafen_pce_fast, mednafen_supergrafx
-TG16CD|mednafen_pce_fast, mednafen_supergrafx
+SCUMMVM|scummvm|scummvm
+SEGA32X|picodrive|sega32x
+SEGACD|genesis_plus_gx, picodrive|segacd
+SFC|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|sfc
+SG-1000|genesis_plus_gx|sg-1000
+SGFX|mednafen_pce_fast, mednafen_supergrafx|sgfx
+SNES|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|snes
+TG16|mednafen_pce_fast, mednafen_supergrafx|tg16
+TG16CD|mednafen_pce_fast, mednafen_supergrafx|tg16cd
 UZEBOX|uzem
-VECTREX|vecx
-VIRTUALBOY|mednafen_vb
-WONDERSWAN|mednafen_wswan
+VECTREX|vecx|vectrex
+VIRTUALBOY|mednafen_vb|virtualboy
+WONDERSWAN|mednafen_wswan|wonderswan
 X68000|px68k
 |ZX81|81||
 |ZXSPECTRUM|fuse||
