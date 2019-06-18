@@ -82,6 +82,7 @@ CAPCOM|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|capcom
 GENESIS HACKS|genesis_plus_gx, picodrive|genh
 MEGADRIVE-JAPAN|genesis_plus_gx, picodrive|megadrive-japan
 NES HACKS|fceumm,nestopia|nesh
+NEO-GEO|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|neogeo
 SNES HACKS|fceumm,nestopia|snesh
  
 **BIOS**  
