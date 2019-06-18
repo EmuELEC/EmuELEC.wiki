@@ -15,6 +15,7 @@ ATARI7800|prosystem|atari7800|
 ATARI800|atari800|atari800|
 ATARILYNX|handy, mednafen_lynx|atarilynx|
 ATARIST|hatari|atarist|
+ATOMISWAVE|flycast**|atomiswave
 BASH_LAUNCHER|bash_launcher
 C16/Plus4|vice_xplus4|c16
 C64|vice_x64|c64
@@ -39,6 +40,7 @@ INTELLIVISION|freeintv|intellivision
 MEGADRIVE|genesis_plus_gx, picodrive|megadrive
 MSX|bluemsx|msx
 N64|m64p, mupen64plus, mupen64plus_next, parallel_n64|n64
+NAOMI|flycast**|naomi
 NDS|drastic* (needs to be installed by user)|nds
 NEC PC 9800|nekop2, np2kai|pc98
 NEOCD|libneocd,fbneo|neocd
@@ -71,6 +73,16 @@ X68000|px68k|x68000
 |ZX81|81|zx81
 |ZXSPECTRUM|fuse|zxspectrum
  
+
+**COLLECTIONS**
+
+| Platform |  Core/Emu  | ROM Path  |
+|---|---|---|
+CAPCOM|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|capcom
+GENESIS HACKS|genesis_plus_gx, picodrive|genh
+MEGADRIVE-JAPAN|genesis_plus_gx, picodrive|megadrive-japan
+NES HACKS|fceumm,nestopia|nesh
+SNES HACKS|fceumm,nestopia|snesh
  
 Platforms that are included but not supported as the do not run very well on EmuELEC and probably never will.
 
