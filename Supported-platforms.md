@@ -40,13 +40,13 @@ MEGADRIVE|genesis_plus_gx, picodrive|megadrive
 MSX|bluemsx|msx
 N64|m64p, mupen64plus, mupen64plus_next, parallel_n64|n64
 NDS|drastic* (needs to be installed by user)|nds
-NECPC-98|nekop2, np2kai
+NEC PC 9800|nekop2, np2kai|pc98
 NEOCD|libneocd,fbneo|neocd
 NES|fceumm,nestopia|nes
 NGP|mednafen_ngp|ngp
 NGPC|mednafen_ngp|ngpc
 OPENBOR|openbor*|openbor
-ODYSSEY|o2em
+VIDEOPAC ODYSSEY 2|o2em|videopac
 PC|dosbox|pc
 PCENGINE|mednafen_pce_fast, mednafen_supergrafx|pcengine
 PCFX|mednafen_pcfx|pcfx
@@ -67,8 +67,8 @@ UZEBOX|uzem
 VECTREX|vecx|vectrex
 VIRTUALBOY|mednafen_vb|virtualboy
 WONDERSWAN|mednafen_wswan|wonderswan
-X68000|px68k
-|ZX81|81||
+X68000|px68k|x68000
+|ZX81|81|zx81
 |ZXSPECTRUM|fuse||
  
  
