@@ -84,7 +84,7 @@ MEGADRIVE-JAPAN|genesis_plus_gx, picodrive|megadrive-japan
 NES HACKS|fceumm,nestopia|nesh
 SNES HACKS|fceumm,nestopia|snesh
  
-**BIOS**
+**BIOS**  
 Some platforms need bios files, these should go in /storage/roms/bios
 
 Platforms that are included but not supported as the do not run very well on EmuELEC and probably never will.
