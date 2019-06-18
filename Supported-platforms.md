@@ -87,6 +87,7 @@ SNES HACKS|fceumm,nestopia|snesh
 **BIOS**  
 Some platforms need bios files, these should go in /storage/roms/bios
 
+**OTHERS**  
 Platforms that are included but not supported as the do not run very well on EmuELEC and probably never will.
 
 JAGUAR virtualjaguar  
