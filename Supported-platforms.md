@@ -69,7 +69,7 @@ VIRTUALBOY|mednafen_vb|virtualboy
 WONDERSWAN|mednafen_wswan|wonderswan
 X68000|px68k|x68000
 |ZX81|81|zx81
-|ZXSPECTRUM|fuse||
+|ZXSPECTRUM|fuse|zxspectrum
  
  
 Platforms that are included but not supported as the do not run very well on EmuELEC and probably never will.
