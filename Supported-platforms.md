@@ -2,6 +2,9 @@ This is an incomplete list of supported platforms and the emulators/cores to run
 
 Note that because of lack of time, not all of these platforms have been thoroughly tested, help is always appreciated if you want to test them and report back!
    
+**NOTE**  
+This list is based on the standalone distro, the add-on does not support all platforms listed here, more info will be added soon.
+
 
 | Platform  |  Core/Emu  | ROM Path  |
 |---|---|---|
