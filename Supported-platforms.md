@@ -16,10 +16,10 @@ ATARI800|atari800|atari800|
 ATARILYNX|handy, mednafen_lynx|atarilynx|
 ATARIST|hatari|atarist|
 BASH_LAUNCHER|bash_launcher
-C16/Plus4|vice_xplus4
+C16/Plus4|vice_xplus4|c16
 C64|vice_x64|c64
-C128|vice_x128
-CVIC20|vice_xvic
+C128|vice_x128|c128
+CVIC20|vice_xvic|vic20
 CANONBALL|cannonball
 CAVESTORY|nxengine
 CHAILOVE|chailove
