@@ -83,6 +83,9 @@ X68000|px68k|x68000
 | Platform |  Core/Emu  | ROM Path  |
 |---|---|---|
 CAPCOM|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|capcom
+CPS1|fbneo|cps1
+CPS2|fbneo|cps2
+CPS3|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|cps3
 GAMEGEAR HACKS|genesis_plus_gx|gamegearh
 GB HACKS|gambatte, mgba, tgbdual, gearboy, sameboy|gbh
 GBA HACKS|mgba, gpsp, vba_next, vbam|gbah
