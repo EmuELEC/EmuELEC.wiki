@@ -31,6 +31,7 @@ FAMICOM|fceumm, nestopia, quicknes|famicom
 FDS|fceumm, nestopia, quicknes|fds
 FLASHBACK|reminiscence
 GAMEANDWATCH|gw|gw
+GAMEGEAR|genesis_plus_gx|gamegear
 GB|gambatte, mgba, tgbdual, gearboy, sameboy|gb
 GBA|mgba, gpsp, vba_next, vbam|gba
 GBC|gambatte, mgba, tgbdual, gearboy, sameboy|gbc
@@ -79,6 +80,9 @@ X68000|px68k|x68000
 | Platform |  Core/Emu  | ROM Path  |
 |---|---|---|
 CAPCOM|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|capcom
+GAMEGEAR HACKS|genesis_plus_gx|gamegearh
+GB HACKS|gambatte, mgba, tgbdual, gearboy, sameboy|gbh
+GBA HACKS|mgba, gpsp, vba_next, vbam|gbah
 GENESIS HACKS|genesis_plus_gx, picodrive|genh
 MEGADRIVE-JAPAN|genesis_plus_gx, picodrive|megadrive-japan
 NES HACKS|fceumm,nestopia|nesh
