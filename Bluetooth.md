@@ -8,3 +8,42 @@ That said EmuELEC includes pre-configured profile for the PS3 gamepad, but you n
 * Unplug USB cable, leds are blinking again, after a bit it should stop blinking and the controller is now connected using a wireless bluetooth connection.
 
 please keep an eye on this wiki page for any Bluetooth updates.
+
+**Additional notes by binhex**
+How to pair a controller so it can be configured in EmuELEC
+
+1. SSH to EmuELEC host (use putty if using Windows), default credentials for EmuELEC is root/emuelec
+2. Issue command 'bluetoothctl' this will change your command prompt to '[bluetooth]#' to denote you are in bluetoothctl mode.
+3. Issue the following commands in this prompt:-
+`	default-agent`
+	`power on`
+	`discoverable on`
+	`pairable on`
+	`scan on`
+4. As you soon as you issue the 'scan on' command you should start seeing devices being detected, now power on your controller and set it to pairing mode
+5. Wait until you see the device show up in the scan output, it will probably show as 'NEW' and will hopefully have some human readable description attached to it, example output:-
+	[NEW] Device E4:17:D8:3E:3A:00 Pro Controller
+6. Once you have identified this is your controller then copy and paste the Bluetooth MAC somewhere safe.
+7. Now issue the following commands, inputting the previous Bluetooth MAC where <BTMAC> is:-
+	trust <BTMAC>
+	connect <BTMAC>
+8. If the pairing is successful then the output will look something like this:-
+`	[bluetooth]# connect E4:17:D8:C5:FF:04`
+	`Attempting to connect to E4:17:D8:C5:FF:04`
+	`[CHG] Device E4:17:D8:C5:FF:04 Connected: yes`
+	`[CHG] Device E4:17:D8:C5:FF:04 Modalias: usb:v045Ep02E0d0903`
+	`[CHG] Device E4:17:D8:C5:FF:04 UUIDs: 00001124-0000-1000-8000-00805f9b34fb`
+	`[CHG] Device E4:17:D8:C5:FF:04 UUIDs: 00001200-0000-1000-8000-00805f9b34fb`
+	`[CHG] Device E4:17:D8:C5:FF:04 ServicesResolved: yes`
+	`[CHG] Device E4:17:D8:C5:FF:04 Paired: yes`
+	`Connection successful`
+9. Pairing is now complete, you can now close the SSH connection (type 'exit' and 'exit' again) and configure your controller via EmuELEC initial setup wizard
+
+If you cannot get it to pair you might want to try the following:-
+
+1. Put the controller closer to the Bluetooth adapter
+2. Try putting the device in a different pairing mode if possible - 8bitdo devices have multiple pairing modes, try another if your controller has this functionality
+3. Double check the Bluetooth MAC - It is easy to misread the output from the scan, ensure you have the correct MAC address when attempting to trust and connect
+4. Try another controller, not all controllers will work pair with a generic Bluetooth adapter.
+
+
