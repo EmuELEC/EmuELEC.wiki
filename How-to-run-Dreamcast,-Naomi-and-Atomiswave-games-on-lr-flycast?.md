@@ -1,6 +1,6 @@
 This document was written by 6alileo for Retro-Arena, some modifications are made for EmuELEC.
 # Using lr-flycast on EmuELEC Image
-EmuELEC image has lr-reicast as the optional emulator for Dreamcast, Naomi and Atomiswave systems. Here's how you can get it running.
+EmuELEC image has lr-reicast as an optional emulator for Dreamcast, Naomi and Atomiswave systems. Here's how you can get it running.
 
 # Dreamcast
 ## Dreamcast BIOS
