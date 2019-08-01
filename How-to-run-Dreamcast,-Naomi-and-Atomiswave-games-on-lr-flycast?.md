@@ -26,7 +26,7 @@ Place your BIOS files in:
 | dc_flash.bin | Free | 93a9766f14159b403178ac77417c6b68 | e0d202a2 | Hack |
 | dc_boot.bin | Free | d552d8b577faa079e580659cd3517f86 | 558f456e | atreyu187 Hack |
 | dc_flash.bin | Free | 74e3f69c2bb92bc1fc5d9a53dcf6ffe2 | bda0e9aa | atreyu187 Hack |
-
+* A MAME format BIOS file (naomi.zip) from a recent (post 0.154) MAME build can be used instead of naomi_boot.bin
 
 ## Dreamcast Roms
 Place your `.cdi`, `.gdi`, or `.chd` files in:
