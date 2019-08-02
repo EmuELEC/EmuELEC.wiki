@@ -1,1 +1,23 @@
-WIP
+EmuELEC **only** works on Amlogic devices, S905, S912, S905x2, S922x, A311D.
+
+This is a very quick and rough guide to get you started.
+
+# How to install
+
+1. Download the image that corresponds to your device, if there is no image for your device, try one of the generic versions
+* EmuELEC-Amlogic.arm-x.x.x-generic.img.gz is for S905/S912
+* EmuELEC-Amlogic-ng.arm-x.x.x-generic.img.gz is for S905x2,S922x/A311D
+2. Use [Etcher](https://www.balena.io/etcher/) (or a similar program, like Win32DiskImager) to burn the image to an SD Card
+3. Once the image is written make sure you are using the correct DTB for your device, you can find them in the "device_trees" directory in the root of the SD card your just burned, make sure you copy it to the root of the SD card and rename it to "dtb.img".
+4. Insert the SD card in your device, if this is the first time you will run EmuELEC on the device you might need to press and hold the "reset" (sometimes its hidden and you will need a toothpick or something similar) button while powering on the device, this only has to be done once. 
+5. Wait for the partition expansion, the device will reboot and if there was no error you should be prompted to configure your game pad. 
+
+NOTE: Sometimes the first boot after the partition expansion might be slow as the files are being prepared, this depends on many factors so you might not even notice it. 
+
+# How to update
+
+To update your EmuELEC installation just copy the corresponding .tar file to the update samba share (smb://EMUELEC/Update) once the files has been copied reboot the device by pressing "Start" while on Emulationstation, select "Quit" and finally "Restart System" then wait or the update to finish
+
+* EmuELEC-Amlogic.arm-x.x.x.tar is for S905/S912
+* EmuELEC-Amlogic-ng.arm-x.x.x.tar is for S905x2,S922x/A311D
+
