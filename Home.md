@@ -1,12 +1,13 @@
-Welcome to the EmuELEC wiki!
-We are in the process of creating this Wiki, hang in tight! 
-  
+# Welcome to the EmuELEC wiki!
+### We are in the process of creating/updating this Wiki, hang in tight! 
+
 SSH user: root  
 SSH password: emuelec
 
 But in the meantime. 
 
-Need help?
+# Need help?
+## Wondering how to install? click [here!](https://github.com/shantigilbert/EmuELEC/wiki/Getting-Started)
 
 Before asking for help you at least need to provide as much information as possible, Box model, dmesg log, etc, etc.
 
