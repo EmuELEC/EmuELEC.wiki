@@ -21,3 +21,9 @@ To update your EmuELEC installation just copy the corresponding .tar file to the
 * EmuELEC-Amlogic.arm-x.x.x.tar is for S905/S912
 * EmuELEC-Amlogic-ng.arm-x.x.x.tar is for S905x2,S922x/A311D
 
+# Pandora's Key 7 
+
+If you want to install EmuELEC on Pandora's Key 7 (Amlogic S912) follow this tutorial:
+http://www.emuline.org/topic/1436-tuto-modding-of-s912-based-pandora%C2%B4s-key-7-treasure-3d-and-clones/
+
+
