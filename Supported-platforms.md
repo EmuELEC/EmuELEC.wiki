@@ -9,7 +9,7 @@ This list is based on the standalone distro, the add-on does not support all pla
 | Platform  |  Core/Emu  | ROM Path  |
 |---|---|---|
 |2048   | 2048  |  |
-AMIGA|amiberry, puae, uae4arm|amiga|
+AMIGA|amiberry*, puae, uae4arm|amiga|
 AMSTRADCPC|cap32,crocods|amstradcpc|
 ARCADE|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|arcade, mame|
 ATARI26000|stella2014|atari2600|
@@ -44,7 +44,7 @@ INTELLIVISION|freeintv|intellivision
 MEGADRIVE|genesis_plus_gx, picodrive|megadrive
 MSX|bluemsx|msx
 N64|m64p, mupen64plus, mupen64plus_next, parallel_n64|n64
-NAOMI|flycast**|naomi
+NAOMI|flycast|naomi
 NDS|drastic* (needs to be installed by user)|nds
 NEC PC 9800|nekop2, np2kai|pc98
 NEOCD|libneocd,fbneo|neocd
@@ -62,6 +62,7 @@ QUAKE|tyrquake
 RICKDANGEROUS|xrick
 SCUMMVM|scummvm|scummvm
 SEGA32X|picodrive|sega32x
+SATURN**|yabasanshiro|saturn
 SEGACD|genesis_plus_gx, picodrive|segacd
 SFC|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|sfc
 SG-1000|genesis_plus_gx|sg-1000
@@ -106,4 +107,4 @@ SATURN yabause
 3DO 4do   
 
 *Does not run on S912/PK7 boards  
-** Does not work if roms are in a FAT32 drive
+** Only works on S922x
