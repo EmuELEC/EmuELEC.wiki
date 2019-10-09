@@ -1,5 +1,3 @@
-# Connecting to the internet/local network
-
 If you can it is always faster and better to use Ethernet rather than WiFi, but if you want to connect to WiFi you need to create a file called
 `wifi.txt`   on the first partition of the SD (partition called EMUELEC) you could also create a file in `/storage/.config/wifi.txt` or the samba share `\\EMUELEC\configfiles\wifi.txt` but you need to be connected to the network by Ethernet first.   
 
