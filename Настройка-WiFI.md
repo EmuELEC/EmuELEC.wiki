@@ -1,0 +1,10 @@
+*Если возможно, то лучше использовать проводную сеть (Ethernet) чем WiFi.
+
+1. Создайте файл **wifi.txt** в корне SD-карты. Также вы можете создать этот файл в **/storage/.config/** или подключившись по Samba в \\EMUELEC\configfiles\, но для этого у вас должна работать сеть по Ethernet.
+2. Внутри этого файла указываем имя точки доступа (**SSID**) и пароль, в виде **ИМЯ:ПАРОЛЬ** (Например JackWiFi:qwerty1).  
+! Внимательно вводим все символы, включая регистр и пробелы. !
+3. Вставляем SD-карту в ваш Amlogic-бокс и запускаем EmuELEC. Переходим в меню **setup** (или **scripts**) в Emulationstation и выбираем **03 - WIFI**. Если ваша информация в файле wifi.txt верно, но бокс подключится к WiFi.
+
+***
+
+English https://github.com/shantigilbert/EmuELEC/wiki/WiFI-Ethernet:-Connecting-to-the-internet-local-network
