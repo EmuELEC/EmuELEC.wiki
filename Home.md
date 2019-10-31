@@ -9,6 +9,9 @@ But in the meantime.
 # Need help?
 ## Wondering how to install? click [here!](https://github.com/shantigilbert/EmuELEC/wiki/Getting-Started)
 
+# Common Questions?
+## [here!](https://github.com/shantigilbert/EmuELEC/wiki/Common-Questions)
+
 Before asking for help you at least need to provide as much information as possible, Box model, dmesg log, etc, etc.
 
 I made it even easier to provide logs starting with 2.5.3, all you need to do is select "08 - send logs.sh" from the "Retropie" menu in Emulationstation and it will give you an url with all the required logs. 
