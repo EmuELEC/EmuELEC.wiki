@@ -40,6 +40,7 @@ INTELLIVISION|freeintv|intellivision
 MICROSOFT MSX|bluemsx|msx
 NEC PC 9800|nekop2, np2kai|pc98
 NEC PCENGINE|mednafen_pce_fast, mednafen_supergrafx|pcengine
+NEC PCFX|mednafen_pcfx|pcfx
 NEC SGFX|mednafen_pce_fast, mednafen_supergrafx|sgfx
 NEC TG16|mednafen_pce_fast, mednafen_supergrafx|tg16
 NEC TG16CD|mednafen_pce_fast, mednafen_supergrafx|tg16cd
@@ -56,7 +57,6 @@ NINTENDO SFC|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|sfc
 OPENBOR|openbor*|openbor
 VIDEOPAC ODYSSEY 2|o2em|videopac
 PC|dosbox|pc
-PCFX|mednafen_pcfx|pcfx
 QUAKE|tyrquake
 RICKDANGEROUS|xrick
 SEGA DREAMCAST|REICAST, flycast|dreamcast
