@@ -6,11 +6,9 @@ SSH password: emuelec
 
 But in the meantime. 
 
-# Need help?
 ## Wondering how to install? click [here!](https://github.com/shantigilbert/EmuELEC/wiki/Getting-Started)
 
-# Common Questions?
-## Click [here!](https://github.com/shantigilbert/EmuELEC/wiki/Common-Questions)
+# Common Questions and answers? # [here!](https://github.com/shantigilbert/EmuELEC/wiki/Common-Questions)
 
 Before asking for help you at least need to provide as much information as possible, Box model, dmesg log, etc, etc.
 
