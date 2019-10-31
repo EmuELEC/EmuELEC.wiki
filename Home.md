@@ -10,7 +10,7 @@ But in the meantime.
 ## Wondering how to install? click [here!](https://github.com/shantigilbert/EmuELEC/wiki/Getting-Started)
 
 # Common Questions?
-## [here!](https://github.com/shantigilbert/EmuELEC/wiki/Common-Questions)
+## Click [here!](https://github.com/shantigilbert/EmuELEC/wiki/Common-Questions)
 
 Before asking for help you at least need to provide as much information as possible, Box model, dmesg log, etc, etc.
 
