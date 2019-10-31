@@ -43,7 +43,7 @@ GBC|gambatte, mgba, tgbdual, gearboy, sameboy|gbc
 GENESIS|genesis_plus_gx, picodrive|genesis
 GME|gme
 INTELLIVISION|freeintv|intellivision
-MASTERSYSTEM|genesis_plus_gx, picodrive|mastersystem
+MASTERSYSTEM|genesis_plus_gx, masterboy, picodrive|mastersystem
 MEGADRIVE|genesis_plus_gx, picodrive|megadrive
 MSX|bluemsx|msx
 N64|m64p, mupen64plus, mupen64plus_next, parallel_n64|n64
