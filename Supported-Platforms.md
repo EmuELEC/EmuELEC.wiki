@@ -43,6 +43,7 @@ GBC|gambatte, mgba, tgbdual, gearboy, sameboy|gbc
 GENESIS|genesis_plus_gx, picodrive|genesis
 GME|gme
 INTELLIVISION|freeintv|intellivision
+MASTERSYSTEM|genesis_plus_gx, picodrive|mastersystem
 MEGADRIVE|genesis_plus_gx, picodrive|megadrive
 MSX|bluemsx|msx
 N64|m64p, mupen64plus, mupen64plus_next, parallel_n64|n64
@@ -76,6 +77,7 @@ UZEBOX|uzem
 VECTREX|vecx|vectrex
 VIRTUALBOY|mednafen_vb|virtualboy
 WONDERSWAN|mednafen_wswan|wonderswan
+WONDERSWANCOLOR|mednafen_wswan|wonderswancolor
 X68000|px68k|x68000
 |ZX81|81|zx81
 |ZXSPECTRUM|fuse|zxspectrum
