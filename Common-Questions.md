@@ -8,7 +8,7 @@ Hello, welcome!
 A: [Here!](https://github.com/shantigilbert/EmuELEC/wiki/ROMS-on-USB-media)
 
 ## Supported Platforms? Please do respect the rompath name or you will have problems on the system
-A: [Here!](https://github.com/shantigilbert/EmuELEC/wiki/Supported-Platforms)
+A: [Here!](https://github.com/shantigilbert/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path)
 
 ## How to change resolution, I get black screen or my TV is not working with your image?
 A: At the root of the EmuELEC partition create a file named:  EE_VIDEO_MODE and inside of it you can add your resolution, example for a CRT TV:  576cvbs  or 480cvbs, close the file, save and reboot your system, it should boot on the specified parameters.
