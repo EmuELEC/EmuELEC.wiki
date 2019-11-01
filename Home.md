@@ -3,8 +3,6 @@
 
 But in the meantime. 
 
-## Wondering how to install? click [here!](https://github.com/shantigilbert/EmuELEC/wiki/How-to-Install-%3F)
-
 # Common questions and answers? # [here!](https://github.com/shantigilbert/EmuELEC/wiki/Common-Questions)
 
 Before asking for help you at least need to provide as much information as possible, Box model, dmesg log, etc, etc.
