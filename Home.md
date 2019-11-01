@@ -3,7 +3,7 @@
 
 But in the meantime. 
 
-## Wondering how to install? click [here!](https://github.com/shantigilbert/EmuELEC/wiki/Getting-Started)
+## Wondering how to install? click [here!](https://github.com/shantigilbert/EmuELEC/wiki/How-to-Install%3F)
 
 # Common questions and answers? # [here!](https://github.com/shantigilbert/EmuELEC/wiki/Common-Questions)
 
