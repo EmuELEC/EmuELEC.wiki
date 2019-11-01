@@ -14,12 +14,12 @@ This is a very quick and rough guide to get you started.
 
  Example of DTB files and platforms:
 
-* #Amlogic S905 = p200/p201
-* #Amlogic S905X = p212
-* #Amlogic S905D = p230/231
-* #Amlogic S912 = q200/q201
+* Amlogic S905 = p200/p201
+* Amlogic S905X = p212
+* Amlogic S905D = p230/231
+* Amlogic S912 = q200/q201
 
-Now that you already know which file is the correct dtb for your device copy it to the root of the sd card and rename it to dtb.img.
+Now that you already know which file is the correct dtb for your device copy it to the root of the SD card and rename it to `dtb.img`.
 
 4. Insert the SD card in your device, if this is the first time you will run EmuELEC on the device you might need to press and hold the "reset" (sometimes its hidden and you will need a toothpick or something similar) button while powering on the device, this only has to be done once. 
 5. Wait for the partition expansion, the device will reboot and if there was no error you should be prompted to configure your game pad. 
