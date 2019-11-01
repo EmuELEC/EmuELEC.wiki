@@ -1,1 +1,19 @@
-How to change resolution
+Hello, welcome!
+
+# Common questions and answers
+
+## How to use roms on an external usb device? 
+A: Answer is here (https://github.com/shantigilbert/EmuELEC/wiki/ROMS-on-USB-media)
+
+## Supported Platforms?
+A: Answer is here (https://github.com/shantigilbert/EmuELEC/wiki/Supported-Platforms)
+
+## How to change resolution, i do get black screen or my tv is not working with your image?
+A: At the root of your emuelec partition create a file named :  EE_VIDEO_MODE and inside of it you can add your resolution, on my case my tube tv so i do add:  576cvbs  or 480cvbs, close the file, save and reboot your system, it should boot on the specified parameters.
+
+## How to play OpenBOR?
+A: Answer is here (https://github.com/shantigilbert/EmuELEC/wiki/OpenBOR)
+
+## Bluetooth ?
+A: Answer is here (https://github.com/shantigilbert/EmuELEC/wiki/Bluetooth)
+
