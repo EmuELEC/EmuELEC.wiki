@@ -16,10 +16,10 @@ After you burn it open the folder, you will see a folder with the dtbs
 
 SoC families:
 
-Amlogic S905 = p200/p201
-Amlogic S905X = p212
-Amlogic S905D = p230/231
-Amlogic S912 = q200/q201
+* #Amlogic S905 = p200/p201
+* #Amlogic S905X = p212
+* #Amlogic S905D = p230/231
+* #Amlogic S912 = q200/q201
 
 ## Rename it to dtb.img
 
