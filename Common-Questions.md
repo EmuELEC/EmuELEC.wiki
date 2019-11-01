@@ -5,7 +5,7 @@ Hello, welcome!
 ## How to use roms on an external usb device? 
 A: [Here!](https://github.com/shantigilbert/EmuELEC/wiki/ROMS-on-USB-media)
 
-## Supported Platforms?
+## Supported Platforms? Remember that rompath name should match exactly the same, or you wont be able to see the roms
 A: [Here!](https://github.com/shantigilbert/EmuELEC/wiki/Supported-Platforms)
 
 ## How to change resolution, I get black screen or my TV is not working with your image?
