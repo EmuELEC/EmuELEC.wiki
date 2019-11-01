@@ -1,9 +1,6 @@
 # Welcome to the EmuELEC wiki!
 ### We are in the process of creating/updating this Wiki, hang in tight! 
 
-SSH user: root  
-SSH password: emuelec
-
 But in the meantime. 
 
 ## Wondering how to install? click [here!](https://github.com/shantigilbert/EmuELEC/wiki/Getting-Started)
