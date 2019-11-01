@@ -18,7 +18,7 @@ A: Answer is here (https://github.com/shantigilbert/EmuELEC/wiki/OpenBOR)
 A: Answer is here (https://github.com/shantigilbert/EmuELEC/wiki/Bluetooth)
 
 ## How to play background music?
-A: Background music: mp3's should go in /storage/roms/BGM and enable BGM in ES.
+A: Background music: .mp3 or .ogg files should go into /storage/roms/BGM after than enable the "Frontend Music" on the sound settings in the main menu.
 
 ## What is the SSH Password? 
 A: SSH user is root  and the  SSH password is emuelec. You can use a software like winscp to send roms to your device for example \o
