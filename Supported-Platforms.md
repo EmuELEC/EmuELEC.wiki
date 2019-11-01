@@ -59,7 +59,7 @@ VIDEOPAC ODYSSEY 2|o2em|videopac
 PC|dosbox|pc
 QUAKE|tyrquake
 RICKDANGEROUS|xrick
-SEGA DREAMCAST|REICAST, flycast**|dreamcast
+SEGA DREAMCAST|REICAST, flycast|dreamcast
 SEGA GAMEGEAR|genesis_plus_gx|gamegear
 SEGA GENESIS|genesis_plus_gx, picodrive|genesis
 SEGA MASTERSYSTEM|genesis_plus_gx, masterboy, picodrive|mastersystem
