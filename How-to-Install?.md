@@ -7,15 +7,19 @@ This is a very quick and rough guide to get you started.
 1. Download the image that corresponds to your device, if there is no image for your device, try one of the generic versions
 * EmuELEC-Amlogic.arm-x.x.x-generic.img.gz is for S905/S912
 * EmuELEC-Amlogic-ng.arm-x.x.x-generic.img.gz is for S905x2,S922x/A311D
+
 2. Use [Etcher](https://www.balena.io/etcher/) (or a similar program, like Win32DiskImager) to burn the image to an SD Card
-3. Once the image is written if you are using a generic version, make sure you are using the correct DTB for your device, you can find them in the "device_trees" directory in the root of the SD card your just burned, make sure you copy it to the root of the SD card and rename it to "dtb.img".
 
-Example of DTB files and platforms:
+3. Once the image is written if you are using a generic version, make sure you are using the correct DTB for your device, you can find them in the "device_trees" directory in the root of the SD card your just burned.
 
-* * #Amlogic S905 = p200/p201
-* * #Amlogic S905X = p212
-* * #Amlogic S905D = p230/231
-* * #Amlogic S912 = q200/q201
+ Example of DTB files and platforms:
+
+* #Amlogic S905 = p200/p201
+* #Amlogic S905X = p212
+* #Amlogic S905D = p230/231
+* #Amlogic S912 = q200/q201
+
+Now that you already know which file is the correct dtb for your device copy it to the root of the sd card and rename it to dtb.img.
 
 4. Insert the SD card in your device, if this is the first time you will run EmuELEC on the device you might need to press and hold the "reset" (sometimes its hidden and you will need a toothpick or something similar) button while powering on the device, this only has to be done once. 
 5. Wait for the partition expansion, the device will reboot and if there was no error you should be prompted to configure your game pad. 
