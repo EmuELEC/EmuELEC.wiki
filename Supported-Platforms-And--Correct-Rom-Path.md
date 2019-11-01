@@ -57,6 +57,7 @@ NINTENDO SNES|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|snes
 NINTENDO SFC|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|sfc
 OPENBOR|openbor*|openbor
 VIDEOPAC ODYSSEY 2|o2em|videopac
+PANASONIC 3DO|4do**|3do
 PC|dosbox|pc
 QUAKE|tyrquake
 RICKDANGEROUS|xrick
