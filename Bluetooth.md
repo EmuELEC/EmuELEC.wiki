@@ -1,5 +1,9 @@
 Since these boxes all have different chip-sets for Bluetooth and what not, right now it is not recommended to use Bluetooth with EmuELEC you can still use it but I won't be able to help you if you have problems.
 
+# V3.0 and up
+Open the ES main menu go into the "Controller Settings" put your gamepad in pairing mode and select "Pair a Bluetooth controller" it should pair up. Note that you need to have a wired gamepad or keyboard to be able to select the menu.
+
+# Prior to v3.0 
 I am still figuring if a script is possible to make Bluetooth easier/better on EmuELEC but keep in mind this is not a priority for me ATM, but I am more than happy if someone else would like to jump in and help with this. 
 
 That said EmuELEC includes pre-configured profile for the PS3 gamepad, but you need to do this in order to connect:
