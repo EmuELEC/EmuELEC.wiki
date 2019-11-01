@@ -20,7 +20,7 @@ ATARI7800|prosystem|atari7800|
 ATARI800|atari800|atari800|
 ATARILYNX|handy, mednafen_lynx|atarilynx|
 ATARIST|hatari|atarist|
-ATOMISWAVE|flycast**|atomiswave
+ATOMISWAVE|flycast|atomiswave
 BANDAI WONDERSWAN|mednafen_wswan|wonderswan
 BANDAI WONDERSWAN COLOR|mednafen_wswan|wonderswancolor
 BASH_LAUNCHER|bash_launcher
