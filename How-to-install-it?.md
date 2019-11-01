@@ -2,6 +2,7 @@
 
 So first step is to download the latest version at https://github.com/shantigilbert/EmuELEC/releases
 Select your build according to the hardware you have.
+
 For S905X and S905W  image is EmuELEC-Amlogic.arm-3.0-Generic.img.gz
 
 For s922 and S912 it is the NG version: EmuELEC-Amlogic-ng.arm-3.0-Generic.img.gz
