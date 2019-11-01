@@ -2,7 +2,8 @@ This is an incomplete list of supported platforms and the emulators/cores to run
 
 Note that because of lack of time, not all of these platforms have been thoroughly tested, help is always appreciated if you want to test them and report back!
 
-The base ROM path is /storage/roms
+The base ROM path is /storage/roms and every platform have the correct folder name inside roms, for example roms/snes.
+Find the description on the table below to organize your directory and make everything compatible.
    
 **ADD-ON NOTE**  
 This list is based on the standalone distro, the add-on does not support all platforms listed here, more info will be added soon.
