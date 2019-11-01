@@ -3,7 +3,7 @@ Hello, welcome!
 # Common questions and answers
 
 ## How to use roms on an external usb device? 
-A: Answer is here (https://github.com/shantigilbert/EmuELEC/wiki/ROMS-on-USB-media)
+A: [Here!]https://github.com/shantigilbert/EmuELEC/wiki/ROMS-on-USB-media
 
 ## Supported Platforms?
 A: Answer is here (https://github.com/shantigilbert/EmuELEC/wiki/Supported-Platforms)
@@ -20,5 +20,5 @@ A: Answer is here (https://github.com/shantigilbert/EmuELEC/wiki/Bluetooth)
 ## How to play background music?
 A: Background music: mp3's should go in /storage/roms/BGM and enable BGM in ES.
 
-## What is the SSH Password?
-A: SSH user is root  and the  SSH password is emuelec
+## What is the SSH Password? 
+A: SSH user is root  and the  SSH password is emuelec. You can use a software like winscp to send roms to your device for example \o
