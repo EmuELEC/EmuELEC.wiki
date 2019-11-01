@@ -17,3 +17,9 @@ A: Answer is here (https://github.com/shantigilbert/EmuELEC/wiki/OpenBOR)
 ## Bluetooth ?
 A: Answer is here (https://github.com/shantigilbert/EmuELEC/wiki/Bluetooth)
 
+## How to play background music?
+A: Background music: mp3's should go in /storage/roms/BGM and enable BGM in ES.
+
+## What is the SSH Password?
+A: SSH user: root
+   SSH password: emuelec
