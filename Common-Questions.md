@@ -2,7 +2,7 @@ Hello, welcome!
 
 # Common questions and answers
 
-## How to install ? [Here!](https://github.com/shantigilbert/EmuELEC/wiki/How-to-Install-%3F)
+## How to install ? [Here!](https://github.com/shantigilbert/EmuELEC/wiki/How-to-Install)
 
 ## How to use roms on an external usb device? 
 A: [Here!](https://github.com/shantigilbert/EmuELEC/wiki/ROMS-on-USB-media)
