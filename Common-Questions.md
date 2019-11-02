@@ -1,5 +1,3 @@
-Hello, welcome!
-
 # Common questions and answers
 
 ## How to install ? [Here!](https://github.com/shantigilbert/EmuELEC/wiki/How-to-Install)
