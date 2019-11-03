@@ -99,6 +99,8 @@ GBA HACKS|mgba, gpsp, vba_next, vbam|gbah
 GENESIS HACKS|genesis_plus_gx, picodrive|genh
 MEGADRIVE-JAPAN|genesis_plus_gx, picodrive|megadrive-japan
 NES HACKS|fceumm,nestopia|nesh
+***
+
 SNES HACKS|fceumm,nestopia|snesh
  
 **BIOS**  
@@ -112,3 +114,17 @@ SATURN yabause
 
 *Does not run on S912/PK7 boards  
 ** Only works on S922x
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
