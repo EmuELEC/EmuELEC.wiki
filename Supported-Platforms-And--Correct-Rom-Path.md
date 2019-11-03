@@ -10,7 +10,7 @@ This list is based on the standalone distro, the add-on does not support all pla
 
 
 | Platform  |  Core/Emu  | ROM Path  |  Extension | 
-|-|--|--|--|
+|---|---|---|---|
 2048| 2048|
 3DO|lr-4do**|3do|.iso .cue|panafz10.bin|
 AMIGA|amiberry*, puae, uae4arm|amiga| .zip .uae .adf .dms .fdi .ipf .hdf .hdz .m3u|
@@ -99,8 +99,6 @@ GBA HACKS|mgba, gpsp, vba_next, vbam|gbah
 GENESIS HACKS|genesis_plus_gx, picodrive|genh
 MEGADRIVE-JAPAN|genesis_plus_gx, picodrive|megadrive-japan
 NES HACKS|fceumm,nestopia|nesh
-***
-
 SNES HACKS|fceumm,nestopia|snesh
  
 **BIOS**  
@@ -114,17 +112,3 @@ SATURN yabause
 
 *Does not run on S912/PK7 boards  
 ** Only works on S922x
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
