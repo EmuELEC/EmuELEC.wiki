@@ -1,7 +1,7 @@
 # Welcome to the EmuELEC wiki!
 ### We are in the process of creating/updating this Wiki, hang in tight! 
 
-You are more than welcome to edit/add to the wiki, but PLEASE DO NOT DELETE any pages or sidebars without asking if its needed, also please don't base the WIKI on your individual issues, if its a problem related edit, make sure its a real issue and not something that only happens on your setup.
+You are more than welcome to edit/add to the wiki, but PLEASE DO NOT DELETE any pages or sidebars without asking if they are needed, also please don't base the WIKI on your individual issues, if its a problem related edit, make sure it's a real issue that affects EmuELEC in general and not something that only happens on your setup.
 
 But in the meantime. 
 
