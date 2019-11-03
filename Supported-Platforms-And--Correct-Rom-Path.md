@@ -11,6 +11,7 @@ This list is based on the standalone distro, the add-on does not support all pla
 
 | Platform  |  Core/Emu  | ROM Path  |  Extension | 
 |---|---|---|---|
+2048| 2048|
 3DO|lr-4do|3do|.iso .cue|panafz10.bin|
 AMIGA|amiberry*, puae, uae4arm|amiga| .zip .uae .adf .dms .fdi .ipf .hdf .hdz .m3u|
 AMSTRADCPC|cap32,crocods|amstradcpc| .dsk .cpc|
@@ -39,10 +40,10 @@ GME|gme| .ay.gbs.gym.hes.kss.nsf.nsfe.sap.spc.vgm.vgz|
 INTELLIVISION|freeintv|intellivision| .7z .bin .int .itv .rom .zip|
 MICROSOFT MSX|bluemsx|msx| .rom .mx1 .mx2 .col .dsk .m3u|
 Nec PC 8800|lr-quasi88| pc88| .d88 .88d .cmt .t88|
-NEC PC 9800|nekop2, np2kai|pc98
-NEC PCENGINE|mednafen_pce_fast, mednafen_supergrafx|pcengine
-NEC PCFX|mednafen_pcfx|pcfx| .img .iso .ccd .cue|
-NEC SGFX|mednafen_pce_fast, mednafen_supergrafx|sgfx
+NEC PC 9800|nekop2, np2kai|pc98| d88 .d98 .88d .98d .fdi .xdf .hdm .dup .2hd .tfd .hdi .thd .nhd .hdd .fdd .cmd .hdn .zip|
+NEC PCENGINE|mednafen_pce_fast, mednafen_supergrafx|pcengine| .7z .ccd .chd .cue .pce .zip|
+NEC PCFX|mednafen_pcfx|pcfx| .img .iso .ccd .cue| .img .iso .ccd .cue|
+NEC SGFX|mednafen_pce_fast, mednafen_supergrafx|sgfx| 
 NEC TG16|mednafen_pce_fast, mednafen_supergrafx|tg16
 NEC TG16CD|mednafen_pce_fast, mednafen_supergrafx|tg16cd
 NINTENDO FAMICOM|fceumm, nestopia, quicknes|famicom
@@ -58,7 +59,7 @@ NINTENDO SFC|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|sfc
 OPENBOR|openbor*|openbor
 VIDEOPAC ODYSSEY 2|o2em|videopac
 PANASONIC 3DO|4do**|3do
-PC|dosbox|pc
+PC|dosbox|pc| .com .sh .bat .exe .conf|
 QUAKE|tyrquake
 RICKDANGEROUS|xrick
 SEGA DREAMCAST|REICAST, flycast|dreamcast
