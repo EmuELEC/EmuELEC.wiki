@@ -24,23 +24,24 @@ ATOMISWAVE|flycast|atomiswave| .zip|
 BANDAI WONDERSWAN|mednafen_wswan|wonderswan| .7z .ws .zip|
 BANDAI WONDERSWAN COLOR|mednafen_wswan|wonderswancolor| .7z .wsc .zip|
 BASH_LAUNCHER|bash_launcher
-C16/Plus4|vice_xplus4|c16
-C64|vice_x64|c64
-C128|vice_x128|c128
-CVIC20|vice_xvic|vic20
-CANONBALL|cannonball
-CAVESTORY|nxengine
-CHAILOVE|chailove
-COLECO|bluemsx|coleco
-DOOM|prboom
-FLASHBACK|reminiscence
-GAMEANDWATCH|gw|gw
-GME|gme
-INTELLIVISION|freeintv|intellivision
-MICROSOFT MSX|bluemsx|msx
+C16/Plus4|vice_xplus4|c16| .crt .d64 .g64 .t64 .tap .x64 .zip .prg|
+C64|vice_x64|c64| .crt .d64 .g64 .t64 .tap .x64 .zip .prg
+C128|vice_x128|c128| .crt .d64 .g64 .t64 .tap .x64 .zip .prg|
+CVIC20|vice_xvic|vic20| .crt .d64 .g64 .t64 .tap .x64 .zip .prg|
+CANONBALL|cannonball| .game .88|
+CAVESTORY|nxengine| .exe|
+CHAILOVE|chailove| .chai .chailove|
+COLECO|bluemsx|coleco| .bin .col .rom .zip|
+DOOM|prboom| .wad .pwad .iwad|
+FLASHBACK|reminiscence| .map .aba .seq lev|
+GAMEANDWATCH|gw|gw| .mgw|
+GME|gme| .ay.gbs.gym.hes.kss.nsf.nsfe.sap.spc.vgm.vgz|
+INTELLIVISION|freeintv|intellivision| .7z .bin .int .itv .rom .zip|
+MICROSOFT MSX|bluemsx|msx| .rom .mx1 .mx2 .col .dsk .m3u|
+Nec PC 8800|lr-quasi88| pc88| .d88 .88d .cmt .t88|
 NEC PC 9800|nekop2, np2kai|pc98
 NEC PCENGINE|mednafen_pce_fast, mednafen_supergrafx|pcengine
-NEC PCFX|mednafen_pcfx|pcfx
+NEC PCFX|mednafen_pcfx|pcfx| .img .iso .ccd .cue|
 NEC SGFX|mednafen_pce_fast, mednafen_supergrafx|sgfx
 NEC TG16|mednafen_pce_fast, mednafen_supergrafx|tg16
 NEC TG16CD|mednafen_pce_fast, mednafen_supergrafx|tg16cd
