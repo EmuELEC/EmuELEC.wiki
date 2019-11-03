@@ -87,6 +87,7 @@ SHARP X68000|px68k|x68000| .dim, .m3u|
 |ZXSPECTRUM|fuse|zxspectrum| .sna .szx .z80 .tap .tzx .gz .udi .mgt .img .trd .scl .dsk|
  
 **COLLECTIONS**
+
 *FOR THESE THE EXTENSIONS ARE THE SAME AS THE OTHERS ABOVE FOR EACH PLATFORM*
 
 | Platform |  Core/Emu  | ROM Path  |
