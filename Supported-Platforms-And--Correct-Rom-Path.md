@@ -4,6 +4,7 @@ Note that because of lack of time, not all of these platforms have been thorough
 
 The base ROM path is /storage/roms and every platform have the correct folder name inside roms, for example roms/snes.
 Find the description on the table below to organize your directory and make everything compatible.
+You will also find the correct extensions.
    
 **ADD-ON NOTE**  
 This list is based on the standalone distro, the add-on does not support all platforms listed here, more info will be added soon.
@@ -75,15 +76,15 @@ SEGA NGPC|mednafen_ngp|ngpc|.7z .ngc .zip|
 SEGA 32X|picodrive|sega32x|.32x .7z .bin .md .smd .zip|
 SEGA SATURN**|yabasanshiro|saturn|.bin .cue .iso .mdf|
 SEGACD|genesis_plus_gx, picodrive|segacd| .bin .chd .cue .iso|
-SEGA SG-1000|genesis_plus_gx|sg-1000
-SONY PSP|PPSSPPSDL*, ppsspp|psp
-SONY PSX|pcsx_rearmed|psx
-SCUMMVM|scummvm|scummvm
-UZEBOX|uzem
-VECTREX|vecx|vectrex
-SHARP X68000|px68k|x68000
-|ZX81|81|zx81
-|ZXSPECTRUM|fuse|zxspectrum
+SEGA SG-1000|genesis_plus_gx|sg-1000|.7z .bin .sg .zip|
+SONY PSP|PPSSPPSDL*, ppsspp|psp| .cso .iso .pbp|
+SONY PSX|pcsx_rearmed|psx| .cue .cbn .chd .img .iso .m3u .mdf .pbp .toc .z .znx|
+SCUMMVM|scummvm|scummvm| [here](https://wiki.scummvm.org/index.php/Datafiles)
+UZEBOX|uzem| .uze|
+VECTREX|vecx|vectrex| .7z .bin .gam .vec .zip|
+SHARP X68000|px68k|x68000| .dim, .m3u|
+|ZX81|81|zx81|.p .tzx .t81|
+|ZXSPECTRUM|fuse|zxspectrum| .sna .szx .z80 .tap .tzx .gz .udi .mgt .img .trd .scl .dsk|
  
 **COLLECTIONS**
 
