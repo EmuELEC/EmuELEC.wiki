@@ -9,21 +9,20 @@ Find the description on the table below to organize your directory and make ever
 This list is based on the standalone distro, the add-on does not support all platforms listed here, more info will be added soon.
 
 
-| Platform  |  Core/Emu  | ROM Path  |
-|---|---|---|
-|2048   | 2048  |  |
-AMIGA|amiberry*, puae, uae4arm|amiga|
-AMSTRADCPC|cap32,crocods|amstradcpc|
-ARCADE|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|arcade, mame|
-ATARI26000|stella2014|atari2600|
-ATARI5200|atari800|atari5200|
-ATARI7800|prosystem|atari7800|
-ATARI800|atari800|atari800|
-ATARILYNX|handy, mednafen_lynx|atarilynx|
-ATARIST|hatari|atarist|
-ATOMISWAVE|flycast|atomiswave
-BANDAI WONDERSWAN|mednafen_wswan|wonderswan
-BANDAI WONDERSWAN COLOR|mednafen_wswan|wonderswancolor
+| Platform  |  Core/Emu  | ROM Path  |  Extension | 
+|---|---|---|---|
+3DO|lr-4do|3do|.iso .cue|panafz10.bin|
+AMIGA|amiberry*, puae, uae4arm|amiga| .zip .uae .adf .dms .fdi .ipf .hdf .hdz .m3u|
+AMSTRADCPC|cap32,crocods|amstradcpc| .dsk .cpc|
+ARCADE|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|arcade, mame| .zip|
+ATARI26000|stella2014|atari2600| .a26 .bin .gz .rom .zip|
+ATARI5200(800)|atari800|atari5200| .7z .a52 .atr .bas .bin .car .dcm .xex .xfd .zip .atr.gz .xfd.gz|
+ATARI7800|prosystem|atari7800| .7z .a78 .bin .zip|
+ATARILYNX|handy, mednafen_lynx|atarilynx|.7z .lnx .zip|
+ATARIST|hatari|atarist|.st .stx .msa .img .rom .raw .ipf .ctr|
+ATOMISWAVE|flycast|atomiswave| .zip|
+BANDAI WONDERSWAN|mednafen_wswan|wonderswan| .7z .ws .zip|
+BANDAI WONDERSWAN COLOR|mednafen_wswan|wonderswancolor| .7z .wsc .zip|
 BASH_LAUNCHER|bash_launcher
 C16/Plus4|vice_xplus4|c16
 C64|vice_x64|c64
