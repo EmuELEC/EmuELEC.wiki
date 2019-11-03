@@ -10,7 +10,7 @@ This list is based on the standalone distro, the add-on does not support all pla
 
 
 | Platform  |  Core/Emu  | ROM Path  |  Extension | 
-|--|--|---|---|
+|-|-|--|---|
 2048| 2048|
 3DO|lr-4do**|3do|.iso .cue|panafz10.bin|
 AMIGA|amiberry*, puae, uae4arm|amiga| .zip .uae .adf .dms .fdi .ipf .hdf .hdz .m3u|
@@ -36,7 +36,7 @@ COLECO|bluemsx|coleco| .bin .col .rom .zip|
 DOOM|prboom| .wad .pwad .iwad|
 FLASHBACK|reminiscence| .map .aba .seq lev|
 GAMEANDWATCH|gw|gw| .mgw|
-GME|gme|.ay.gbs.gym.hes.kss.nsf.nsfe.sap.spc.vgm.vgz|
+GME|gme|
 INTELLIVISION|freeintv|intellivision| .7z .bin .int .itv .rom .zip|
 MICROSOFT MSX|bluemsx|msx| .rom .mx1 .mx2 .col .dsk .m3u|
 Nec PC 8800|lr-quasi88| pc88| .d88 .88d .cmt .t88|
