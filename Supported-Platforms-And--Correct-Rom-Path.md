@@ -10,7 +10,7 @@ This list is based on the standalone distro, the add-on does not support all pla
 
 
 | Platform  |  Core/Emu  | ROM Path  |  Extension | 
-|-|---|---|---|
+|-|---|--|--|
 2048| 2048|
 3DO|lr-4do**|3do|.iso .cue|panafz10.bin|
 AMIGA|amiberry*, puae, uae4arm|amiga| .zip .uae .adf .dms .fdi .ipf .hdf .hdz .m3u|
