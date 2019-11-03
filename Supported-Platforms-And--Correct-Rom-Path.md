@@ -12,7 +12,7 @@ This list is based on the standalone distro, the add-on does not support all pla
 | Platform  |  Core/Emu  | ROM Path  |  Extension | 
 |---|---|---|---|
 2048| 2048|
-3DO|lr-4do|3do|.iso .cue|panafz10.bin|
+3DO|lr-4do**|3do|.iso .cue|panafz10.bin|
 AMIGA|amiberry*, puae, uae4arm|amiga| .zip .uae .adf .dms .fdi .ipf .hdf .hdz .m3u|
 AMSTRADCPC|cap32,crocods|amstradcpc| .dsk .cpc|
 ARCADE|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|arcade, mame| .zip|
@@ -47,19 +47,18 @@ NEC SGFX|mednafen_pce_fast, mednafen_supergrafx|sgfx| .7z .ccd .chd .cue .pce .z
 NEC TG16|mednafen_pce_fast, mednafen_supergrafx|tg16| .7z .ccd .chd .cue .pce .zip|
 NEC TG16CD|mednafen_pce_fast, mednafen_supergrafx|tg16cd| .pce .cue .ccd .iso .img .bin .chd|
 NINTENDO FAMICOM|fceumm, nestopia, quicknes|famicom| .nes .fds .unf .unif|
-NINTENDO FDS|fceumm, nestopia, quicknes|fds| 
-NINTENDO GAMEBOY|gambatte, mgba, tgbdual, gearboy, sameboy|gb
-NINTENDO GAME BOY ADVANCE|mgba, gpsp, vba_next, vbam|gba
-NINTENDO GBC|gambatte, mgba, tgbdual, gearboy, sameboy|gbc
-NINTENDO N64|m64p, mupen64plus, mupen64plus_next, parallel_n64|n64
-NINTENDO NDS|drastic* (needs to be installed by user)|nds
-NINTENDO NES|fceumm,nestopia|nes
-NINTENDO SNES|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|snes
-NINTENDO SFC|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|sfc
+NINTENDO FDS|fceumm, nestopia, quicknes|fds| .7z .fds .nes .zip|
+NINTENDO GAMEBOY|gambatte, mgba, tgbdual, gearboy, sameboy|gb| .7z .gb .zip|
+NINTENDO GAME BOY ADVANCE|mgba, gpsp, vba_next, vbam|gba| .7z .gba .zip|
+NINTENDO GBC|gambatte, mgba, tgbdual, gearboy, sameboy|gbc| .7z .gbc .zip|
+NINTENDO N64|m64p, mupen64plus, mupen64plus_next, parallel_n64|n64| .z64 .n64 .v64|
+NINTENDO NDS|drastic* (needs to be installed by user)|nds| .nds .zip|
+NINTENDO NES|fceumm,nestopia|nes| .7z .fds .nes .zip|
+NINTENDO SNES|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|snes| .7z .bin .bs .fig .mgd .sfc .smc .swc .zip|
+NINTENDO SFC|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|sfc| .7z .bin .bs .fig .mgd .sfc .smc .swc .zip|
 NINTENDO VIRTUALBOY|mednafen_vb|virtualboy| .vb .vboy .bin|
-OPENBOR|openbor*|openbor
-VIDEOPAC ODYSSEY 2|o2em|videopac
-PANASONIC 3DO|4do**|3do
+OPENBOR|openbor*|openbor| .pbp .zip|
+VIDEOPAC ODYSSEY 2|o2em|videopac| .bin|
 PC|dosbox|pc| .com .sh .bat .exe .conf|
 QUAKE|tyrquake
 RICKDANGEROUS|xrick
