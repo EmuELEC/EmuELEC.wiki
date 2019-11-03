@@ -36,7 +36,7 @@ COLECO|bluemsx|coleco| .bin .col .rom .zip|
 DOOM|prboom| .wad .pwad .iwad|
 FLASHBACK|reminiscence| .map .aba .seq lev|
 GAMEANDWATCH|gw|gw| .mgw|
-GME|gme| .ay.gbs.gym.hes.kss.nsf.nsfe.sap.spc.vgm.vgz|
+GME|gme|.ay.gbs.gym.hes.kss.nsf.nsfe.sap.spc.vgm.vgz|
 INTELLIVISION|freeintv|intellivision| .7z .bin .int .itv .rom .zip|
 MICROSOFT MSX|bluemsx|msx| .rom .mx1 .mx2 .col .dsk .m3u|
 Nec PC 8800|lr-quasi88| pc88| .d88 .88d .cmt .t88|
