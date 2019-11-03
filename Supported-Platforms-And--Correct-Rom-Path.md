@@ -43,11 +43,11 @@ Nec PC 8800|lr-quasi88| pc88| .d88 .88d .cmt .t88|
 NEC PC 9800|nekop2, np2kai|pc98| d88 .d98 .88d .98d .fdi .xdf .hdm .dup .2hd .tfd .hdi .thd .nhd .hdd .fdd .cmd .hdn .zip|
 NEC PCENGINE|mednafen_pce_fast, mednafen_supergrafx|pcengine| .7z .ccd .chd .cue .pce .zip|
 NEC PCFX|mednafen_pcfx|pcfx| .img .iso .ccd .cue| .img .iso .ccd .cue|
-NEC SGFX|mednafen_pce_fast, mednafen_supergrafx|sgfx| 
-NEC TG16|mednafen_pce_fast, mednafen_supergrafx|tg16
-NEC TG16CD|mednafen_pce_fast, mednafen_supergrafx|tg16cd
-NINTENDO FAMICOM|fceumm, nestopia, quicknes|famicom
-NINTENDO FDS|fceumm, nestopia, quicknes|fds
+NEC SGFX|mednafen_pce_fast, mednafen_supergrafx|sgfx| .7z .ccd .chd .cue .pce .zip|
+NEC TG16|mednafen_pce_fast, mednafen_supergrafx|tg16| .7z .ccd .chd .cue .pce .zip|
+NEC TG16CD|mednafen_pce_fast, mednafen_supergrafx|tg16cd| .pce .cue .ccd .iso .img .bin .chd|
+NINTENDO FAMICOM|fceumm, nestopia, quicknes|famicom| .nes .fds .unf .unif|
+NINTENDO FDS|fceumm, nestopia, quicknes|fds| 
 NINTENDO GAMEBOY|gambatte, mgba, tgbdual, gearboy, sameboy|gb
 NINTENDO GAME BOY ADVANCE|mgba, gpsp, vba_next, vbam|gba
 NINTENDO GBC|gambatte, mgba, tgbdual, gearboy, sameboy|gbc
@@ -56,6 +56,7 @@ NINTENDO NDS|drastic* (needs to be installed by user)|nds
 NINTENDO NES|fceumm,nestopia|nes
 NINTENDO SNES|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|snes
 NINTENDO SFC|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|sfc
+NINTENDO VIRTUALBOY|mednafen_vb|virtualboy| .vb .vboy .bin|
 OPENBOR|openbor*|openbor
 VIDEOPAC ODYSSEY 2|o2em|videopac
 PANASONIC 3DO|4do**|3do
@@ -81,7 +82,6 @@ SONY PSX|pcsx_rearmed|psx
 SCUMMVM|scummvm|scummvm
 UZEBOX|uzem
 VECTREX|vecx|vectrex
-VIRTUALBOY|mednafen_vb|virtualboy
 SHARP X68000|px68k|x68000
 |ZX81|81|zx81
 |ZXSPECTRUM|fuse|zxspectrum
