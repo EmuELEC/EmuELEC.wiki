@@ -60,21 +60,21 @@ NINTENDO VIRTUALBOY|mednafen_vb|virtualboy| .vb .vboy .bin|
 OPENBOR|openbor*|openbor| .pbp .zip|
 VIDEOPAC ODYSSEY 2|o2em|videopac| .bin|
 PC|dosbox|pc| .com .sh .bat .exe .conf|
-QUAKE|tyrquake
-RICKDANGEROUS|xrick
-SEGA DREAMCAST|REICAST, flycast|dreamcast
-SEGA GAMEGEAR|genesis_plus_gx|gamegear
-SEGA GENESIS|genesis_plus_gx, picodrive|genesis
-SEGA MASTERSYSTEM|genesis_plus_gx, masterboy, picodrive|mastersystem
-SEGA MEGADRIVE|genesis_plus_gx, picodrive|megadrive
-SEGA NAOMI|flycast|naomi
-SEGA NEOCD|libneocd,fbneo|neocd
-SEGA NEO-GEO|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|neogeo
-SEGA NGP|mednafen_ngp|ngp
-SEGA NGPC|mednafen_ngp|ngpc
-SEGA 32X|picodrive|sega32x
-SEGA SATURN**|yabasanshiro|saturn
-SEGACD|genesis_plus_gx, picodrive|segacd
+QUAKE|tyrquake| .pak|
+RICKDANGEROUS|xrick| .zip|
+SEGA DREAMCAST|REICAST, flycast|dreamcast| .gdi .cue .cdi|
+SEGA GAMEGEAR|genesis_plus_gx|gamegear| .7z .bin .gg .sms .zip|
+SEGA GENESIS|genesis_plus_gx, picodrive|genesis| .7z .bin .gen .md .sg .smd .zip|
+SEGA MASTERSYSTEM|genesis_plus_gx, masterboy, picodrive|mastersystem| .7z .bin .sms .zip|
+SEGA MEGADRIVE|genesis_plus_gx, picodrive|megadrive| .7z .bin .gen .md .sg .smd .zip||
+SEGA NAOMI|flycast|naomi| .zip|
+SEGA NEOCD|libneocd,fbneo|neocd| .cue .bin|
+SEGA NEO-GEO|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|neogeo| .zip|
+SEGA NGP|mednafen_ngp|ngp|.7z .ngp .zip|
+SEGA NGPC|mednafen_ngp|ngpc|.7z .ngc .zip|
+SEGA 32X|picodrive|sega32x|.32x .7z .bin .md .smd .zip|
+SEGA SATURN**|yabasanshiro|saturn|.bin .cue .iso .mdf|
+SEGACD|genesis_plus_gx, picodrive|segacd| .bin .chd .cue .iso|
 SEGA SG-1000|genesis_plus_gx|sg-1000
 SONY PSP|PPSSPPSDL*, ppsspp|psp
 SONY PSX|pcsx_rearmed|psx
