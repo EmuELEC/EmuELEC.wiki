@@ -3,6 +3,7 @@
 # Getting Started
 ## [How To Install](How-to-Install)  
 [Common Questions](Common-Questions)  
+[Supported emulators and paths](Supported-Platforms-And--Correct-Rom-Path)
 [WiFI-Ethernet](WiFI)  
 [Bluetooth](Bluetooth)  
 [ROMS on USB media](ROMS-on-USB-media)  
