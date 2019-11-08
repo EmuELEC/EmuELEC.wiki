@@ -33,7 +33,7 @@ Place your `.cdi`, `.gdi`, or `.chd` files in:
 
 `/storage/roms/dreamcast`
 
-For .chd files, use the latest chdman.exe from Mame.
+For .chd files, use the latest chdman.exe from MAME, place your chd in the corresponding folder and you will also need the corresponding .zip file, eg (`/storage/roms/dreamcast/ikaruga.zip` `/storage/roms/dreamcast/ikaruga/gdl-0010.chd`)
 
 # Atomiswave/Naomi
 
@@ -126,6 +126,8 @@ Place your `.bin`, `.dat`, or `.zip` files in:
 And
 
 `/storage/roms/atomiswave` for Atomiswave
+
+For .chd files, use the latest chdman.exe from MAME, place your chd in the corresponding folder and you will also need the corresponding .zip file, eg (`/storage/roms/naomi/ikaruga.zip` `/storage/roms/naomi/ikaruga/gdl-0010.chd`)
 
 If you prefer not to split your roms between Naomi and Atomiswave, either folder will work and launch the game without issue.
 
