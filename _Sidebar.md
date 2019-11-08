@@ -15,6 +15,7 @@
 # Other
 [FAQ](Common-Questions)  
 [Libretro General Questions?](General-Emulation-Questions)  
+[How to enable/use custom Bezels and Splash screens](Bezels-&-Splash-screens)
 
 ## Other Languages
 [Настройка-WiFI](Настройка-WiFI)  
