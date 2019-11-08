@@ -2,23 +2,24 @@
 
 # Getting Started
 ## [How To Install](How-to-Install)  
-[Common Questions](Common-Questions)  
-[Supported emulators and paths](Supported-Platforms-And--Correct-Rom-Path)
-[WiFI-Ethernet](WiFI)  
-[Bluetooth](Bluetooth)  
-[ROMS on USB media](ROMS-on-USB-media)  
-[Scraping ROMS](How-to-Scrape-Roms)  
+* [Common Questions](Common-Questions)  
+* [Supported emulators and paths](Supported-Platforms-And--Correct-Rom-Path)
+* [WiFI-Ethernet](WiFI)  
+* [Bluetooth](Bluetooth)  
+* [ROMS on USB media](ROMS-on-USB-media)  
+* [Scraping ROMS](How-to-Scrape-Roms)  
 
 # Specific Emulators
-[How to run Dreamcast, Naomi and Atomiswave games on lr flycast](flycast)  
-[OpenBOR](OpenBOR)
+* [How to run Dreamcast, Naomi and Atomiswave games on lr flycast](flycast)  
+* [OpenBOR](OpenBOR)
 
 # Other
-[FAQ](Common-Questions)  
-[Libretro General Questions?](General-Emulation-Questions)  
-[How to enable/use custom Bezels and Splash screens](Bezels-&-Splash-screens)
+* [FAQ](Common-Questions)  
+* [Libretro General Questions?](General-Emulation-Questions)  
+* [How to enable/use custom Bezels and Splash screens](Bezels-&-Splash-screens)
 
 ## Other Languages
-[Настройка-WiFI](Настройка-WiFI)  
-[РОМы-с-USB-носителей](РОМы-с-USB-носителей)   
-[Установка,-обновление](Установка,-обновление)  
+русский (Russian)
+* [Настройка-WiFI](Настройка-WiFI)  
+* [РОМы-с-USB-носителей](РОМы-с-USB-носителей)   
+* [Установка,-обновление](Установка,-обновление)  
