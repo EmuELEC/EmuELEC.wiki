@@ -17,6 +17,7 @@ This is a very quick and rough guide to get you started.
 * Amlogic S905 = p200/p201
 * Amlogic S905X = p212
 * Amlogic S905D = p230/231
+* Amlogic S905W  = p281
 * Amlogic S912 = q200/q201
 
 Now that you already know which file is the correct dtb for your device copy it to the root of the SD card and rename it to `dtb.img`.
