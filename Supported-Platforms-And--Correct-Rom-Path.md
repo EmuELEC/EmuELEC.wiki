@@ -68,15 +68,15 @@ SEGA GAMEGEAR|genesis_plus_gx|gamegear| .7z .bin .gg .sms .zip|
 SEGA GENESIS|genesis_plus_gx, picodrive|genesis| .7z .bin .gen .md .sg .smd .zip|
 SEGA MASTERSYSTEM|genesis_plus_gx, masterboy, picodrive|mastersystem| .7z .bin .sms .zip|
 SEGA MEGADRIVE|genesis_plus_gx, picodrive|megadrive| .7z .bin .gen .md .sg .smd .zip||
-SEGA NAOMI|flycast|naomi| .zip|
-SEGA NEOCD|libneocd,fbneo|neocd| .cue .bin|
-SEGA NEO-GEO|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|neogeo| .zip|
-SEGA NGP|mednafen_ngp|ngp|.7z .ngp .zip|
-SEGA NGPC|mednafen_ngp|ngpc|.7z .ngc .zip|
 SEGA 32X|picodrive|sega32x|.32x .7z .bin .md .smd .zip|
 SEGA SATURN**|yabasanshiro|saturn|.bin .cue .iso .mdf|
 SEGACD|genesis_plus_gx, picodrive|segacd| .bin .chd .cue .iso|
 SEGA SG-1000|genesis_plus_gx|sg-1000|.7z .bin .sg .zip|
+SNK NAOMI|flycast|naomi| .zip|
+SNK NEOCD|libneocd,fbneo|neocd| .cue .bin|
+SNK NEO-GEO|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|neogeo| .zip|
+SNK NGP|mednafen_ngp|ngp|.7z .ngp .zip|
+SNK NGPC|mednafen_ngp|ngpc|.7z .ngc .zip|
 SONY PSP|PPSSPPSDL*, ppsspp|psp| .cso .iso .pbp|
 SONY PSX|pcsx_rearmed|psx| .cue .cbn .chd .img .iso .m3u .mdf .pbp .toc .z .znx|
 SCUMMVM|scummvm|scummvm| [here](https://wiki.scummvm.org/index.php/Datafiles)
@@ -106,12 +106,13 @@ SNES HACKS|fceumm,nestopia|snesh
  
 **BIOS**  
 Some platforms need bios files, these should go in /storage/roms/bios
+(A lit of needed bios needs to be compiled)
 
 **OTHERS**  
 Platforms that are included but not supported as they do not run very well on EmuELEC and probably never will.
 
 JAGUAR virtualjaguar  
-SATURN yabause  
+SATURN yabause (use yabasanshiro on Amlosig S922x/A311d)  
 
 *Does not run on S912/PK7 boards  
 ** Only works on S922x
