@@ -10,7 +10,7 @@
 * [Scraping ROMS](How-to-Scrape-Roms)  
 
 # Specific Emulators
-* [How to run Dreamcast, Naomi and Atomiswave games on lr flycast](flycast)  
+* [How to run Dreamcast, Naomi and Atomiswave games on lr flycast](How-to-run-Dreamcast,-Naomi-and-Atomiswave-games-on-lr-flycast%3F)  
 * [OpenBOR](OpenBOR)
 
 # Other
