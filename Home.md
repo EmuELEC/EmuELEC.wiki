@@ -13,10 +13,18 @@ I made it even easier to provide logs starting with 2.5.3, all you need to do is
 
 You can also provide logs by either running "emueleclogs.sh" via SSH and use the resulting URL or alternatively you need to go to pastebin.com and post all of these files if they are available:
 
-/storage/.emulationstation/es_*
-/storage/retroarch.log
-/storage/sx05re.log
-/storage/emulationstation.log
+```
+/emuelec/logs/emuelec.log
+/emuelec/logs/retroarch.log
+/emuelec/logs/es_*
+```
+Other paths/logs that might be present
+```
+/storage/.emulationstation/es_*  
+/storage/retroarch.log  
+/storage/sx05re.log  
+/storage/emulationstation.log  
+```
 
 After than you can post the URL and explain your problem, without logs I will not be answering any help request, I get too many and its hard to focus on all of them without the required information, if you can’t take time to do this, then I won´t take time to help you, easy as that.
 
