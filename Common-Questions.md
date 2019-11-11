@@ -28,3 +28,6 @@ A: Background music: .mp3 or .ogg files should go into /storage/roms/BGM after t
 
 ## What is the SSH Password? 
 A: SSH user is `root`  and the  SSH password is `emuelec`. You can also use software like Winscp to send ROMS to your device.
+
+## PPSSPP standalone does not have any sound!
+A: Go into the PPSSPP menu and in the audio section disable `Switch on new audio device`
