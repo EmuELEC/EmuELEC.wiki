@@ -9,7 +9,8 @@ A: [Here!](https://github.com/shantigilbert/EmuELEC/wiki/ROMS-on-USB-media)
 A: [Here!](https://github.com/shantigilbert/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path)
 
 ## How to change resolution, I get black screen or my TV is not working with your image?
-A: At the root of the EmuELEC partition create a file named:  EE_VIDEO_MODE and inside of it you can add your resolution, example for a CRT TV:  576cvbs  or 480cvbs, close the file, save and reboot your system, it should boot on the specified parameters.
+A: You can easily change it from the EmuELEC menu in Emulationstation. But if you have a CRT or another device that needs to be configured before booting you need to do the following: On the SD in the root of the EmuELEC partition create a file named `EE_VIDEO_MODE` and inside of it you can add your resolution, example for a CRT TV:  576cvbs  or 480cvbs, close the file, save and reboot your system, it should boot on the specified parameters.
+
 ## How to Scrape Roms
 A: Answer is [here!](https://github.com/shantigilbert/EmuELEC/wiki/How-to-Scrape-Roms)
 
@@ -18,6 +19,9 @@ A: Answer is [here!](https://github.com/shantigilbert/EmuELEC/wiki/OpenBOR)
 
 ## Bluetooth ?
 A: Answer is [here!](https://github.com/shantigilbert/EmuELEC/wiki/Bluetooth)
+
+## I have followed the [ROMS on USB media](ROMS-on-USB-media) instructions, but my games still don't show up, how come? 
+A: Some SD cards are really fast to boot and the system did't had enough time to mount the external drive, just restart emulationstation from the quit menu and if you have the correct paths the roms should now appear. 
 
 ## How to play background music?
 A: Background music: .mp3 or .ogg files should go into /storage/roms/BGM after than enable the "Frontend Music" on the sound settings in the main menu.
