@@ -5,7 +5,7 @@ You are more than welcome to edit/add to the wiki, but PLEASE DO NOT DELETE any 
 
 But in the meantime. 
 
-# Common Questions [here!](https://github.com/shantigilbert/EmuELEC/wiki/Common-Questions)
+# Need help? 
 
 Before asking for help you at least need to provide as much information as possible, Box model, dmesg log, etc, etc.
 
@@ -30,4 +30,4 @@ After than you can post the URL and explain your problem, without logs I will no
 
 I am always available in discord (https://discord.gg/QqGYBzG) but please keep in mind, it is basically still just me, one person doing all of this, so don't expect personalized attention. 
 
-
+## Common Questions [here!](https://github.com/shantigilbert/EmuELEC/wiki/Common-Questions)
