@@ -1,5 +1,25 @@
 # Common questions and answers
 
+## What devices does EmuELEC run on?
+A: Almost any Amlogic S905, S912, S905x2, S922x/A311D and variants these include:
+
+S905/S905x/S912/etc
+* Many Android TV boxes with s905, s905x, s912, etc
+* [Hardkernel Odroid C2](https://www.hardkernel.com/shop/odroid-c2/)
+* [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
+* Some Pandora arcades (The ones that use S912)
+
+S922x/A311D
+* [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (2GB CE edition/4gb also work)
+* [Khadas VIM3](https://www.khadas.com/shop-vim3)
+* [Beelink Gt-King](http://www.bee-link.com/portal.php?mod=view&aid=129) / [Gt-King Pro](http://www.bee-link.com/portal.php?mod=view&aid=132)
+* Other TV boxes with S922x chip
+
+Although you may run into a few variants/boxes where it does not work.  
+Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant.
+
+There are no plans to expand to other SOCS at the moment.
+
 ## How to install ? [Here!](https://github.com/shantigilbert/EmuELEC/wiki/How-to-Install)
 
 ## How to use roms on an external usb device? 
