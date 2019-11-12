@@ -18,7 +18,7 @@ A: Answer is [here!](https://github.com/shantigilbert/EmuELEC/wiki/How-to-Scrape
 A: Images and video snaps should be located at rom system folder, same name as rom file and "-image" for images, "-video" for videos, so lets take snes as example.
 
 
-For image we are going to create a folder inside the rom path calles images(/storage/roms/snes/images) and we insert files there, so it should be "super mario-image.jpg".
+For image we are going to create a folder inside the rom path called images(/storage/roms/snes/images) and we insert files there, so it should be "super mario-image.jpg".
 
 For videos we create (/storage/roms/snes/videos) and add super mario-video.mp4.
 Easy isnt it?
