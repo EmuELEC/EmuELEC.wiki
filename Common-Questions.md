@@ -14,7 +14,7 @@ A: You can easily change it from the EmuELEC menu in Emulationstation. But if yo
 ## How to Scrape Roms
 A: Answer is [here!](https://github.com/shantigilbert/EmuELEC/wiki/How-to-Scrape-Roms)
 
-## How to Add Local Videos And Images?
+## How to Add Local Videos And Images to the roms?
 A: Images and video snaps should be located at rom system folder, same name as rom file and "-image" for images, "-video" for videos, so lets take snes as example.
 
 
