@@ -14,6 +14,17 @@ A: You can easily change it from the EmuELEC menu in Emulationstation. But if yo
 ## How to Scrape Roms
 A: Answer is [here!](https://github.com/shantigilbert/EmuELEC/wiki/How-to-Scrape-Roms)
 
+## How to Add Local Videos And Images?
+A: Images and video snaps should be located at rom system folder, same name as rom file and "-image" for images, "-video" for videos, so lets take snes as example.
+
+
+For image we are going to create a folder inside the rom path calles images(/storage/roms/snes/images) and we insert files there, so it should be "super mario-image.jpg".
+
+For videos we create (/storage/roms/snes/videos) and add super mario-video.mp4.
+Easy isnt it?
+
+Dont forget to enable local art from the Ui Settings and restart the emuelec after so it will load it.
+
 ## How to play OpenBOR?
 A: Answer is [here!](https://github.com/shantigilbert/EmuELEC/wiki/OpenBOR)
 
