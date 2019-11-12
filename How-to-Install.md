@@ -6,7 +6,7 @@ This is a very quick and rough guide to get you started.
 
 1. Download the image that corresponds to your device, if there is no image for your device, try one of the generic versions
 * EmuELEC-Amlogic.arm-x.x.x-generic.img.gz is for S905/S912
-* EmuELEC-Amlogic-ng.arm-x.x.x-generic.img.gz is for S905x2,S922x/A311D
+* EmuELEC-Amlogic-ng.arm-x.x.x-generic.img.gz is for S905x2,S922x/A311D (notice the `ng` in the name)  
 
 2. Use [Etcher](https://www.balena.io/etcher/) (or a similar program, like Win32DiskImager) to burn the image to an SD Card
 
