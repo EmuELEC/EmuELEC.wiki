@@ -54,6 +54,9 @@ A: Answer is [here!](https://github.com/shantigilbert/EmuELEC/wiki/OpenBOR)
 ## Bluetooth ?
 A: Answer is [here!](https://github.com/shantigilbert/EmuELEC/wiki/Bluetooth)
 
+## I have a PS3 Gamepad and it does not work, how can I make it work? 
+A: Read this small guide on [using PS3 gamepads](Using-PS3-Gamepads) on EmuELEC
+
 ## I have followed the [ROMS on USB media](ROMS-on-USB-media) instructions, but my games still don't show up, how come? 
 A: Some SD cards are really fast to boot and the system did't had enough time to mount the external drive, just restart emulationstation from the quit menu and if you have the correct paths the roms should now appear. 
 
