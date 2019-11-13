@@ -114,5 +114,14 @@ Platforms that are included but not supported as they do not run very well on Em
 JAGUAR virtualjaguar  
 SATURN yabause (use yabasanshiro on Amlosig S922x/A311d)  
 
+**WHAT DOESN'T RUN (maybe never will, but hopeful?)**
+* PS2
+* PS3
+* GAMECUBE
+* 3DS
+* WII (any)
+* XBOX (any)|
+* ANYTHING NEWER
+
 *Does not run on S912/PK7 boards  
 ** Only works on S922x
