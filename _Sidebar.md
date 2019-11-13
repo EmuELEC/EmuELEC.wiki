@@ -5,7 +5,8 @@
 * [Common Questions](Common-Questions)  
 * [Supported emulators and paths](Supported-Platforms-And--Correct-Rom-Path)
 * [WiFI-Ethernet](WiFI)  
-* [Bluetooth](Bluetooth)  
+* [Bluetooth](Bluetooth)
+  * [Using PS3 Gamepads](Using-PS3-Gamepads)
 * [ROMS on USB media](ROMS-on-USB-media)  
 * [Scraping ROMS](How-to-Scrape-Roms)  
 
