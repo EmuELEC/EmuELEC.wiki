@@ -16,7 +16,7 @@ S922x/A311D
 * Other TV boxes with S922x chip
 
 Although you may run into a few variants/boxes where it does not work.  
-Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant.
+Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant and we **HIGHLY** recommend you get a device with at least 2GB of RAM.
 
 There are no plans to expand to other SOCS at the moment.
 
