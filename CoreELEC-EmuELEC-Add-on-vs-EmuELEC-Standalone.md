@@ -6,7 +6,7 @@ The differences are (apart of the obvious add-on vs standalone) quite a few, the
 
 The biggest advantage of the add-on version is that you get to keep Kodi, so if that is important to you this is the version you need. 
 
-The biggest disadvantage is customization and features and because of how Kodi works (as far as I know), when you update an add-on it overwrites any older files related to that add-on, this makes it so that all of your customization are lost on each update, so you need to backup any settings/files you want to keep and restore after. I still have not found a way to handle this automatically. 
+The biggest disadvantage is customization and features and because of how Kodi works (as far as I know), when you update an add-on it overwrites any older files related to that add-on, this makes it so that all of your customization are lost on each update, unless you manually backup any settings/files you want to keep and restore after update. I still have not found a way to handle this automatically. 
 
 Also please be aware, I am sure (in fact, I know) the add-on can be run on other distros that are made for Amlogic and you are more than welcome to use it in any distro you like, but at this time I will not offer any kind of support for any other distro other than [CoreELEC](coreelec.org)
 
