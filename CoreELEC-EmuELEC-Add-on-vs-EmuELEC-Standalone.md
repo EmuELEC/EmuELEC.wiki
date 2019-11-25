@@ -2,7 +2,7 @@
 
 EmuELEC comes in 2 flavors a full-featured standalone distro and a "light" Kodi add-on to be used in [CoreELEC](coreelec.org)
 
-The differences are (apart of the obvious add-on vs standalone) quite a few, the add-on version is meant to be used for people that want to once in a while play emulators without changing their [CoreELEC](coreelec.org) installation and don't care for advance options and customization. 
+The differences are (apart of the obvious add-on vs standalone) quite a few, the add-on version is meant to be used by people that want to once-in-a-while play emulators without changing their [CoreELEC](coreelec.org) installation and don't care for advance options and customization. 
 
 The biggest advantage of the add-on version is that you get to keep Kodi, so if that is important to you this is the version you need. 
 
