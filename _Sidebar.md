@@ -1,7 +1,7 @@
 # [Wiki Home Page](https://github.com/shantigilbert/EmuELEC/wiki/)
 
 # Getting Started
-## [Differences between Standalone and Add-on](CoreELEC-EmuELEC-Add-on--vs-EmuELEC-Standalone)
+## [Differences between Standalone and Add-on](CoreELEC-EmuELEC-Add-on-vs-EmuELEC-Standalone)
 
 ## [How To Install](How-to-Install)  
 * [Common Questions](Common-Questions)  
