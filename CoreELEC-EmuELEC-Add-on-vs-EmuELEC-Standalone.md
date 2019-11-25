@@ -26,5 +26,5 @@ The standalone is made for people that want to use their Amlogic device as a ful
 
 The standalone version does not include Kodi, there are 2 reasons for this:  
   
-1.- Because the EmuELEC kernel and the [CoreELEC](https://coreelec.org) kernel differ enough to make Kodi not work as it should  
+1.- Because the EmuELEC kernel and the [CoreELEC](https://coreelec.org) kernel differ enough to make Kodi not work as it should.  
 2.- Even if I managed to make the kernels compatible, maintaining EmuELEC takes a lot of work and time for one person (yes, although a few people have helped EmuELEC directly, it's mostly one person doing all the changes) and making sure Kodi works on each version takes a lot of time and more important, knowledge, so I leave Kodi in the hands of the experts at [CoreELEC](https://coreelec.org).
