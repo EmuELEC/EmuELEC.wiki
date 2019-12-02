@@ -9,7 +9,8 @@
 * [WiFI-Ethernet](WiFI)  
 * [Bluetooth](Bluetooth)
   * [Using PS3 Gamepads](Using-PS3-Gamepads)
-* [ROMS on USB media](ROMS-on-USB-media)  
+* [ROMS on USB media](ROMS-on-USB-media) 
+  * [Copy ROMS from external USB/SD to EmuELEC](Copy-ROMS-from-external-USB-SD-to-EmuELEC) 
 * [Scraping ROMS](How-to-Scrape-Roms)  
 
 # Specific Emulators
