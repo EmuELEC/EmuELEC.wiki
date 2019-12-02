@@ -30,12 +30,13 @@ C16/Plus4|vice_xplus4|c16| .crt .d64 .g64 .t64 .tap .x64 .zip .prg|
 C64|vice_x64|c64| .crt .d64 .g64 .t64 .tap .x64 .zip .prg
 C128|vice_x128|c128| .crt .d64 .g64 .t64 .tap .x64 .zip .prg|
 CVIC20|vice_xvic|vic20| .crt .d64 .g64 .t64 .tap .x64 .zip .prg|
-CANONBALL|cannonball| .game .88|
-CAVESTORY|nxengine| .exe|
-CHAILOVE|chailove| .chai .chailove|
+CANONBALL|cannonball|ports/canonball |.game .88|
+CAVESTORY|nxengine| ports/CaveStory|.exe|
+CHAILOVE|chailove| n/a |.chai .chailove|
 COLECO|bluemsx|coleco| .bin .col .rom .zip|
-DOOM|prboom| .wad .pwad .iwad|
-FLASHBACK|reminiscence| .map .aba .seq lev|
+DOOM|prboom| ports/doom |.wad .pwad .iwad|
+DOOM 2|prboom| ports/doom2 |.wad .pwad .iwad|
+FLASHBACK|reminiscence| ports/reminiscence |.map .aba .seq lev|
 GAMEANDWATCH|gw|gw| .mgw|
 GME|gme|
 INTELLIVISION|freeintv|intellivision| .7z .bin .int .itv .rom .zip|
@@ -61,7 +62,7 @@ NINTENDO VIRTUALBOY|mednafen_vb|virtualboy| .vb .vboy .bin|
 OPENBOR|openbor*|openbor| .pbp .zip|
 VIDEOPAC ODYSSEY 2|o2em|videopac| .bin|
 PC|dosbox|pc| .com .sh .bat .exe .conf|
-QUAKE|tyrquake||.pak|
+QUAKE|tyrquake|ports/quake|.pak|
 RICKDANGEROUS|xrick|| .zip|
 SEGA DREAMCAST|REICAST, flycast|dreamcast| .gdi .cue .cdi|
 SEGA GAMEGEAR|genesis_plus_gx|gamegear| .7z .bin .gg .sms .zip|
