@@ -63,7 +63,7 @@ OPENBOR|openbor*|openbor| .pbp .zip|
 VIDEOPAC ODYSSEY 2|o2em|videopac| .bin|
 PC|dosbox|pc| .com .sh .bat .exe .conf|
 QUAKE|tyrquake|ports/quake|.pak|
-RICKDANGEROUS|xrick|| .zip|
+RICKDANGEROUS|xrick|ports/xrick| .zip|
 SEGA DREAMCAST|REICAST, flycast|dreamcast| .gdi .cue .cdi|
 SEGA GAMEGEAR|genesis_plus_gx|gamegear| .7z .bin .gg .sms .zip|
 SEGA GENESIS|genesis_plus_gx, picodrive|genesis| .7z .bin .gen .md .sg .smd .zip|
