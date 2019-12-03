@@ -4,7 +4,7 @@ Note that because of lack of time, not all of these platforms have been thorough
 
 The base ROM path is /storage/roms and every platform have the correct folder name inside roms, for example roms/snes.
 Find the description on the table below to organize your directory and make everything compatible.
-You will also find the correct extensions.
+You will also find the correct extensions, almost all cores support .zip and .7z files as well as those listed.
    
 **ADD-ON NOTE**  
 This list is based on the standalone distro, the add-on does not support all platforms listed here, more info will be added soon.
