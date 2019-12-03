@@ -80,8 +80,8 @@ SNK NGP|mednafen_ngp|ngp|.7z .ngp .zip|
 SNK NGPC|mednafen_ngp|ngpc|.7z .ngc .zip|
 SONY PSP|PPSSPPSDL*, ppsspp|psp| .cso .iso .pbp|
 SONY PSX|pcsx_rearmed|psx| .cue .cbn .chd .img .iso .m3u .mdf .pbp .toc .z .znx|
-SCUMMVM|scummvm|scummvm| [here](https://wiki.scummvm.org/index.php/Datafiles)
-UZEBOX|uzem| .uze|
+SCUMMVM|scummvm|scummvm| .scummvm
+UZEBOX|uzem| |.uze|
 VECTREX|vecx|vectrex| .7z .bin .gam .vec .zip|
 SHARP X68000|px68k|x68000| .dim, .m3u|
 |ZX81|81|zx81|.p .tzx .t81|
