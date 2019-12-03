@@ -30,7 +30,7 @@ NOTE: Sometimes the first boot after the partition expansion might be slow as th
 
 # How to update
 
-To update your EmuELEC installation just copy the corresponding .tar file to the update samba share (smb://EMUELEC/Update) once the files has been copied reboot the device by pressing "Start" while on Emulationstation, select "Quit" and finally "Restart System" then wait or the update to finish
+To update your EmuELEC installation just copy the corresponding .tar file to the update samba share (smb://EMUELEC/Update or by sftp/winscp /storage/.update) once the files has been copied reboot the device by pressing "Start" while on Emulationstation, select "Quit" and finally "Restart System" then wait or the update to finish
 
 * EmuELEC-Amlogic.arm-x.x.x.tar is for S905/S912
 * EmuELEC-Amlogic-ng.arm-x.x.x.tar is for S905x2,S922x/A311D
