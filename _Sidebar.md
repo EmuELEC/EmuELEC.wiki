@@ -17,6 +17,7 @@
 * [How to run Dreamcast, Naomi and Atomiswave games on lr flycast](How-to-run-Dreamcast,-Naomi-and-Atomiswave-games-on-lr-flycast%3F)  
 * [How to play God of War on S905 with standalone PPSSPP at a decent speed?](How-to-play-God-of-War-on-S905-with-standalone-PPSSPP-at-a-decent-speed%3F)
 * [OpenBOR](OpenBOR)
+* [Filter MAME ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Filter-MAME-roms)
 
 # Other
 * [FAQ](Common-Questions)  
