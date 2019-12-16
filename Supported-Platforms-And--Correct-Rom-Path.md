@@ -25,7 +25,6 @@ ATARIST|hatari|atarist|.st .stx .msa .img .rom .raw .ipf .ctr|
 ATOMISWAVE|flycast|atomiswave| .zip|
 BANDAI WONDERSWAN|mednafen_wswan|wonderswan| .7z .ws .zip|
 BANDAI WONDERSWAN COLOR|mednafen_wswan|wonderswancolor| .7z .wsc .zip|
-BASH_LAUNCHER|bash_launcher
 C16/Plus4|vice_xplus4|c16| .crt .d64 .g64 .t64 .tap .x64 .zip .prg|
 C64|vice_x64|c64| .crt .d64 .g64 .t64 .tap .x64 .zip .prg
 C128|vice_x128|c128| .crt .d64 .g64 .t64 .tap .x64 .zip .prg|
