@@ -2,8 +2,8 @@ This is an incomplete list of supported platforms and the emulators/cores to run
 
 Note that because of lack of time, not all of these platforms have been thoroughly tested, help is always appreciated if you want to test them and report back!
 
-The base ROM path is /storage/roms and every platform have the correct folder name inside roms, for example roms/snes.
-Find the description on the table below to organize your directory and make everything compatible.
+Every platform needs to have the correct folder structure inside the base path (The base ROM path is `/storage/roms`), for example Super Nintendo needs ROMS inside `/storage/roms/snes`. For ports this is usually `/storage/roms/ports/[port]`
+
 You will also find the correct extensions, almost all cores support .zip and .7z files as well as those listed.
    
 **ADD-ON NOTE**  
