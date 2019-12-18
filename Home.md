@@ -30,4 +30,4 @@ After than you can post the URL and explain your problem, without logs I will no
 
 I am always available in discord (https://discord.gg/QqGYBzG) but please keep in mind, it is basically still just me, one person doing all of this, so don't expect personalized attention. 
 
-## Common Questions [here!](https://github.com/shantigilbert/EmuELEC/wiki/Common-Questions)
+## Common Questions [here!](https://github.com/EmuELEC/EmuELEC/wiki/Common-Questions)
