@@ -21,13 +21,13 @@ Also note that if you are purchasing a device to run EmuELEC we recommend **not*
 There are no plans to expand to other SOCS at the moment.
 
 ## So how do I install it? 
-A: Read the small guide [here](https://github.com/shantigilbert/EmuELEC/wiki/How-to-Install)
+A: Read the small guide [here](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Install)
 
 ## How to use roms on an external usb device? 
-A: [Here!](https://github.com/shantigilbert/EmuELEC/wiki/ROMS-on-USB-media)
+A: [Here!](https://github.com/EmuELEC/EmuELEC/wiki/ROMS-on-USB-media)
 
 ## What are the supported emualtors/platforms? 
-A: [Here!](https://github.com/shantigilbert/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path) but please do respect the rompath name or your roms will not show up.
+A: [Here!](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path) but please do respect the rompath name or your roms will not show up.
 
 ## How to change resolution, I get black screen or my TV is not working with your image?
 A: You can easily change it from the EmuELEC menu in Emulationstation. But if you have a CRT or another device that needs to be configured before booting you need to do the following: On the SD in the root of the EmuELEC partition create a file named `EE_VIDEO_MODE` and inside of it you can add your resolution, example for a CRT TV:  576cvbs  or 480cvbs, close the file, save and reboot your system, it should boot on the specified parameters.
@@ -35,7 +35,7 @@ A: You can easily change it from the EmuELEC menu in Emulationstation. But if yo
 Keep in mind that if you change from HDMI to CVBS you will have to change the input on your TV to match the one you are using, also make sure your TV actually supports the resolution.
 
 ## How to Scrape Roms
-A: Answer is [here!](https://github.com/shantigilbert/EmuELEC/wiki/How-to-Scrape-Roms)
+A: Answer is [here!](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Scrape-Roms)
 
 ## How to Add Local Videos And Images to the roms?
 A: Images and video snaps should be located at rom system folder, same name as rom file and "-image" for images, "-video" for videos, so lets take snes as example.
@@ -49,10 +49,10 @@ Easy isnt it?
 Dont forget to enable local art from the Ui Settings and restart the emuelec after so it will load it.
 
 ## How to play OpenBOR?
-A: Answer is [here!](https://github.com/shantigilbert/EmuELEC/wiki/OpenBOR)
+A: Answer is [here!](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR)
 
 ## Bluetooth ?
-A: Answer is [here!](https://github.com/shantigilbert/EmuELEC/wiki/Bluetooth)
+A: Answer is [here!](https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth)
 
 ## I have a PS3 Gamepad and it does not work, how can I make it work? 
 A: Read this small guide on [using PS3 gamepads](Using-PS3-Gamepads) on EmuELEC
