@@ -25,6 +25,9 @@
 * [How to enable/use custom Bezels and Splash screens](Bezels-&-Splash-screens)
 
 ## Other Languages
+Español
+* [Inicio](Inicio)  
+  
 русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
 * [РОМы-с-USB-носителей](РОМы-с-USB-носителей)   
