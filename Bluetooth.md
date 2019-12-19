@@ -11,7 +11,7 @@ That said EmuELEC includes pre-configured profile for the PS3 game-pad, but you 
 * Using an USB cable (required to update master device Bluetooth address), plug it to your box and click Home button, LEDs should stop blinking.
 * Unplug USB cable, LEDs are blinking again, after a bit it should stop blinking and the controller is now connected using a wireless Bluetooth connection.
 
-please keep an eye on this wiki page for any Bluetooth updates.
+Please keep an eye on this Wiki page for any Bluetooth updates.
 
 ## How to pair a controller so it can be configured in EmuELEC
 **Additional notes by binhex**
@@ -26,7 +26,7 @@ discoverable on
 pairable on
 scan on
 ```
-4. As you soon as you issue the 'scan on' command you should start seeing devices being detected, now power on your controller and set it to pairing mode
+4. As soon as you issue the 'scan on' command you should start seeing devices being detected, now power on your controller and set it to pairing mode
 5. Wait until you see the device show up in the scan output, it will probably show as 'NEW' and will hopefully have some human readable description attached to it, example output:-
 ```
 [NEW] Device E4:17:D8:3E:3A:00 Pro Controller
