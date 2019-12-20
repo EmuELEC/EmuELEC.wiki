@@ -27,6 +27,7 @@
 # Other Languages / Otros Idiomas
 ## Español
 * [Inicio](Inicio)  
+* [¿Como Instalar?](¿Como-instalar%3F)
   
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
