@@ -1,10 +1,10 @@
-EmuELEC **solamente** funciona en dispositivos Amlogic S905, S912, S905x2, S905x3 S922x, A311D
+EmuELEC **solamente** funciona en dispositivos Amlogic S905, S912, S905x2, S922x, A311D
 
 # Como instalar
 
 1. Baja la imagen que corresponde a tu dispositivo, si no existe una imagen exacta para tu dispositivo utiliza la versión genérica
 * EmuELEC-Amlogic.arm-x.x.x-generic.img.gz es para dispositivos S905/S912 
-* EmuELEC-Amlogic-ng.arm-x.x.x-generic.img.gz es para dispositivos S905x2, S905x3,S922x/A311D (nota el `ng` en el nombre)  
+* EmuELEC-Amlogic-ng.arm-x.x.x-generic.img.gz es para dispositivos S905x2, S922x/A311D (nota el `ng` en el nombre)  
 
 2. Utiliza la tarjeta SD más rápida que puedas obtener, ¡ya que esto hace mucha diferencia! No todas las tarjetas son iguales e impactara bastante cuanto tiempo tarda en arrancar EmuELEC o incluso con algunos ROMs grandes (como los isos) cuando haya operaciones de lectura/escritura. Después utiliza [Etcher](https://www.balena.io/etcher/) (o algún programa similar, como Win32DiskImager) para grabar la imagen a la tarjeta SD. 
 
@@ -35,7 +35,7 @@ Nota: Si al actualizar tienes algún problema, o notas que no se actualizo corre
 `EmuELEC – Danger Zone – RESET EMUELEC SCRIPTS AND BINARIES TO DEFAULT”`
 
 * EmuELEC-Amlogic.arm-x.x.x.tar es para S905/S912
-* EmuELEC-Amlogic-ng.arm-x.x.x.tar es para S905x2, S905x3, S922x/A311D
+* EmuELEC-Amlogic-ng.arm-x.x.x.tar es para S905x2, S922x/A311D
 
 # Pandora's Key 7 
 
