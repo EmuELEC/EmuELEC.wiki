@@ -23,6 +23,8 @@ This is a very quick and rough guide to get you started.
 Note: You can find more information about the DTB that you need by running android and Terminal Emulator type: 
 `cat /proc/device-tree/amlogic-dt-id` It won't give you the exact DTB but you will get enough information to figure it out.
 
+You could also see if your device is listed here: https://pastebin.com/MzcGntYB
+
 Now that you already know which file is the correct dtb for your device copy it to the root of the SD card and rename it to `dtb.img`.
 
 4. Insert the SD card in your device, if this is the first time you will run EmuELEC on the device you might need to press and hold the "reset" (sometimes its hidden and you will need a toothpick or something similar) button while powering on the device, this only has to be done once. 
