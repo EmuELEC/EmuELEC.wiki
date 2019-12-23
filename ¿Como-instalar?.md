@@ -20,6 +20,8 @@ Ejemplo de algunos DTBs :
   
 Nota: Usando Android puedes darte una idea de que DTB necesitas, usando el Terminal Emulator escribe esto `cat /proc/device-tree/amlogic-dt-id` no te dirá el DTB exacto pero será muy similar con ello podrás deducir con facilidad cual es el que necesitas.   
 
+Tambien puedes intentar buscar tu dispositivo en esta lista: https://pastebin.com/MzcGntYB
+
 Ahora que ya sabes cuál es tu DTB cópialo a la raíz de tu tarjeta SD y renómbralo a `dtb.img` sobrescribiendo el que ya existe (en caso de que exista). 
 
 4. Introduce tu tarjeta SD al dispositivo, si es la primera vez que ejecutas EmuELEC es necesario que presiones el botón de “reset” antes de encender tu dispositivo, (algunas veces llamado recovery) que en muchos casos se encuentra por la parte de abajo. Utiliza un palillo, presiona el botón y conecta el dispositivo a la Fuente de alimentación. 
