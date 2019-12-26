@@ -9,13 +9,13 @@ To find the correct name of the directory of each system, please visit this link
 for example: 
 
 ```
-USB  
-   roms
-    nes
-    snes
-    genesis
+USB/  
+   /roms
+    /roms/nes
+    /roms/snes
+    /roms/genesis
     ...(all of your systems, etc)
-    emuelecroms
+    /roms/emuelecroms
 ```
 Connect your USB and restart Emulationstation from the quit menu
 
