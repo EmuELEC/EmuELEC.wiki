@@ -28,6 +28,7 @@
 ## Español
 * [Inicio](Inicio)  
 * [¿Como Instalar?](¿Como-instalar%3F)
+* [¿Como conectarse por WiFi?](¿Como-conectarse-por-WiFi%3F)
   
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
