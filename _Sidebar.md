@@ -34,6 +34,7 @@
 * [Emuladores soportados y Directorio de ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Plataformas-soportadas-y-su-correcto-directorio-de-ROMS)
 * [Roms en Dispositivos USB](https://github.com/EmuELEC/EmuELEC/wiki/Roms-en-Dispositivos-USB)
   * [Copia ROMS desde un medio externo](https://github.com/EmuELEC/EmuELEC/wiki/Copia-ROMS-desde-un-medio-externo-USB-SDs-a-EmuELEC)
+* [Usando Mandos de PS3](https://github.com/EmuELEC/EmuELEC/wiki/Usando-Mandos-de-PS3-mediante-Bluetooth)
   
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
