@@ -32,4 +32,4 @@ Siempre estamos disponibles en discord (https://discord.gg/QqGYBzG), pero por fa
 
 ## ¿Como instalar? [¡aquí!](¿Como-instalar%3F)
 ## ¿Como conectarse por WiFi? [¡aquí!](¿Como-conectarse-por-WiFi%3F)
-## ¡Preguntas Comunes [aquí](https://github.com/EmuELEC/EmuELEC/wiki/Common-Questions)!
+## ¡Preguntas Comunes [aquí](Preguntas-comunes)!
