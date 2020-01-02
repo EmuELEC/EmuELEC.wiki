@@ -23,10 +23,10 @@ Actualmente, no hay planes de dar soporte a otros Socs.
 Aqui tienes una [pequeña guia de como instalarlo.](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-instalar%3F)
 
 ## ¿Cómo puedo usar roms desde un medio externo?
-[Aqui](https://github.com/EmuELEC/EmuELEC/wiki/ROMS-on-USB-media) (en proceso de traduccion)
+[Aqui](https://github.com/EmuELEC/EmuELEC/wiki/Roms-en-Dispositivos-USB)
 
 ## ¿Qué emuladores o plataformas soporta?
-[Aqui](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path) Eso si, respeta el nombre de las "Rom Patch", o sino, no se mostraran los juegos en el menu principal.
+[Aqui](https://github.com/EmuELEC/EmuELEC/wiki/Plataformas-soportadas-y-su-correcto-directorio-de-ROMS) Eso si, respeta el nombre de las "ROM Patch", o sino, no se mostraran los juegos en el menu principal.
 
 ## ¿Cómo puedo cambiar de resolución, ya que mi televisión se queda en negro y no da imagen?
 Este problema, tiene fácil solución, desde el menú de EmuElec, desde EmulaStation. Pero si tiene un monitor, tv CRT u otro dispositivo que necesite configurarse antes de arrancar. Tendrás que hacer lo siguiente: En la raíz de la tarjeta o SD o Pendrive, en la partición EmuELEC. Tendrás que crear un fichero llamado "EE_VIDEO_MODE" y dentro de este, puedes agregar su resolución. Por ejemplo, si estuvieras utilizando una televisión CRT, tendrías que añadir "576cvbs" o "480cvbs". Entonces guardamos los cambios y reiniciamos. Ahora el sistema, tendría que iniciar con los parámetros especificados en el fichero.
@@ -34,7 +34,7 @@ Este problema, tiene fácil solución, desde el menú de EmuElec, desde EmulaSta
 **Aviso: ** Tenga en cuenta que, si cambia de HDMI a CVBS tendrás que cambiar la entrada de su televisor, para que coincida con la configuración que estas utilizando. También asegúrate que el televisor sea compatible con esta resolución.
 
 ## ¿Cómo scrapeo las Roms?
-La respuesta [aqui](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Scrape-Roms) (En proceso de traduccion)
+La respuesta [aqui](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Scrape-Roms). (En Ingles)
 
 ## ¿Cómo añado videos e imágenes locales a mis ROMS?
 Las imágenes y los videos deben ubicarse en la carpeta en la misma carpeta que la ROM y con el mismo nombre, pero poniéndole al final del nombre "-image" para las imágenes o "-video" para los videos. Así que tomando como ejemplo un juego de snes (En este caso el SuperMario):
