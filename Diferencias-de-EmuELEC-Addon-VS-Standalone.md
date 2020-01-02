@@ -7,7 +7,7 @@ La mayor ventaja que nos podemos encontrar en la versión ADDON, es que puedes c
 
 La mayor desventaja que nos podemos encontrar es su personalización y sus características, debido a cómo funciona kodi. Ya que cuando se actualiza un complemento sobrescribe los archivos más antiguos relacionado con ese ADDON. Esto hace que toda su personalización se elimine en cada actualización. Ha menos que hagas una copia de seguridad manualmente de su configuración y la restaures después de la actualización. De momento, no se ha encontrado ninguna manera para automatizar esto.
 
-También tenga en cuenta que la version ADDON, se puede ejecutar en otras distribuciones realizadas para Amlogic. Pero no se ofrecerá ningún tipo de soporte para otras distribuciones que no sean CoreELEC.
+También tenga en cuenta que la version ADDON es unicamente para CoreELEC aunque es posible que la version ADDON, se pueda ejecutar en otras distribuciones realizadas para Amlogic no se ofrecerá ningún tipo de soporte ni ayuda.
 
 ## Version Independiente(Stadalone) de EmuELEC
 La versión STADALONE o Independiente está realizada para las personas que desean usar sus dispositivos Amlogic como un sistema centrado en la emulación. Esta versión incluye opciones y personalizaciones mucho más avanzadas que su versión addon:
@@ -18,10 +18,10 @@ La versión STADALONE o Independiente está realizada para las personas que dese
 * Algunos cambios en el kernel, para obtener un mejor rendimiento en emuladores en los dispositivos Amlogic
 * La gestión de las ROMs es más sencilla.
 * Mejor manejo del sonido en EmulaStation (Obteniendo la posibilidad de tener la música de fondo + videos de demostración al mismo tiempo)
-* Y muchas más características menores.
+* Y muchas más características!.
 
 La versión independiente (standalone) no incluye kodi, por dos razones:
 
-1-  El kernel de EmuELEC y CoreELEC es lo suficientemente diferente para que Kodi no funcione como debería.
+1-  El kernel de EmuELEC y CoreELEC son lo suficientemente diferentes para que Kodi no funcione como debería.
 
 2- Incluso si se lograra hacer que el kernel fuera compatible. Mantener EmuELEC requiere mucho trabajo y tiempo para una sola persona (Aunque algunas personas colaboren con EmuELEC, el trabajo principal recae solo en una persona). 
