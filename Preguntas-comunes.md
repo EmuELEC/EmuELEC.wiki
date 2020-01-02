@@ -26,7 +26,7 @@ Aqui tienes una [pequeña guia de como instalarlo.](https://github.com/EmuELEC/E
 [Aqui](https://github.com/EmuELEC/EmuELEC/wiki/Roms-en-Dispositivos-USB)
 
 ## ¿Qué emuladores o plataformas soporta?
-[Aqui](https://github.com/EmuELEC/EmuELEC/wiki/Plataformas-soportadas-y-su-correcto-directorio-de-ROMS) Eso si, respeta el nombre de las "ROM Patch", o sino, no se mostraran los juegos en el menu principal.
+[Aqui](https://github.com/EmuELEC/EmuELEC/wiki/Plataformas-soportadas-y-su-correcto-directorio-de-ROMS) Eso si, respeta el nombre de las "ROM Path", o de lo contrario, no se mostraran los juegos en el menu principal.
 
 ## ¿Cómo puedo cambiar de resolución, ya que mi televisión se queda en negro y no da imagen?
 Este problema, tiene fácil solución, desde el menú de EmuElec, desde EmulaStation. Pero si tiene un monitor, tv CRT u otro dispositivo que necesite configurarse antes de arrancar. Tendrás que hacer lo siguiente: En la raíz de la tarjeta o SD o Pendrive, en la partición EmuELEC. Tendrás que crear un fichero llamado "EE_VIDEO_MODE" y dentro de este, puedes agregar su resolución. Por ejemplo, si estuvieras utilizando una televisión CRT, tendrías que añadir "576cvbs" o "480cvbs". Entonces guardamos los cambios y reiniciamos. Ahora el sistema, tendría que iniciar con los parámetros especificados en el fichero.
@@ -51,5 +51,5 @@ Algunos dispositivos son realmente rápidos para arrancar y el sistema no tiene 
 ## ¿Cómo puedo reproducir música de fondo?
 Para poder reproducirla, los ficheros de audio deben estar en formato .mp3 o .ogg y estar en el directorio (/storage/roms/BGM). A continuación, desde el menú principal en la configuración de audio, tendremos que habilitar "Fronted Music".
 
-## ¿Cuál es el usuario y la contraseña, para acceder mediante SSH?**
+## ¿Cuál es el usuario y la contraseña, para acceder mediante SSH?
 El usuario es "root" y la contraseña es "emuelec". Tambien puedes usar aplicaciones como "WinSCP" o "Filezilla", para introducir ROMS a su dispositivo.
