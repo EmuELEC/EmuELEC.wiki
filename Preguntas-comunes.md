@@ -15,7 +15,7 @@ S905x2/S905x3/S922x/A311D
 *	Beelink Gt-King / Gt-King Pro 
 *	Otros Tvbox con S922x.
 
-Aunque te puedes encontrar con alguna variante o tvbox, donde no funcione EmuElec. Tambien tenga en cuenta, que si esta apunto de comprar un tvbox para correr este sistema, le **recomendamos** que no compre un S912 y que el dispositivo tenga **al menos 2GB de RAM o mas**.
+Aunque te puedes encontrar con alguna variante o tvbox, donde no funcione EmuElec. Tambien tenga en cuenta, que si esta apunto de comprar un tvbox para correr este sistema, le **recomendamos que no compre un S912** y que el dispositivo tenga **al menos 2GB de RAM o mas**.
 
 Actualmente, no hay planes de dar soporte a otros Socs.
 
