@@ -1,0 +1,55 @@
+# Preguntas y respuestas comunes
+
+## ¿En que dispositivos funciona Emuelec?
+Actualmente funciona en la mayoría de amlogic s905, s912, s905x2, s922x/A311D y sus variantes.
+
+S905x/S905x/s912/etc
+*	En la mayoría de TV box con s905, s905x, s912, etc
+*	Hardkernel Odroid C2
+*	Libre Computer Le Potato
+*	Algunas Pandora Arcades (Solo una usa S912)
+
+S905x2/S905x3/S922x/A311D
+*	Hardkernel Odroid N2 (2GB /4gb)
+*	Khadas VIM3
+*	Beelink Gt-King / Gt-King Pro 
+*	Otros Tvbox con S922x.
+
+Aunque te puedes encontrar con alguna variante o tvbox, donde no funcione EmuElec. Tambien tenga en cuenta, que si esta apunto de comprar un tvbox para correr este sistema, le **recomendamos** que no compre un S912 y que el dispositivo tenga **al menos 2GB de RAM o mas**.
+
+Actualmente, no hay planes de dar soporte a otros Socs.
+
+## ¿Cómo se instala?
+Aqui tienes una [pequeña guia de como instalarlo.](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-instalar%3F)
+
+## ¿Cómo puedo usar roms desde un medio externo?
+[Aqui](https://github.com/EmuELEC/EmuELEC/wiki/ROMS-on-USB-media) (en proceso de traduccion)
+
+## ¿Qué emuladores o plataformas soporta?
+[Aqui](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path) Eso si, respeta el nombre de las "Rom Patch", o sino, no se mostraran los juegos en el menu principal.
+
+## ¿Cómo puedo cambiar de resolución, ya que mi televisión se queda en negro y no da imagen?
+Este problema, tiene fácil solución, desde el menú de EmuElec, desde EmulaStation. Pero si tiene un monitor, tv CRT u otro dispositivo que necesite configurarse antes de arrancar. Tendrás que hacer lo siguiente: En la raíz de la tarjeta o SD o Pendrive, en la partición EmuELEC. Tendrás que crear un fichero llamado "EE_VIDEO_MODE" y dentro de este, puedes agregar su resolución. Por ejemplo, si estuvieras utilizando una televisión CRT, tendrías que añadir "576cvbs" o "480cvbs". Entonces guardamos los cambios y reiniciamos. Ahora el sistema, tendría que iniciar con los parámetros especificados en el fichero.
+
+**Aviso: ** Tenga en cuenta que, si cambia de HDMI a CVBS tendrás que cambiar la entrada de su televisor, para que coincida con la configuración que estas utilizando. También asegúrate que el televisor sea compatible con esta resolución.
+
+## ¿Cómo scrapeo las Roms?
+La respuesta [aqui](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Scrape-Roms) (En proceso de traduccion)
+
+## ¿Cómo añado videos e imágenes locales a mis ROMS?
+Las imágenes y los videos deben ubicarse en la carpeta en la misma carpeta que la ROM y con el mismo nombre, pero poniéndole al final del nombre "-image" para las imágenes o "-video" para los videos. Así que tomando como ejemplo un juego de snes (En este caso el SuperMario):
+
+**Para las imágenes:** Tendríamos que crear una carpeta dentro de la ruta de la ROM llamada "images" (storage/roms/snes/images). En este directorio, meteríamos el archivo y lo renombraríamos a "SuperMario-image.jpg
+
+**Para los videos:** Tendríamos que crear una carpeta dentro de la ruta de la ROM llamada "videos"(/Storage/roms/snes/videos) y su interior "SuperMario-video.mp4.
+
+No olvides activar los ajustes, desde el menu de EmuElec. Ya que sino, no se mostraran.
+
+## He seguido la guía para meter ROMS mediante medios externos (SD o pendrive o HDD), pero mis juegos no aparecen ¿Qué puedo hacer?
+Algunos dispositivos son realmente rápidos para arrancar y el sistema no tiene el tiempo suficiente para montarlos. Simplemente reinicia desde el menú de EmuELEC con la opción "Restart Emulastation". Si las ROMS están en las rutas correctas, ya deberían aparecer en el menú.
+
+## ¿Cómo puedo reproducir música de fondo?
+Para poder reproducirla, los ficheros de audio deben estar en formato .mp3 o .ogg y estar en el directorio (/storage/roms/BGM). A continuación, desde el menú principal en la configuración de audio, tendremos que habilitar "Fronted Music".
+
+## ¿Cuál es el usuario y la contraseña, para acceder mediante SSH?**
+El usuario es "root" y la contraseña es "emuelec". Tambien puedes usar aplicaciones como "WinSCP" o "Filezilla", para introducir ROMS a su dispositivo.
