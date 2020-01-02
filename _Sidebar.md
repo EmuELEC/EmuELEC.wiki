@@ -32,6 +32,7 @@
 * [Preguntas Comunes](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes)
 * [Diferencias de EmuELEC Addon vs Standalone](https://github.com/EmuELEC/EmuELEC/wiki/Diferencias-de-EmuELEC-Addon-VS-Standalone)
 * [Emuladores soportados y Directorio de ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Plataformas-soportadas-y-su-correcto-directorio-de-ROMS)
+* [Roms en Dispositivos USB](https://github.com/EmuELEC/EmuELEC/wiki/Roms-en-Dispositivos-USB)
   
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
