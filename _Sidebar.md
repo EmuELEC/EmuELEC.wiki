@@ -29,6 +29,7 @@
 * [Inicio](Inicio)  
 * [¿Como Instalar?](¿Como-instalar%3F)
 * [¿Como conectarse por WiFi?](¿Como-conectarse-por-WiFi%3F)
+* [Preguntas Comunes](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes)
   
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
