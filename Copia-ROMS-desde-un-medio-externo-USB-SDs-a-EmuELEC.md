@@ -7,7 +7,7 @@ USB
    /roms/nes
    /roms/psx
    /roms/snes
-   /roms/(all of your rom folders)...
+   /roms/(todos los otros folders de roms)...
    /roms/emuelec_copy_roms_from_here
 ```
 Ya con el dispositivo externo preparado, insértelo en su TvBox con EmuELEC iniciado y espere a que se monte el dispositivo. A continuación, asegúrate que haya espacio suficiente en el medio donde tengas instalado EmuELEC. Después selecciona el script y sigue las instrucciones que se muestran en pantalla.
