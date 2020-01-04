@@ -11,7 +11,7 @@ También tenga en cuenta que la version ADDON es unicamente para CoreELEC aunque
 
 ## Version Independiente(Stadalone) de EmuELEC
 La versión STADALONE o Independiente está realizada para las personas que desean usar sus dispositivos Amlogic como un sistema centrado en la emulación. Esta versión incluye opciones y personalizaciones mucho más avanzadas que su versión addon:
-* Permitiendo realizar las configuraciones más comunes para Retroarch desde EmulaStation. Ya sea globalmente, por sistema o por juego. Esto te permitirá tener una experiencia más satisfactoria al permitir personalizar con facilidad sus juegos (Aspect Ratio, Emulador, Shaders, resolución…)
+* Permitiendo realizar las configuraciones más comunes para Retroarch desde EmulationStation. Ya sea globalmente, por sistema o por juego. Esto te permitirá tener una experiencia más satisfactoria al permitir personalizar con facilidad sus juegos (Aspect Ratio, Emulador, Shaders, resolución…)
 * Permitiendo descargar temas y biseles desde el propio EmulationStation.
 * Soporte de scripts (Como puede hacer Retropie)
 * EmulationStation de Batocera (Adaptado para EmuElec) que tiene muchas más opciones, que no están disponibles en EmulationStation (Retropie).
