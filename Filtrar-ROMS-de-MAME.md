@@ -1,6 +1,6 @@
 Esta es una traducción, de la pequeña guía que compartió el usuario **M1L05**, en el discord de EmuELEC. Puede tener errores de traducción, por lo que si prefiere la guia original la tienes [AQUI](https://github.com/EmuELEC/EmuELEC/wiki/Filter-MAME-roms)
 
-## Como filtrar las ROMS de MAME y eliminar las que no funcionar.
+## Como filtrar las ROMS de MAME y eliminar las que no funcionan.
 
 En el pasado se han utilizado diferentes herramientas para esto, pero actualmente también se puede hacer a través de la exportación de la base de datos de Arcade: http://adb.arcadeitalia.net/lista_mame.php
 
