@@ -37,6 +37,7 @@
   * [Copia ROMS desde un medio externo](https://github.com/EmuELEC/EmuELEC/wiki/Copia-ROMS-desde-un-medio-externo-USB-SDs-a-EmuELEC)
 * [Bluetooth](https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth-(Espa%C3%B1ol))
   * [Usando Mandos de PS3](https://github.com/EmuELEC/EmuELEC/wiki/Usando-Mandos-de-PS3-mediante-Bluetooth)
+* [OpenBOR](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR-(Espa%C3%B1ol))
   
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
