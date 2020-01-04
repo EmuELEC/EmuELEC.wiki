@@ -17,7 +17,7 @@ La versión STADALONE o Independiente está realizada para las personas que dese
 * EmulationStation de Batocera (Adaptado para EmuElec) que tiene muchas más opciones, que no están disponibles en EmulationStation (Retropie).
 * Algunos cambios en el kernel, para obtener un mejor rendimiento en emuladores en los dispositivos Amlogic
 * La gestión de las ROMs es más sencilla.
-* Mejor manejo del sonido en EmulaStation (Obteniendo la posibilidad de tener la música de fondo + videos de demostración al mismo tiempo)
+* Mejor manejo del sonido en EmulationStation (Obteniendo la posibilidad de tener la música de fondo + videos de demostración al mismo tiempo)
 * Y muchas más características!.
 
 La versión independiente (standalone) no incluye kodi, por dos razones:
