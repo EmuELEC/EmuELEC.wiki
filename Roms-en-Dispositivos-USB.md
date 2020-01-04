@@ -14,7 +14,7 @@ USB/
     /roms/nes
     /roms/snes
     /roms/genesis
-    ...(all of your systems, etc)
+    ...(Todos los sistemas, etc)
     /roms/emuelecroms
 ```
 
