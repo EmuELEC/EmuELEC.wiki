@@ -10,4 +10,6 @@ Después de obtener la lista, la exportamos a `Dettagliato(cvs)` y la importamos
 
 Después de terminar, nuestra lista se quedó en más o menos en 4000 juegos, por lo cual es una gran reducción comparado con los 12000 que venían originalmente.
 
-(EN PROCESO DE TRADUCCION)
+La primera columna del encabezado se listarán los nombres (“name”) de las ROMS, que serán copiados del set completo de juegos. Para ello, utilizaremos la siguiente herramienta: https://retropie.org.uk/forum/topic/17255/arcade-manager-install-overlays-and-manage-roms-in-a-user-friendly-fast-and-cross-platform-gui
+
+Pero para su funcionamiento, tendremos que exportar antes la primera columna del Excel a un archivo csv y lo ejecutaremos en la herramienta. Ya con esto finalmente, solo tendremos los juegos funcionales, sin clones, ni cosas innecesarias.
