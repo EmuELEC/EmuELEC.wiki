@@ -38,6 +38,7 @@
 * [Bluetooth](https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth-(Espa%C3%B1ol))
   * [Usando Mandos de PS3](https://github.com/EmuELEC/EmuELEC/wiki/Usando-Mandos-de-PS3-mediante-Bluetooth)
 * [OpenBOR](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR-(Espa%C3%B1ol))
+* [Filtrar ROMS de Mame](https://github.com/EmuELEC/EmuELEC/wiki/Filtrar-ROMS-de-MAME)
   
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
