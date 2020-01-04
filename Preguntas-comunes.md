@@ -53,3 +53,12 @@ Para poder reproducirla, los ficheros de audio deben estar en formato .mp3 o .og
 
 ## ¿Cuál es el usuario y la contraseña, para acceder mediante SSH?
 El usuario es "root" y la contraseña es "emuelec". Tambien puedes usar aplicaciones como "WinSCP" o "Filezilla", para introducir ROMS a su dispositivo.
+
+## ¿Bluetooth? 
+La respuesta la tienes [aqui.](https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth-(Espa%C3%B1ol))
+
+## Tengo un mando de PS3, pero no me funciona ¿Que puedo hacer?
+Léete esta [guía.](https://github.com/EmuELEC/EmuELEC/wiki/Usando-Mandos-de-PS3-mediante-Bluetooth)
+
+## No tengo sonido en la version independiente de PPSSPP
+Para solventarlo, tienes que ir al menu de PPSPP y en la seccion de audio, desactivar la opcion "Switch on new audio device"
