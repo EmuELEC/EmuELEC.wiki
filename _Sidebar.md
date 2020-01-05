@@ -28,7 +28,7 @@
 # Other Languages / Otros Idiomas
 ## Español
 * [Inicio](Inicio)  
-* [¿Como Instalar?](¿Como-instalar%3F)
+* [¿Como Instalar?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFC%C3%B3mo-instalar%3F)
 * [¿Como poner en Español EmuELEC?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-poner-EmuELEC-en-Espa%C3%B1ol%3F)
 * [¿Como conectarse por WiFi?](¿Como-conectarse-por-WiFi%3F)
 * [Preguntas Comunes](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes)
