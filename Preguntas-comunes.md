@@ -20,7 +20,7 @@ Aunque te puedes encontrar con alguna variante o tvbox, donde no funcione EmuEle
 Actualmente, no hay planes de dar soporte a otros Socs.
 
 ## ¿Cómo se instala?
-Aqui tienes una [pequeña guia de como instalarlo.](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-instalar%3F)
+Aqui tienes una [pequeña guia de como instalarlo.](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFC%C3%B3mo-instalar%3F)
 
 ## ¿Cómo puedo usar roms desde un medio externo?
 [Aqui](https://github.com/EmuELEC/EmuELEC/wiki/Roms-en-Dispositivos-USB)
