@@ -30,6 +30,6 @@ Después de eso, puedes publicar el URL y explicar tu problema, sin los logs no 
 
 Siempre estamos disponibles en discord (https://discord.gg/QqGYBzG), pero por favor toma en cuenta, el equipo de EmuELEC es muy pequeño, así que no esperes atención personalizada.
 
-## ¿Como instalar? [¡aquí!](¿Como-instalar%3F)
+## ¿Como instalar? [¡aquí!](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFC%C3%B3mo-instalar%3F)
 ## ¿Como conectarse por WiFi? [¡aquí!](¿Como-conectarse-por-WiFi%3F)
 ## ¡Preguntas Comunes [aquí](Preguntas-comunes)!
