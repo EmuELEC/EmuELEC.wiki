@@ -12,6 +12,7 @@
   * [Using PS3 Gamepads](Using-PS3-Gamepads)
 * [ROMS on USB media](ROMS-on-USB-media) 
   * [Copy ROMS from external USB/SD to EmuELEC](Copy-ROMS-from-external-USB-SD-to-EmuELEC) 
+* [ROMS on CIFS/SAMBA shares](ROMS-on-CIFS-SAMBA-shares)
 * [Scraping ROMS](How-to-Scrape-Roms)  
 
 # Specific Emulators
