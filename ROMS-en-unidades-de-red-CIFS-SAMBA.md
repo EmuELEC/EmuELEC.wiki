@@ -25,7 +25,7 @@ WantedBy=multi-user.target
 ```
 Hay un archivo de muestra en **/storage/.config/system.d/cifs.mount.sample** que explica el significado de cada línea.
 
-5. Para habilitar el recurso compartido CIFS/SAMBA, escriba el siguiente comando: `systemctl enable storage-roms-amiga.mount`
+5. Para habilitar el recurso compartido CIFS/SAMBA, escriba el siguiente comando: `systemctl enable storage-roms-amiga.mount` y `systemctl start storage-roms-amiga.mount`
 
 Puede verificar si se ha montado correctamente la unidad compartida ejecutando `systemctl status storage-roms-amiga.mount`
 
