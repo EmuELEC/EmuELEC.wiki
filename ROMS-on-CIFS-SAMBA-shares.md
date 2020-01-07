@@ -28,6 +28,8 @@ There is a sample file in **/storage/.config/system.d/cifs.mount.sample** explai
 
 5. To enable the CIFS/SAMBA share, type the following command:
 `systemctl enable storage-roms-amiga.mount`
+and
+`systemctl start storage-roms-amiga.mount`
 
 You can check the status of this mounted shared with `systemctl status storage-roms-amiga.mount`
 
