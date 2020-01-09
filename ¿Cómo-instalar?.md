@@ -10,6 +10,8 @@ EmuELEC **solamente** funciona en dispositivos Amlogic S905, S912, S905x2, S922x
 
 3. Una vez que la imagen haya sido grabada, si estas usando la versión genérica asegúrate de utilizar el DTB correcto para tu dispositivo,  puedes encontrarlos en el directorio llamado  "device_trees" en la raíz de la tarjeta que acabas de grabar.
 
+¡NO UTILICES NINGUN OTRO DTB DE CUALQUIER OTRO DISTRO!
+
 Ejemplo de algunos DTBs :
 
 * Amlogic S905 = p200/p201
