@@ -12,6 +12,8 @@ This is a very quick and rough guide to get you started.
 
 3. Once the image is written if you are using a generic version, make sure you are using the correct DTB for your device, you can find them in the "device_trees" directory in the root of the SD card your just burned.
 
+DO NOT USE A DTB FROM ANY OTHER DISTRO!
+
  Example of DTB files and platforms:
 
 * Amlogic S905 = p200/p201
