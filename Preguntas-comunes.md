@@ -5,14 +5,14 @@ Actualmente funciona en la mayoría de amlogic s905, s912, s905x2, s922x/A311D y
 
 S905x/S905x/s912/etc
 *	En la mayoría de TV box con s905, s905x, s912, etc
-*	Hardkernel Odroid C2
-*	Libre Computer Le Potato
+* [Hardkernel Odroid C2](https://www.hardkernel.com/shop/odroid-c2/)
+* [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
 *	Algunas Pandora Arcades (Solo una usa S912)
 
 S905x2/S905x3/S922x/A311D
-*	Hardkernel Odroid N2 (2GB /4gb)
-*	Khadas VIM3
-*	Beelink Gt-King / Gt-King Pro 
+* [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (Tambien la version 2GB CE edition/4gb)
+* [Khadas VIM3](https://www.khadas.com/shop-vim3)
+* [Beelink Gt-King](http://www.bee-link.com/portal.php?mod=view&aid=129) / [Gt-King Pro](http://www.bee-link.com/portal.php?mod=view&aid=132)
 *	Otros Tvbox con S922x.
 
 Aunque te puedes encontrar con alguna variante o tvbox, donde no funcione EmuElec. Tambien tenga en cuenta, que si esta apunto de comprar un tvbox para correr este sistema, le **recomendamos que no compre un S912** y que el dispositivo tenga **al menos 2GB de RAM o mas**.
@@ -31,7 +31,7 @@ Aqui tienes una [pequeña guia de como instalarlo.](https://github.com/EmuELEC/E
 ## ¿Cómo puedo cambiar de resolución, ya que mi televisión se queda en negro y no da imagen?
 Este problema, tiene fácil solución, desde el menú de EmuElec, desde EmulaStation. Pero si tiene un monitor, tv CRT u otro dispositivo que necesite configurarse antes de arrancar. Tendrás que hacer lo siguiente: En la raíz de la tarjeta o SD o Pendrive, en la partición EmuELEC. Tendrás que crear un fichero llamado "EE_VIDEO_MODE" y dentro de este, puedes agregar su resolución. Por ejemplo, si estuvieras utilizando una televisión CRT, tendrías que añadir "576cvbs" o "480cvbs". Entonces guardamos los cambios y reiniciamos. Ahora el sistema, tendría que iniciar con los parámetros especificados en el fichero.
 
-**Aviso: ** Tenga en cuenta que, si cambia de HDMI a CVBS tendrás que cambiar la entrada de su televisor, para que coincida con la configuración que estas utilizando. También asegúrate que el televisor sea compatible con esta resolución.
+**Aviso:** Tenga en cuenta que, si cambia de HDMI a CVBS tendrás que cambiar la entrada de su televisor, para que coincida con la configuración que estas utilizando. También asegúrate que el televisor sea compatible con esta resolución.
 
 ## ¿Cómo scrapeo las Roms?
 La respuesta [aqui](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Scrape-Roms). (En Ingles)
