@@ -63,5 +63,16 @@ Léete esta [guía](https://github.com/EmuELEC/EmuELEC/wiki/Usando-Mandos-de-PS3
 ## No tengo sonido en la version independiente de PPSSPP
 Para solventarlo, tienes que ir al menu de PPSPP y en la seccion de audio, desactivar la opcion "Switch on new audio device"
 
+## Mi TV esta siempre en modo HDR cuando utilizo EmuELEC ¿cómo puedo resolverlo?
+A: si su televisor no tiene opción para deshabilitar el HDR intente esto:
+
+Edite el archivo `/storage/.config/autostart.sh` (o ConfigFiles/autostart.sh si usa samba/network shares) y añada esto en la línea 10: 
+
+```
+echo 0 > /sys/module/am_vecm/parameters/hdr_mode
+echo 1 > /sys/module/am_vecm/parameters/sdr_mode
+```
+Reinicie y el HDR debería estas deshabilitado, si esto no corrigió el problema intenta cambiar el 0 por 1 o 2 hasta encontrar la combinación que funcione en su televisor.
+
 ## ¿Como puedo jugar con OpenBOR?
 La respuesta, la tienes [aquí](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR-(Espa%C3%B1ol))
