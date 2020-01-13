@@ -68,3 +68,14 @@ A: SSH user is `root`  and the  SSH password is `emuelec`. You can also use soft
 
 ## PPSSPP standalone does not have any sound!
 A: Go into the PPSSPP menu and in the audio section disable `Switch on new audio device`
+
+## My TV is always on HDR mode, how can I turn this off?
+A: If your TV has no way to turn off HDR in its settings try this:
+
+edit the file `/storage/.config/autostart.sh` (or ConfigFiles/autostart.sh if using samba/network shares) and add this on line 10
+
+```
+echo 0 > /sys/module/am_vecm/parameters/hdr_mode
+echo 1 > /sys/module/am_vecm/parameters/sdr_mode
+```
+reboot and HDR should be disabled, if it still doesn't work try changing 0,1 or 2 until you find the combination that works for your TV.
