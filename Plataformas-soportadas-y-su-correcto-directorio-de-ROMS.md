@@ -73,7 +73,7 @@ SEGA NAOMI|flycast|naomi| .zip|
 SEGA MASTERSYSTEM|genesis_plus_gx, masterboy, picodrive|mastersystem| .7z .bin .sms .zip|
 SEGA MEGADRIVE|genesis_plus_gx, picodrive|megadrive| .7z .bin .gen .md .sg .smd .zip||
 SEGA 32X|picodrive|sega32x|.32x .7z .bin .md .smd .zip|
-SEGA SATURN**|yabasanshiro|saturn|.bin .cue .iso .mdf|
+SEGA SATURN**|yabasanshiro|saturn|.bin .cue .iso .mdf .chd|
 SEGACD|genesis_plus_gx, picodrive|segacd| .bin .chd .cue .iso|
 SEGA SG-1000|genesis_plus_gx|sg-1000|.7z .bin .sg .zip|
 SNK NEOCD|libneocd,fbneo|neocd| .cue .bin|
