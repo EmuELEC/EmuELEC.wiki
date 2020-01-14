@@ -36,7 +36,7 @@ COLECO|bluemsx|coleco| .bin .col .rom .zip|
 DOOM|prboom| ports/doom |.wad .pwad .iwad|
 DOOM 2|prboom| ports/doom2 |.wad .pwad .iwad|
 FLASHBACK|reminiscence| ports/reminiscence |.map .aba .seq lev|
-GAMEANDWATCH|gw|gamewatch| .mgw|
+GAMEANDWATCH|gw|gameandwatch| .mgw|
 GME|gme|
 INTELLIVISION|freeintv|intellivision| .7z .bin .int .itv .rom .zip|
 MICROSOFT MSX|bluemsx|msx| .rom .mx1 .mx2 .col .dsk .m3u|
