@@ -28,7 +28,7 @@ Otros paths/logs que podrían estar presentes
 
 Después de eso, puedes publicar el URL y explicar tu problema, sin los logs no podremos responder ninguna solicitud de ayuda, recibimos demasiadas y es difícil concentrarnos en todas sin la información requerida; si no puedes tomarte el tiempo de hacer esto, no nos tomaremos el tiempo de ayudarte, así de simple.
 
-Siempre estamos disponibles en discord (https://discord.gg/QqGYBzG), pero por favor toma en cuenta, el equipo de EmuELEC es muy pequeño, así que no esperes atención personalizada.
+Siempre estamos disponibles en discord (https://discord.gg/cbgtJTu), pero por favor toma en cuenta, el equipo de EmuELEC es muy pequeño, así que no esperes atención personalizada.
 
 ## ¿Como instalar? [¡aquí!](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFC%C3%B3mo-instalar%3F)
 ## ¿Como conectarse por WiFi? [¡aquí!](¿Como-conectarse-por-WiFi%3F)
