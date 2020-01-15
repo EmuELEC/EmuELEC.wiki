@@ -26,7 +26,7 @@ A: Read the small guide [here](https://github.com/EmuELEC/EmuELEC/wiki/How-to-In
 ## How to use roms on an external usb device? 
 A: [Here!](https://github.com/EmuELEC/EmuELEC/wiki/ROMS-on-USB-media)
 
-## What are the supported emualtors/platforms? 
+## What are the supported emulators/platforms? 
 A: [Here!](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path) but please do respect the rompath name or your roms will not show up.
 
 ## How to change resolution, I get black screen or my TV is not working with your image?
@@ -58,7 +58,7 @@ A: Answer is [here!](https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth)
 A: Read this small guide on [using PS3 gamepads](Using-PS3-Gamepads) on EmuELEC
 
 ## I have followed the [ROMS on USB media](ROMS-on-USB-media) instructions, but my games still don't show up, how come? 
-A: Some SD cards are really fast to boot and the system did't had enough time to mount the external drive, just restart emulationstation from the quit menu and if you have the correct paths the roms should now appear. 
+A: Some SD cards are really fast to boot and the system didn't had enough time to mount the external drive, just restart emulationstation from the quit menu and if you have the correct paths the roms should now appear. 
 
 ## How to play background music?
 A: Background music: .mp3 or .ogg files should go into /storage/roms/BGM after than enable the "Frontend Music" on the sound settings in the main menu.
