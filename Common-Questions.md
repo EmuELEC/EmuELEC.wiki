@@ -58,7 +58,7 @@ A: Answer is [here!](https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth)
 A: Read this small guide on [using PS3 gamepads](Using-PS3-Gamepads) on EmuELEC
 
 ## I have followed the [ROMS on USB media](ROMS-on-USB-media) instructions, but my games still don't show up, how come? 
-A: Some SD cards are really fast to boot and the system didn't had enough time to mount the external drive, just restart emulationstation from the quit menu and if you have the correct paths the roms should now appear. 
+A: Some SD cards are really fast to boot and the system does not have enough time to mount the external drive, just restart emulationstation from the quit menu and if you have the correct paths the roms should now appear. 
 
 ## How to play background music?
 A: Background music: .mp3 or .ogg files should go into /storage/roms/BGM after than enable the "Frontend Music" on the sound settings in the main menu.
