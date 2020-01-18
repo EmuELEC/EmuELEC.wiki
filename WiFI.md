@@ -3,6 +3,8 @@ Open the main menu, "Network Settings" and enable WiFi then enter your WiFi SSID
 
 Alternative you can open the file `/emuelec/configs/emuelec.conf` (or configfiles/emuelec/configs/emuelec.conf on samba share) and enter your information manually in the `B - Network` section, you will connect to WiFi after reboot.
 
+If all else fails, another option is open Retroarch, and in the settings menu select WiFi, if your network does not appear on the list then there is a possibility your WiFi chip is not yet supported (open an issue with your WiFi chip model and we can probably work it out) but if your network shows up, try to connect directly on this screen.
+
 
 # Prior to v3.0
 If you can it is always faster and better to use Ethernet rather than WiFi, but if you want to connect to WiFi you need to create a file called
