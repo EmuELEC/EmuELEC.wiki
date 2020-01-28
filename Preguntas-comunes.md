@@ -76,3 +76,10 @@ Reinicie y el HDR debería estas deshabilitado, si esto no corrigió el problema
 
 ## ¿Como puedo jugar con OpenBOR?
 La respuesta, la tienes [aquí](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR-(Espa%C3%B1ol))
+
+## EmuELEC se me ve verde ¿Como lo puedo solucionar?
+En algunos dispositivos, por algún problema de incompatibilidad se visualiza de color verde EmuELEC. Para solventarlo:
+1-Conectamos nuestra SD/USB donde tengamos instalado EmuELEC.
+2-Buscamos el fichero config.ini en la raíz de nuestra SD/USB y los abrimos con el bloc de notas o el notepad++(mejor este ultimo)
+3-Buscamos la linea **"# use_rgb_to_yuv=0"** y le quitamos el **"#"**.
+4-Guardamos los cambios y probamos en nuestro tvbox, si ya se visualiza correctamente.
