@@ -61,7 +61,7 @@ NINTENDO NES|fceumm,nestopia|nes| .7z .fds .nes .zip|
 NINTENDO SNES|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|snes| .7z .bin .bs .fig .mgd .sfc .smc .swc .zip|
 NINTENDO SFC|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|sfc| .7z .bin .bs .fig .mgd .sfc .smc .swc .zip|
 NINTENDO VIRTUALBOY|mednafen_vb|virtualboy| .vb .vboy .bin|
-OPENBOR|openbor*|openbor| .pbp .zip|
+OPENBOR|openbor*|openbor| .pak|
 VIDEOPAC ODYSSEY 2|o2em|videopac| .bin|
 PC|dosbox|pc| .com .sh .bat .exe .conf|
 QUAKE|tyrquake|ports/quake|.pak|
