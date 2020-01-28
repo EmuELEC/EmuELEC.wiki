@@ -35,6 +35,7 @@
 * [Preguntas Comunes](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes)
 * [Diferencias de EmuELEC Addon vs Standalone](https://github.com/EmuELEC/EmuELEC/wiki/Diferencias-de-EmuELEC-Addon-VS-Standalone)
 * [Emuladores soportados y Directorio de ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Plataformas-soportadas-y-su-correcto-directorio-de-ROMS)
+* [Mandos probados](https://github.com/EmuELEC/EmuELEC/wiki/Mandos-probados)
 * [Roms en Dispositivos USB](https://github.com/EmuELEC/EmuELEC/wiki/Roms-en-Dispositivos-USB)
   * [Copia ROMS desde un medio externo](https://github.com/EmuELEC/EmuELEC/wiki/Copia-ROMS-desde-un-medio-externo-USB-SDs-a-EmuELEC)
 * [ROMS en unidades de red CIFS/SAMBA](ROMS-en-unidades-de-red-CIFS-SAMBA)
