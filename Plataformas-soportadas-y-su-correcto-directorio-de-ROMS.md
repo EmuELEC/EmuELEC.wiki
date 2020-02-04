@@ -122,5 +122,5 @@ SNES HACKS|fceumm,nestopia|snesh
 * XBOX
 * Cualquier cosa más reciente.
 
-*No funciona en placas S912/PK7
+*No funciona en placas S912/PK7  
 **Solo funciona en Amlogic-ng (S905x2,S905x3,S922x,A311D)
