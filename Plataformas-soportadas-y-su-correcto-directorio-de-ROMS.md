@@ -121,9 +121,8 @@ SNES HACKS|fceumm,nestopia|snesh
 * Wii
 * XBOX
 * Cualquier cosa más reciente.
-
-You can also view this (WIP) spreadsheet with information for each core, as well as if it requires bios or not.
-
+  
+Tambien puedes ver esta hoja con informacion sobre que emuladores funcionan bien y si necesitan o no un bios.
 https://docs.google.com/spreadsheets/d/1T962LmL0ci7Hs88TZT3iMtqdvzug4tL3ayTb0uoxijQ
 
 *No funciona en placas S912/PK7  
