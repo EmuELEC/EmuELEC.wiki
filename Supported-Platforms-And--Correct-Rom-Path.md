@@ -124,4 +124,4 @@ SATURN yabause (use yabasanshiro on Amlogic S922x/A311d)
 * ANYTHING NEWER
 
 *Does not run on S912/PK7 boards  
-** Only works on S922x
+** Only works on Amlogic-ng (S905x2,S905x3,S922x)
