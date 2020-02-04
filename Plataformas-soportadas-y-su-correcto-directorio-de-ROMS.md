@@ -122,5 +122,9 @@ SNES HACKS|fceumm,nestopia|snesh
 * XBOX
 * Cualquier cosa más reciente.
 
+You can also view this (WIP) spreadsheet with information for each core, as well as if it requires bios or not.
+
+https://docs.google.com/spreadsheets/d/1T962LmL0ci7Hs88TZT3iMtqdvzug4tL3ayTb0uoxijQ
+
 *No funciona en placas S912/PK7  
 **Solo funciona en Amlogic-ng (S905x2,S905x3,S922x,A311D)
