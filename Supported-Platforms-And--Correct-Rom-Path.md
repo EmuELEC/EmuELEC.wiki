@@ -112,7 +112,7 @@ Some platforms need bios files, these should go in /storage/roms/bios
 Platforms that are included but not supported as they do not run very well on EmuELEC and probably never will.
 
 JAGUAR virtualjaguar  
-SATURN yabause (use yabasanshiro on Amlogic S922x/A311d)  
+SATURN yabause (use yabasanshiro on Amlogic-ng S905x2,S905x3,S922x,A311D)  
 
 **WHAT DOESN'T RUN (maybe never will, but hopeful?)**
 * PS2
@@ -124,4 +124,4 @@ SATURN yabause (use yabasanshiro on Amlogic S922x/A311d)
 * ANYTHING NEWER
 
 *Does not run on S912/PK7 boards  
-** Only works on Amlogic-ng (S905x2,S905x3,S922x)
+** Only works on Amlogic-ng (S905x2,S905x3,S922x,A311D)
