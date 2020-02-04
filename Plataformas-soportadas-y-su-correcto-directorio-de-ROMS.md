@@ -111,7 +111,7 @@ SNES HACKS|fceumm,nestopia|snesh
 **OTROS**
 * Las plataformas que están incluidas actualmente en la imagen, pero no son totalmente compatibles.
 * JAGUAR virtualjaguar
-* SATURN yabause (usa yabasanshiro en Amlogic S922x/A311d)
+* SATURN yabause (usa yabasanshiro en Amlogic-ng S905x2,S905x3,S922x,A311D)
 
 **¿Qué no funciona actualmente? (tal vez nunca, pero con esperanza(?))**
 * PS2
@@ -123,4 +123,4 @@ SNES HACKS|fceumm,nestopia|snesh
 * Cualquier cosa más reciente.
 
 *No funciona en placas S912/PK7
-**Solo funciona en S922x
+**Solo funciona en Amlogic-ng (S905x2,S905x3,S922x,A311D)
