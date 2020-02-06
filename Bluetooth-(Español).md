@@ -4,7 +4,7 @@ Por ello, se recomienda evitar utilizar el Bluetooth en EmuELEC. Pero con esto, 
 # Versiones 3.0 o Superiores
 Nos vamos al menú principal de EmulationStation y después a "Controller Settings". Ponemos nuestro mando en modo emparejamiento y seleccionamos la opción "Pair a Bluetooth controller". Tenga en cuenta que para realizar este proceso, debes tener un mando o un teclado conectado por cable, para poder moverte por los menus.
 
-La siguiente vez que reinicies, solo enciende el control/mando unos segundos antes de que termine de cargar EmuELEC y se debera conectar automaticamente.
+La siguiente vez que reinicies, solo enciende el control/mando unos segundos antes de que termine de cargar EmuELEC y se deberá conectar automáticamente.
 
 # Metodo Alternativo: Para emparejar mandos con EmuELEC
 
