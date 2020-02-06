@@ -3,6 +3,8 @@ Since these boxes all have different chip-sets for Bluetooth and what not, right
 # V3.0 and up
 Open the ES main menu go into the "Controller Settings" put your game-pad in pairing mode and select "Pair a Bluetooth controller" it should pair up. Note that you need to have a wired game-pad or keyboard to be able to select the menu.
 
+On next reboot, you just have to power on your gamepad, preferably a few seconds before your device finishes loading EmuELEC and it should connect automatically.
+
 # Prior to v3.0 (alternate method)
 I am still figuring if a script is possible to make Bluetooth easier/better on EmuELEC but keep in mind this is not a priority for me ATM, but I am more than happy if someone else would like to jump in and help with this. 
 
