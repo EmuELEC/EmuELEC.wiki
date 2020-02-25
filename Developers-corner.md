@@ -21,6 +21,7 @@ git remote add upstream https://github.com/EmuELEC/EmuELEC.git
 _**update from upstream**_
 
 git fetch upstream
+
 git merge upstream/master
 
 _**sync upstream merge back to your fork on git**_
