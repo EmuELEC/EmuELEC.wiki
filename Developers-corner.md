@@ -6,6 +6,8 @@ _**after creating fork from with github web interface...**_
 
 git clone https://github.com/YOUR-USERNAME/EmuELEC.git
 
+================================================================
+
 _**now check your remotes and upstream from original repo**_
 
 git remote -v
@@ -15,6 +17,7 @@ _**if upstream is missing add it -- one time operation**_
 git remote add upstream https://github.com/EmuELEC/EmuELEC.git
 
 ================================================================
+
 _**update from upstream**_
 
 git fetch upstream
@@ -24,7 +27,7 @@ _**sync upstream merge back to your fork on git**_
 
 git push origin master
 
-===========================================================
+================================================================
 
 _**after making changes push them to your fork**_
 
@@ -34,7 +37,7 @@ git commit . "short description"
 
 git push origin master
 
-===========================================================
+================================================================
 
 head back to your fork on github and submit a Pull Request..
 ```
