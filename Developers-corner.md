@@ -39,5 +39,4 @@ git push origin master
 
 ================================================================
 
-**head back to your fork on github and submit a Pull Request..**
-**``**`
+**head back to your fork on github and submit a Pull Request...**
