@@ -40,7 +40,7 @@ _making sure back at your EmuELEC/_
 
 git add .
 
-git commit . "short description"
+git commit . -m "short description"
 
 git push origin master
 
