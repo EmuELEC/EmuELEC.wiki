@@ -36,6 +36,8 @@ git push origin master
 
 _**after making changes push them to your fork**_
 
+_making sure back at your EmuELEC/_
+
 git add .
 
 git commit . "short description"
