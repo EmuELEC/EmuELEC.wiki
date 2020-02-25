@@ -2,9 +2,13 @@ If you want to contribute with a PR but are new to GitHub, follow these instruct
 
 ## **Git fork -- Update from upstream and 'push' your changes..**
 
-_**after creating fork from with github web interface...**_
+_**after creating fork from with github web interface head to your build enviroment...**_
+
+_**Open your terminal of choice in the directory and start with...**_
 
 git clone https://github.com/YOUR-USERNAME/EmuELEC.git
+
+cd EmuELEC
 
 ================================================================
 
@@ -41,3 +45,5 @@ git push origin master
 ================================================================
 
 **head back to your fork on github and submit a Pull Request...**
+
+_the notes are more for linux users_
