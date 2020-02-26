@@ -48,4 +48,4 @@ git push origin master
 
 **head back to your fork on github and submit a Pull Request...**
 
-_the notes are more for linux users_
+_** the notes are more for linux users_
