@@ -9,7 +9,7 @@ Other controllers I have personally tested and sorted by most recommended to lea
 * 8bitdo SF360 Pro (BT and cable)
 * Hori Horipad Switch controller
 * USB RetroPad Adapter (to use original game-pads)
-* Xbox one (wired)
+* Xbox one (wired) **It does NOT work over BT!**
 * Steam Controller (only with dongle)
 * Xbox 360 (Most compatible, but the dpad is bad)
 * Sony DS4
