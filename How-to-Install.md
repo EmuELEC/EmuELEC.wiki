@@ -29,7 +29,7 @@ You could also see if your device is listed here: https://pastebin.com/MzcGntYB
 
 Now that you already know which file is the correct dtb for your device copy it to the root of the SD card and rename it to `dtb.img`.
 
-4. Insert the SD card in your device, if this is the first time you will run EmuELEC on the device you might need to press and hold the "reset" (sometimes its hidden and you will need a toothpick or something similar) button while powering on the device, this only has to be done once. 
+4. **THIS IS A VERY IMPORTANT STEP!** Insert the SD card in your device, if this is the first time you will run EmuELEC on the device you need to press and hold the "reset" button (sometimes it's hidden under the device or in the 3.5mm jack, you will need a toothpick or something similar) while powering on the device, this only has to be done once. Alternatively if your device has no reset button, you can boot into android and use an app called "Reboot to CoreELEC" (Or "Reboot to LibreELEC") while the SD is inserted, this can also be done via terminal emulator, just type "reboot update"
 5. Wait for the partition expansion, the device will reboot and if there was no error you should be prompted to configure your game pad. 
 
 NOTE: Sometimes the first boot after the partition expansion might be slow as the files are being prepared, this depends on many factors so you might not even notice it. 
