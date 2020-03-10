@@ -23,6 +23,7 @@ Type=cifs
 [Install]
 WantedBy=multi-user.target
 ```
+NOTE: if you are using windows 10 and have problems accessing your shares try adding `,vers=3.0` after the password in `Options`
 
 There is a sample file in **/storage/.config/system.d/cifs.mount.sample** explaining the meaning of each line.
 
