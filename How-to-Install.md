@@ -8,7 +8,7 @@ This is a very quick and rough guide to get you started.
 * EmuELEC-Amlogic.arm-x.x.x-generic.img.gz is for S905/S912
 * EmuELEC-Amlogic-ng.arm-x.x.x-generic.img.gz is for S905x2,S905x3,S922x/A311D (notice the `ng` in the name)  
 
-2. Use the fastest SD card you can find, it does make a difference! not all SD cards/USB drives are created equal  this will impact how fast EmuELEC loads and performs when file read/write operations are done. Then use [Etcher](https://www.balena.io/etcher/) (or a similar program, like Win32DiskImager) to burn the image to the SD Card. 
+2. Use the fastest SD card you can find, it does make a difference! not all SD cards/USB drives are created equal  this will impact how fast EmuELEC loads and performs when file read/write operations are done. Then use Win32DiskImager (or a similar program, like Etcher, but be aware Etcher has been having lots of issues) to burn the image to the SD Card. 
 
 3. Once the image is written if you are using a generic version, make sure you are using the correct DTB for your device, you can find them in the "device_trees" directory in the root of the SD card your just burned.
 
