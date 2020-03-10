@@ -6,7 +6,7 @@ EmuELEC **solamente** funciona en dispositivos Amlogic S905, S912, S905x2, S905x
 * EmuELEC-Amlogic.arm-x.x.x-generic.img.gz es para dispositivos S905/S912 
 * EmuELEC-Amlogic-ng.arm-x.x.x-generic.img.gz es para dispositivos S905x2,S905x3 S922x/A311D (nota el `ng` en el nombre)  
 
-2. Utiliza la tarjeta SD más rápida que puedas obtener, ¡ya que esto hace mucha diferencia! No todas las tarjetas son iguales e impactara bastante cuanto tiempo tarda en arrancar EmuELEC o incluso con algunos ROMs grandes (como los isos) cuando haya operaciones de lectura/escritura. Después utiliza [Etcher](https://www.balena.io/etcher/) (o algún programa similar, como Win32DiskImager) para grabar la imagen a la tarjeta SD. 
+2. Utiliza la tarjeta SD más rápida que puedas obtener, ¡ya que esto hace mucha diferencia! No todas las tarjetas son iguales e impactara bastante cuanto tiempo tarda en arrancar EmuELEC o incluso con algunos ROMs grandes (como los isos) cuando haya operaciones de lectura/escritura. Después utiliza Win32DiskImager (o algún programa similar, como Etcher, pero ten en cuenta Etcher ha tenido varios problemas para flashear imagenes) para grabar la imagen a la tarjeta SD. 
 
 3. Una vez que la imagen haya sido grabada, si estas usando la versión genérica asegúrate de utilizar el DTB correcto para tu dispositivo,  puedes encontrarlos en el directorio llamado  "device_trees" en la raíz de la tarjeta que acabas de grabar.
 
