@@ -106,7 +106,7 @@ SNES HACKS|fceumm,nestopia|snesh
  
 **BIOS**  
 Some platforms need bios files, these should go in /storage/roms/bios
-(A lit of needed bios needs to be compiled)
+(A list of needed bios needs to be compiled)
 
 **OTHERS**  
 Platforms that are included but not supported as they do not run very well on EmuELEC and probably never will.
