@@ -6,7 +6,7 @@ P.D: Ni el equipo de EmuELEC ni el que ha escrito este hilo. No nos hacemos resp
 
 **Requisitos:**
 - Un dispositivo para conectarte mediante SSH al TvBox (Si usamos windows, podemos utilizar putty)
-- Tener ambos dispositivos, conectados al mismo punto de acceso (router).
+- Tener ambos dispositivos, conectados al mismo punto de acceso (router). No importa si es por wifi o mediante cable ethernet
 - Una SD o USB con EmuELEC
 
 **Proceso:**
@@ -24,7 +24,8 @@ P.D: En algunos tvbox, hay que realizar dos veces el "installtointernal", para q
 
 **Requisitos:**
 - Un dispositivo para conectarte mediante SSH al TvBox (Si usamos windows, podemos utilizar putty)
-- Tener ambos dispositivos, conectados al mismo punto de acceso (router).
+- Tener ambos dispositivos, conectados al mismo punto de acceso (router). No importa si es por wifi o mediante cable ethernet
+- Una SD o USB con EmuELEC
 
 **Proceso:**
 - En Proceso -
