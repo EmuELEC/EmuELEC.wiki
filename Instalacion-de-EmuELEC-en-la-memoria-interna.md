@@ -1,6 +1,6 @@
 Antes que nada, no damos soporte a las instalaciones de EmuELEC en la memoria interna. Ya que dependiendo del tvbox se puede comportar mal, incluso provocando brikeos. Por ello, se recomienda utilizarlo desde un medio externo (tarjetas USB, SD o HDD). Igualmente se mostrara como se hace la instalación en la memoria interna, ya que varios usuarios solicitáis como se realiza. 
 
-P.D: Ni el equipo de EmuELEC ni el que ha escrito este hilo. No nos hacemos responsables, si brikeas tu tvbox utilizando este método.
+**AVISO: Ni el equipo de EmuELEC ni el que ha escrito este hilo. No nos hacemos responsables, si brikeas tu tvbox utilizando este método.**
 
 ## Instalación en S905/S905X/S905W/S905D/S912
 
@@ -11,7 +11,7 @@ P.D: Ni el equipo de EmuELEC ni el que ha escrito este hilo. No nos hacemos resp
 
 **Proceso:**
 1. Iniciamos nuestro TvBox con la SD/USB de EmuELEC.
-2. Comprobamos la IP de nuestro tvbox.
+2. Comprobamos la IP de nuestro tvbox, desde EmulationStation. Ya que posteriormente, la necesitaremos para conectarnos mediante SSH.
 3. Nos conectamos mediante ssh, a nuestro tvbox (Usuario: "root" y contraseña "emueelec")
 4. Introducimos el comando "installtointernal"
 5. Se nos hará una serie de preguntas para su instalación. Escribiendo "y" las confirmaremos y con la "n" la negaremos.
