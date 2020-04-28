@@ -19,3 +19,6 @@ USB/
 ```
 Connect your USB and restart Emulationstation from the quit menu
 
+
+Can you use "USB and SD card simultaneously" ? No, This is imposible.
+you should have roms either on SD card or USB.
