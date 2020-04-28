@@ -34,6 +34,7 @@
 * [Instalación en memoria interna](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-de-EmuELEC-en-la-memoria-interna)
 * [¿Como poner en Español EmuELEC?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-poner-EmuELEC-en-Espa%C3%B1ol%3F)
 * [¿Como conectarse por WiFi?](¿Como-conectarse-por-WiFi%3F)
+* [Como configurar el VFD](https://github.com/EmuELEC/EmuELEC/wiki/Como-configurar-el-VFD)
 * [Preguntas Comunes](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes)
 * [Diferencias de EmuELEC Addon vs Standalone](https://github.com/EmuELEC/EmuELEC/wiki/Diferencias-de-EmuELEC-Addon-VS-Standalone)
 * [Emuladores soportados y Directorio de ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Plataformas-soportadas-y-su-correcto-directorio-de-ROMS)
