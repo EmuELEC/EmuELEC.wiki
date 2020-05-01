@@ -25,3 +25,48 @@ En mi caso, como soy de España(Península), la linea quedaría así:
 
 Guardamos los cambios y reiniciamos. Y ya tendremos nuestro tvbox, con la hora correcta.
 
+### ¿Como obtengo mi zona horaria?
+Para ello,nos conectamos mediante ssh, introducimos el comando
+> ls /usr/share/zoneinfo
+
+y nos deberia mostrar en pantalla los siguientes directorios(azul) y ficheros(blanco).
+
+```
+EmuELEC:~ #  ls /usr/share/zoneinfo
+Africa        EST           HST           NZ            UTC
+America       EST5EDT       Hongkong      NZ-CHAT       Universal
+Antarctica    Egypt         Iceland       Navajo        W-SU
+Arctic        Eire          Indian        PRC           WET
+Asia          Etc           Iran          PST8PDT       Zulu
+Atlantic      Europe        Israel        Pacific       iso3166.tab
+Australia     Factory       Jamaica       Poland        leapseconds
+Brazil        GB            Japan         Portugal      posixrules
+CET           GB-Eire       Kwajalein     ROC           tzdata.zi
+CST6CDT       GMT           Libya         ROK           zone.tab
+Canada        GMT+0         MET           Singapore     zone1970.tab
+Chile         GMT-0         MST           Turkey
+Cuba          GMT0          MST7MDT       UCT
+EET           Greenwich     Mexico        US
+```
+
+A continuación, encontraremos diferentes carpetas. Cada una de un país o continente. En este caso, usaremos como ejemplo España. Por lo que tendremos que buscar el directorio perteneciente a Europa (Europe), volvemos a introducir el comando, pero añadiendo el directorio de nuestro continente o pais.
+
+> "ls /usr/share/zoneinfo/Europe"
+
+Obteniendo en pantalla:
+```
+EmuELEC:~ #  ls /usr/share/zoneinfo/Europe
+Amsterdam    Busingen     Kiev         Moscow       Saratov      Vatican
+Andorra      Chisinau     Kirov        Nicosia      Simferopol   Vienna
+Astrakhan    Copenhagen   Lisbon       Oslo         Skopje       Vilnius
+Athens       Dublin       Ljubljana    Paris        Sofia        Volgograd
+Belfast      Gibraltar    London       Podgorica    Stockholm    Warsaw
+Belgrade     Guernsey     Luxembourg   Prague       Tallinn      Zagreb
+Berlin       Helsinki     Madrid       Riga         Tirane       Zaporozhye
+Bratislava   Isle_of_Man  Malta        Rome         Tiraspol     Zurich
+Brussels     Istanbul     Mariehamn    Samara       Ulyanovsk
+Bucharest    Jersey       Minsk        San_Marino   Uzhgorod
+Budapest     Kaliningrad  Monaco       Sarajevo     Vaduz
+```
+Ahora dentro de este directorio, buscaremos el fichero perteneciente a nuestro pais. Por ejemplo, en España (Peninsula) seria la Madrid. Así que la linea que tendríamos que meter en la guía anterior seria:
+**"system.timezone=Europe/Madrid"**.
