@@ -25,11 +25,11 @@ En mi caso, como soy de España(Península), la linea quedaría así:
 
 Guardamos los cambios y reiniciamos. Y ya tendremos nuestro tvbox, con la hora correcta.
 
-### ¿Como obtengo mi zona horaria?
+### ¿Como puedo saber que zona horaria debo meter?
 Para ello,nos conectamos mediante ssh, introducimos el comando
 > ls /usr/share/zoneinfo
 
-y nos deberia mostrar en pantalla los siguientes directorios(azul) y ficheros(blanco).
+y nos debería mostrar en pantalla los siguientes directorios(azul) y ficheros(blanco).
 
 ```
 EmuELEC:~ #  ls /usr/share/zoneinfo
@@ -49,7 +49,7 @@ Cuba          GMT0          MST7MDT       UCT
 EET           Greenwich     Mexico        US
 ```
 
-A continuación, encontraremos diferentes carpetas. Cada una de un país o continente. En este caso, usaremos como ejemplo España. Por lo que tendremos que buscar el directorio perteneciente a Europa (Europe), volvemos a introducir el comando, pero añadiendo el directorio de nuestro continente o pais.
+A continuación, encontraremos diferentes carpetas. Cada una de un país o continente. En este caso, usaremos como ejemplo España. Por lo que tendremos que buscar el directorio perteneciente a Europa (Europe), volvemos a introducir el comando, pero añadiendo el directorio de nuestro continente o país.
 
 > "ls /usr/share/zoneinfo/Europe"
 
@@ -68,5 +68,5 @@ Brussels     Istanbul     Mariehamn    Samara       Ulyanovsk
 Bucharest    Jersey       Minsk        San_Marino   Uzhgorod
 Budapest     Kaliningrad  Monaco       Sarajevo     Vaduz
 ```
-Ahora dentro de este directorio, buscaremos el fichero perteneciente a nuestro pais. Por ejemplo, en España (Peninsula) seria la Madrid. Así que la linea que tendríamos que meter en la guía anterior seria:
+Ahora dentro de este directorio, buscaremos el fichero perteneciente a nuestro país. Por ejemplo, en España (Peninsula) seria Madrid. Así que la linea que tendríamos que meter en la guía anterior seria:
 **"system.timezone=Europe/Madrid"**.
