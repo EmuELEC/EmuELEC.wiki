@@ -10,7 +10,7 @@ Un port, es cuando se adapta o convierte el código de un juego o aplicación, p
 6. Volvemos al tvbox cuando termine. Reiniciamos el tvbox, nos vamos a la seccion de Ports y procedemos a probar si funciona.
 
 
-### Video de instalación (Mejor explicado visualmente):
+### Video de instalación (Más intuitivo):
 
 [![Ports](https://img.youtube.com/vi/mOAyZXZ5WuI/0.jpg)](https://www.youtube.com/watch?v=mOAyZXZ5WuI)
 
