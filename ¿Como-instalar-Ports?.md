@@ -1,5 +1,5 @@
 ### ¿Que son ports?
-*En proceso*
+Un port, es cuando se adapta o convierte el código de un juego o aplicación, para que pueda funcionar en otra plataforma, que no sea la original. Obteniendo la posibilidad de usarlo de forma nativa y no a través de una emulación.
 
 ### ¿Como se instalan?
 1. Nos vamos a Retroarch. Para ello, nos vamos al menú principal de EmulaStation. A continuación, nos vamos a la opcion "quit" y presionamos a "Start Retroarch".
@@ -10,7 +10,7 @@
 6. Volvemos al tvbox cuando termine. Reiniciamos el tvbox, nos vamos a la seccion de Ports y procedemos a probar si funciona.
 
 
-### Video de instalación:
+### Video de instalación (Mejor explicado visualmente):
 
 [![Ports](https://img.youtube.com/vi/mOAyZXZ5WuI/0.jpg)](https://www.youtube.com/watch?v=mOAyZXZ5WuI)
 
