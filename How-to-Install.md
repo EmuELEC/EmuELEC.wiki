@@ -42,7 +42,7 @@ Please copy your game ROM files and media for ports such as Doom, Quake, XRick e
 
 # How to update
 
-To update your EmuELEC installation just copy the corresponding .tar file to the update samba share (smb://EMUELEC/Update or by sftp/winscp /storage/.update) once the files has been copied reboot the device by pressing "Start" while on Emulationstation, select "Quit" and finally "Restart System" then wait or the update to finish
+To update your EmuELEC installation just copy the corresponding .tar file to the update samba share (smb://EMUELEC/Update or by sftp/winscp /storage/.update) once the files has been copied press "Start" go into  "EmuELEC settings" -> "Danger Zone" -> "RESET EMUELEC SCRIPTS AND BINARIES TO DEFAULT" the device will reboot then wait for the update to finish.
 
 * EmuELEC-Amlogic.arm-x.x.x.tar is for S905/S912
 * EmuELEC-Amlogic-ng.arm-x.x.x.tar is for S905x2,S922x/A311D
