@@ -20,7 +20,7 @@
 * [How to play God of War on S905 with standalone PPSSPP at a decent speed?](How-to-play-God-of-War-on-S905-with-standalone-PPSSPP-at-a-decent-speed%3F)
 * [OpenBOR](OpenBOR)
 * [Filter MAME ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Filter-MAME-roms)
-* [DOSBox Configuration(https://github.com/EmuELEC/EmuELEC/wiki/DOSBox-Configuration-for-Individual-Games)
+* [DOSBox Configuration](https://github.com/EmuELEC/EmuELEC/wiki/DOSBox-Configuration-for-Individual-Games)
 
 # Other
 * [FAQ](Common-Questions)  
