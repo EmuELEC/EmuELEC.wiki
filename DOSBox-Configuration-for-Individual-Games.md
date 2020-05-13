@@ -20,7 +20,7 @@
   * `cp /storage/.config/dosbox/dosbox-SDL2.conf /storage/roms/pc/yourgame`
 4. Edit config file in the game folder
   * `nano /storage/roms/pc/yourgame/dosbox-SDL2.conf`
-  * scroll down to the last line and add under [autoexec] section
+  * scroll down to the last line and add under [autoexec] section  
   mount c /storage/roms/pcdata  
   c:  
   cd yourgame  
