@@ -10,22 +10,27 @@
 3. Copy your game content to this folder `/storage/roms/pcdata/yourgame/`
 4. Create game folder in the pc `/storage/roms/pc/yourgame/`
 
-## Use SSH client to connect to EmuELEC. In Windows use PuTTY
+## Use SSH client to connect to EmuELEC. Use PuTTY under Windows
 
 1. `ssh root@emuelec`
 2. `nano /emuelec/scripts/emuelecRunEmu.sh`
   * find the BASEROMNAME variable and create a new variable underneath `GAMEFOLDER="${ROMNAME//${BASEROMNAME}}"`
-  * find "pc" section and change RUNTHIS variable to `RUNTHIS='${TBASH} /usr/bin/dosbox.start -conf "${GAMEFOLDER}dosbox-SDL2.conf"'`
+  * <img src="https://user-images.githubusercontent.com/2042344/81967446-37a40180-961b-11ea-8257-12ded5377927.png" width="40%"></img>
+  * find "pc" section and edit RUNTHIS variable  
+`RUNTHIS='${TBASH} /usr/bin/dosbox.start -conf "${GAMEFOLDER}dosbox-SDL2.conf"'`
+  * <img src="https://user-images.githubusercontent.com/2042344/81967456-3b378880-961b-11ea-9abf-c8a2b4a86d9e.png" width="70%"></img>
 3. Copy default DOSBox config file to the game folder in the `pc` directory
   * `cp /storage/.config/dosbox/dosbox-SDL2.conf /storage/roms/pc/yourgame`
 4. Edit config file in the game folder
   * `nano /storage/roms/pc/yourgame/dosbox-SDL2.conf`
-  * scroll down to the last line and add under [autoexec] section  
-  mount c /storage/roms/pcdata  
-  c:  
-  cd yourgame  
-  gamefile.exe  
+  * scroll down to the last line and under [autoexec] section add the following lines  
+  ```
+  mount c /storage/roms/pcdata
+  c:
+  cd yourgame
+  gamefile.exe
   exit
+  ```
 5. Create an empty file with the bat extension. Thanks to this file, the new game will be shown in the MSDOS menu
   * `touch /storage/roms/pc/yourgame/yourgame.bat`
 		
