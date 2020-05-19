@@ -47,6 +47,7 @@
   * [Usando Mandos de PS3](https://github.com/EmuELEC/EmuELEC/wiki/Usando-Mandos-de-PS3-mediante-Bluetooth)
 * [¿Como instalar Ports?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-instalar-Ports%3F)
 * [OpenBOR](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR-(Espa%C3%B1ol))
+* [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [Filtrar ROMS de Mame](https://github.com/EmuELEC/EmuELEC/wiki/Filtrar-ROMS-de-MAME)
   
 ## русский (Russian)
