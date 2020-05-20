@@ -1,4 +1,4 @@
-## ¿Para que podemos utilizar el mando de nuestro tvbox en EmuELEC?
+# ¿Para que podemos utilizar el mando de nuestro tvbox en EmuELEC?
 El mando de nuestro tvbox, lo podemos utilizar para movernos entre los menús de EmuELEC o para ayudarnos a obtener un mejor control del contenido multimedia (Play, pause, rebobinar).
 
 ## Instalación
@@ -25,3 +25,33 @@ Copiar remote.conf en /storage/.config
 
 **Agradecimiento:**
 Al CoreELEC Team y a sus usuarios, por el gran repositorio de mando que tienen (https://discourse.coreelec.org/t/repository-for-amlogic-meson-ir-remote-controllers/11023)
+
+# ¿Como puedo mapear el mando? (Meson-IR)
+En caso, de que no encontremos un archivo de configuracion adecuado para nuestro tvbox. Nos tocara mapear el mando manualmente.
+
+1. Nos conectamos mediante SSH y escribimos:
+```
+systemctl stop eventlircd
+```
+2. A continuación, ejecutamos el siguiente comando que iniciara el ir-keytable.
+```
+ir-keytable -p NEC,RC-5,RC-6,JVC,SONY -t
+```
+3. Vamos presionando los botones y anotamos los codigos de cada boton con su supuesta funcion. Para posteriormente, prepara el fichero de configuracion.
+4. Descargamos un fichero de ejemplo, para crear nuestra configuracion facilmente. Por ejemplo [este](https://raw.githubusercontent.com/CoreELEC/CoreELEC/coreelec-9.0/packages/sysutils/v4l-utils/keymaps/mecool).
+**Aviso: NO ELIMINAR LA PRIMERA LINEA DEL FICHERO.**
+5. Vamos sustituyendo los codigo por los nuestros, si faltara alguna funcion. [Aqui tienes una lista de funciones disponibles](http://ix.io/19sO).
+6. Luego de terminar de crear nuestro fichero  de configuración, lo tendremos que guardar en:
+```
+/storage/.config/rc_keymaps/NOMBREDELBOX
+```
+7. Creamos un fichero el fichero "/storage/.config/rc_maps.cfg", que tenga la siguiente linea en su interior.
+```
+meson-ir * NOMBREDELBOX
+```
+8. Ahora tenemos que carga el fichero de configuracion y posteriormente reiniciamos.
+```
+ir-keytable -a /storage/.config/rc_maps.cfg -s rc0
+reboot
+```
+9. Si todo ha salido correctamente y estamos satisfechos con el resultado. Ya habremos terminado y podemos disfrutar de este.
