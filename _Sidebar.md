@@ -49,6 +49,7 @@
 * [OpenBOR](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR-(Espa%C3%B1ol))
 * [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [Filtrar ROMS de Mame](https://github.com/EmuELEC/EmuELEC/wiki/Filtrar-ROMS-de-MAME)
+* [¿Como usar remotes en el TVbox?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
   
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
