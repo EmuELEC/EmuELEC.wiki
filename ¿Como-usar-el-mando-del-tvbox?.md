@@ -27,7 +27,7 @@ Copiar remote.conf en /storage/.config
 Al CoreELEC Team y a sus usuarios, por el gran repositorio de mando que tienen (https://discourse.coreelec.org/t/repository-for-amlogic-meson-ir-remote-controllers/11023)
 
 # ¿Como puedo mapear el mando? (Meson-IR)
-En caso, de que no encontremos un archivo de configuracion adecuado para nuestro tvbox. Nos tocara mapear el mando manualmente.
+En caso, de que no encontremos un archivo de configuración adecuado para nuestro tvbox. Nos tocara mapear el mando manualmente.
 
 1. Nos conectamos mediante SSH y escribimos:
 ```
@@ -37,10 +37,13 @@ systemctl stop eventlircd
 ```
 ir-keytable -p NEC,RC-5,RC-6,JVC,SONY -t
 ```
-3. Vamos presionando los botones y anotamos los codigos de cada boton con su supuesta funcion. Para posteriormente, prepara el fichero de configuracion.
-4. Descargamos un fichero de ejemplo, para crear nuestra configuracion facilmente. Por ejemplo [este](https://raw.githubusercontent.com/CoreELEC/CoreELEC/coreelec-9.0/packages/sysutils/v4l-utils/keymaps/mecool).
+3. Vamos presionando los botones y anotamos los códigos de cada botón con su supuesta función. Para posteriormente, preparar el fichero de configuración.
+4. Descargamos un fichero de ejemplo, para crear nuestra configuración fácilmente. Por ejemplo [ESTE](https://raw.githubusercontent.com/CoreELEC/CoreELEC/coreelec-9.0/packages/sysutils/v4l-utils/keymaps/mecool).
+
 **Aviso: NO ELIMINAR LA PRIMERA LINEA DEL FICHERO.**
-5. Vamos sustituyendo los codigo por los nuestros, si faltara alguna funcion. [Aqui tienes una lista de funciones disponibles](http://ix.io/19sO).
+
+5. Vamos sustituyendo los códigos por los nuestros, si faltara alguna función. [AQUI tienes una lista de funciones disponibles](http://ix.io/19sO).
+
 6. Luego de terminar de crear nuestro fichero  de configuración, lo tendremos que guardar en:
 ```
 /storage/.config/rc_keymaps/NOMBREDELBOX
@@ -49,7 +52,7 @@ ir-keytable -p NEC,RC-5,RC-6,JVC,SONY -t
 ```
 meson-ir * NOMBREDELBOX
 ```
-8. Ahora tenemos que carga el fichero de configuracion y posteriormente reiniciamos.
+8. Ahora tenemos que carga el fichero de configuración y posteriormente reiniciamos.
 ```
 ir-keytable -a /storage/.config/rc_maps.cfg -s rc0
 reboot
