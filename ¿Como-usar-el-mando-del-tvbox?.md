@@ -24,7 +24,7 @@ Copiar remote.conf en /storage/.config
 ```
 
 **Agradecimiento:**
-Al CoreELEC Team y a sus usuarios, por el gran repositorio de mando que tienen (https://discourse.coreelec.org/t/repository-for-amlogic-meson-ir-remote-controllers/11023)
+Al CoreELEC Team y a sus usuarios, por el gran repositorio de mandos que tienen (https://discourse.coreelec.org/t/repository-for-amlogic-meson-ir-remote-controllers/11023)
 
 # ¿Como puedo mapear el mando? (Meson-IR)
 En caso, de que no encontremos un archivo de configuración adecuado para nuestro tvbox. Nos tocara mapear el mando manualmente.
