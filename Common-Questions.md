@@ -9,7 +9,7 @@ S905/S905x/S912/etc
 * [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
 * Some Pandora arcades (The ones that use S912)
 
-S905x2,S905x3 S922x/A311D
+S905x2, S905x3, S922x/A311D
 * [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (2GB CE edition/4gb also work)
 * [Khadas VIM3](https://www.khadas.com/shop-vim3)
 * [Beelink Gt-King](http://www.bee-link.com/portal.php?mod=view&aid=129) / [Gt-King Pro](http://www.bee-link.com/portal.php?mod=view&aid=132)
