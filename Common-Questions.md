@@ -22,7 +22,7 @@ EmuELEC also runs on the [Odroid Go Advance](https://www.hardkernel.com/shop/odr
 Although you may run into a few variants/boxes where it does not work.  
 Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant and we **HIGHLY** recommend you get a device with at least 2GB of RAM.
 
-**There are no plans to expand to other SOCS at the moment.**
+**There are no plans to expand to other SOCS at the moment.** But there is an unofficial version of [EmuELEC-H3](https://github.com/asakous/EmuELEC-H3) for H3 devices, but we do not offer technical support for it.
 
 ## So how do I install it? 
 A: Read the small guide [here](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Install)
