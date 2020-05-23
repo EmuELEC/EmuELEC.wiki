@@ -1,3 +1,5 @@
+**AVISO: Ni el equipo de EmuELEC ni el que ha escrito este hilo. No nos hacemos responsables, si brikeas tu tvbox utilizando este método.**
+
 ## ¿Para que sirve?
 Para corregir la función de encendido mediante mandos IR, CEC o WOL en dispositivos Amlogic.
 
@@ -139,20 +141,15 @@ Después del reinicio, el bootloader se restaurada y quedara como si nunca hubi�
 
 
 # ¿Como mapeo el encendido?
-1. Nos conectamos mediante ssh a nuestros dispositivo con EmuELEC y introducimos el siguiente comando:
-```
-systemctl stop eventlircd
-```
-
-2. Ejecutamos el comando ir-keytable con la opción -u:
+1. Nos conectamos mediante ssh a nuestros dispositivo con EmuELEC y introducimos el siguiente comando ir-keytable con la opción -u:
 ```
 ir-keytable -u
 ```
-3. Presionamos el botón del mando, que utilizaremos para encender el dispositivo. El terminal SSH nos devolverá algo como lo de a continuación.
+2. Presionamos el botón del mando, que utilizaremos para encender el dispositivo. El terminal SSH nos devolverá algo como lo de a continuación.
 ```
 Received IRMP code: remotewakeup='0xbf40fe01', decode_type='0x0', remotewakeupmask='0xffffffff'
 ```
-4. Con estos datos procederemos a editar el fichero config.ini
+3. Con estos datos procederemos a editar el fichero config.ini
 
 ### Editar config.ini
 Tenemos dos formas para proceder este fichero una desde el PC y otro mediante SSH.
@@ -174,3 +171,4 @@ sync && reboot
 ```
 Ya solo nos quedaría probar si el encendido funciona correctamente.
 
+**P.D:** Es recomendable que guardemos el fichero config.ini, ya que nos podrá funcionar en próximas versiones o si restauramos el sistema. Para que el proceso se nos haga mas sencillo, ya que solo tendríamos que sustituir el ficheros
