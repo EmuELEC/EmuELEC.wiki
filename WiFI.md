@@ -15,5 +15,9 @@ Inside this file you type the name of the SSID and your password separated with 
 Insert the SD to your Amlogic box and start EmuELEC once it boots up go to the "setup" (or scripts) section on Emulationstation and choose the script called "03 - WIFI", if your information on wifi.txt is correct you should now be connected to the internet and can use all the options that requires network/internet (Like scraper, ssh, etc)
 
 
+## IMPORTANT (all versions)
+When entering your WiFi password, make sure any special characters (such as '#', ';', '$', so on) it may contain are *escaped* - meaning, you *must* prepend each special char in your WiFi password with a '\' (backslash, no quotes). Otherwise your box won't connect, regardless of it being able to 'see' any SSIDs closeby.
+
+
 
 
