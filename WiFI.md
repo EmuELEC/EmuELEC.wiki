@@ -16,7 +16,7 @@ Insert the SD to your Amlogic box and start EmuELEC once it boots up go to the "
 
 
 # IMPORTANT (all versions)
-When entering your WiFi password, make sure any special characters (such as '#', ';', '$', so on) it may contain are *escaped* - meaning, you *must* prepend each special char in your WiFi password with a '\\' (backslash, no quotes - e.g., $ => \\$). Otherwise your box won't connect, regardless of it being able to 'see' any SSIDs closeby.
+When entering your WiFi password, make sure any special characters (such as '#', ';', '$', so on) it may contain are *escaped* - meaning, you *must* prepend each special char in your WiFi password with a '\\' (backslash, no quotes - e.g.: $ => \\$). Otherwise your box won't connect, regardless of it being able to 'see' any SSIDs closeby.
 
 
 
