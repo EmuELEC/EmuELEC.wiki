@@ -21,6 +21,7 @@
 * [OpenBOR](OpenBOR)
 * [Filter MAME ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Filter-MAME-roms)
 * [DOSBox Configuration](https://github.com/EmuELEC/EmuELEC/wiki/DOSBox-Configuration-for-Individual-Games)
+* [Daphne games (laserdisc) with Hypseus](How-to-play-Daphne-games-(laserdisc)-with-Hypseus)
 
 # Other
 * [FAQ](Common-Questions)  
