@@ -2,6 +2,8 @@
 Podemos utilizar nuestro airmouse como pistola en los juegos que tenían esta función. Como puede ser nuestro querido Duck Hunt de Nes. Si ese querido juego que el perro se reía de nosotros, sino dábamos al pato.
 
 ## Mandos probados
+- G30 
+- MX3
 
 ## Instrucciones:
 1) Ir al juego que exige pistola
