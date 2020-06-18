@@ -4,6 +4,7 @@ Podemos utilizar nuestro airmouse como pistola en los juegos que tenían esta fu
 ## Mandos probados
 - G30 
 - MX3
+- Beelink Airmouse
 
 ## Instrucciones:
 1) Ir al juego que exige pistola
