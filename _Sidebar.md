@@ -49,10 +49,12 @@
 * [Bluetooth](https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth-(Espa%C3%B1ol))
   * [Usando Mandos de PS3](https://github.com/EmuELEC/EmuELEC/wiki/Usando-Mandos-de-PS3-mediante-Bluetooth)
 * [¿Como instalar Ports?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-instalar-Ports%3F)
+### Emuladores:
 * [OpenBOR](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR-(Espa%C3%B1ol))
 * [Juegos Daphne(Laserdisc) con Hypseus](https://github.com/EmuELEC/EmuELEC/wiki/Como-jugar-a-juegos-Daphne(laserdisc)-mediante-Hypseus)
-* [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [Filtrar ROMS de Mame](https://github.com/EmuELEC/EmuELEC/wiki/Filtrar-ROMS-de-MAME)
+### Otros:
+* [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [¿Como usar el mando del tvbox?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
 * [Bezels y pantalla de Splash](https://github.com/EmuELEC/EmuELEC/wiki/Bezels-y-pantalla-de-Splash)
   
