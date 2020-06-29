@@ -13,11 +13,12 @@ S905x2, S905x3, S922x/A311D
 * [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (2GB CE edition/4gb also work)
 * [Khadas VIM3](https://www.khadas.com/shop-vim3)
 * [Beelink Gt-King](http://www.bee-link.com/portal.php?mod=view&aid=129) / [Gt-King Pro](http://www.bee-link.com/portal.php?mod=view&aid=132)
+* [Beelink GS-King X](http://www.bee-link.com/portal.php?mod=view&aid=139)
 * [Beelink GT1 Mini2](http://www.bee-link.com/portal.php?mod=view&aid=123) (S905x3)
 * [Hardkernel Odroid C4](https://www.hardkernel.com/shop/odroid-c4/) (S905x3)
 * Other TV boxes with S905x2, S905x3 and S922x/A311D chips
 
-EmuELEC also runs on the [Odroid Go Advance](https://www.hardkernel.com/shop/odroid-go-advance/) Making it the only non-amlogic device officially supported.
+EmuELEC also runs on the [Odroid Go Advance](https://www.hardkernel.com/shop/odroid-go-advance/) (v1.0 and V1.1 BE) Making it the only non-amlogic device officially supported.
 
 Although you may run into a few variants/boxes where it does not work.  
 Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant and we **HIGHLY** recommend you get a device with at least 2GB of RAM.
