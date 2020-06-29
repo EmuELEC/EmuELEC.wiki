@@ -1,19 +1,18 @@
-Los bezels solo funcionan en los emuladores que pertenecen a Libretro/Retroarch.
+Los bezels/marcos solo funcionan en los emuladores que pertenecen a Libretro/Retroarch.
 
-Para activar los bezels, nos tendremos que ir al menú principal y irnos a:
+Para activar los bezels/marcos, nos tendremos que ir al menú principal y irnos a:
 
 ```
-EmuELEC
---- Enable RA bezels
+EmuELEC Setting
+--- Habilitar marcos en RA
 ```
 Con esta opción activada la próxima vez que iniciemos un juego que use Libretro/Retroarch, se iniciara el bezel por defecto.
 
 Si quisiéramos descargar algunos bezels (Necesitaremos tener una conexión a internet), tendremos que irnos al menú principal y irnos a:
 ```
-System Settings
--- Update & Downloads
----- The Bezel Project
------- Install Bezels
+Actualizaciones y Descargas
+-- Proyecto Bisel
+--- Instalar Bisel
 ```
 
 Buscamos el bezel de la plataforma que nos interesa. Esperamos a que se descargue y instale. Y a continuación comprobamos si funciona correctamente.
