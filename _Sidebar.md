@@ -53,7 +53,8 @@
 * [Juegos Daphne(Laserdisc) con Hypseus](https://github.com/EmuELEC/EmuELEC/wiki/Como-jugar-a-juegos-Daphne(laserdisc)-mediante-Hypseus)
 * [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [Filtrar ROMS de Mame](https://github.com/EmuELEC/EmuELEC/wiki/Filtrar-ROMS-de-MAME)
-* [¿Como usar el mando del tvbox??](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
+* [¿Como usar el mando del tvbox?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
+* [Bezels y pantalla de Splash](https://github.com/EmuELEC/EmuELEC/wiki/Bezels-y-pantalla-de-Splash)
   
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
