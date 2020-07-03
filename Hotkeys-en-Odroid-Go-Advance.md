@@ -14,5 +14,6 @@ Algunas combinaciones, tambien funcionan en AmiBerry
 * F1 + 6 = Sale del juego y te devuelve a EmulationStation
 * F1 + x = Carga elel menu (Tambien sirve 3 + 4)
 * F1 + b = Reinicia el juego
-Para otros emuladores necesitaras, utilizar el F1 + 6 para salir del emulador.
+
+**Para otros emuladores,** necesitaras utilizar el F1 + 6 para salir del emulador.
 
