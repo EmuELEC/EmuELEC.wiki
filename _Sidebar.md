@@ -57,6 +57,7 @@
 * [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [¿Como usar el mando del tvbox?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
 * [Bezels y pantalla de Splash](https://github.com/EmuELEC/EmuELEC/wiki/Bezels-y-pantalla-de-Splash)
+* [Hotkeys en Odroid Go Advance](https://github.com/EmuELEC/EmuELEC/wiki/Hotkeys-en-Odroid-Go-Advance)
   
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
