@@ -38,7 +38,7 @@
   * [Volver a instalar Android en interna](https://github.com/EmuELEC/EmuELEC/wiki/Volver-a-instalar-Android-en-la-Interna)
 * [¿Como poner en Español EmuELEC?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-poner-EmuELEC-en-Espa%C3%B1ol%3F)
 * [¿Como conectarse por WiFi?](¿Como-conectarse-por-WiFi%3F)
-* [Como configurar el VFD](https://github.com/EmuELEC/EmuELEC/wiki/Como-configurar-el-VFD)
+* [Como configurar el VFD y Ajustar hora](https://github.com/EmuELEC/EmuELEC/wiki/Como-configurar-el-VFD)
 * [Preguntas Comunes](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes)
 * [Diferencias de EmuELEC Addon vs Standalone](https://github.com/EmuELEC/EmuELEC/wiki/Diferencias-de-EmuELEC-Addon-VS-Standalone)
 * [Emuladores soportados y Directorio de ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Plataformas-soportadas-y-su-correcto-directorio-de-ROMS)
@@ -60,6 +60,7 @@
 * [¿Como usar el mando del tvbox?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
 * [Bezels y pantalla de Splash](https://github.com/EmuELEC/EmuELEC/wiki/Bezels-y-pantalla-de-Splash)
 * [Hotkeys en Odroid Go Advance](https://github.com/EmuELEC/EmuELEC/wiki/Hotkeys-en-Odroid-Go-Advance)
+* [Salida RCA](https://github.com/EmuELEC/EmuELEC/wiki/Salida-RCA)
   
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
