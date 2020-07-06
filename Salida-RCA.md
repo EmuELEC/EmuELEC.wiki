@@ -5,8 +5,8 @@
 Podemos utilizarlo para conectar nuestros tvbox en televisores que no tienen HDMI, como pueden ser la mayoría de CRTs. Ya que este método nos permitirá conectar nuestro tvbox, mediante la salida AV, a televisores con entrada RCA o SCART(mediante un conector). 
 
 # ¿Que resoluciones soporta?
-* 480cvbs (ntsc)
-* 576cvbs (pal)
+* 480cvbs (NTSC 60Hz)
+* 576cvbs (PAL 50Hz)
 
 # ¿Que tengo que hacer?
 1. Nos vamos a la raíz de nuestra tarjeta SD o pendrive, donde tengamos EmuELEC instalado
