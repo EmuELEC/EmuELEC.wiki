@@ -2,7 +2,7 @@
 * Mas información en: https://es.wikipedia.org/wiki/Conector_RCA
 
 # ¿Que podemos hacer con el?
-Podemos utilizarlo para conectar nuestros tvbox en televisores que no tienen HDMI, como pueden ser la mayoría de CRTs. Ya que este método nos permitirá conectar nuestro tvbox, mediante la salida AV que tienen, a televisores con entrada RCA o SCART(mediante un conector). 
+Podemos utilizarlo para conectar nuestros tvbox en televisores que no tienen HDMI, como pueden ser la mayoría de CRTs. Ya que este método nos permitirá conectar nuestro tvbox, mediante la salida AV, a televisores con entrada RCA o SCART(mediante un conector). 
 
 # ¿Que resoluciones soporta?
 * 480cvbs (ntsc)
