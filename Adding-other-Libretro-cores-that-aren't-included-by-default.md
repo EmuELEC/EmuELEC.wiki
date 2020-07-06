@@ -1,5 +1,5 @@
 So.
-There's some libretro armf cores that aren't actually supported that may or may not work on this device, and they aren't enabled/included by default.
+There's some libretro armf cores that aren't actually supported that may or may not work on The Odroid Go Advance (1.0)/Odroid Go Advance BE (1.1), and they aren't enabled/included by default.
 
 You *can* wedge them in and get them working, but, YMMV, and it's not supported, so... here be dragons. 
 I'm not responsible if you break things and have to format and start over, so, take a backup before you start doing this.
