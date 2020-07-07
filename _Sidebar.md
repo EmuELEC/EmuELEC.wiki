@@ -22,7 +22,10 @@
 * [Filter MAME ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Filter-MAME-roms)
 * [DOSBox Configuration](https://github.com/EmuELEC/EmuELEC/wiki/DOSBox-Configuration-for-Individual-Games)
 * [Daphne games (laserdisc) with Hypseus](How-to-play-Daphne-games-(laserdisc)-with-Hypseus)
+
+# Ports (and getting them to work)
 * [Cave Story](https://github.com/EmuELEC/EmuELEC/wiki/Cave-Story)
+* [VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/VVVVVV)
 
 # Other
 * [FAQ](Common-Questions)  
