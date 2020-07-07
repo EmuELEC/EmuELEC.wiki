@@ -54,4 +54,5 @@ Finalmente, cuando el script termine de copiar los ficheros, retira el dispositi
 2. Irnos a /storage/roms y arrastrar los juegos al directorio de la consola correspondiente.
 
 **¿Por qué no puedo hacer esto con Windows o Mac?**
+
 Porque Windows o Mac, no es capaz de acceder a particiones en formato EXT4. Cosa que Linux si puede hacer.
