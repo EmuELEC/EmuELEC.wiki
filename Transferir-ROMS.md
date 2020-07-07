@@ -1,8 +1,9 @@
 Para transferir juegos a nuestro dispositivos, tenemos diferentes métodos para hacerlo: Mediante USB, SFTP o Carpetas compartidas en Windows (Samba).
 
- **AVISO: No recomendamos "Paragon Linux File System para Windows", ya que a la mayoria de usuarios se le ha corrompido la SD/Pendrive por usarlo.**
+ **AVISO: No recomendamos "Paragon Linux File System para Windows", ya que a la mayoría de usuarios se le ha terminado corrompido la SD/Pendrive por usarlo.**
 
 # Método por USB:
+
 Actualmente en EmuELEC, puedes copiar fácilmente las ROMS desde cualquier dispositivo externo utilizando el script  `11 - Copy USB roms to device`, que se encuentra en la categoría "Setup" del EmulationStation.
 
 Para hacer esto, debes crear un fichero llamado `emuelec_copy_roms_from_here` sin extensión en el directorio "roms" (En minúsculas). Quedándote algo como lo de a continuación:
@@ -46,10 +47,10 @@ Finalmente, cuando el script termine de copiar los ficheros, retira el dispositi
 
 # Método Linux:
 **Requisito:**
-Tener un ordenador Linux
+* Tener un ordenador Linux
 
 **¿Que hago?**
-1. Conectar la SD al pc y acceder a esta con el pc
+1. Conectar la SD al pc y acceder a esta desde el pc, como cualquier medio extraible.
 2. Irnos a /storage/roms y arrastrar los juegos al directorio de la consola correspondiente.
 
 **¿Por qué no puedo hacer esto con Windows o Mac?**
