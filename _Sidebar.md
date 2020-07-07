@@ -62,7 +62,7 @@
 * [Bezels y pantalla de Splash](https://github.com/EmuELEC/EmuELEC/wiki/Bezels-y-pantalla-de-Splash)
 * [Hotkeys en Odroid Go Advance](https://github.com/EmuELEC/EmuELEC/wiki/Hotkeys-en-Odroid-Go-Advance)
 * [Salida RCA](https://github.com/EmuELEC/EmuELEC/wiki/Salida-RCA)
-  
+  [Zona de Peligro](https://github.com/EmuELEC/EmuELEC/wiki/ZONA-DE-PELIGRO-(copias-de-seguridad,restablecer-configuraci%C3%B3nes-EmuELEC))
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
 * [РОМы-на-USB-носителях](РОМы-на-USB-носителях)   
