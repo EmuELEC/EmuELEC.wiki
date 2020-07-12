@@ -25,6 +25,7 @@
 
 # Ports (and getting them to work)
 * [Cave Story](https://github.com/EmuELEC/EmuELEC/wiki/Cave-Story)
+* [OpenTyrian](https://github.com/EmuELEC/EmuELEC/wiki/OpenTyrian)
 * [VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/VVVVVV)
 
 # Other
