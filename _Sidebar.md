@@ -62,6 +62,7 @@
 ### Ports:
 * [Instalación CaveStory](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-Cave-Story)
 * [Instalación VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-de-VVVVVV)
+* [Instalación OpenTyrian](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-de-OpenTyrian)
 ### Otros:
 * [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [¿Como usar el mando del tvbox?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
