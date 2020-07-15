@@ -16,7 +16,7 @@ No esta implementado, por ahora.
 ### Ajustar zona horaria
 Tendremos que ajustar la zona de horaria de nuestro tvbox. Ya que por defecto, esta con la franja horaria de Mexico, por lo que tendremos la hora de ese país.
 
-Para cambiar la zona horario, tendremos que modificar el fichero de configuración que encontraremos en la siguiente ruta: **"storage/.configfiles/emuelec/configs/emuelec.conf "**
+Para cambiar la zona horario, tendremos que modificar el fichero de configuración que encontraremos en la siguiente ruta: **"/storage/.config/emuelec/configs/emuelec.conf "**
 
 A continuación, buscamos **"Language and keyboard"** y editamos la linea **"system.timezone=Mexico/General"**.
 
