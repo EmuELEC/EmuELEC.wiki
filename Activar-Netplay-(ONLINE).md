@@ -6,10 +6,19 @@ Esta funcion, se basa en redes peer-to-peer, para reducir la latencia de la red 
 Fuente: https://retroarch.com/?page=netplay
 
 # ¿Como lo activo en EmuELEC?
-1. Nos vamos al "Menu Principal" de EmuELEC.
-2. Luego, nos metemos en "Configuracion de Juegos" y a continuacion, a "Ajustes de Netplay"
-3. Y presionamos "Habilitar Netplay". Si lo deseamos, podemos ponernos tambien un "Apodo". 
-4. Ya con esto tendremos Netplay, activado en "EmuELEC.
+1. Nos vamos al "Menú Principal" de EmuELEC.
+2. Luego, nos metemos en "Configuración de Juegos" y a continuación, a "Ajustes de Netplay"
+3. Presionamos "Habilitar Netplay". Si lo deseamos, podemos ponernos también un "Apodo". 
+4. Presionamos volver y ya con esto tendremos Netplay activado en "EmuELEC. Solo tendremos que esperar, a que termine de analizar todos los juegos.
 
-# ¿Como me uno a a una partida?
-Luego de que se termine de configurar Netplay. Nos daremos cuenta, que aparecido una nueva opción en el menú de selección de juegos de EmulationStation. Que se llama NetPlay, presionamos y veremos las salas disponibles o si queremos hacer de servidor. 
+# ¿Como me uno a a una partida online?
+1. Nos vamos al menú de selección de emuladores. (El primer menú que aparece cuando arrancamos EmuELEC).
+2. Presionamos el botón en el que esta mapeado "Netplay".
+3. Se nos abrirá una ventana, llamada "Conectar a Netplay". En la que se nos mostraran las partidas online que hay en ese momento activas.
+
+#¿Como creo una partida online?
+1. Buscamos el juego que queremos crear la partida online.
+2. Sin meternos en el juego, presionamos a la opción "Netplay".
+3. Nos preguntara, "Lanzar el juego como servidor de Netplay?", le decimos que "Si".
+4. Se meterá en el juego y sinos sale 2 recuadros indícanos que somos el jugador 1 y que se esta esperando al Cliente. Es que se ha creado la partida correctamente.
+
