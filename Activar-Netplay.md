@@ -12,4 +12,4 @@ Fuente: https://retroarch.com/?page=netplay
 4. Ya con esto tendremos Netplay, activado en "EmuELEC.
 
 # ¿Como me uno a a una partida?
-Luego de que se termine de configurar Netplay. Nos daremos cuenta, que ha aparecido una nueva opción en el menú de selección de juegos de EmulationStation. Que se llama NetPlay, presionamos y veremos las salas disponibles o si queremos hacer de servidor. 
+Luego de que se termine de configurar Netplay. Nos daremos cuenta, que aparecido una nueva opción en el menú de selección de juegos de EmulationStation. Que se llama NetPlay, presionamos y veremos las salas disponibles o si queremos hacer de servidor. 
