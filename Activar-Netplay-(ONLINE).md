@@ -16,7 +16,7 @@ Fuente: https://retroarch.com/?page=netplay
 2. Presionamos el botón en el que esta mapeado "Netplay".
 3. Se nos abrirá una ventana, llamada "Conectar a Netplay". En la que se nos mostraran las partidas online que hay en ese momento activas.
 
-#¿Como creo una partida online?
+# ¿Como creo una partida Online?
 1. Buscamos el juego que queremos crear la partida online.
 2. Sin meternos en el juego, presionamos a la opción "Netplay".
 3. Nos preguntara, "Lanzar el juego como servidor de Netplay?", le decimos que "Si".
