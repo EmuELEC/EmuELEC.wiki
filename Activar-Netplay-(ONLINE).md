@@ -11,7 +11,7 @@ Fuente: https://retroarch.com/?page=netplay
 3. Presionamos "Habilitar Netplay". Si lo deseamos, podemos ponernos también un "Apodo". 
 4. Presionamos volver y ya con esto tendremos Netplay activado en "EmuELEC. Solo tendremos que esperar, a que termine de analizar todos los juegos.
 
-# ¿Como me uno a a una partida Online?
+# ¿Como me uno a una partida Online?
 1. Nos vamos al menú de selección de emuladores. (El primer menú que aparece cuando arrancamos EmuELEC).
 2. Presionamos el botón en el que esta mapeado "Netplay".
 3. Se nos abrirá una ventana, llamada "Conectar a Netplay". En la que se nos mostraran las partidas online que hay en ese momento activas.
