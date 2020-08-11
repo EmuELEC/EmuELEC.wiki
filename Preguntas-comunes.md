@@ -51,6 +51,13 @@ Algunos dispositivos son realmente rápidos para arrancar y el sistema no tiene 
 ## ¿Cómo puedo reproducir música de fondo?
 Para poder reproducirla, los ficheros de audio deben estar en formato .mp3 o .ogg y estar en el directorio (/storage/roms/BGM). A continuación, desde el menú principal en la configuración de audio, tendremos que habilitar "Fronted Music".
 
+## ¿Por que no me funciona X juego?
+Puede haber diferentes razones, por la que no funcione.
+
+Lo mas probable que falten las BIOS o que no sean correctas. Por lo que al intentar iniciar un juego, EmuELEC te mostrara una advertencia que los ficheros de las BIOS FALTAN o que las BIOS que usas no han sido probadas (por lo que no se sabe si funcionan). Esta información, también la podemos encontrar en `Menú->CONFIGURACIÓN DE JUEGOS -> BIOS FALTANTES`. Por razones legales, no podemos proporcionar EmuELEC con las BIOS ni proporcionártelas. Por lo que las tendrás que buscar por ti mismo.
+
+Sino obtienes ninguna advertencia referente a las BIOS al iniciar un juego, es posible que este sucediendo otra cosa. La mayoría de veces, podrás obtener un log. Para hacerlo, vaya a `Scripts/Configuración` y presione `08-SEND LOGS`. Esto cargara los registros y le devolverá una URL, que podrás compartir en Discord. Ten en cuenta, que sino compartes un LOG, se nos complicara poder ayudarte.
+
 ## ¿Cuál es el usuario y la contraseña, para acceder mediante SSH?
 El usuario es "root" y la contraseña es "emuelec". Tambien puedes usar aplicaciones como "WinSCP" o "Filezilla", para introducir ROMS a su dispositivo.
 
