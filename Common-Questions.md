@@ -34,6 +34,13 @@ A: [Here!](https://github.com/EmuELEC/EmuELEC/wiki/ROMS-on-USB-media)
 ## What are the supported emulators/platforms? 
 A: [Here!](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path) but please do respect the rompath name or your roms will not show up.
 
+## Why doesn't game X work?
+A: There may be several reasons.
+
+The most likely one is missing or incorrect BIOS files. When trying to start a game, EmuELEC will show you what BIOS files are MISSING or UNTESTED (a version that isn't known to work correctly). This information is also available in the Menu under `Games Settings` and then `Missing BIOS`. For legal reasons, we cannot ship these files with EmuELEC and you will have to provide them yourself.
+
+If you do not have any warning about MISSING or UNTESTED files when starting the game, something else may be going on. Most of the time, there will be logs available. Go to `Scripts / Setup` and choose `08 - send logs`. This will upload the logs and give you an URL that you can post on Discord. Without logs, we often won't be able to help.
+
 ## How to change resolution, I get black screen or my TV is not working with your image?
 A: You can easily change it from the EmuELEC menu in Emulationstation. But if you have a CRT or another device that needs to be configured before booting you need to do the following: On the SD in the root of the EmuELEC partition create a file named `EE_VIDEO_MODE` and inside of it you can add your resolution, example for a CRT TV:  576cvbs  or 480cvbs, close the file, save and reboot your system, it should boot on the specified parameters.
 
