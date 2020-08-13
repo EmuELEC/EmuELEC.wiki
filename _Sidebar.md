@@ -31,6 +31,7 @@
 
 # Other
 * [FAQ](Common-Questions)  
+* [Freely downloadable games](Freely-downloadable-games)
 * [Libretro General Questions?](General-Emulation-Questions)  
 * [How to enable/use custom Bezels and Splash screens](Bezels-&-Splash-screens)
 * [Developers Corner - How to submit a PR](Developers-corner)
