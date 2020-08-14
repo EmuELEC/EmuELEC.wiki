@@ -75,15 +75,11 @@
 * [Salida RCA](https://github.com/EmuELEC/EmuELEC/wiki/Salida-RCA)
 * [Zona de Peligro](https://github.com/EmuELEC/EmuELEC/wiki/ZONA-DE-PELIGRO-(copias-de-seguridad,restablecer-configuraci%C3%B3nes-EmuELEC))
 * [Activar Netplay (ONLINE)](https://github.com/EmuELEC/EmuELEC/wiki/Activar-Netplay-(ONLINE))
-
 -------------------
-
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
 * [РОМы-на-USB-носителях](РОМы-на-USB-носителях)   
 * [Установка,-обновление](Установка,-обновление)  
-
 -------------------
-
 ## Chinese
 * [安装说明 - Chinese-guide](安装说明---Chinese-guide)
