@@ -38,7 +38,6 @@
 
 # Other Languages / Otros Idiomas
 
--------------------
 ## Español
 * [Inicio](Inicio)  
 * [¿Como Instalar?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFC%C3%B3mo-instalar%3F)
