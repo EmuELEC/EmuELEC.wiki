@@ -1,3 +1,4 @@
+# Configuración VFD
 ### ¿Que es el VFD?
 El vfd es la pantallita, que tiene algunos tvbox en el frontal. Que suele indicarnos la hora.
 
@@ -13,6 +14,7 @@ No esta implementado, por ahora.
 3. Copiamos el vfd.conf a /storage/.config de nuestro dispositivo.
 4. Reiniciamos el tvbox.
 
+# Ajustar la hora
 ### Ajustar zona horaria
 Tendremos que ajustar la zona de horaria de nuestro tvbox. Ya que por defecto, esta con la franja horaria de Mexico, por lo que tendremos la hora de ese país.
 
