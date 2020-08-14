@@ -64,6 +64,8 @@
 * [Juegos Daphne(Laserdisc) con Hypseus](https://github.com/EmuELEC/EmuELEC/wiki/Como-jugar-a-juegos-Daphne(laserdisc)-mediante-Hypseus)
 * [Filtrar ROMS de Mame](https://github.com/EmuELEC/EmuELEC/wiki/Filtrar-ROMS-de-MAME)
 ### Ports:
+* [Juegos Gratuitos](https://github.com/EmuELEC/EmuELEC/wiki/Juegos-gratuitos-disponibles-para-descargar)
+* [Instalación Doom](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-Doom)
 * [Instalación CaveStory](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-Cave-Story)
 * [Instalación VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-de-VVVVVV)
 * [Instalación OpenTyrian](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-de-OpenTyrian)
