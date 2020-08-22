@@ -90,3 +90,8 @@ En algunos dispositivos, por algún problema de incompatibilidad se visualiza de
 2. Buscamos el fichero config.ini en la raíz de nuestra SD/USB y los abrimos con el bloc de notas o el notepad++(mejor este ultimo)
 3. Buscamos la linea **"# use_rgb_to_yuv=0"** y le quitamos el **"#"**.
 4. Guardamos los cambios y probamos en nuestro tvbox, si ya se visualiza correctamente.
+
+## No me funciona el Bluetooth
+El bluetooth, puede que no te funcione por algunos de estos dos motivos:
+1. Que el Bluetooth de tu dispositivo, no sea compatible con EmuELEC
+2. Que el Bluetooth este apagado, en las ultima versiones de EmuELEC, podemos encenderlo o apagarlo cuando deseemos. Por lo que puede que le hayas desactivado sin querer. Para comprobarlo, nos vamos a los **Ajustes de EmulationStation-> EmuELEC Setting -> Enable Bluetooth**. Si esta activo esta encendido, sino apagado. Si sigue sin funcionar, seguramente tu bluetooth no se compatible con EmuELEC.
