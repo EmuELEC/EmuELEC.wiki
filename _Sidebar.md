@@ -77,6 +77,7 @@
 * [Salida RCA](https://github.com/EmuELEC/EmuELEC/wiki/Salida-RCA)
 * [Zona de Peligro](https://github.com/EmuELEC/EmuELEC/wiki/ZONA-DE-PELIGRO-(copias-de-seguridad,restablecer-configuraci%C3%B3nes-EmuELEC))
 * [Activar Netplay (ONLINE)](https://github.com/EmuELEC/EmuELEC/wiki/Activar-Netplay-(ONLINE))
+* [Comprobar Ram](https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-Ram-Tvbox)
 -------------------
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
