@@ -77,8 +77,8 @@
 * [Salida RCA](https://github.com/EmuELEC/EmuELEC/wiki/Salida-RCA)
 * [Zona de Peligro](https://github.com/EmuELEC/EmuELEC/wiki/ZONA-DE-PELIGRO-(copias-de-seguridad,restablecer-configuraci%C3%B3nes-EmuELEC))
 * [Activar Netplay (ONLINE)](https://github.com/EmuELEC/EmuELEC/wiki/Activar-Netplay-(ONLINE))
-* [Comprobar Ram](https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-Ram-Tvbox)
-* [Comprobar Procesador](https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-procesador)
+* [Comprobación Ram](https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-Ram-Tvbox)
+* [Comprobación Procesador](https://github.com/EmuELEC/EmuELEC/wiki/Comprobaci%C3%B3n-Procesador)
 -------------------
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
