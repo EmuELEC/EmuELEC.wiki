@@ -69,6 +69,9 @@
 * [Instalación CaveStory](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-Cave-Story)
 * [Instalación VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-de-VVVVVV)
 * [Instalación OpenTyrian](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-de-OpenTyrian)
+### Comprobaciones:
+* [Comprobación Ram](https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-Ram-Tvbox)
+* [Comprobación Procesador](https://github.com/EmuELEC/EmuELEC/wiki/Comprobaci%C3%B3n-Procesador)
 ### Otros:
 * [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [¿Como usar el mando del tvbox?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
@@ -77,8 +80,6 @@
 * [Salida RCA](https://github.com/EmuELEC/EmuELEC/wiki/Salida-RCA)
 * [Zona de Peligro](https://github.com/EmuELEC/EmuELEC/wiki/ZONA-DE-PELIGRO-(copias-de-seguridad,restablecer-configuraci%C3%B3nes-EmuELEC))
 * [Activar Netplay (ONLINE)](https://github.com/EmuELEC/EmuELEC/wiki/Activar-Netplay-(ONLINE))
-* [Comprobación Ram](https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-Ram-Tvbox)
-* [Comprobación Procesador](https://github.com/EmuELEC/EmuELEC/wiki/Comprobaci%C3%B3n-Procesador)
 -------------------
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
