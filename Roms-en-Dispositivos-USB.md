@@ -2,7 +2,7 @@ EmuELEC permite usar sus ROMS desde PenDrives o Discos Duros USB.
 
 Se recomienda que el dispositivo USB este en formato NTFS, pero tambien deberia funcionar sin problemas en formato FAT32 y EXT4.
 
-**Aviso: Esto hará que reconozca los juegos del USB, pero no los que tengas en la SD. Ya que no se puede leer ambos directorios a la vez.**
+**Aviso: Esto hará que reconozca los juegos del USB, pero no los que tengas en la SD donde tienes instalado EmuELEC. Ya que no se puede leer ambos directorios al mismo tiempo.**
 
 Para hacer esto, simplemente tienes que crear un directorio o carpeta en la raiz de tu dispositivo llamado "roms". En su interior, crea un fichero (no carpeta) llamado "emuelecroms" (¡SIN EXTENSION!)
 
