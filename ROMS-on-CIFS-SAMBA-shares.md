@@ -11,7 +11,7 @@ To mount CIFS/SAMBA shares permanently on EmuELEC follow the below steps:
 Description=Mounting Amiga folder on samba
 Requires=network-online.service
 After=network-online.service
-Before=kodi.service
+Before=emustation.service
 
 [Mount]
 What=//MYWINDOWS/roms/amiga
