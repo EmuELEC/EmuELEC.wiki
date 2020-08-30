@@ -60,6 +60,7 @@
 * [Bluetooth](https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth-(Espa%C3%B1ol))
   * [Usando Mandos de PS3](https://github.com/EmuELEC/EmuELEC/wiki/Usando-Mandos-de-PS3-mediante-Bluetooth)
 * [¿Como instalar Ports?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-instalar-Ports%3F)
+* [Instalación EmuELEC Addon](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-EmuELEC-Addon)
 ### Emuladores:
 * [Arcade ,FB Neo ,Mame](https://github.com/EmuELEC/EmuELEC/wiki/Arcade,-FbNeo(NeoGeo)-,Mame)
 * [OpenBOR](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR-(Espa%C3%B1ol))
