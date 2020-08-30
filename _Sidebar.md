@@ -4,6 +4,8 @@
 ## [Differences between Standalone and Add-on](CoreELEC-EmuELEC-Add-on-vs-EmuELEC-Standalone)
 
 ## [How To Install](How-to-Install)  
+## [How To Update](How-to-update)  
+## [Backup and recovery options](Backup-and-Recovery-options)  
 * [Common Questions](Common-Questions)  
 * [Supported emulators and paths](Supported-Platforms-And--Correct-Rom-Path)
 * [WiFI-Ethernet](WiFI)  
