@@ -21,3 +21,7 @@ Este es el método mas sencillo de los dos, al no tener que depender de ningún 
 5. Ya en CoreELEC, nos vamos a **"Ajustes/Addon/Instalar desde un archivo .zip"** y buscamos el fichero.
 6. Presionamos al fichero .zip de EmuELEC y comenzara a instalarse. Esperamos 5 o 10min para que se instale el addon.
 7. Probamos si todo funciona correctamente.
+
+# Problemas Comunes:
+## ERROR "WE CAN'T FIN ANY SYSTEMS"
+**En proceso **
