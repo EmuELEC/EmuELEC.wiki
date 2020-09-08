@@ -11,7 +11,7 @@ Hay en ocasiones, que no sabemos el procesador que tiene nuestro dispositivo, po
 
 # Método 3 (Terminal)
 Este método realmente, no nos dice el procesador que tiene nuestro dispositivo. Sino el dtb que usa y con el, podemos hacernos una idea mas o menos del procesador que tiene. Igualmente, sino esta muy familiarizado, os recomendamos los métodos anteriores, al ser menos complejos.
-1. Nos descargamos **"Terminal Emulator for Android"** del Playstore (https://play.google.com/store/apps/details?id=com.cpuid.cpu_z&hl=es_419)
+1. Nos descargamos **"Terminal Emulator for Android"** del Playstore (https://play.google.com/store/apps/details?id=jackpal.androidterm&hl=es)
 2. Introducimos el comando **"cat /proc/device-tree/amlogic-dt-id"** en el terminal y se nos mostrara un nombre. Depende de la numeración, sabremos si es un procesador o otro:
 - Amlogic S905 = p200/p201
 - Amlogic S905X = p212
