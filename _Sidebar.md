@@ -67,6 +67,7 @@
 * [OpenBOR](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR-(Espa%C3%B1ol))
 * [Juegos Daphne(Laserdisc) con Hypseus](https://github.com/EmuELEC/EmuELEC/wiki/Como-jugar-a-juegos-Daphne(laserdisc)-mediante-Hypseus)
 * [Filtrar ROMS de Mame](https://github.com/EmuELEC/EmuELEC/wiki/Filtrar-ROMS-de-MAME)
+* [DOSBox Configuración Individual](https://github.com/EmuELEC/EmuELEC/wiki/DOSBOX-Configuracion-Individual-para-los-Juegos)
 ### Ports:
 * [Juegos Gratuitos](https://github.com/EmuELEC/EmuELEC/wiki/Juegos-gratuitos-disponibles-para-descargar)
 * [Instalación Doom](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-Doom)
