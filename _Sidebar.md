@@ -32,7 +32,7 @@
 * [VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/VVVVVV)
 
 # Other
-* [https://github.com/EmuELEC/EmuELEC/wiki/HotKeys-Odroid-Go-Advance](HotKeys Odroid Go Advance)
+* [HotKeys Odroid Go Advance](https://github.com/EmuELEC/EmuELEC/wiki/HotKeys-Odroid-Go-Advance)
 * [FAQ](Common-Questions)  
 * [Freely downloadable games](Freely-downloadable-games)
 * [Libretro General Questions?](General-Emulation-Questions)  
