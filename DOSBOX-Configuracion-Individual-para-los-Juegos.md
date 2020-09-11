@@ -12,7 +12,7 @@ Este información, esta basada en la información de **Andrew Grzybowski** de la
 3. Copiar el contenido del juego, en ese directorio.
 
 ## Conectarte mediante SSH a EmuELEC
-**Aviso: **Cuando hablamos de "yourname", nos referiremos al directorio que has creado para el juego.
+**Aviso: ** Cuando hablamos de "yourname", nos referiremos al directorio que has creado para el juego.
 1. Nos conectamos mediante ssh a EmuELEC (Desde Windows con putty, desde linux con un terminal y el comando "ssh root@emuelec
 ")
 2. Cuando ya estemos conectado, introducimos el comando: "nano /emuelec/scripts/emuelecRunEmu.sh". Se nos ejecutara un editor de texto en el terminal.
