@@ -7,8 +7,9 @@ Este información, esta basada en la información de **Andrew Grzybowski** de la
 * Se explicara como mapear el mando.
 
 ## Preparar el directorio para el juego
+**Aviso:** Se recomienda que el nombre de los directorios no tengan espacios.
 1. Crear un directorio, llamado `pcdata` en el directorio `Roms`
-2. Crear en el interior del directorio `pcdata`, un directorio con el nombre del juego. Ejemplo: \storage\pcdata\quake
+2. Crear en el interior del directorio `pcdata`, un directorio con el nombre del juego.** Ejemplo:** `\storage\pcdata\quake`
 3. Copiar el contenido del juego, en ese directorio.
 
 ## Conectarte mediante SSH a EmuELEC
@@ -17,8 +18,10 @@ Este información, esta basada en la información de **Andrew Grzybowski** de la
 ")
 2. Cuando ya estemos conectado, introducimos el comando: "nano /emuelec/scripts/emuelecRunEmu.sh". Se nos ejecutara un editor de texto en el terminal.
 * Buscamos la variable BASEROMNAME y debajo creamos una nueva variable llamada `GAMEFOLDER="${ROMNAME//${BASEROMNAME}}"`
+
 ![](https://user-images.githubusercontent.com/2042344/81967446-37a40180-961b-11ea-8257-12ded5377927.png)
 * Buscamos la sección "PC" y editamos la variable RUNTHIS. Quedando asi: ` RUNTHIS='${TBASH} /usr/bin/dosbox.start -conf "${GAMEFOLDER}dosbox-SDL2.conf"' `
+
 ![](https://user-images.githubusercontent.com/2042344/81967456-3b378880-961b-11ea-9abf-c8a2b4a86d9e.png)
 
 3. A continuación, copiamos el fichero de configuración por defecto de DOSbox en la carpeta de tu juego, que hay en el directorio "pc"
