@@ -4,21 +4,32 @@ Para transferir juegos a nuestro dispositivos, tenemos diferentes métodos para 
 
 # Método por USB:
 
-Actualmente en EmuELEC, puedes copiar fácilmente las ROMS desde cualquier dispositivo externo utilizando el script  `11 - Copy USB roms to device`, que se encuentra en la categoría "Setup" del EmulationStation.
+Actualmente en EmuELEC, puedes copiar fácilmente las ROMS desde cualquier dispositivo externo (pendrive o hdd) diferente a donde tengamos instalado EmuELEC, utilizando el script  `11 - Copy USB roms to device`, que se encuentra en la categoría **"Setup"** del **EmulationStation**.
 
-Para hacer esto, debes crear un fichero llamado `emuelec_copy_roms_from_here` sin extensión en el directorio "roms" (En minúsculas). Quedándote algo como lo de a continuación:
+Para hacer esto, debemos crear un fichero llamado `emuelec_copy_roms_from_here` **(sin extensión)** en el directorio **"roms" (En minúsculas)**, que debe estar en la **raiz del pendrive**. A continuación, en el mismo directorio **"roms"**. Creamos las carpetas de los **"sistemas, consolas o bios"** que vamos a transferir y en su interior metemos las **"juego o bios"** que deseamos. Quedándote algo como lo de a continuación:
 
+Ejemplo de como debería quedar la estructura de directorios y el fichero "emuelec_cpy_roms_from_here" dentro del pendrive.
+
+**P.D:** USB es la raiz del pendrive o HDD
 ```
 USB
    /roms/nes
    /roms/psx
    /roms/snes
+   /roms/bios
    /roms/(todos los otros folders de roms)...
    /roms/emuelec_copy_roms_from_here
 ```
-Ya con el dispositivo externo preparado, insértelo en su TvBox con EmuELEC iniciado y espere a que se monte el dispositivo. A continuación, asegúrate que haya espacio suficiente en el medio donde tengas instalado EmuELEC. Después selecciona el script y sigue las instrucciones que se muestran en pantalla.
+Ejemplo del interior del directorio de la consola que deseamos emular, en este caso PSX.
+```
+USB/roms/psx
+            /driver.iso
+            /spyro.chd
+            /crash.eboot
+```
+Ya con el pendrive preparado, lo insertamos en el dispositivo con EmuELEC ya iniciado y esperamos a que se monte el pendrive en el sistema. A continuación, nos aseguramos que haya espacio suficiente en la memoria donde tengamos instalado EmuELEC. Después en el sistema nos vamos a **"setup"** y seleccionamos el script `11 - Copy USB roms to device` y seguimos las indicaciones que se nos van mostrando en pantalla.
 
-Finalmente, cuando el script termine de copiar los ficheros, retira el dispositivo externo y reinicia el TvBox. Ahora te tendrían que aparecer las ROMs que acabas de pasar.
+Finalmente, cuando el script haya terminado de copiar los ficheros, retiramos el pendrive y reiniciamos el dispositivo con EmuELEC. Ahora nos tendrían que aparecer las roms que acabamos de pasar en EmulationStation.
 
 # Método SFTP
 **Requisitos:**
