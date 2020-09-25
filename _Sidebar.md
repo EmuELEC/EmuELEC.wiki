@@ -8,6 +8,7 @@
 ## [Backup and recovery options](Backup-and-Recovery-options)  
 * [Common Questions](Common-Questions)  
 * [Supported emulators and paths](Supported-Platforms-And--Correct-Rom-Path)
+* [Needed BIOS (with md5sum and paths)](bios)
 * [WiFI-Ethernet](WiFI)  
 * [Recommended Gamepads](Recommended-Gamepads)
 * [Bluetooth](Bluetooth)
