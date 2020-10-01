@@ -1,3 +1,5 @@
+**Note**: There is a bug in EmuELEC 3.8 that makes DOOM 1 use the wrong location. On EmuELEC 3.8 you should place doom1.wad as `/storage/roms/ports/doom2/doom1.wad` instead. This is fixed since https://github.com/EmuELEC/EmuELEC/pull/308.
+
 # Official DOOM
 You will need to get the .wad files for the DOOM version you want to play and place them in the following locations:
 
