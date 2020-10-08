@@ -21,7 +21,7 @@ S905x2, S905x3, S922x/A311D
 EmuELEC also runs on the [Odroid Go Advance](https://www.hardkernel.com/shop/odroid-go-advance/) (v1.0 and V1.1 BE) Making it the only non-amlogic device officially supported.
 
 Although you may run into a few variants/boxes where it does not work.  
-Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant and we **HIGHLY** recommend you get a device with at least 2GB of RAM.
+Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant and we **HIGHLY** recommend you get a device with at least 2GB of RAM. For more details, you can also watch this [EmuELEC Buying Guide](https://www.youtube.com/watch?v=ebdoKgUdUfg).
 
 **There are no plans to expand to other SOCS at the moment.** But there is an unofficial version of [EmuELEC-H3](https://github.com/asakous/EmuELEC-H3) for H3 devices, but we do not offer technical support for it.
 
