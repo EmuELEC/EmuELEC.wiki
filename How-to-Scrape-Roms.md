@@ -1,4 +1,4 @@
-# Default Scraper
+## Default Scraper
 Check the Retropie scrap tutorial: https://retropie.org.uk/docs/Scraper, but please ignore any install procedures, on EmuELEC since these are easily reached on the scrape menu.
 
 If you need to set up the default scraper to not scrape certain file types, you can edit the `<extension>` list in this file:
@@ -29,6 +29,6 @@ For example, to exclude .bin and .BIN files from scraping in Playstation, find a
 </system>
 ```
 
-# Skyscraper
+## Skyscraper
 You can also read the Skyscraper docs here: https://github.com/muldjord/skyscraper/tree/master/docs  
 but please note that Skyscraper works better from SSH!
