@@ -15,7 +15,7 @@ That said EmuELEC includes pre-configured profile for the PS3 game-pad, but you 
 
 Please keep an eye on this Wiki page for any Bluetooth updates.
 
-## How to pair a controller so it can be configured in EmuELEC
+## Other ways to pair a controller so it can be configured in EmuELEC
 **Additional notes by binhex**
 
 1. SSH to EmuELEC host (use putty if using Windows), default credentials for EmuELEC is root/emuelec
