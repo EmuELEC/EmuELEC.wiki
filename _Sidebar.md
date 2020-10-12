@@ -3,7 +3,7 @@
 # Getting Started
 ## [Differences between Standalone and Add-on](CoreELEC-EmuELEC-Add-on-vs-EmuELEC-Standalone)
 
-## [supported Devices](Supported-Devices)  
+## [Supported Devices](Supported-Devices)  
 ## [How To Install](How-to-Install)  
 ## [How To Update](How-to-update)  
 ## [Backup and recovery options](Backup-and-Recovery-options)  
