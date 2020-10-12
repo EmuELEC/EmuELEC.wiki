@@ -1,4 +1,3 @@
-## What devices does EmuELEC run on?
 Almost any Amlogic S905, S912 (Will be removed on v4.0), S905x2, S922x/A311D and variants these include:
 
 S905/S905x/S912/etc
