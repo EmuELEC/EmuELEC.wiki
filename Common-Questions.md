@@ -1,29 +1,7 @@
 # Common questions and answers
 
 ## What devices does EmuELEC run on?
-A: Almost any Amlogic S905, S912 (Will be removed on v4.0), S905x2, S922x/A311D and variants these include:
-
-S905/S905x/S912/etc
-* Many Android TV boxes with s905, s905x, s912, etc
-* [Hardkernel Odroid C2](https://www.hardkernel.com/shop/odroid-c2/)
-* [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
-* Some Pandora arcades (The ones that use S912) (Will be removed on v4.0)
-
-S905x2, S905x3, S922x/A311D
-* [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (2GB CE edition/4gb also work)
-* [Khadas VIM3](https://www.khadas.com/shop-vim3)
-* [Beelink Gt-King](http://www.bee-link.com/portal.php?mod=view&aid=129) / [Gt-King Pro](http://www.bee-link.com/portal.php?mod=view&aid=132)
-* [Beelink GS-King X](http://www.bee-link.com/portal.php?mod=view&aid=139)
-* [Beelink GT1 Mini2](http://www.bee-link.com/portal.php?mod=view&aid=123) (S905x3)
-* [Hardkernel Odroid C4](https://www.hardkernel.com/shop/odroid-c4/) (S905x3)
-* Other TV boxes with S905x2, S905x3 and S922x/A311D chips
-
-EmuELEC also runs on the [Odroid Go Advance](https://www.hardkernel.com/shop/odroid-go-advance/) (v1.0 and V1.1 BE) Making it the only non-amlogic device officially supported. PLEASE NOTE: Clones of the OGA **ARE NOT SUPPORTED!** (RGB10, RK2020, RG351P, etc) as they break licenses and copyright laws. 
-
-Although you may run into a few variants/boxes where it does not work.  
-Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant and we **HIGHLY** recommend you get a device with at least 2GB of RAM. For more details, you can also watch this [EmuELEC Buying Guide](https://www.youtube.com/watch?v=ebdoKgUdUfg).
-
-**There are no plans to expand to other SOCS at the moment.** But there is an unofficial version of [EmuELEC-H3](https://github.com/asakous/EmuELEC-H3) for H3 devices, but we do not offer technical support for it.
+A: Read [Supported Devices](Supported-Devices)
 
 ## So how do I install it? 
 A: Read the small guide [here](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Install)
