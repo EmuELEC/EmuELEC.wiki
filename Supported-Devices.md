@@ -15,7 +15,9 @@ S905x2, S905x3, S922x/A311D
 * [Hardkernel Odroid C4](https://www.hardkernel.com/shop/odroid-c4/) (S905x3)
 * Other TV boxes with S905x2, S905x3 and S922x/A311D chips
 
-EmuELEC also runs on the [Odroid Go Advance](https://www.hardkernel.com/shop/odroid-go-advance/) (v1.0 and V1.1 BE) Making it the only non-amlogic device officially supported. PLEASE NOTE: Clones of the OGA **ARE NOT SUPPORTED!** (RGB10, RK2020, RG351P, etc) as they break licenses and copyright laws. 
+EmuELEC also runs on the [Odroid Go Advance](https://www.hardkernel.com/shop/odroid-go-advance/) (v1.0 and V1.1 BE) Making it the only non-amlogic device officially supported.  
+
+**PLEASE NOTE:** Clones of the OGA **ARE NOT SUPPORTED!** (RGB10, RK2020, RG351P, etc) as they break licenses and copyright laws. 
 
 Although you may run into a few variants/boxes where it does not work.  
 Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant and we **HIGHLY** recommend you get a device with at least 2GB of RAM. For more details, you can also watch this [EmuELEC Buying Guide](https://www.youtube.com/watch?v=ebdoKgUdUfg).
