@@ -1,13 +1,13 @@
 # Common questions and answers
 
 ## What devices does EmuELEC run on?
-A: Almost any Amlogic S905, S912, S905x2, S922x/A311D and variants these include:
+A: Almost any Amlogic S905, S912 (Will be removed on v4.0), S905x2, S922x/A311D and variants these include:
 
 S905/S905x/S912/etc
 * Many Android TV boxes with s905, s905x, s912, etc
 * [Hardkernel Odroid C2](https://www.hardkernel.com/shop/odroid-c2/)
 * [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
-* Some Pandora arcades (The ones that use S912)
+* Some Pandora arcades (The ones that use S912) (Will be removed on v4.0)
 
 S905x2, S905x3, S922x/A311D
 * [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (2GB CE edition/4gb also work)
@@ -16,7 +16,6 @@ S905x2, S905x3, S922x/A311D
 * [Beelink GS-King X](http://www.bee-link.com/portal.php?mod=view&aid=139)
 * [Beelink GT1 Mini2](http://www.bee-link.com/portal.php?mod=view&aid=123) (S905x3)
 * [Hardkernel Odroid C4](https://www.hardkernel.com/shop/odroid-c4/) (S905x3)
-* HK1 Box (S905x3)
 * Other TV boxes with S905x2, S905x3 and S922x/A311D chips
 
 EmuELEC also runs on the [Odroid Go Advance](https://www.hardkernel.com/shop/odroid-go-advance/) (v1.0 and V1.1 BE) Making it the only non-amlogic device officially supported.
