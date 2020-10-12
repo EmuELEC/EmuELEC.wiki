@@ -1,4 +1,4 @@
-This is a list of needed bios and paths, note that in some cases not all bios are required, it depends on what system and sometimes what game you want to run. 
+This is a (partial, as it can change overtime) list of needed bios and paths, note that in some cases not all bios are required, it depends on what system and sometimes what game you want to run. 
 
 ```
 3DO:
