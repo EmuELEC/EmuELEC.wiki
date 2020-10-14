@@ -69,3 +69,6 @@ echo 0 > /sys/module/am_vecm/parameters/hdr_mode
 echo 1 > /sys/module/am_vecm/parameters/sdr_mode
 ```
 reboot and HDR should be disabled, if it still doesn't work try changing 0,1 or 2 until you find the combination that works for your TV.
+
+## What version works with my OGA clone (RK2020, RGB10, RG351P, ZPG Pro, etc)?
+As mentioned [here](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Devices). **We do not offer any kind of support for these devices.** EmuELEC has nothing to do with any of them, given that they intentionally break open source licenses and copyright laws, there is no official image for those devices and there will not be one in the future, you need to ask the manufacturer for support.
