@@ -1,4 +1,4 @@
-Almost any Amlogic S905, S912 (Will be removed on v4.0), S905x2, S922x/A311D and variants these include:
+Almost any Amlogic S905, S912 (Will be removed on v4.0), S905x2,S905x3, S922x/A311D and variants these include:
 
 S905/S905x/S912/etc
 * Many Android TV boxes with s905, s905x, s912, etc
