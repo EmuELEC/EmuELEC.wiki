@@ -3,21 +3,27 @@
 ## ¿En que dispositivos funciona Emuelec?
 Actualmente funciona en la mayoría de amlogic s905, s912, s905x2, s922x/A311D y sus variantes.
 
-S905x/S905x/s912/etc
-*	En la mayoría de TV box con s905, s905x, s912, etc
+**S905x/S905x/s912/etc**
+*	En la mayoría de TV box y SBC con s905, s905x. etc
+*  TvBox y SBC con S912 (Dejara de tener soporte, a partir de EmuELEC 4.0)
 * [Hardkernel Odroid C2](https://www.hardkernel.com/shop/odroid-c2/)
 * [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
-*	Algunas Pandora Arcades (Solo una usa S912)
+*	Algunas Pandora Arcades (Solo una usa S912) (Dejara de tener soporte, a partir de EmuELEC 4.0)
 
-S905x2/S905x3/S922x/A311D
+**S905x2/S905x3/S922x/A311D**
 * [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (Tambien la version 2GB CE edition/4gb)
 * [Khadas VIM3](https://www.khadas.com/shop-vim3)
 * [Beelink Gt-King](http://www.bee-link.com/portal.php?mod=view&aid=129) / [Gt-King Pro](http://www.bee-link.com/portal.php?mod=view&aid=132)
 *	Otros Tvbox con S922x.
 
-Aunque te puedes encontrar con alguna variante o tvbox, donde no funcione EmuElec. Tambien tenga en cuenta, que si esta apunto de comprar un tvbox para correr este sistema, le **recomendamos que no compre un S912** y que el dispositivo tenga **al menos 2GB de RAM o mas**.
+Aunque te puedes encontrar con alguna variante o tvbox, donde no funcione EmuElec.
+Tenga en cuenta, que si esta apunto de comprar un tvbox o SBC para correr este sistema, le **recomendamos que no compre un S912** (Ya que tiene unos drivers deficientes y dejara de tener soporte en EmuELEC 4.0) y que el dispositivo tenga **al menos 2GB de RAM o mas**.
 
-Actualmente, no hay planes de dar soporte a otros Socs.
+Actualmente, EmuELEC también se puede ejecutar de forma oficial en la Odroid Go Advance (v1.0 y v1.1), convirtiéndolo en el único dispositivo compatible, aparte de los los TvBox y SBC con Amlogic.
+
+**AVISO:** ¡Los clones de la OGA **NO SON ADMITIDOS** en EmuELEC! (RGB10, RK2020, RG351P y etc). Ya que violan las licencias y las leyes de derechos de autor.
+
+**De momento, no hay planes de ofrecer soporte a otros SOCS.** Pero existe una version no oficial para dispositivos con Allwinner H3, EmuELEC-H3. Pero no ofrecemo soporte tecnico para ello. 
 
 ## ¿Cómo se instala?
 Aqui tienes una [pequeña guia de como instalarlo.](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFC%C3%B3mo-instalar%3F)
@@ -95,3 +101,6 @@ En algunos dispositivos, por algún problema de incompatibilidad se visualiza de
 El bluetooth, puede que no te funcione por algunos de estos dos motivos:
 1. Que el Bluetooth de tu dispositivo, no sea compatible con EmuELEC
 2. Que el Bluetooth este apagado, en las ultima versiones de EmuELEC, podemos encenderlo o apagarlo cuando deseemos. Por lo que puede que le hayas desactivado sin querer. Para comprobarlo, nos vamos a los **Ajustes de EmulationStation-> EmuELEC Setting -> Enable Bluetooth**. Si esta activo esta encendido, sino apagado. Si sigue sin funcionar, seguramente tu bluetooth no se compatible con EmuELEC.
+
+## ¿Que versión uso en mi OGA Clon (RK2020, RGB10 o RG351P)?
+Como comentamos [aquí](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes/_edit#en-que-dispositivos-funciona-emuelec). **No ofrecemos soporte a estos dispositivos.** Ya que **incumplen las licencias y las leyes de derechos de autor**. Por lo que no tenemos ninguna imagen compatible con estos dispositivo ni la habrá en el futuro. Por lo que sinos solicitas soporte para estos dispositivos, se le negara.
