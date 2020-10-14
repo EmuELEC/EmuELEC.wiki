@@ -17,7 +17,7 @@ S905x2, S905x3, S922x/A311D
 
 Although you may run into a few variants/boxes where it does not work.  
  
-Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant(poor driver support and it will be removed in v4.0) and we **HIGHLY** recommend you get a device with at least 2GB of RAM.
+Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant(poor driver support and it will be removed in v4.0) and we **HIGHLY** recommend you get a device with at least 2GB of RAM. For more details, you can also watch this [EmuELEC Buying Guide](https://www.youtube.com/watch?v=ebdoKgUdUfg).
 
 EmuELEC also runs on the [Odroid Go Advance](https://www.hardkernel.com/shop/odroid-go-advance/) (v1.0 and V1.1 BE) Making it the only non-amlogic device officially supported.  
 
