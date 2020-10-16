@@ -45,6 +45,7 @@
 
 ## Español
 * [Inicio](Inicio)  
+* [Preguntas Comunes](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes)
 * [¿Como Instalar?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFC%C3%B3mo-instalar%3F)
 * [Instalación en memoria interna](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-de-EmuELEC-en-la-memoria-interna)
   * [Volver a instalar Android en interna](https://github.com/EmuELEC/EmuELEC/wiki/Volver-a-instalar-Android-en-la-Interna)
@@ -52,7 +53,6 @@
 * [Bios necesarias(con md5sum y sus rutas)](https://github.com/EmuELEC/EmuELEC/wiki/Bios-necesarias-(con-md5sum-y-sus-rutas))
 * [¿Como conectarse por WiFi?](¿Como-conectarse-por-WiFi%3F)
 * [Como configurar el VFD y Ajustar la hora](https://github.com/EmuELEC/EmuELEC/wiki/Como-configurar-el-VFD)
-* [Preguntas Comunes](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes)
 * [Diferencias de EmuELEC Addon vs Standalone](https://github.com/EmuELEC/EmuELEC/wiki/Diferencias-de-EmuELEC-Addon-VS-Standalone)
 * [Emuladores soportados y Directorio de ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Plataformas-soportadas-y-su-correcto-directorio-de-ROMS)
 * [Mandos probados](https://github.com/EmuELEC/EmuELEC/wiki/Mandos-probados)
