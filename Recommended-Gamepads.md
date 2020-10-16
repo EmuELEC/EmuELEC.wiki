@@ -23,6 +23,6 @@ Keep in mind almost all gamepads that use standard USB/BT will work with EmuELEC
 
 Another user has had great success with:
 
-* 8BitDo SN30 Pro+ (Bluetooth and USB, try different modes until one of them works!)
+* 8BitDo SN30 Pro+ (Bluetooth in Switch mode and USB in Windows mode seems to be what works, otherwise try different modes until one of them works!)
 
 If you have tested other gamepads and would like to add it to this list please let me know!
