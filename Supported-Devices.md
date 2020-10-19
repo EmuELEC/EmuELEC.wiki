@@ -23,4 +23,4 @@ EmuELEC also runs on the [Odroid Go Advance](https://www.hardkernel.com/shop/odr
 
 **PLEASE NOTE:** Clones of the OGA **ARE NOT SUPPORTED!** (RGB10, RK2020, RG351P, etc) as they break licenses and copyright laws. 
 
-**There are no plans to expand to other SOCS at the moment.** But there is an unofficial version of [EmuELEC-H3](https://github.com/asakous/EmuELEC-H3) for H3 devices, but we do not offer technical support for it.
+**There are no plans to expand to other SOCS at the moment.** But there is an unofficial version of [Neo-EmuELEC-H3](https://github.com/asakous/Neo-EmuELEC-H3) for H3 devices, but we do not offer technical support for it.
