@@ -61,6 +61,7 @@ NINTENDO VIRTUALBOY|mednafen_vb|virtualboy| .vb .vboy .bin|
 OPENBOR|openbor*|openbor| .pak|
 VIDEOPAC ODYSSEY 2|o2em|videopac| .bin|
 PC|dosbox|pc| .com .sh .bat .exe .conf|
+PICO-8|pico8|pico-8|.png .p8|
 QUAKE|tyrquake|ports/quake|.pak|
 RICKDANGEROUS|xrick|ports/xrick| .zip|
 SEGA DREAMCAST|REICAST, flycast|dreamcast| .gdi .cue .cdi|
@@ -85,8 +86,22 @@ VECTREX|vecx|vectrex| .7z .bin .gam .vec .zip|
 SHARP X68000|px68k|x68000| .dim, .m3u|
 |ZX81|81|zx81|.p .tzx .t81|
 |ZXSPECTRUM|fuse|zxspectrum| .sna .szx .z80 .tap .tzx .gz .udi .mgt .img .trd .scl .dsk|
- 
-**COLLECTIONS**
+
+## PICO-8
+
+Download the Raspberry Pi version of PICO-8, unzip the file into /storage/roms/bios, then restart Emulation Station.
+
+There is currently a bug in EmuELEC 3.9. After restarting in the previous step, please change the following line in emuelec/scripts/pico8.sh:
+
+`CART=name=$(echo "${1}" | cut -f 1 -d '.')`
+
+to
+
+`CART=$(echo "${1}")`
+
+**Note:** if you save a .p8 file from PICO-8 on your computer, you **must** play the game before you save or **it will not work in EmuELEC.**
+
+## COLLECTIONS
 
 *FOR THESE THE EXTENSIONS ARE THE SAME AS THE OTHERS ABOVE FOR EACH PLATFORM*
 
@@ -104,11 +119,11 @@ MEGADRIVE-JAPAN|genesis_plus_gx, picodrive|megadrive-japan
 NES HACKS|fceumm,nestopia|nesh
 SNES HACKS|fceumm,nestopia|snesh
  
-**BIOS**  
+## BIOS 
 Some platforms need bios files, these should go in /storage/roms/bios
 (A list of needed bios needs to be compiled)
 
-**OTHERS**  
+## OTHERS
 Platforms that are included but not supported as they do not run very well on EmuELEC and probably never will.
 
 JAGUAR virtualjaguar  
