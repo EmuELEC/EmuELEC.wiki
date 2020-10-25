@@ -51,6 +51,6 @@ Select a cartridge to run it. To return to Splore from the running cart, press S
 - splore-marquee.png
 - splore-thumb.png
 
-You can find these files by searching for them on the EmuELEC Discord's #general channel. Or [download this zip file](https://cdn.discordapp.com/attachments/570131631713550337/769995828303364106/pico8-meta.zip)
+You can find these files by searching for them on the EmuELEC [Discord's](https://discord.gg/cbgtjtu) #general channel. Or [download this zip file](https://cdn.discordapp.com/attachments/570131631713550337/769995828303364106/pico8-meta.zip)
 
 3. Select GAME SETTINGS > UPDATE GAMES LISTS to see the new metadata for Splore.
