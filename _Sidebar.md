@@ -23,6 +23,7 @@
 * [How to run Dreamcast, Naomi and Atomiswave games on lr flycast](How-to-run-Dreamcast,-Naomi-and-Atomiswave-games-on-lr-flycast%3F)  
 * [How to play God of War on S905 with standalone PPSSPP at a decent speed?](How-to-play-God-of-War-on-S905-with-standalone-PPSSPP-at-a-decent-speed%3F)
 * [OpenBOR](OpenBOR)
+* [PICO-8 Setup Guide](https://github.com/EmuELEC/EmuELEC/wiki/PICO-8-Setup-Guide)
 * [Filter MAME ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Filter-MAME-roms)
 * [DOSBox Configuration](https://github.com/EmuELEC/EmuELEC/wiki/DOSBox-Configuration-for-Individual-Games)
 * [Daphne games (laserdisc) with Hypseus](How-to-play-Daphne-games-(laserdisc)-with-Hypseus)
