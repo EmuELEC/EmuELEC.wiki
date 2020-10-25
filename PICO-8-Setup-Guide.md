@@ -1,21 +1,22 @@
 1. Be sure you are running EmuELEC 3.9 or later
 2. [Download PICO-8](https://www.lexaloffle.com/pico-8.php) (Raspberry Pi version)
-3. Unzip this file into /storage/roms/bios
+3. Unzip this file into /storage/roms/bios (Make sure you keep the "pico-8" folder from the zip file)
 4. Restart Emulation Station
 
-There is a bug in EmuELEC 3.9. After restarting in the previous step, please change the following line in emuelec/scripts/pico8.sh:
+### Important notes:
 
-`CART=name=$(echo "${1}" | cut -f 1 -d '.')`
+* If you plan on running your own carts there is a bug in EmuELEC 3.9. After restarting in the previous step, please change the following line in `/emuelec/scripts/pico8.sh`:
 
-to
-
+`CART=name=$(echo "${1}" | cut -f 1 -d '.')`  
+to  
 `CART=$(echo "${1}")`
 
-### Important:
+But if you are only interested in Splore, then no need to change anything.
 
-1. PICO-8 does not run like other systems on EmuELEC. All you need is Splore and this will take you straight into the fantasy console where you can directly browse, search and play games from there.
-2. If you have your own PICO-8 files in .p8 or .png format, you can also put these in /storage/roms/pico-8 and they will show up in Emulation Station and run.
-3. If you save a .p8 file from PICO-8 on your computer, you **must** play the game before you save or **it will not work in EmuELEC.**
+* PICO-8 does not run like other systems on EmuELEC. All you need is Splore and this will take you straight into the fantasy console where you can directly browse, search and play games from there.
+* If you have your own PICO-8 files in .p8 or .png format, you can also put these in /storage/roms/pico-8 and they will show up in Emulation Station and run.  
+* If you save a .p8 file from PICO-8 on your computer, you **must** play the game before you save or **it will not work in EmuELEC.**
+
 
 ## Optional: Metadata for Splore
 
@@ -50,6 +51,6 @@ Select a cartridge to run it. To return to Splore from the running cart, press S
 - splore-marquee.png
 - splore-thumb.png
 
-You can find these files by searching for them on the EmuELEC Discord's #general channel.
+You can find these files by searching for them on the EmuELEC Discord's #general channel. Or [download this zip file](https://cdn.discordapp.com/attachments/570131631713550337/769995828303364106/pico8-meta.zip)
 
 3. Select GAME SETTINGS > UPDATE GAMES LISTS to see the new metadata for Splore.
