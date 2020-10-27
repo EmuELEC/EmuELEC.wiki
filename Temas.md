@@ -22,7 +22,7 @@ Tenemos que tener en cuenta, que sinos descargamos algún tema que no este dispo
 1. Descargamos el tema que deseamos de internet y lo descomprimimos, en caso de que no lo este. Quedando como resultado, una carpeta con el nombre del tema y en su interior estarán los archivos necesarios para su funcionamiento (fondos, iconos, musica, etc).
 2. Conectamos mediante Samba o SFTP al TvBox y nos vamos al siguiente directorio:
 - En Samba: /Emulastation Config/themes
-- En SFTP: /storage/.emulastation/themes
+- En SFTP: /storage/.emulationstation/themes
 3. Pegamos la carpeta que descomprimimos en el primer paso y reiniciamos Emulation Station
 4. A continuación desde EmuELEC, para aplicar el nuevo tema. Vamos al "Menú principal" (Presionando Start) y nos vamos a **"CONFIGURACIÓN DE INTERFAZ" -> "TEMA ACTUAL"**
 
