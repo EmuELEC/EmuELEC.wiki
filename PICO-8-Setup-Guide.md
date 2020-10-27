@@ -47,7 +47,7 @@ Select a cartridge to run it. To return to Splore from the running cart, press S
 
 2. Create the directory /storage/roms/pico-8/images
 
-3. [Download this zip file](https://cdn.discordapp.com/attachments/570131631713550337/769995828303364106/pico8-meta.zip) on the EmuELEC [Discord](https://discord.gg/cbgtjtu) #general channel with the following files and add them to the images directory you just created:
+3. [Download this zip file](https://cdn.discordapp.com/attachments/570131631713550337/769995828303364106/pico8-meta.zip) on the EmuELEC [Discord](https://discord.gg/cbgtJTu) #general channel with the following files and add them to the images directory you just created:
 
 - splore-image.png
 - splore-marquee.png
