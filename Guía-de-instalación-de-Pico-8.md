@@ -8,13 +8,13 @@ Guía basada en la del usuario Chuck Smith (https://github.com/EmuELEC/EmuELEC/w
 4. Reiniciar EmulationStation.
 
 # Nota importante
-Si planeta ejecutar tus propios juegos, hay un bug en EmuELEC 3.9. Así que después de realizar reiniciar EmulationStation. Modificamos el fichero **/emuelec/scripts/pico8.sh** y modificamos la siguiente linea:
+Si planea ejecutar tus propios juegos, hay un bug en EmuELEC 3.9. Así que después de realizar el ultimo paso de las instrucciones (reiniciar EmulationStation). Modificamos el fichero **/emuelec/scripts/pico8.sh** y sustituimos la siguiente linea:
 
 `CART=name=$(echo "${1}" | cut -f 1 -d '.')`  
-to  
+por  
 `CART=$(echo "${1}")`
 
-Pero  si solo esta interesando en Splore, no es necesario que modifiques ningún fichero
+Pero si solo esta interesando en Splore, no es necesario que modifiques ningún fichero.
 
 - Pico-8 no se ejecuta como el resto de emuladores en EmuELEC. Lo único que necesitas, es Splore y este te llevara directamente a la consola de fantasía, donde podrás navegar, buscar y jugar directamente desde ella.
 - Si tienes tus propios ficheros de PICO-8 en formato .p8 o .png, también puedes ponerlos en /storage/roms/pico-8/ y aparecerán en EmulationStation, donde podrás ejecutarlos.
