@@ -65,6 +65,8 @@
 * [Bluetooth](https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth-(Espa%C3%B1ol))
   * [Usando Mandos de PS3](https://github.com/EmuELEC/EmuELEC/wiki/Usando-Mandos-de-PS3-mediante-Bluetooth)
 * [¿Como instalar Ports?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-instalar-Ports%3F)
+* [Guía Instalación PICO-8](https://github.com/EmuELEC/EmuELEC/wiki/Gu%C3%ADa-de-instalaci%C3%B3n-de-Pico-8)
+* [Temas](https://github.com/EmuELEC/EmuELEC/wiki/Temas)
 * [Instalación EmuELEC Addon](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-EmuELEC-Addon)
 ### Emuladores:
 * [Arcade ,FB Neo ,Mame](https://github.com/EmuELEC/EmuELEC/wiki/Arcade,-FbNeo(NeoGeo)-,Mame)
