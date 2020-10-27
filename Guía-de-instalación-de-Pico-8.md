@@ -50,4 +50,4 @@ Select a cartridge to run it. To return to Splore from the running cart, press S
 - splore-image.png
 - splore-marquee.png
 - splore-thumb.png
-4. Vete a Configuración de juegos -> Actualizar Lista de juego, para que se muestren los nuevos metadatos para Splore
+4. Vete a Configuración de juegos -> Actualizar lista de juegos, para que se muestren los nuevos metadatos para Splore.
