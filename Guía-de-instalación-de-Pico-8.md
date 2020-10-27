@@ -2,7 +2,7 @@ Guía basada en la del usuario Chuck Smith (https://github.com/EmuELEC/EmuELEC/w
 
 
 # Instrucciones:
-1- Debemos fijarnos de que tenemos EmuELEC 3.9 o posterior en nuestro dispositivo.
+1. Debemos fijarnos de que tenemos EmuELEC 3.9 o posterior en nuestro dispositivo.
 2. Descargarnos la versión de raspberry de PICO-8: https://www.lexaloffle.com/pico-8.php
 3. Descomprimir el fichero en /storage/roms/bios (Asegúrate de mantener la carpeta "pico-8" del archivo zip)
 4. Reiniciar EmulationStation.
