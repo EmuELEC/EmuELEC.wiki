@@ -1,3 +1,9 @@
+## Demo
+
+You can see a demo of [PICO-8 on EmuELEC](https://www.youtube.com/watch?v=rh4QcYZMJ2w) if you're curious what this fantasy console is like and how it runs. 
+
+## Installation
+
 1. Be sure you are running EmuELEC 3.9 or later
 2. [Download PICO-8](https://www.lexaloffle.com/pico-8.php) (Raspberry Pi version)
 3. Unzip this file into /storage/roms/bios (Make sure you keep the "pico-8" folder from the zip file)
