@@ -20,9 +20,13 @@ The most likely one is missing or incorrect BIOS files. When trying to start a g
 If you do not have any warning about MISSING or UNTESTED files when starting the game, something else may be going on. Most of the time, there will be logs available. Go to `Scripts / Setup` and choose `08 - send logs`. This will upload the logs and give you an URL that you can post on Discord. Without logs, we often won't be able to help.
 
 ## How to change resolution, I get black screen or my TV is not working with your image?
-A: You can easily change it from the EmuELEC menu in Emulationstation. But if you have a CRT or another device that needs to be configured before booting you need to do the following: On the SD in the root of the EmuELEC partition create a file named `EE_VIDEO_MODE` and inside of it you can add your resolution, example for a CRT TV:  576cvbs  or 480cvbs, close the file, save and reboot your system, it should boot on the specified parameters.
+A: You can easily change the resolution from the EmuELEC menu in Emulationstation if you at least can see something.
 
-Keep in mind that if you change from HDMI to CVBS you will have to change the input on your TV to match the one you are using, also make sure your TV actually supports the resolution.
+But if you don't (for example, you don't have a screen supporting 1080p), you will have to do the following:
+- First, make sure the filesystem correctly resized. If you don't know, just reflash the OS onto the SD card and leave it running for about 30 minutes, it should have finished by then even on the slowest of SD cards.
+- Then, turn the device off and connect the SD card to your computer.
+- On the SD in the root of the EmuELEC partition edit the file named `config.ini` and set hdmimode. For example: `hdmimode=720p60hz`. Make sure to remove the # at the start of the line.
+- In the storage partition, go to `.config/emuelec/configs` and open `emuelec.conf`. In here, set `ee_videomode` to the same value. For example: `ee_videomode=720p60hz`.
 
 ## How to Scrape Roms
 A: Answer is [here!](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Scrape-Roms)
