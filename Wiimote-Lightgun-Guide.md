@@ -62,3 +62,9 @@ Scroll down to your console for a console-specific guide. Make sure the lightgun
 3. Closeout of the Retroarch menu and re-open it back to Quick Menu > Options to show the new settings. 
 4. Set Pad 1 Type = Guncon
 5. Closeout of the Quick Menu and go to the Retroarch Main Menu. 
+
+### **Dreamcast - Flycast**
+
+### **NES - FCEUmm**
+
+### **MAME/Arcade - AdvanceMame**
