@@ -1,0 +1,64 @@
+**This guide is to explain how to setup using Wiimotes (or Wii Remotes) for use with your Emuelec device.**
+**_Note: This was tested and working on a T95-Max/S905x3 so your results may vary if using a different device._**
+
+## **Setup**
+You will need the following devices to set up your lightgun:
+* Mayflash W010 Wireless Sensor Dolphinbar: https://www.amazon.com/Mayflash-W010-Wireless-Sensor-DolphinBar/dp/B00HZWEB74
+* 1-2 Nintendo Wii Remotes 
+_Note: Nunchuk attachment not necessary. You will need an additional Dolphinbar per Wiimote. This guide does not cover using multiple Dolphinbars, but I presume it is the same setup_
+* An already configured game controller in Emulationstation (I used an Xbox 360 controller)
+* Optional: USB-Powered Hub is recommended especially if using controllers or multiple Dolphinbars
+* Optional: Keyboard, specifically for MAME games _Note: I used a USB keyboard but I believe a Bluetooth one is supported as well._
+* Optional: Wii gun cases for your Wiimotes for added flavor: https://www.amazon.com/s?k=wii+gun+controller&i=electronics&ref=nb_sb_noss_2 
+
+## **Dolphinbar and Wiimote Configuration (Syncing)**
+1. Connect your Dolphinbar to a USB port on your device. Position the bar either at the top or bottom of your TV/monitor and set the TOP or BOTTOM switch at the back of the Dophinbar to the corresponding position it is in (I personally had success with BOTTOM with a 42" TV).
+2. Turn on the Emuelec device, the Dolphinbar should have a blue LED turn on (typically on MODE 1).
+3. Open the battery pack at the bottom end of the Wiimote and insert batteries if not already done, keep a note of the Sync button.
+4. Set the Dolphinbar to MODE 2 by pressing the MODE button if needed.
+4. Press the Sync button on Dolphinbar followed by pressing the Sync button on the Wiimote. Both devices will flash while syncing.
+5. If Sync is successful, the flashing will end on both devices. If unsuccessful, repeat Step 4.
+6. On your Wiimote, press HOME + Down on the D-Pad to set Wiimote LEDs to 1 and 4. 
+
+## **Configure Wiimote in Emulationstation**
+1. On your game controller, press START > Controller Settings > Configure Input.
+2. On your Wiimote, press and hold the HOME button. It will detect the Wiimote as "Keyboard".
+3. Set the D-PAD Up, Down, Left, and Right to the Wiimote D-PAD buttons.
+4. Set START to Wiimote (+/Plus) and SELECT to Wiimote (-/Minus) buttons.
+5. Set A BUTTON as Wiimote HOME button.
+6. Ignore the remaining button configurations by holding the HOME button (will say Not Defined) until HOTKEY ENABLE.
+7. Set HOTKEY ENABLE to Wiimote (-/Minus) button.
+8. On your game controller, press the A button on OK to finish configuring your Wiimote. 
+
+## **Configure Wiimote as a Lightgun in Retroarch (for the first time)**
+1. While in Emulationstation and using your game controller, **press SELECT > Start Retroarch** or **START > Quit > Start Retroarch**
+2. In Retroarch, go to Settings > Input.
+3. Select the Port Controls you are trying to configure for your Lightgun (I set to Port 1 Controls)
+4. Make sure Device Type = Retropad, Device Index = (Your Game Controller).
+5. Scroll down to the Gun section of the Input Controls. 
+6. Using your Wiimote do the following:
+> Gun Trigger = Wiimote B button (appears as Mouse 1)
+
+> Gun Aux A = Wiimote A button (appears as Mouse 2)
+
+> Gun Start = Wiimote + button (appears as Key: enter)
+
+> Gun Select = Wiimote - button (appears as Key: escape)
+
+> Gun Up, Down, Left, Right = Wiimote Up, Down, Left, Right buttons (each appearing as Key: up, down, left, right respectively)
+7. Scroll up and select Save Controller Profile so that it can automatically configure the lightgun each time you play.
+8. Go back to the Retroarch Main Menu and select Quit Retroarch to reboot Emulationstation. Your Wiimote should now have its buttons bound for use.
+
+## **Console-Specific Lightgun/Wiimote Configurations** 
+Each console/emulator requires different configurations to work properly with your Wiimote. To open up the Retroarch menu: 
+
+_**While in-game and using a game controller, press in L3 and R3 at the same time or the defined keys to access Retroarch**_
+
+Scroll down to your console for a console-specific guide. Make sure the lightgun game is running:
+
+### **Playstation/PSX - PCSX ReARMed**
+1. Open Retroarch menu using the above method.
+2. In Quick Menu > Options > show other input settings = ON
+3. Closeout of the Retroarch menu and re-open it back to Quick Menu > Options to show the new settings. 
+4. Set Pad 1 Type = Guncon
+5. Closeout of the Quick Menu and go to the Retroarch Main Menu. 
