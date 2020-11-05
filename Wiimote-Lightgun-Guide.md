@@ -57,11 +57,17 @@ _**While in-game and using a game controller, press in L3 and R3 at the same tim
 Scroll down to your console for a console-specific guide. Make sure the lightgun game is running:
 
 ### **Playstation/PSX - PCSX ReARMed**
+_Note: Some games that have the GunCon calibration screen require the Wiimote to be detected first before proceeding. 
+
 1. Open Retroarch menu using the above method.
 2. In Quick Menu > Options > show other input settings = ON
-3. Closeout of the Retroarch menu and re-open it back to Quick Menu > Options to show the new settings. 
-4. Set Pad 1 Type = Guncon
-5. Closeout of the Quick Menu and go to the Retroarch Main Menu. 
+3. Closeout of the Retroarch menu and re-open it back to Quick Menu > Options to show the new settings.  
+4. Set Emulated Mouse Sensitivity to either 0.50 or 1.00 
+5. Set Pad 1 Type = Guncon
+6. Set Guncon Adjust X and Adjust Y = 25 (you may need to adjust this later if misaligned shots)
+7. Set Guncon Adjust Ratio X and Adjust Ratio Y = 1.25 (you may need to adjust this later if misaligned shots)
+8. Scroll up and select Save Game Options File 
+9. Closeout of the Quick Menu and restart the game to apply the new settings changes. 
 
 ### **Dreamcast - Flycast**
 
