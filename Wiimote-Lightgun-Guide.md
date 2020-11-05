@@ -56,8 +56,8 @@ _**While in-game and using a game controller, press in L3 and R3 at the same tim
 
 Scroll down to your console for a console-specific guide. Make sure the lightgun game is running:
 
-### **Playstation/PSX - PCSX ReARMed**
-_Note: Some games that have the GunCon calibration screen require the Wiimote to be detected first before proceeding. 
+### **Playstation - PCSX ReARMed**
+_Note: Games that have the GunCon calibration screen require the Wiimote to be detected first before proceeding. Shooting off the edge of the screen should help with forcing the GunCon reticle to show, which then you can line up with the blue crosshair in the middle of the screen._
 
 1. Open Retroarch menu using the above method.
 2. In Quick Menu > Options > show other input settings = ON
@@ -70,7 +70,10 @@ _Note: Some games that have the GunCon calibration screen require the Wiimote to
 9. Closeout of the Quick Menu and restart the game to apply the new settings changes. 
 
 ### **Dreamcast - Flycast**
+Work in Progress
 
 ### **NES - FCEUmm**
+Work in Progress
 
 ### **MAME/Arcade - AdvanceMame**
+Work in Progress
