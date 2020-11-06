@@ -109,8 +109,11 @@ _Note: Dolphinbar should be in Mode 2, Wiimote LED 1 and 4 for proper controls._
 
 ### **MAME/Arcade - AdvanceMame**
 _Note: You will need a USB or Bluetooth-connected keyboard to access MAME configurations._
+
 _Note: MAME will only recognize the Wiimote's D-PAD, -/+ buttons, and HOME button. You will need to reconfigure buttons each time you start up a MAME game._
+
 _Note: If you are trying to configure Analog Input settings (like sensitivity and digital speed), I suggest having the Wiimote powered OFF before starting the game, as it can adjust settings unexpectedly!_
+
 _Note: You will need to have the Wiimote powered ON to define the Coin, Start, and Action buttons of each game, but the Lightgun X and Y should not need to be adjusted as long as it is set to the appropriate button number such as "j" or "j2."_
 
 1. While in-game, press TAB on your keyboard to bring up the MAME menu.
