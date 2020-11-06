@@ -87,20 +87,6 @@ SHARP X68000|px68k|x68000| .dim, .m3u|
 |ZX81|81|zx81|.p .tzx .t81|
 |ZXSPECTRUM|fuse|zxspectrum| .sna .szx .z80 .tap .tzx .gz .udi .mgt .img .trd .scl .dsk|
 
-## PICO-8
-
-Download the Raspberry Pi version of PICO-8, unzip the file into /storage/roms/bios, then restart Emulation Station.
-
-There is currently a bug in EmuELEC 3.9. After restarting in the previous step, please change the following line in emuelec/scripts/pico8.sh:
-
-`CART=name=$(echo "${1}" | cut -f 1 -d '.')`
-
-to
-
-`CART=$(echo "${1}")`
-
-**Note:** if you save a .p8 file from PICO-8 on your computer, you **must** play the game before you save or **it will not work in EmuELEC.**
-
 ## COLLECTIONS
 
 *FOR THESE THE EXTENSIONS ARE THE SAME AS THE OTHERS ABOVE FOR EACH PLATFORM*
