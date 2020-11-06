@@ -73,7 +73,7 @@ _Note: Games that have the GunCon calibration screen require the Wiimote to be d
 Work in Progress
 
 ### **NES - FCEUmm**
-_Note: Lightguns are considered "Zapper" in NES and must be set to Input 2 as the console originally did in order to work properly. _
+_Note: Lightguns are considered "Zapper" in NES and must be set to Input 2 as the console originally did in order to work properly._
 1. Open Retroarch menu using the above method.
 2. In Quick Menu > Options > Zapper Mode = Touchscreen (or Mouse for compatibility, will cause more aim sensitivity).
 3. Scroll up and select Save Game Options File to save the configuration. 
