@@ -35,6 +35,7 @@
 * [VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/VVVVVV)
 
 # Other
+* [Wiimote Lightgun Guide](Wiimote-Lightgun-Guide)
 * [HotKeys Odroid Go Advance](https://github.com/EmuELEC/EmuELEC/wiki/HotKeys-Odroid-Go-Advance)
 * [FAQ](Common-Questions)  
 * [Freely downloadable games](Freely-downloadable-games)
