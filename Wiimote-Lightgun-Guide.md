@@ -52,7 +52,7 @@ _Note: Nunchuk attachment not necessary. You will need an additional Dolphinbar 
 ## **Console-Specific Lightgun/Wiimote Configurations** 
 Each console/emulator requires different configurations to work properly with your Wiimote. To open up the Retroarch menu: 
 
-_**While in-game and using a game controller, press in L3 and R3 at the same time or the defined keys to access Retroarch**_
+_**While in-game and using a game controller, press in L3 and R3 at the same time or the defined keys to access Retroarch menu in-game.**_
 
 Scroll down to your console for a console-specific guide. Make sure the lightgun game is running:
 
