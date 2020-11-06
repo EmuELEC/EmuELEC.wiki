@@ -95,8 +95,11 @@ _Note: Dolphinbar should be in Mode 2, Wiimote LED 1 and 4 for proper controls._
 
 ### **SNES - Snes9x**
 _Note: Lightguns are considered "Super Scope" in SNES but some games may use Justifier or M.A.C.S Rifle._ 
+
 _Note: The lightgun must be set to Input 2 as the console originally did in order to work properly._
+
 _Note: For games that need a Turbo function, you may need to the "Configure Wiimote for as a Lightgun in Retroarch" section to assign a button to TURBO._
+
 _Note: Dolphinbar should be in Mode 2, Wiimote LED 1 and 4 for proper controls._
 
 1. Open Retroarch menu using the above method.
