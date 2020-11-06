@@ -108,4 +108,21 @@ _Note: Dolphinbar should be in Mode 2, Wiimote LED 1 and 4 for proper controls._
 7. Closeout of the Quick Menu and restart the game to apply the new settings changes. 
 
 ### **MAME/Arcade - AdvanceMame**
-Work in Progress
+_Note: You will need a USB or Bluetooth-connected keyboard to access MAME configurations._
+_Note: MAME will only recognize the Wiimote's D-PAD, -/+ buttons, and HOME button. You will need to reconfigure buttons each time you start up a MAME game._
+_Note: If you are trying to configure Analog Input settings (like sensitivity and digital speed), I suggest having the Wiimote powered OFF before starting the game, as it can adjust settings unexpectedly!_
+_Note: You will need to have the Wiimote powered ON to define the Coin, Start, and Action buttons of each game, but the Lightgun X and Y should not need to be adjusted as long as it is set to the appropriate button number such as "j" or "j2."_
+
+1. While in-game, press TAB on your keyboard to bring up the MAME menu.
+2. Select Input (this game).
+3. Using your Keyboard scroll to each section to define the Coin 1, Start, Button 1, Button 2, etc. keys required for the game (some games require two buttons for trigger and bomb for example). Press ENTER on your keyboard and then press the button your Wiimote you want to assign to, such as the following (the labeling may vary per game):
+> Coin 1 = Wiimote -/minus button
+
+> P1 Start = Wiimote +/plus button
+
+> P1 Button 1 = Wiimote HOME button
+
+> P1 Button 2 = Wiimote Down D-PAD button
+
+4. Press ESC on your Keyboard to back out of the menu and Return to Game.
+5. Test assigned buttons and use TAB > Input (this game) if needed to adjust controls. As noted earlier, if sensitivity feels fast, with your Wiimote powered OFF, press TAB > Analog Input and adjust Lightgun X and Y Sensitivity.  
