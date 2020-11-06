@@ -71,6 +71,7 @@ _Note: Games that have the GunCon calibration screen require the Wiimote to be d
 
 ### **Dreamcast - Flycast**
 _Note: Dolphinbar should be in Mode 2, Wiimote LED 1 and 4 for proper controls._
+
 1. Open Retroarch menu using the above method. 
 2. In Quick Menu > Options > Show Light Gun Settings = ON. Close Retroarch menu and re-open for settings to take effect.
 3. Return to Quick Menu > Options > set Gun Crosshair 1 Display = White/Red/Green/Blue.
@@ -92,6 +93,19 @@ _Note: Dolphinbar should be in Mode 2, Wiimote LED 1 and 4 for proper controls._
 5. Back out and select Save Game Remap File.
 6. Closeout of the Quick Menu and restart the game to apply the new settings changes.
 
+### **SNES - Snes9x**
+_Note: Lightguns are considered "Super Scope" in SNES but some games may use Justifier or M.A.C.S Rifle._ 
+_Note: The lightgun must be set to Input 2 as the console originally did in order to work properly._
+_Note: For games that need a Turbo function, you may need to the "Configure Wiimote for as a Lightgun in Retroarch" section to assign a button to TURBO._
+_Note: Dolphinbar should be in Mode 2, Wiimote LED 1 and 4 for proper controls._
+
+1. Open Retroarch menu using the above method.
+2. In Quick Menu > Options > Show Light Gun Settings = ON. Closeout of Quick Menu and return back to Options to show the new settings.
+3. Set Light Gun Mode = Touchscreen (some games may need Light Gun mode, but I have had issues with controls working in this mode).
+4. Optional: Adjust Super Scope Crosshair and Super Scope Color settings if needed 
+5. Back out and go to Controls > Port 2 Controls > Device Type = Super Scope
+6. Back out and select Save Game Remap File.
+7. Closeout of the Quick Menu and restart the game to apply the new settings changes. 
 
 ### **MAME/Arcade - AdvanceMame**
 Work in Progress
