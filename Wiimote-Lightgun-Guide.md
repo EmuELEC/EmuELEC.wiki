@@ -116,7 +116,7 @@ _Note: MAME will only recognize the Wiimote's D-PAD, -/+ buttons, and HOME butto
 
 _Note: To quit a game, press ESC on your keyboard and select Exit._
 
-_Note: If you are trying to configure Analog Input settings (like sensitivity and digital speed), I suggest having the Wiimote powered OFF before starting the game, as it can adjust settings unexpectedly!_
+_Note: If you are trying to configure Analog Input settings (like sensitivity and digital speed), I suggest having the Wiimote powered OFF before starting the game, as it can adjust settings unexpectedly (changes will save per game)!_
 
 _Note: You will need to have the Wiimote powered ON to define the Coin, Start, and Action buttons of each game, but the Lightgun X and Y should not need to be adjusted as long as it is set to the appropriate button number such as "j" or "j2."_
 
