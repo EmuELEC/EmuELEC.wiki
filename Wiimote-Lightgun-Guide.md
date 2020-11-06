@@ -66,11 +66,20 @@ _Note: Games that have the GunCon calibration screen require the Wiimote to be d
 5. Set Pad 1 Type = Guncon
 6. Set Guncon Adjust X and Adjust Y = 25 (you may need to adjust this later if misaligned shots)
 7. Set Guncon Adjust Ratio X and Adjust Ratio Y = 1.25 (you may need to adjust this later if misaligned shots)
-8. Scroll up and select Save Game Options File 
+8. Scroll up and select Save Game Options File.
 9. Closeout of the Quick Menu and restart the game to apply the new settings changes. 
 
 ### **Dreamcast - Flycast**
-Work in Progress
+_Note: Dolphinbar should be in Mode 2, Wiimote LED 1 and 4 for proper controls._
+1. Open Retroarch menu using the above method. 
+2. In Quick Menu > Options > Show Light Gun Settings = ON. Close Retroarch menu and re-open for settings to take effect.
+3. Return to Quick Menu > Options > set Gun Crosshair 1 Display = White/Red/Green/Blue.
+4. Scroll up and select Save Game Options File.
+5. Back out to Quick Menu > Controls.
+6. Select either Port 1 or Port 2 Controls for the lightgun you want to set it to. 
+7. Set Device Type = Lightgun
+8. Back out and select Save Game Remap File.
+9. Closeout of the Quick Menu and restart the game to apply the new settings changes. 
 
 ### **NES - FCEUmm**
 _Note: Lightguns are considered "Zapper" in NES and must be set to Input 2 as the console originally did in order to work properly._
