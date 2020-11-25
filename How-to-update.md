@@ -1,5 +1,3 @@
-# How to update
-
 To update your EmuELEC installation: 
 
 * Copy the corresponding .tar file to the update samba share (smb://EMUELEC/Update or by sftp/winscp /storage/.update) 
