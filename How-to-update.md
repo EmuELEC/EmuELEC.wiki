@@ -7,6 +7,6 @@ To update your EmuELEC installation:
 
 ## Remember to use the proper file for your device: 
 
-* EmuELEC-Amlogic.arm-x.x.x.tar is for S905 and variants
-* EmuELEC-Amlogic-ng.arm-x.x.x.tar is for S905x2,S922x/A311D and variants
-* EmuELEC-OdroidGoAdvance.arm-x.x.x.tar is for the Odroid Go Advance only
+* EmuELEC-Amlogic.aarch64-x.x.x.tar is for S905 and variants
+* EmuELEC-Amlogic-ng.aarch64-x.x.x.tar is for S905x2,S922x/A311D and variants
+* EmuELEC-OdroidGoAdvance.aarch64-x.x.x.tar is for the Odroid Go Advance only
