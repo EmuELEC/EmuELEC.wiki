@@ -20,7 +20,7 @@ DO NOT USE A DTB FROM AN OLDER VERSION OR FROM ANY OTHER DISTRO!
 * Amlogic S905X = p212
 * Amlogic S905D = p230/231
 * Amlogic S905W  = p281
-* Amlogic S912 = q200/q201
+* Amlogic S912 = q200/q201 (Only in version v3.9 or lower)
 * Amlogic S905X3 = sm1_s905x3
 
 Note: You can find more information about the DTB that you need by running android and Terminal Emulator type: 
