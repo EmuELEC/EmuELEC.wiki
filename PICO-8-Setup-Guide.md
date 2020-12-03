@@ -28,7 +28,7 @@ But if you are only interested in Splore, then no need to change anything.
 
 Since PICO-8 is a dynamic console without a fixed list of official games, it is currently not possible to scrape metadata for PICO-8.
 
-1. Change /storage/roms/pico-8/gameslist.xml to the following (if the file does not exist, create it):
+1. Change /storage/roms/pico-8/gamelist.xml to the following (if the file does not exist, create it):
 
 ```
 <?xml version="1.0"?>
