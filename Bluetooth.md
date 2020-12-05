@@ -1,21 +1,19 @@
 Since these boxes all have different chip-sets for Bluetooth and what not, right now it is not recommended to use Bluetooth with EmuELEC you can still use it but I won't be able to help you if you have problems.
 
-# V3.0 and up
-Open the ES main menu go into the "Controller Settings" put your game-pad in pairing mode and select "Pair a Bluetooth controller" it should pair up. Note that you need to have a wired game-pad or keyboard to be able to select the menu.
+# Automatic Mode
+Before booting your device, turn on and set your controller to "pairing" mode, boot your device and let it finish, It can take up to 90 seconds to pair the controller, if everything worked out your controller should be paired, connected and ready to setup. If your controller does not last long in "pairing" mode, try doing it at mid boot.  
 
-On next reboot, you just have to power on your gamepad, preferably a few seconds before your device finishes loading EmuELEC and it should connect automatically.
+# Using another controller
+Open the ES main menu go into the "Controller Settings" put your controller in "pairing" mode and select "Pair a Bluetooth controller" it should pair up. Note that you need to have a wired game-pad or keyboard to be able to select the menu.
 
-# Prior to v3.0 (alternate method)
-I am still figuring if a script is possible to make Bluetooth easier/better on EmuELEC but keep in mind this is not a priority for me ATM, but I am more than happy if someone else would like to jump in and help with this. 
-
-That said EmuELEC includes pre-configured profile for the PS3 game-pad, but you need to do this in order to connect:
-
-* Using an USB cable (required to update master device Bluetooth address), plug it to your box and click Home button, LEDs should stop blinking.
-* Unplug USB cable, LEDs are blinking again, after a bit it should stop blinking and the controller is now connected using a wireless Bluetooth connection.
-
-Please keep an eye on this Wiki page for any Bluetooth updates.
+On next reboot, you just have to power on your controller, preferably a few seconds before your device finishes loading EmuELEC and it should connect automatically.
 
 ## Other ways to pair a controller so it can be configured in EmuELEC
+
+1. SSH to EmuELEC host (use putty if using Windows), default credentials for EmuELEC is root/emuelec
+2. Type `/emuelec/scripts/modules/15 - Bluetooth controller management.sh` 
+3. Follow the steps in the menu, from scanning to connecting.
+
 **Additional notes by binhex**
 
 1. SSH to EmuELEC host (use putty if using Windows), default credentials for EmuELEC is root/emuelec
@@ -59,3 +57,13 @@ If you cannot get it to pair you might want to try the following:-
 2. Try putting the device in a different pairing mode if possible - 8bitdo devices have multiple pairing modes, try another if your controller has this functionality
 3. Double check the Bluetooth MAC - It is easy to misread the output from the scan, ensure you have the correct MAC address when attempting to trust and connect
 4. Try another controller, not all controllers will work pair with a generic Bluetooth adapter.
+
+# Notes & PS3 Controllers
+I am still figuring if a script is possible to make Bluetooth easier/better on EmuELEC but keep in mind this is not a priority for me ATM, but I am more than happy if someone else would like to jump in and help with this. 
+
+That said EmuELEC includes pre-configured profile for the PS3 controller, but you need to do this in order to connect:
+
+* Using an USB cable (required to update master device Bluetooth address), plug it to your box and click Home button, LEDs should stop blinking.
+* Unplug USB cable, LEDs are blinking again, after a bit it should stop blinking and the controller is now connected using a wireless Bluetooth connection.
+
+Please keep an eye on this Wiki page for any Bluetooth updates.
