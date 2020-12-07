@@ -1,3 +1,5 @@
+### NOTE: This WiKi entry was not created by the EmuELEC team and has not been properly tested.
+
 ## This wiki provides DOSBox configuration tweaks
 * Each game will have a separate configuration(dosbox-SDL2.conf) and a separate controller mapping file(example.map)
 * In the case of many executable files in the game folder, there is no need to edit the gamelist.xml file
