@@ -11,7 +11,7 @@ cd doom2
 doom2
 exit
 ``` 
-Restart Emulationstation and you should see your game listed.
+Save, restart Emulationstation and you should see your game listed.
 
 ### Notes
 This is a simple example, but other games may need other commands to work. Also because of the nature of Dosbox a Keyboard might be necessary in most cases. 
