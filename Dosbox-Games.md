@@ -2,7 +2,7 @@ To make Dosbox games work you need to place each game into a separate folder in 
 
 Example for Doom 2: 
 
-* Create a folder `/storage/roms/pc/doom2`  
+* Create a folder `/storage/roms/pc/doom2` and copy the game files to the root of that folder. 
 * Create a .bat file `/storage/roms/pc/doom2.bat`  make sure the .bat file is in the `/storage/roms/pc/` folder and NOT in the game folder.
 * In the .bat file add these lines
 ```
