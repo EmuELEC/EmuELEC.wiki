@@ -25,7 +25,8 @@
 * [OpenBOR](OpenBOR)
 * [PICO-8 Setup Guide](https://github.com/EmuELEC/EmuELEC/wiki/PICO-8-Setup-Guide)
 * [Filter MAME ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Filter-MAME-roms)
-* [DOSBox Configuration](https://github.com/EmuELEC/EmuELEC/wiki/DOSBox-Configuration-for-Individual-Games)
+* [Dosbox Games](Dosbox-Games)
+* [DOSBox Configuration For individual games](https://github.com/EmuELEC/EmuELEC/wiki/DOSBox-Configuration-for-Individual-Games)
 * [Daphne games (laserdisc) with Hypseus](How-to-play-Daphne-games-(laserdisc)-with-Hypseus)
 
 # Ports (and getting them to work)
