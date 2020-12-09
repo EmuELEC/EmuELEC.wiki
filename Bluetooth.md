@@ -3,6 +3,8 @@ Since these boxes all have different chip-sets for Bluetooth and what not, right
 # Automatic Mode
 Before booting your device, turn on and set your controller to "pairing" mode, boot your device and let it finish, It can take up to 90 seconds to pair the controller make sure you give it enough time! if everything worked out your controller should be paired, connected and ready to setup. If your controller does not last long in "pairing" mode, try doing it mid boot (when the EmuELEC logo shows up).  
 
+Note that this most likely won't work for PS3 controllers, read this: https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth#notes--ps3-controllers
+
 # Using another controller
 Open the ES main menu go into the "Controller Settings" put your controller in "pairing" mode and select "Pair a Bluetooth controller" it should pair up. Note that you need to have a wired game-pad or keyboard to be able to select the menu.
 
