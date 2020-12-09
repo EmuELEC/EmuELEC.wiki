@@ -1,7 +1,7 @@
 Since these boxes all have different chip-sets for Bluetooth and what not, right now it is not recommended to use Bluetooth with EmuELEC you can still use it but I won't be able to help you if you have problems.
 
 # Automatic Mode
-Before booting your device, turn on and set your controller to "pairing" mode, boot your device and let it finish, It can take up to 90 seconds to pair the controller, if everything worked out your controller should be paired, connected and ready to setup. If your controller does not last long in "pairing" mode, try doing it at mid boot.  
+Before booting your device, turn on and set your controller to "pairing" mode, boot your device and let it finish, It can take up to 90 seconds to pair the controller make sure you give it enough time! if everything worked out your controller should be paired, connected and ready to setup. If your controller does not last long in "pairing" mode, try doing it mid boot (when the EmuELEC logo shows up).  
 
 # Using another controller
 Open the ES main menu go into the "Controller Settings" put your controller in "pairing" mode and select "Pair a Bluetooth controller" it should pair up. Note that you need to have a wired game-pad or keyboard to be able to select the menu.
