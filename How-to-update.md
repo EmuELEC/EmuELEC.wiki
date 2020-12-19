@@ -1,6 +1,7 @@
 To update your EmuELEC installation: 
 
-* Copy the corresponding .tar file to the update samba share (smb://EMUELEC/Update or by sftp/winscp /storage/.update) 
+* Check the releases page in https://github.com/EmuELEC/EmuELEC/releases
+* Download and copy the corresponding .tar file to the update samba share (using Samba/network shares //EMUELEC/Update or by sftp/winscp /storage/.update) 
 * Press "Start" to open the main ES menu.
 * Navigate to "EmuELEC settings" -> "Danger Zone" -> "RESET EMUELEC SCRIPTS AND BINARIES TO DEFAULT" 
 * The device will reboot, wait for the update to finish. 
