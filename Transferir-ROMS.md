@@ -2,6 +2,33 @@ Para transferir juegos a nuestro dispositivos, tenemos diferentes métodos para 
 
  **AVISO: No recomendamos "Paragon Linux File System para Windows", ya que a la mayoría de usuarios se le ha terminado corrompido la SD/Pendrive por usarlo.**
 
+# Método por SD (EmuELEC 4.0  posterior)
+A partir de EmuELEC 4.0. En la tarjeta SD que tenemos instalado el sistema, se crea una partición en FAT32 llamada EEROMS. Facilitándonos la tarea de transferir las roms a la SD.
+
+**Requisitos:**
+
+- Tener un PC con Windows, Linux o MacOS
+
+**Instrucciones:**
+1. Acceder a la partición EEROMS
+2. Mover la rom a la carpeta de la consola.
+3. Extraer con seguridad la SD y a disfrutar.
+
+**Problemas comunes:**
+
+1. Acabo de crear la SD con EmuELEC, pero no aparece la particion EEROMS.
+
+Cuando creas la SD, no se crea la partición EEROMS. Antes tienes que iniciar EmuELEC en tu dispositivo, para que se cree la partición.
+
+2. No me aparece la partición EEROMS.
+
+Primero comprueba que estas usando EmuELEC 4.0 o posterior. Si es así y usas Windows en tu ordenador, vete al administrador de discos y prueba a asignarle una letra a la partición.
+
+3. Uso Windows 7 y me da un error el administrador de discos cuando le asigno una letra.
+
+En proceso.
+
+
 # Método por USB:
 
 Actualmente en EmuELEC, puedes copiar fácilmente las ROMS desde cualquier dispositivo externo (pendrive o hdd) diferente a donde tengamos instalado EmuELEC, utilizando el script  `11 - Copy USB roms to device`, que se encuentra en la categoría **"Setup"** del **EmulationStation**.
@@ -55,15 +82,3 @@ Finalmente, cuando el script haya terminado de copiar los ficheros, retiramos el
 *  La otra opción, es poniendo `\\EmuELEC`, sin necesidad de poner la IP.
 2. Si todo ha salido correctamente, accederemos a una "carpeta" con diferentes directorios. En nuestro caso, estamos interesado en el directorio ROMS.
 3. Dentro de este directorio, encontraremos un directorio para consola. Entonces, ya solo tendríamos que arrastrar nuestros juegos al directorio que le corresponde, con esto ya habríamos pasado los juegos a EmuELEC.
-
-# Método Linux:
-**Requisito:**
-* Tener un ordenador Linux
-
-**¿Que hago?**
-1. Conectar la SD al pc y acceder a esta desde el pc, como cualquier medio extraible.
-2. Irnos a /storage/roms y arrastrar los juegos al directorio de la consola correspondiente.
-
-**¿Por qué no puedo hacer esto con Windows o Mac?**
-
-Porque Windows o Mac, no es capaz de acceder a particiones en formato EXT4. Cosa que Linux si puede hacer.
