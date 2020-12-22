@@ -2,7 +2,7 @@ Para transferir juegos a nuestro dispositivos, tenemos diferentes métodos para 
 
  **AVISO: No recomendamos "Paragon Linux File System para Windows", ya que a la mayoría de usuarios se le ha terminado corrompido la SD/Pendrive por usarlo.**
 
-# Método por SD (EmuELEC 4.0  posterior)
+# Método por SD (EmuELEC 4.0 o posterior)
 A partir de EmuELEC 4.0. En la tarjeta SD que tenemos instalado el sistema, se crea una partición en FAT32 llamada EEROMS. Facilitándonos la tarea de transferir las roms a la SD.
 
 **Requisitos:**
