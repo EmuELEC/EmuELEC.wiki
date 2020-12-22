@@ -61,7 +61,6 @@
 * [Mandos probados](https://github.com/EmuELEC/EmuELEC/wiki/Mandos-probados)
   * [Airmouse como pistola](https://github.com/EmuELEC/EmuELEC/wiki/Airmouse-como-pistola)
 * [Roms en Dispositivos USB](https://github.com/EmuELEC/EmuELEC/wiki/Roms-en-Dispositivos-USB)
-  * [Copia ROMS desde un medio externo](https://github.com/EmuELEC/EmuELEC/wiki/Copia-ROMS-desde-un-medio-externo-USB-SDs-a-EmuELEC)
   * [Transferir ROMs](https://github.com/EmuELEC/EmuELEC/wiki/Transferir-ROMS)
 * [ROMS en unidades de red CIFS/SAMBA](ROMS-en-unidades-de-red-CIFS-SAMBA)
 * [Bluetooth](https://github.com/EmuELEC/EmuELEC/wiki/Bluetooth-(Espa%C3%B1ol))
