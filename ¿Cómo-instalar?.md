@@ -26,7 +26,7 @@ Ejemplo de algunos DTBs :
 
 Es decir, que si tienes por ejemplo un tvbox con S905x3 con 4gb de ram y gigabit el dtb seria sm1_s905x3_4g_1gbit. Pero si fuera un s905 con 1gb de ram y ethernet podría ser el gxbb_p200_1G o gxbb_p201_1G.
 
-# Nota: Usando Android puedes darte una idea de qué DTB necesitas, usando el Terminal Emulator escribe esto `cat /proc/device-tree/amlogic-dt-id` no te dirá el DTB exacto pero será muy similar con ello podrás deducir con facilidad cuál es el que necesitas.   
+**Nota:** Usando Android puedes darte una idea de qué DTB necesitas, usando el Terminal Emulator escribe esto `cat /proc/device-tree/amlogic-dt-id` no te dirá el DTB exacto pero será muy similar con ello podrás deducir con facilidad cuál es el que necesitas.   
 
 También puedes intentar buscar tu dispositivo en esta lista: https://pastebin.com/MzcGntYB
 
