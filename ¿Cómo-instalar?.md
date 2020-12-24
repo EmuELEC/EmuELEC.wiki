@@ -10,17 +10,23 @@ EmuELEC **solamente** funciona en dispositivos Amlogic S905, S912, S905x2, S905x
 
 3. Una vez que la imagen haya sido grabada, si estas usando la versión genérica asegúrate de utilizar el DTB correcto para tu dispositivo,  puedes encontrarlos en el directorio llamado  "device_trees" en la raíz de la tarjeta que acabas de grabar.
 
-¡NO UTILICES NINGUN OTRO DTB DE CUALQUIER OTRO DISTRO!
+**¡NO UTILICES NINGUN OTRO DTB DE CUALQUIER OTRO DISTRO!**
 
 Ejemplo de algunos DTBs :
-
 * Amlogic S905 = p200/p201
 * Amlogic S905X = p212
 * Amlogic S905D = p230/231
 * Amlogic S905W  = p281
 * Amlogic S912 = q200/q201
-  
-Nota: Usando Android puedes darte una idea de qué DTB necesitas, usando el Terminal Emulator escribe esto `cat /proc/device-tree/amlogic-dt-id` no te dirá el DTB exacto pero será muy similar con ello podrás deducir con facilidad cuál es el que necesitas.   
+* Amlogic S905x3 = s905x3
+* Amlogic S905x2 = s905x2
+* Amlogic S905x3 = s922x
+* 1Gbit = Ethernet Gigabit
+* 2g/4g = 2Gb de ram / 4gb de ram.
+
+Es decir, que si tienes por ejemplo un tvbox con S905x3 con 4gb de ram y gigabit el dtb seria sm1_s905x3_4g_1gbit. Pero si fuera un s905 con 1gb de ram y ethernet podría ser el gxbb_p200_1G o gxbb_p201_1G.
+
+# Nota: Usando Android puedes darte una idea de qué DTB necesitas, usando el Terminal Emulator escribe esto `cat /proc/device-tree/amlogic-dt-id` no te dirá el DTB exacto pero será muy similar con ello podrás deducir con facilidad cuál es el que necesitas.   
 
 También puedes intentar buscar tu dispositivo en esta lista: https://pastebin.com/MzcGntYB
 
