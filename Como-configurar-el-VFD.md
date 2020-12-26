@@ -15,6 +15,15 @@ No esta implementado, por ahora.
 4. Reiniciamos el tvbox.
 
 # Ajustar la hora
+## Método 1. Desde EmulationStation
+Desde la versión 3.8 de EmuELEC, se facilito la tarea de ajustar la franja horaria para nuestro pais, desde la interfaz grafica o EmulationStation. 
+1. En la primera ventana que nos aparece en EmuELEC, pulsamos `Start` y se abrirá el `Menu Principal`.
+2. Nos vamos a `Configuración Del Sistema` y tocamos a `TimeZone`.
+3. Buscamos nuestra franja horaria y ya tendríamos configurada la zona horaria en nuestro EmuELEC.
+
+## Metodo 2. Modificando ficheros
+Este método se ha quedado anticuado por su complejidad. Por lo que recomendamos que se use el `Metodo 1. Desde EmulationStation`.
+
 ### Ajustar zona horaria
 Tendremos que ajustar la zona de horaria de nuestro tvbox. Ya que por defecto, esta con la franja horaria de Mexico, por lo que tendremos la hora de ese país.
 
