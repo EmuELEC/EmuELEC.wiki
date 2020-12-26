@@ -83,6 +83,7 @@
 * [Comprobación Ram](https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-Ram-Tvbox)
 * [Comprobación Procesador](https://github.com/EmuELEC/EmuELEC/wiki/Comprobaci%C3%B3n-Procesador)
 ### Otros:
+* [Wiimote como lightgun](https://github.com/EmuELEC/EmuELEC/wiki/Wiimote-como-Lightgun)
 * [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [¿Como usar el mando del tvbox?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
 * [Bezels y pantalla de Splash](https://github.com/EmuELEC/EmuELEC/wiki/Bezels-y-pantalla-de-Splash)
