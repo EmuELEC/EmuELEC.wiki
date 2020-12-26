@@ -1,6 +1,6 @@
 # GUIA EN PROCESO
 
-Esta guía esta basada en la de MistPhoenix, que nos explica como usar los Wiimotes (o los mandos de la Wii) en EmuELEC. 
+Esta guía esta basada en la de MistPhoenix, que nos explica como usar los Wiimotes (o los mandos de la Wii) en EmuELEC: https://github.com/EmuELEC/EmuELEC/wiki/Wiimote-Lightgun-Guide 
 
 ## ¿Qué necesitamos?
 - El Sensor Dolphin Mayflash W010: https://www.amazon.com/Mayflash-W010-Wireless-Sensor-DolphinBar/dp/B00HZWEB74
