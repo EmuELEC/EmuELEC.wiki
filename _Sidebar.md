@@ -49,7 +49,7 @@
 ## Español
 * [Inicio](Inicio)  
 * [Preguntas Comunes](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes)
-* [¿Como Instalar?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFC%C3%B3mo-instalar%3F)
+* [Instalación y Actualizaciones](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-y-Actualizaciones)
 * [Instalación en memoria interna](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-de-EmuELEC-en-la-memoria-interna)
   * [Volver a instalar Android en interna](https://github.com/EmuELEC/EmuELEC/wiki/Volver-a-instalar-Android-en-la-Interna)
 * [¿Como poner en Español EmuELEC?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-poner-EmuELEC-en-Espa%C3%B1ol%3F)
