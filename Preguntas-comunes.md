@@ -104,3 +104,6 @@ El bluetooth, puede que no te funcione por algunos de estos dos motivos:
 
 ## ¿Que versión uso en mi OGA Clon (RK2020, RGB10 o RG351P)?
 Como comentamos [aquí](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes#en-que-dispositivos-funciona-emuelec). **No ofrecemos soporte a estos dispositivos.** Ya que **incumplen las licencias y las leyes de derechos de autor**. Por lo que no tenemos ninguna imagen compatible con estos dispositivo ni la habrá en el futuro. Por lo que sinos solicitas soporte para estos dispositivos, se le negara.
+
+## No me funciona el emulador NDS
+Posiblemente no te funcione el emulador de NDS en EmuELEC, porque de serie no viene instalado. Para instalarlo necesitas estar conectado a internet. Después irte a la sección "Scripts" de EmuELEC y presionar a la opción "Install Drastic". Esto procederá a instalar el emulador de NDS "Drastic2 en tu dispositivo y ya posteriormente podrás ejecutar los juegos de NDS, sin problemas.
