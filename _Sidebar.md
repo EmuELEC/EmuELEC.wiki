@@ -58,6 +58,7 @@
 * [Emuladores soportados y Directorio de ROMS](https://github.com/EmuELEC/EmuELEC/wiki/Plataformas-soportadas-y-su-correcto-directorio-de-ROMS)
 * [Mandos probados](https://github.com/EmuELEC/EmuELEC/wiki/Mandos-probados)
   * [Airmouse como pistola](https://github.com/EmuELEC/EmuELEC/wiki/Airmouse-como-pistola)
+  * [Wiimote como lightgun](https://github.com/EmuELEC/EmuELEC/wiki/Wiimote-como-Lightgun)
 * [Roms en Dispositivos USB](https://github.com/EmuELEC/EmuELEC/wiki/Roms-en-Dispositivos-USB)
   * [Transferir ROMs](https://github.com/EmuELEC/EmuELEC/wiki/Transferir-ROMS)
 * [ROMS en unidades de red CIFS/SAMBA](ROMS-en-unidades-de-red-CIFS-SAMBA)
@@ -83,7 +84,6 @@
 * [Comprobación Ram](https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-Ram-Tvbox)
 * [Comprobación Procesador](https://github.com/EmuELEC/EmuELEC/wiki/Comprobaci%C3%B3n-Procesador)
 ### Otros:
-* [Wiimote como lightgun](https://github.com/EmuELEC/EmuELEC/wiki/Wiimote-como-Lightgun)
 * [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [¿Como usar el mando del tvbox?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
 * [Bezels y pantalla de Splash](https://github.com/EmuELEC/EmuELEC/wiki/Bezels-y-pantalla-de-Splash)
