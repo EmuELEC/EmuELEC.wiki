@@ -1,9 +1,9 @@
 # GUIA EN PROCESO
 
-Esta guía esta basada en la de MistPhoenix, que nos explica como usar los Wiimotes (o los mandos de la Wii) en EmuELEC: https://github.com/EmuELEC/EmuELEC/wiki/Wiimote-Lightgun-Guide 
+Esta guía esta basada en la del usuario **MistPhoenix**, que nos explica como usar los Wiimotes (o los mandos de la Wii) como una pistola de luz o LightGun en EmuELEC: https://github.com/EmuELEC/EmuELEC/wiki/Wiimote-Lightgun-Guide 
 
 ## ¿Qué necesitamos?
-- El Sensor Dolphin Mayflash W010: https://www.amazon.com/Mayflash-W010-Wireless-Sensor-DolphinBar/dp/B00HZWEB74
+- El Sensor Dolphin Mayflash W010 (O DolphinBar): https://www.amazon.com/Mayflash-W010-Wireless-Sensor-DolphinBar/dp/B00HZWEB74
 - 1 o 2 Mandos de Wii. **Nota:** Los nunchuk no son necesarios. Además necesitaras una DolphinBar por Wiimote. Pero en esta guía no se explicara como usar múltiples sensores Dolphin, aunque se supone que la configuración será la misma.
 - Un mando ya configurado en EmulationStation.
 - **Opcional**: Carcasa de pistola para los Wiimote, para que nos sea mas sencillo el control: https://www.amazon.com/s?k=wii+gun+controller&i=electronics&ref=nb_sb_noss_2
@@ -62,13 +62,47 @@ A continuación, os dejamos una guía especifica para cada emulador o consola.
 9. Cierra el menú de Retroarch y  reinicia el juego para comprueba si los cambios han surgido efecto en el.
 
 ### Dreamcast - Flycast
-GUIA EN PROCESO
+**Nota:** La DolphinBar Debe estar en el Modo 2 y el WiiMote debe estar con los LED 1 y 4 encendidos para que funcione correctamente.
+1. Abrimos el menú de retroarch, dentro del juego. Pulsando R3 + L3 (o como lo tengamos configurado.
+2. Nos vamos a `Quick Menu` -> `Options` -> `Show Light Gun Settings` y lo ponemos en `ON`. Cerramos el menú de Retroarch y lo volvemos a abrir.
+3. Volvemos a `Quick Menu -> `Options` -> set Gun Crosshair 1 Display y lo ponemos en `White/Red/Green/Blue`.
+4. Subimos hacia arriba en el menu y guardamos los cambios presionando a `Save Game Options File`.
+5. Seleccionamos el `Port 1`  o `Port 2 Control`, dependiendo e si queremos configurar la pistola en el puerto 1 o 2.
+6. Indicamos en `Device Type` que sea `Lightgun"
+7. Volvemos al menú anterior y presionamos a `Save Game Remap File`.
+8. Cerramos el menú rápido y reiniciamos lo juegos para que se apliquen los cambios.
+
 
 ### NES - FCEUmm
-GUIA EN PROCESO
+**Nota:** Las pistolas de luz se consideran "Zapper" en la NES, por lo que tendrás que configurarla en el Input 2, como se hizo en la consola original.
+
+**Nota2:** La DolphinBar debe estar en el Modo 2 y el Wiimote con los LED 1 y 4 encendidos, para un correcto funcionamiento.
+
+1. Abrimos el menú de retroarch, dentro del juego. Pulsando R3 + L3 (o como lo tengamos configurado)
+2. Nos vamos a `Quick Menu` -> `Options` > `Zapper Mode` y lo ponemos en `Touchscreen` (o en Mouse, para obtener una mejor compatibilidad, obteniendo una mayor sensibilidad)
+3. Subimos y guardamos los cambios presionando `Save Game Optiosn File`.
+4. Volvemos a `Quick Menu` -> `Controls` -> `Port 2 Controls` -> `Device Type` y lo ponemos en Zapper.
+5. Salimos y presionamos a `Save Game Remaps File`
+6. Cerramos el `Quick Menu` y reiniciamos el juego para que se aplique la nueva configuración
+
 
 ### SNES - Snes9x
-GUIA EN PROCESO
+**Nota:** Las pistolas de luz o LightGun se consideran `Super Scope` en SNES, pero en algunos juegos pueden funciones como `Justifier` o `M.A.C.S Rifle`.
+
+**Nota 2:** El LightGun debe configurarse en Input 2 como en la consola original.
+
+**Nota 3:** Para algunos juegos que necesitan la función Turbo, es posible que debas asignar un boton a Turbo.
+
+**Nota 4**: La DolphinBar debe estar en Modo 2 con el Wiimote con los LED 1 y 4 encendidos, para un correcto funcionamiento.
+
+1. Abrimos el menú de Retroarch presionando los botones L3 y R3 o el metodo que tengamos configurado para acceder.
+2. Nos vamos a `Quick Menu` -> `Options` -> `Show Light Gun Settings` y lo ponemos en `ON`. Cerramos el menú de Retroarch y lo volvemos a abrir. Y volvemos a `Options`, donde se mostraran nuevas opciones.
+3. Buscamos Light Gun Mode y lo pones en Touchscreen.
+4. Opcional: Ajustar
+5. Vamos para atrás en el menú y vamos a `Controls` -> `Port 2 Controls` -> `Device Type` y lo ponemos en `Super Scope`.
+6. Volvemos para atras y seleccionamos `Save Game Remaps File`, para que se guarde la configuración.
+7. Cerramos el `Quick Menu` y reiniciamos el juego para que se apliquen los nuevos cambios.
+
 
 ### MAME/Arcade - AdvanceMame
 GUIA EN PROCESO
