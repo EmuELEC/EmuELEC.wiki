@@ -46,10 +46,26 @@ Ahora que ya sabes cuál es tu DTB cópialo a la raíz de tu tarjeta SD y renóm
 
 **NOTA:** Dependiendo de la velocidad de tu tarjeta y algunos otros factores, en algunas ocasiones la expansión de las particiones puede ser muy lenta. Por lo que se recomienda que la SD como mínimo clase 10.
 
+## Fallos Comunes
+1. Mi tvbox al intentar iniciar EmuELEC se queda con una pantalla negro, aunque he puesto el DTB que debía ser.
+
+Cuando el tvbox se queda con la pantalla en negro, suele pasar por que hemos metido el DTB que no era o que lo hemos renombrado incorrectamente.
+
+2. ¿DTB incorrecto?
+
+Puede ser que hayas metido el DTB incorrecto, porque el vendedor te ha vendido el TvBOX con la RAM falseada o con un procesador diferente al indicado en el anuncio de compra. A continuación, os dejaremos dos tutoriales para comprobar ambas cosas.
+
+**Comprobación procesador:** https://github.com/EmuELEC/EmuELEC/wiki/Comprobaci%C3%B3n-Procesador
+
+**Comprobación RAM:** https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-Ram-Tvbox
+
+3. ¿DTB mal renombrado?
+
+Aunque no lo parezca, es uno de los errores mas comunes al instalar EmuELEC. Suele pasar, porque tenemos en Windows la opción de "ocultar extensiones conocidas" activada. Provocando que sin querer, renombremos el fichero DTB a dtb.img.img, provocando que EmuELEC no encuentre el fichero y no pueda iniciar. Por lo que tendremos que desactivar en Windows la opción de "ocultar extensiones conocidas" y volver a renombrar el fichero correctamente. La opción en Windows 10, la podemos encontrar en "Panel de Control"->"Opciones del explorador de archivos"->"Ver" y buscamos "Ocultar las extensiones de archivo para tipos de archivos conocidos", la deseleccionamos y presionamos a "Aplicar", para que los cambios surjan efecto.
 
 # Como Actualizar Manualmente
 1. Comprueba si hay una versión mas reciente de EmuELEC en su pagina: https://github.com/EmuELEC/EmuELEC/releases
-2. Descarga el fichero `.tar` de la versión mas reciente, que sea compatible con tu dispositivo (Sin descomprimirlo) y la transfiérelo a tu dispositivo mediante Samba (`//EmuELEC/Update`) o SFTP (`/storage/.update`). Si usas Linux, puedes copiar la actualización directamente en el directorio `.update` de la SD.
+2. Descarga el fichero `.tar` de la versión mas reciente, que sea compatible con tu dispositivo (Sin descomprimirlo) y la transfiérelo a tu dispositivo mediante Samba (`//EmuELEC/Update`) o SFTP (`/storage/.update`). Si usas Linux, puedes copiar la actualización directamente en el directorio `.update` de la SD.s
 3. Luego de que hayas pasado la actualización. Te vas al dispositivo con EmuELEC y en el menú principal pulsas "Start, provocando que se abra el Menú principal de EmulationStation.
 4. Muevete a `EmuELEC Setting` -> `Zona De Peligro` -> `Restablecer Configuraciones De EmuELEC`. Te saldrá una advertencia, indicandote el proceso que va a realizar y pulsamos a "Si"
 5. El dispositivo se reiniciara y tendrás que esperar a que se termine de actualizar.
