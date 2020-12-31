@@ -1,34 +1,32 @@
-# GUIA EN PROCESO
-
 Esta guía esta basada en la del usuario **MistPhoenix**, que nos explica como usar los Wiimotes (o los mandos de la Wii) como una pistola de luz o LightGun en EmuELEC: https://github.com/EmuELEC/EmuELEC/wiki/Wiimote-Lightgun-Guide 
 
 ## ¿Qué necesitamos?
-- El Sensor Dolphin Mayflash W010 (O DolphinBar): https://www.amazon.com/Mayflash-W010-Wireless-Sensor-DolphinBar/dp/B00HZWEB74
+- El Sensor Dolphin Mayflash W010 (O DolphinBar): https://www.amazon.es/Mayflash-W010-Wireless-Sensor-DolphinBar/dp/B00HZWEB74
 - 1 o 2 Mandos de Wii. **Nota:** Los nunchuk no son necesarios. Además necesitaras una DolphinBar por Wiimote. Pero en esta guía no se explicara como usar múltiples sensores Dolphin, aunque se supone que la configuración será la misma.
 - Un mando ya configurado en EmulationStation.
-- **Opcional**: Carcasa de pistola para los Wiimote, para que nos sea mas sencillo el control: https://www.amazon.com/s?k=wii+gun+controller&i=electronics&ref=nb_sb_noss_2
+- **Opcional**: Carcasa de pistola para los Wiimote, para que nos sea mas sencillo jugar: https://www.amazon.es/s?k=pistola+wii
 
 ## Configuración del sensor Dolphin y Wiimote (Sincronización)
-1. Conectamos el sensor Dolphin al puerto USB de nuestro dispositivo y posteriormente lo colocamos en la parte superior o inferior de nuestro televisor. Y después en el interruptor trasero del sensor Dolphin lo ponemos en TOP (Superior) o Botton (inferior), dependiendo de donde lo hayamos puesto. 
-2. Encademos el dispositivo con EmuELEC y entonces en el DolphinBar se tendrá que encender un LED azul indicadnos que esta encendido (y normalmente que esta en modo 1)
-3. Abrimos la tapadera de las pilas del Wiimote o mando de Wii y introducimos las pilas o la batería si no lo hemos hecho. Y después presionamos el botón "Sync" de su interior.
-4. Configuramos la Dolphin en modo 2 presionando el boton Mode, si es necesario.
-5. Presionamos el botón Sync tanto en la DolphinBar como en el Wiimote y entonces ambos dispositivos comenzaran a parpadear mientras se sincronizan.
+1. Conectamos el sensor Dolphin al puerto USB de nuestro dispositivo y posteriormente lo colocamos en la parte superior o inferior de nuestro televisor. Y después en el interruptor trasero del sensor Dolphin lo ponemos en `TOP (superior)` o `Botton (inferior)`, dependiendo de donde lo hayamos puesto. 
+2. Encendemos el dispositivo con EmuELEC y entonces en el DolphinBar se tendrá que encender un LED azul indicandonos que esta encendido (y normalmente que esta en modo 1)
+3. Abrimos la tapadera de las pilas del Wiimote o mando de Wii y introducimos las pilas o la batería si no lo hemos hecho. Y después presionamos el botón `Sync` de su interior.
+4. Configuramos la Dolphin en modo 2 presionando el boton `Mode`, si es necesario.
+5. Presionamos el botón `Sync` tanto en la DolphinBar como en el Wiimote y entonces ambos dispositivos comenzaran a parpadear mientras se sincronizan.
 6. Si ambos dispositivos se han sincronizado correctamente, dejaran de parpadear. Sino lo hace, tendrás que repetir el paso 4.
-7. En el Wiimote, presionamos el botón home (el de la casita) y en el DPAD para abajo, para configurar el LED de Wiimote en 1 y 4.
+7. En el Wiimote, presionamos el `botón HOME` (el de la casita) y el `DPAD Abajo`, para configurar el LED de Wiimote en 1 y 4.
 
 ## Configuración de los Wiimote en EmulationStation
-1. Con el mando que tenemos configurado, presionamos Start y nos vamos a Configuración de Controles -> Configurar un control.
-2. Nos vamos al Wiimote y presionamos el botón HOME (El de la casita). Entonces en EmuELEC nos detectara el mando como "Keyboard"
-3. Configuramos el D-PAD Arriba, abajo, izquierda y derecha con los botones del DPAD del Wiimote.
-4. Configuramos el START con el botón + y el SELECT con el botón -
-5. Configuramos el botón A como el botón HOME (El de la casita)
-6. Ignoramos los siguientes configuraciones de los botones menos HOTKEY ENABLE, manteniendo el botón home (Nos indicara "Sin definir")
-7. Seleccionamos como HOTKEY el botón -
-8. Usamos el mando configurado, para presionar OK y terminar la configuración del Wiimote.
+1. Con el mando que tenemos configurado, presionamos `Start` y nos vamos a `Configuración de Controles` -> `Configurar un control`.
+2. Nos vamos al Wiimote y presionamos el botón HOME (El de la casita). Entonces en EmuELEC nos detectara el mando como `Keyboard`
+3. Configuramos el `D-PAD Arriba, abajo, izquierda y derecha` con los botones del `DPAD` del Wiimote.
+4. Configuramos el `START` con el `botón +` y el `SELECT` con el `botón -`
+5. Configuramos el botón `A` como el botón `HOME` (El de la casita)
+6. Ignoramos los siguientes configuraciones de los botones menos `HOTKEY ENABLE`, manteniendo el botón `HOME` (Nos indicara `Sin definir`)
+7. Seleccionamos como `HOTKEY` el `botón -`
+8. Usamos el mando configurado, para presionar `OK` y terminar la configuración del Wiimote.
 
 ## Configuración del WiiMote como pistola de luz en Retroarch (La primera vez)
-1. Mientras estamos en EmulationStation, utilizamos el mando de juego que tenemos configurado y presionamos **SELECT->Iniciar Retroarch o START->Salir->Iniciar Retroarch.**
+1. Mientras estamos en EmulationStation, utilizamos el mando de juego que tenemos configurado y presionamos `SELECT->Iniciar Retroarch` o `START->Salir->Iniciar Retroarch`.
 2. En retroarch, nos vamos a `Setting` -> `Input`.
 3. Selecciona el `Port Control`, en el que esta configurando su LightGun (Yo lo configure en el Port 1 Control)
 4. Asegúrate de que `Device Type = Retropad` y `Device Index = (Tu mando de juego)`
@@ -105,7 +103,41 @@ A continuación, os dejamos una guía especifica para cada emulador o consola.
 
 
 ### MAME/Arcade - AdvanceMame
-GUIA EN PROCESO
+**Nota:** Necesitaras un teclado USB o Bluetooth para acceder a las configuraciones de MAME.
+
+**Nota 2:** La DolphinBar debe estar en modo con los LEDs del Wiimote 1 y 4 encendido, para obtener una buena compatibilidad.
+
+**Nota 3:** Mame solo reconocerá los botones del DPAD, -/+ y el botón del home del Wiimote. Tendrás que reconfigurarlo cada vez que inicies un juego en mame.
+
+**Nota 4:** Pasa salir del juego, presiona el botón `ESC` del teclado y presiona `Exit`.
+
+**Nota 5:** Necesitaras tener el Wiimote encendido para definir los botones de las monedas, Start y Acciones en cada juego, pero no será necesario de ajustar el Lightgun X y Y siempre que este ajustado con el botón apropiado como `j` o `j2`.
+
+1. Mientras estamos en el juego, presionamos el botón TAB de nuestro teclado y aparezca el menú de Mame.
+2. Nos vamos a `Input(This Game)`.
+3. Con el teclado, nos desplazamos a cada sección para definir las teclas `Coins 1, Start, Button 1, Button 2`, etc. Los requeridos para el juego (Algunos juegos requieres dos botones para dispar y tirar bombas, por ejemplo). Presionamos `ENTER` en el teclado y luego presionamos el botón del Wiimote que queremos asignar.
+```
+Coin 1 = Botón menos/- del Wiimote  (es k|k2:esc)
+
+P1 Start = Botón mas/+ del Wiimote (es k|k2:enter)
+
+P1 Button 1 = Boton HOME del Wiimote (es k|k2:lwin)
+
+P1 Button 2 = Boton de DPAD Abajo del Wiimote
+```
+4. Cuando terminemos de mapear el teclado, presionamos a `ESC` para salir del MENU y presionamos `Return Game`.
+5. Probamos los botones asignados y presionamos a `TAB` -> `Input (this game)`, si tenemos que ajustar algún control. O como se indico anteriormente, si la sensibilidad se siente demasiada rápida, con el Wiimote apagado, presionamos `TAB` en el teclado y nos vamos a `Analog Input` y ajustamos la sensibilidad del Lightgun X y Y.
+
+**Juegos de Mame probados y que funcionan:(11/06/2020)**
+```
+Alien 3: The Gun
+
+Jurassic Park
+
+Lethal Enforcers
+```
+
+
 
 
 
