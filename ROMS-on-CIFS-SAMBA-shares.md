@@ -39,3 +39,6 @@ If the share is not mounted (is inactive), you can try restarting it with `syste
 Once the share is mounted, you can see all the roms shared on **//MYWINDOWS/roms/amiga** available in **/storage/roms/amiga**
 
 6. EmulationStation (ES) and Retroarch (RA) will see and treat **/storage/roms/amiga** like a local folder. After updating the game list (**MAIN MENU->GAME SETTINGS->UPDATE GAME LISTS**), all the roms on the CIFS/SAMBA share **//MYWINDOWS/roms/amiga** will show up on ES or RA.
+
+
+If you comfortable with [Ansible](https://www.ansible.com/) you can automate this process using this role: https://galaxy.ansible.com/inverse/emuelec_smb
