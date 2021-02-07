@@ -28,6 +28,9 @@ But if you don't (for example, you don't have a screen supporting 1080p), you wi
 - On the SD in the root of the EmuELEC partition edit the file named `config.ini` and set hdmimode. For example: `hdmimode=720p60hz`. Make sure to remove the # at the start of the line.
 - In the storage partition, go to `.config/emuelec/configs` and open `emuelec.conf`. In here, set `ee_videomode` to the same value. For example: `ee_videomode=720p60hz`.
 
+Another option is:    
+On the SD in the root of the EmuELEC partition create a file named `EE_VIDEO_MODE` (no extension) and inside of it you can add your resolution, example for a CRT TV: `576cvbs` or `480cvbs`, but usually its `1080p60hz`, save the file and reboot your system, it should boot on the specified parameters.
+
 ## How to Scrape Roms
 A: Answer is [here!](https://github.com/EmuELEC/EmuELEC/wiki/How-to-Scrape-Roms)
 
