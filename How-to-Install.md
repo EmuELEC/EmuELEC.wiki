@@ -1,4 +1,4 @@
-EmuELEC **only** works on Amlogic devices, S905, S912, S905x2, S905x3, S922x, A311D.
+EmuELEC **only** works on Amlogic devices, S905, S912, S905x2, S905x3, S922x, A311D, Odroid-GO Advance, Odroid-GO Super
 
 This is a very quick and rough guide to get you started.
 
