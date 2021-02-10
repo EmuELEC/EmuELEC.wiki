@@ -17,7 +17,8 @@ S905x2, S905x3, S922x/A311D
 
 Rockchip
 * [Odroid-GO Advance](https://www.hardkernel.com/shop/odroid-go-advance/) (v1.0 and V1.1 BE)
-* [Odroid-GO Super](https://www.hardkernel.com/shop/odroid-go-super/)   
+* [Odroid-GO Super](https://www.hardkernel.com/shop/odroid-go-super/) 
+  
 **PLEASE NOTE:** Most clones of the OGA **ARE NOT SUPPORTED!** (RGB10, RK2020, RG351P, etc) as they break licenses and copyright laws.
 
 Although you may run into a few variants/boxes where it does not work.  
