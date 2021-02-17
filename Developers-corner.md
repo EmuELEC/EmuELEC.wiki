@@ -1,6 +1,6 @@
 If you want to contribute with a PR but are new to GitHub, follow these instructions courtesy of http://github.com/Kegg1701
 
-## Also note, please use the dev branch for PRs
+## Also note, please use the [dev](https://github.com/EmuELEC/EmuELEC/tree/dev) branch for PRs
 
 
 ## **Git fork -- Update from upstream and 'push' your changes..**
