@@ -1,3 +1,6 @@
+# This list is outdated, there are some missing systems and incorrect paths, use it as reference only, it will be updated ASAP but as of right now if you have any doubts please use Discord to ask for help.
+
+
 This is an incomplete list of supported platforms and the emulators/cores to run them, it will be updated regularly.
 
 Note that because of lack of time, not all of these platforms have been thoroughly tested, help is always appreciated if you want to test them and report back!
