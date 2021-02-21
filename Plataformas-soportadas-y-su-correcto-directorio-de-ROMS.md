@@ -109,16 +109,14 @@ SNES HACKS|fceumm,nestopia|snesh
 * Algunas plataformas necesitan sus ficheros de BIOS. Estos deben ir en “storage/roms/bios”.
 
 **OTROS**
-* Las plataformas que están incluidas actualmente en la imagen, pero no son totalmente compatibles.
-* JAGUAR virtualjaguar
-* SATURN yabause (usa yabasanshiro en Amlogic-ng S905x2,S905x3,S922x,A311D)
+* Las plataformas que están incluidas actualmente en la imagen, pero no son totalmente compatible o no tienen un rendimiento decente.
+* SATURN = yabause (Solo disponible en Amlogic-NG)
+* Gamecube y Wii = dolphin(Solo disponible en Amlogic-NG)
 
 **¿Qué no funciona actualmente? (tal vez nunca, pero con esperanza(?))**
 * PS2
 * PS3
-* GameCube
 * 3DS
-* Wii
 * XBOX
 * Cualquier cosa más reciente.
   
