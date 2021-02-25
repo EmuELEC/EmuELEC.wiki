@@ -76,10 +76,12 @@
 * [DOSBox Configuración Individual](https://github.com/EmuELEC/EmuELEC/wiki/DOSBOX-Configuracion-Individual-para-los-Juegos)
 ### Ports:
 * [Juegos Gratuitos](https://github.com/EmuELEC/EmuELEC/wiki/Juegos-gratuitos-disponibles-para-descargar)
-* [Instalación Doom](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-Doom)
-* [Instalación CaveStory](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-Cave-Story)
-* [Instalación VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-de-VVVVVV)
-* [Instalación OpenTyrian](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-de-OpenTyrian)
+* [Doom](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-Doom)
+* [CaveStory](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-Cave-Story)
+* [VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-de-VVVVVV)
+* [OpenTyrian](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-de-OpenTyrian)
+* [SuperTuxKart](https://github.com/EmuELEC/EmuELEC/wiki/SuperTuxKart-(Espa%C3%B1ol))
+
 ### Comprobaciones:
 * [Comprobación Ram](https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-Ram-Tvbox)
 * [Comprobación Procesador](https://github.com/EmuELEC/EmuELEC/wiki/Comprobaci%C3%B3n-Procesador)
