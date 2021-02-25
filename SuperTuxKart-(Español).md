@@ -12,7 +12,7 @@ SuperTuxKart es un juego de carreras 3D de código abierto. Con una gran varieda
 3. Cuando termine se iniciara el juego automáticamente.
 
 ## Cambiar idioma
-1. Nos vamos a la llave inglesa, que tenemos en la parte inferior derecha.
+1. Dentro del juego. Nos vamos a la llave inglesa, que tenemos en la parte inferior derecha.
 2. A continuación, a  `Language`, que esta en el lado inferior izquierdo.
 3. Buscamos `Español (es)` y presionamos el botón aceptar de nuestro mando, para que se aplique los cambios.
 4. Ya tendremos nuestro SuperTuxKart en Español.
