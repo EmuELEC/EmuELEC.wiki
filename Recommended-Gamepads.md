@@ -6,7 +6,8 @@ The best (in my opinion by far) gamepad for EmuELEC hands down is the Logitech F
 
 Other controllers I have personally tested and sorted by most recommended to least (Again this is in MY opinion, a gamepad I hate you could love)
 
-* 8BitDo SF360 Pro (BT and cable; as of Emuelec 3.9, BT analogue sticks only seem to work in Switch-mode (Start+Y))
+* 8BitDo SN30 Pro+ (Bluetooth in Switch mode and USB in Windows mode seems to be what works, otherwise try different modes until one of them works!)
+* 8BitDo SF360 Pro (BT and cable; BT analogue sticks only seem to work in Switch-mode (Start+Y))
 * Hori Horipad Switch controller
 * USB RetroPad Adapter (to use original gamepads)
 * Xbox one (wired) **It does NOT work over BT!**
@@ -20,9 +21,5 @@ Other controllers I have personally tested and sorted by most recommended to lea
 Note that the way I am rating these controllers is in how easy they are to use with EmuELEC and how good they control retro games, I know the DS3 and DS4 have a great following, but the dpad on those things is HORRIBLE for older NES platform games and they are not easy to set up for all emulators in EmuELEC, but if you like it then by all means use the one you like the most/have at hand!
 
 Keep in mind almost all gamepads that use standard USB/BT will work with EmuELEC that includes most Arcade sticks as well! 
-
-Another user has had great success with:
-
-* 8BitDo SN30 Pro+ (Bluetooth in Switch mode and USB in Windows mode seems to be what works, otherwise try different modes until one of them works!)
 
 If you have tested other gamepads and would like to add it to this list please let me know!
