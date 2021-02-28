@@ -1,3 +1,5 @@
+## Unless you know how to troubleshoot, I recommend that you do not compile the "master" branch as it will be frozen to the current stable version, and some errors might arise (like 404s from external repositories). Use the "dev" branch instead
+
 If you want to contribute with a PR but are new to GitHub, follow these instructions courtesy of http://github.com/Kegg1701
 
 ## Also note, please use the [dev](https://github.com/EmuELEC/EmuELEC/tree/dev) branch for PRs
@@ -53,4 +55,4 @@ git push origin dev
 
 **head back to your fork on github and submit a Pull Request...**
 
-_** the notes are more for linux users_
+_** the notes are more for linux users_ but can be adapted to any git client
