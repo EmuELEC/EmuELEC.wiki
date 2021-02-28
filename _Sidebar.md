@@ -42,7 +42,7 @@
 * [Freely downloadable games](Freely-downloadable-games)
 * [Libretro General Questions?](General-Emulation-Questions)  
 * [How to enable/use custom Bezels and Splash screens](Bezels-&-Splash-screens)
-* [Developers Corner - How to submit a PR](Developers-corner)
+* [Developers Corner - How to submit a PR](Developers-corner---How-to-submit-a-pull-request-(PR))
 
 # Other Languages / Otros Idiomas
 
