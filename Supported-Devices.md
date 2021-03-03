@@ -1,6 +1,6 @@
-Almost any Amlogic S905, S912 ((Only in v3.9 or below), S905x2,S905x3, S922x/A311D and variants these include:
+Almost any Amlogic S905, S905x2,S905x3, S922x/A311D and variants these include:
 
-S905/S905x/S912/etc
+S905/S905x/etc
 * Many Android TV boxes with s905, s905x, s912 (Only in v3.9 or below), etc
 * [Hardkernel Odroid C2](https://www.hardkernel.com/shop/odroid-c2/)
 * [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
@@ -22,7 +22,9 @@ Rockchip
 **PLEASE NOTE:** Most clones of the OGA **ARE NOT SUPPORTED!** (RGB10, RK2020, RG351P, etc) as they break licenses and copyright laws.
 
 Although you may run into a few variants/boxes where it does not work.  
- 
-Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant(poor driver support and it will be removed in v4.0) and we **HIGHLY** recommend you get a device with at least 2GB of RAM. For more details, you can also watch this [EmuELEC Buying Guide](https://www.youtube.com/watch?v=ebdoKgUdUfg).
+
+Support for S912 has been removed as of v4.0
+
+Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant(poor driver support and it will be removed in v4.0) and we **HIGHLY** recommend you get a device with at least 2GB of RAM (1GB of ram will give you a lot of issues). For more details, you can also watch this [EmuELEC Buying Guide](https://www.youtube.com/watch?v=ebdoKgUdUfg).
 
 **There are no plans to expand to other SOCS at the moment.** But there is an unofficial version of [Neo-EmuELEC-H3](https://github.com/asakous/Neo-EmuELEC-H3) for H3 devices, but we do not offer technical support for it.
