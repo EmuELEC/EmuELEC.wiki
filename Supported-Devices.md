@@ -4,7 +4,6 @@ S905/S905x/etc
 * Many Android TV boxes with s905, s905x, s912 (Only in v3.9 or below), etc
 * [Hardkernel Odroid C2](https://www.hardkernel.com/shop/odroid-c2/)
 * [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
-* Some Pandora arcades (The ones that use S912) (Only in v3.9 or below)
 
 S905x2, S905x3, S922x/A311D
 * [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (2GB CE edition/4gb also work)
@@ -23,7 +22,7 @@ Rockchip
 
 Although you may run into a few variants/boxes where it does not work.  
 
-Support for S912 has been removed as of v4.0
+Support for S912 has been removed as of v4.0 this includes Pandora arcades (The ones that use S912), you can still use v3.9 for those.
 
 Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant(poor driver support and it will be removed in v4.0) and we **HIGHLY** recommend you get a device with at least 2GB of RAM (1GB of ram will give you a lot of issues). For more details, you can also watch this [EmuELEC Buying Guide](https://www.youtube.com/watch?v=ebdoKgUdUfg).
 
