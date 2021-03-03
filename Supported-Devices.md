@@ -1,7 +1,7 @@
 Almost any Amlogic S905, S905x2,S905x3, S922x/A311D and variants these include:
 
 S905/S905x/etc
-* Many Android TV boxes with s905, s905x, s912 (Only in v3.9 or below), etc
+* Many Android TV boxes with s905, s905x, etc
 * [Hardkernel Odroid C2](https://www.hardkernel.com/shop/odroid-c2/)
 * [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
 
