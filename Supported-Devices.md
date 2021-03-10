@@ -1,3 +1,5 @@
+# **WE DO NOT SUPPORT PRE-MADE IMAGES! any image that comes with roms, pre-configured or is shiped pre-installed with any device is considered a pre-made image, in other words we only give support for images you downloaded from this github repo!**
+
 Almost any Amlogic S905, S905x2,S905x3, S922x/A311D and variants these include:
 
 S905/S905x/etc
@@ -17,7 +19,7 @@ S905x2, S905x3, S922x/A311D
 Rockchip
 * [Odroid-GO Advance](https://www.hardkernel.com/shop/odroid-go-advance/) (v1.0 and V1.1 BE)
 * [Odroid-GO Super](https://www.hardkernel.com/shop/odroid-go-super/) 
-  
+
 **PLEASE NOTE:** Most clones of the OGA **ARE NOT SUPPORTED!** (RGB10, RK2020, RG351P, etc) as they break licenses and copyright laws.
 
 Although you may run into a few variants/boxes where it does not work.  
