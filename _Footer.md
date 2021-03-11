@@ -1,0 +1,1 @@
+How do I know which roms to keep zipped and which ones need to be unzipped?
