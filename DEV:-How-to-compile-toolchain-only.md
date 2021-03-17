@@ -24,6 +24,8 @@ For OdroidGoAdvance:
 For GameForce:  
 `PROJECT=Rockchip DEVICE=GameForce ARCH=aarch64 DISTRO=EmuELEC ./scripts/build toolchain(edited)`
 
+**NOTE:** you can replace `./scripts/build` with `./scripts/build_mt` to build in multi thread mode which should be faster.
+
 Once you have the toolchain, which takes about 15 minutes to build depending on your computer, you can build single packages
 
 for example: 
