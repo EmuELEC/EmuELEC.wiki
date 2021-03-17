@@ -43,6 +43,7 @@
 * [Libretro General Questions?](General-Emulation-Questions)  
 * [How to enable/use custom Bezels and Splash screens](Bezels-&-Splash-screens)
 * [Developers Corner - How to submit a PR](Developers-corner---How-to-submit-a-pull-request-(PR))
+* [Developers Corner - how to help/contribute?](https://github.com/EmuELEC/EmuELEC/wiki/DEV:-How-to-compile-toolchain-only)
 
 # Other Languages / Otros Idiomas
 
