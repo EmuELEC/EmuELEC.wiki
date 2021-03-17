@@ -5,10 +5,10 @@ Actualmente funciona en la mayoría de amlogic s905, s912, s905x2, s922x/A311D y
 
 **S905x/S905x/s912/etc**
 *	En la mayoría de TV box y SBC con s905, s905x. etc
-*  TvBox y SBC con S912 (Dejara de tener soporte, a partir de EmuELEC 4.0)
+*  TvBox y SBC con S912 (No tienen soporte desde EmuELEC 4.0)
 * [Hardkernel Odroid C2](https://www.hardkernel.com/shop/odroid-c2/)
 * [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
-*	Algunas Pandora Arcades (Solo una usa S912) (Dejara de tener soporte, a partir de EmuELEC 4.0)
+*	Algunas Pandora Arcades (Solo el modelo S912) (Dejo de tener soporte desde EmuELEC 4.0)
 
 **S905x2/S905x3/S922x/A311D**
 * [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (Tambien la version 2GB CE edition/4gb)
@@ -16,10 +16,14 @@ Actualmente funciona en la mayoría de amlogic s905, s912, s905x2, s922x/A311D y
 * [Beelink Gt-King](http://www.bee-link.com/portal.php?mod=view&aid=129) / [Gt-King Pro](http://www.bee-link.com/portal.php?mod=view&aid=132)
 *	Otros Tvbox con S922x.
 
+
 Aunque te puedes encontrar con alguna variante o tvbox, donde no funcione EmuElec.
 Tenga en cuenta, que si esta apunto de comprar un tvbox o SBC para correr este sistema, le **recomendamos que no compre un S912** (Ya que tiene unos drivers deficientes y dejara de tener soporte en EmuELEC 4.0) y que el dispositivo tenga **al menos 2GB de RAM o mas**.
 
-Actualmente, EmuELEC también se puede ejecutar de forma oficial en la Odroid Go Advance (v1.0 y v1.1), convirtiéndolo en el único dispositivo compatible, aparte de los los TvBox y SBC con Amlogic.
+**Otros dispositivos no Amlogic**
+* [Odroid Go Advance](https://www.hardkernel.com/shop/odroid-go-advance-black-edition-clear-white/#)
+* [Odroid Go Super](https://www.hardkernel.com/shop/odroid-go-super-clear-white/)
+* Gameforce Chi
 
 **AVISO:** ¡Los clones de la OGA **NO SON ADMITIDOS** en EmuELEC! (RGB10, RK2020, RG351P y etc). Ya que violan las licencias y las leyes de derechos de autor.
 
