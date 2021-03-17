@@ -15,13 +15,13 @@ PROJECT=Amlogic-ng ARCH=aarch64 DISTRO=EmuELEC ./scripts/build toolchain
 
 This will compile JUST the toolchain for Amlogic-ng. 
 
-For Amlogic do:
+For Amlogic do:  
 `PROJECT=Amlogic ARCH=aarch64 DISTRO=EmuELEC ./scripts/build toolchain`
 
-For OdroidGoAdvance:
+For OdroidGoAdvance:  
 `PROJECT=Rockchip DEVICE=OdroidGoAdvance ARCH=aarch64 DISTRO=EmuELEC ./scripts/build toolchain`
 
-For GameForce:
+For GameForce:  
 `PROJECT=Rockchip DEVICE=GameForce ARCH=aarch64 DISTRO=EmuELEC ./scripts/build toolchain(edited)`
 
 Once you have the toolchain, which takes about 15 minutes to build depending on your computer, you can build single packages
