@@ -87,6 +87,7 @@
 * [Comprobación Ram](https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-Ram-Tvbox)
 * [Comprobación Procesador](https://github.com/EmuELEC/EmuELEC/wiki/Comprobaci%C3%B3n-Procesador)
 ### Otros:
+* [Forzar RGB para TV Philip o Sony](https://github.com/EmuELEC/EmuELEC/wiki/Forzar-RGB-para-TV-Philip-o-Sony)
 * [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [¿Cómo usar el mando del tvbox?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
 * [Bezels y pantalla de Splash](https://github.com/EmuELEC/EmuELEC/wiki/Bezels-y-pantalla-de-Splash)
