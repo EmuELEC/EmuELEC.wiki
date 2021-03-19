@@ -82,12 +82,12 @@
 * [VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-de-VVVVVV)
 * [OpenTyrian](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-de-OpenTyrian)
 * [SuperTuxKart](https://github.com/EmuELEC/EmuELEC/wiki/SuperTuxKart-(Espa%C3%B1ol))
-
 ### Comprobaciones:
 * [Comprobación Ram](https://github.com/EmuELEC/EmuELEC/wiki/Comprobar-Ram-Tvbox)
 * [Comprobación Procesador](https://github.com/EmuELEC/EmuELEC/wiki/Comprobaci%C3%B3n-Procesador)
+### Desarrollo:
+* [DEV:¿Como ayudar/contribuir?](https://github.com/EmuELEC/EmuELEC/wiki/DEV:-Como-compilar-solo-las-toolchain)
 ### Otros:
-* [DEV: Como compilar solo las toolchain](https://github.com/EmuELEC/EmuELEC/wiki/DEV:-Como-compilar-solo-las-toolchain)
 * [Forzar RGB para TV Philip o Sony](https://github.com/EmuELEC/EmuELEC/wiki/Forzar-RGB-para-TV-Philip-o-Sony)
 * [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [¿Cómo usar el mando del tvbox?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
