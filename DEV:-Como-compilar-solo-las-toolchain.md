@@ -29,12 +29,13 @@ Para GameForce:
 
 **NOTA:** Puede reemplazar `./scripts/build` por `./scripts/build_mt` para compilar en modo multihilo que deberia compilar mas rapido.
 
-Una vez que tenga las toolchain que tarda unos 15minutos en compilarse, dependiendo de su ordenador, ya puede compilar los paquetes de forma individual.
+Una vez que tenga las toolchain que tarda unos 15 minutos en compilarse, dependiendo de su ordenador, ya puede compilar los paquetes de forma individual. 
+
 Por ejemplo: `PROJECT=Amlogic-ng ARCH=aarch64 DISTRO=EmuELEC ./scripts/build flycast`
 
 Dando como resultado el núcleo flycast que estará en la carpeta build.xxxxxxxxx/flycast-xxxxxxx
 
-En este punto, ya podras crear su propio package.mk para cualquier nucleo/emulador/programa. Pero no entrare en detalle, ya que depende de lo que quieras compilar. Pero hay un README muy completo (en Ingles) sobre package.mk aquí: https://github.com/EmuELEC/EmuELEC/tree/master/packages 
+En este punto, ya podras crear su propio `package.mk` para cualquier nucleo/emulador/programa. Pero no entrare en detalle, ya que depende de lo que quieras compilar. Pero hay un README muy completo (en Ingles) sobre `package.mk` aquí: https://github.com/EmuELEC/EmuELEC/tree/master/packages 
 
 Una vez construido su paquete o package, puede copiarlo por red a `/emuelec/bin/` o si es una lib a `/emuelec/lib` y mediante ssh ejecutar su nuevo binario o hacer un script para ejecutarlo. Estas rutas tienen una mayor prioridad en las variables ENV (PATH y LD_LIBRARY_PATH). Por lo que cualquier cosa que pongas, se ejecutara antes que en /usr/bin o /usr/lib, incluso Retroarch y EmulaStation.
 
