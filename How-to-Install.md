@@ -8,6 +8,8 @@ This is a very quick and rough guide to get you started.
 * EmuELEC-Amlogic.aarch64-x.x.x-generic.img.gz is for S905 (and variants)
 * EmuELEC-Amlogic-ng.aarch64-x.x.x-generic.img.gz is for S905x2,S905x3,S922x/A311D (notice the `ng` in the name)  
 * EmuELEC-OdroidGoAdvance.aarch64-x.x.x-odroidgo2.img.gz is for Odroid-GO Advance and Odroid-GO Super  
+* EmuELEC-GameForce.aarch64-x.x.x-chi.img is for GameForce Chi
+
 
 2. Use the fastest SD card you can find, it does make a difference! not all SD cards/USB drives are created equal  this will impact how fast EmuELEC loads and performs when file read/write operations are done. Then use [Etcher](https://www.balena.io/etcher/) (or a similar program, like Win32DiskImager) to burn the image to the SD Card. 
 
