@@ -1,4 +1,3 @@
-# Chocolate Doom
 Chocolate Doom is a Doom source port that accurately reproduces the experience of Doom as it was played in the 1990s.
 
 # Original Games
