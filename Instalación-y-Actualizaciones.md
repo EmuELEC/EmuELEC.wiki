@@ -3,9 +3,10 @@ EmuELEC **solamente** funciona en dispositivos Amlogic S905, S912, S905x2, S905x
 # Cómo instalar
 
 1. Baja la imagen que corresponde a tu dispositivo, si no existe una imagen exacta para tu dispositivo utiliza la versión genérica
-* EmuELEC-Amlogic.arm-x.x.x-generic.img.gz es para dispositivos S905/S912 (**Aviso:** S912 dejo de tener soporte a partir de EmuELEC 4.0) 
-* EmuELEC-Amlogic-ng.arm-x.x.x-generic.img.gz es para dispositivos S905x2,S905x3 S922x/A311D (nota el `ng` en el nombre)  
-* EmuELEC-OdroidGoAdvance.arm-x.x.x-odroidgo2.img.gz es para dispositivos Odroid Go Advance / Odroid Go Super (próximamente)
+* EmuELEC-Amlogic.aarch64-x.x.x-generic.img.gz es para dispositivos S905/S912 (**Aviso:** S912 dejo de tener soporte a partir de EmuELEC 4.0) 
+* EmuELEC-Amlogic-ng.aarch64-x.x.x-generic.img.gz es para dispositivos S905x2,S905x3 S922x/A311D (nota el `ng` en el nombre)  
+* EmuELEC-OdroidGoAdvance.aarch64-x.x.x-odroidgo2.img.gz es para dispositivos Odroid Go Advance / Odroid Go Super
+* EmuELEC-GameForce.aarch64-x.x.x-chi.img para la GameForce Chi
 
 2. Utiliza la tarjeta SD más rápida que puedas obtener, ¡ya que esto hace mucha diferencia! No todas las tarjetas son iguales e impactara bastante cuanto tiempo tarda en arrancar EmuELEC o incluso con algunos ROMs grandes (como los isos) cuando haya operaciones de lectura/escritura. Después utiliza Win32DiskImager (o algún programa similar, como Etcher, pero ten en cuenta Etcher ha tenido varios problemas para flashear imágenes) para grabar la imagen a la tarjeta SD. 
 
