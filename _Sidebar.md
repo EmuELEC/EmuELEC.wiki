@@ -31,6 +31,7 @@
 
 # Ports (and getting them to work)
 * [Cave Story](https://github.com/EmuELEC/EmuELEC/wiki/Cave-Story)
+* [Chocolate Doom](https://github.com/EmuELEC/EmuELEC/wiki/Chocolate-Doom)
 * [DOOM I & II](https://github.com/EmuELEC/EmuELEC/wiki/DOOM)
 * [ECWolf](https://github.com/EmuELEC/EmuELEC/wiki/ECWolf)
 * [OpenTyrian](https://github.com/EmuELEC/EmuELEC/wiki/OpenTyrian)
