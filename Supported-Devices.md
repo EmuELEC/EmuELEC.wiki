@@ -1,6 +1,6 @@
 # **WE DO NOT SUPPORT PRE-MADE IMAGES! any image that comes with roms, pre-configured or is shiped pre-installed with any device is considered a pre-made image, in other words we only give support for images you downloaded from this github repo!**
 
-Almost any Amlogic S905, S905x2,S905x3, S922x/A311D and variants these include:
+Almost any Amlogic S905, S905x2, S905x3, S922x/A311D and variants these include:
 
 S905/S905x/etc
 * Many Android TV boxes with s905, s905x, etc
@@ -23,6 +23,10 @@ Rockchip
 **PLEASE NOTE:** Most clones of the OGA **ARE NOT SUPPORTED!** (RGB10, RK2020, RG351P, etc) as they break licenses and copyright laws.
 
 Although you may run into a few variants/boxes where it does not work.  
+
+**SPECIAL NOTE:** Recently the market has been flooded with cloned/generic TV boxes that use known names like X88, H96, X96, S96, T95, with sub-models like Mini/Pro/Max/Max+/Pro+. These devices use many different internals, your device will most likely boot to EmuELEC but some of them are not even using Amlogic SOC and some of them are not compatible with EmuELEC at all. If your device does boot into EmuELEC, note that you will most likely run into some problems, from WiFi/Ethernet not working, to the device not booting at all, so buyer beware.  
+
+Also keep in mind some devices have a locked boot-loader (like MeCool and MiBox) unless you find a way to unlock it, these will not work with EmuELEC.
 
 Support for S912 has been removed as of v4.0 this includes Pandora arcades (The ones that use S912), you can still use v3.9 for those.
 
