@@ -48,3 +48,16 @@ After restarting emulationstation there is a new entry "Doom64" in system doom. 
 > GAMETYPE=doom<br>
 > SUBDIR=<br>
 > PARAMS=-iwad /storage/roms/ports/doom/doom2.wad -file /storage/roms/ports/doom-mods/Doom64_for_Doom2/D64D2.wad -deh /storage/roms/ports/doom-mods/Doom64_for_Doom2/d64d2.deh
+
+# Configure Gamepad for chocolate-doom
+In order to setup your gamepad for use with chocolate-doom you have to use a keyboard. Here are the steps required:
+- connect a keyboard to the device
+- select Setup-Scripts -> Launch Terminal
+- type „chocolate-setup“ on the keyboard, press enter
+- you have to press a cursor key once to see the gui of the setup
+- configure the keys to your liking
+- ESC -> save config
+- press the buttons H5 and H2 together (for OGS, on others you have to try). This will end the terminal.
+
+If you want to setup the gamepad for hexen, heretic or strife, you have to add an option:
+> chocolate-setup -game [hexen|heretic|strife]
