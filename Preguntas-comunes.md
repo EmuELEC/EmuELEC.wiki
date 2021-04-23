@@ -25,7 +25,7 @@ Tenga en cuenta, que si esta apunto de comprar un tvbox o SBC para correr este s
 * [Odroid Go Super](https://www.hardkernel.com/shop/odroid-go-super-clear-white/)
 * Gameforce Chi
 
-**AVISO:** ¡Los clones de la OGA **NO SON ADMITIDOS** en EmuELEC! (RGB10, RK2020, RG351P y etc). Ya que violan las licencias y las leyes de derechos de autor.
+**AVISO:** ¡Los clones de la OGA **NO SON ADMITIDOS** en EmuELEC y los tvbox que vienen con EmuELEC modificado **TAMPOCO**! (RGB10, RK2020, RG351P, SuperConsole X y etc). Ya que violan las licencias y las leyes de derechos de autor.
 
 **De momento, no hay planes de ofrecer soporte a otros SOCS.** Pero existe una version no oficial para dispositivos con Allwinner H3, EmuELEC-H3. Pero no ofrecemo soporte tecnico para ello. 
 
@@ -106,8 +106,11 @@ El bluetooth, puede que no te funcione por algunos de estos dos motivos:
 1. Que el Bluetooth de tu dispositivo, no sea compatible con EmuELEC
 2. Que el Bluetooth este apagado, en las ultima versiones de EmuELEC, podemos encenderlo o apagarlo cuando deseemos. Por lo que puede que le hayas desactivado sin querer. Para comprobarlo, nos vamos a los **Ajustes de EmulationStation-> EmuELEC Setting -> Enable Bluetooth**. Si esta activo esta encendido, sino apagado. Si sigue sin funcionar, seguramente tu bluetooth no se compatible con EmuELEC.
 
-## ¿Que versión uso en mi OGA Clon (RK2020, RGB10 o RG351P)?
-Como comentamos [aquí](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes#en-que-dispositivos-funciona-emuelec). **No ofrecemos soporte a estos dispositivos.** Ya que **incumplen las licencias y las leyes de derechos de autor**. Por lo que no tenemos ninguna imagen compatible con estos dispositivo ni la habrá en el futuro. Por lo que sinos solicitas soporte para estos dispositivos, se le negara.
+## ¿Que versión uso en mi OGA Clon (RK2020, RGB10 o RG351P) o en mi TVBox con EmuELEC modificado (SuperConsole)?
+Como comentamos [aquí](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes#en-que-dispositivos-funciona-emuelec). **No ofrecemos soporte a estos dispositivos.** Ya que **incumplen las licencias y las leyes de derechos de autor**, al venderse con roms y bios preinstaladas. Por lo que sinos solicitas soporte para estos dispositivos, se le negara.
+
+## ¿Donde puedo encontrar EmuELEC preconfigurado con roms y bios?
+Nosotros no damos soporte a este tipo de imagenes ni la recomendamos, ya que ofrece contenido con derechos de autor y tambien nosotros no sabemos que modifica el creador de estas imagenes, por lo que si tienes un fallo no sabriamos si es error de EmuELEC o por una modificacion que haya realizado el creador de la imagen. Por lo tanto, si usas una imagen preconfigurada y nos solicitas ayuda para solventar un problema de esta imagen, se le negara.
 
 ## No me funciona el emulador NDS
 Posiblemente no te funcione el emulador de NDS en EmuELEC, porque de serie no viene instalado. Para instalarlo necesitas estar conectado a internet. Después irte a la sección "Scripts" de EmuELEC y presionar a la opción "Install Drastic". Esto procederá a instalar el emulador de NDS "Drastic2 en tu dispositivo y ya posteriormente podrás ejecutar los juegos de NDS, sin problemas.
