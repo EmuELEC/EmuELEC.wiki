@@ -3,7 +3,31 @@
 
 You are more than welcome to edit/add to the wiki, but PLEASE DO NOT DELETE any pages or sidebars without asking if they are needed, also please don't base the WIKI on your individual issues, if its a problem related edit, make sure it's a real issue that affects EmuELEC in general and not something that only happens on your setup.
 
-But in the meantime. 
+While 1GB RAM devices will work, they are not fully supported and you will most likely have issues with some emulators. 
+
+Supported CPU's:   
+* S905 (and almost all variants)
+* S905x
+* S905x2
+* S905x3
+* S922/A311D
+* S912 (only up to v3.9)
+
+Officially Supported devices:    
+Any device from [Hardkernel](https://www.hardkernel.com/), [Khadas](https://www.khadas.com/), [Beelink](https://www.bee-link.com/), [Libre Computer](https://libre.computer/) (an others) that use a supported CPU.
+
+Officially Supported Hand-Held Devices:   
+* Odroid Go Advance, Go Advance Super
+* Chi Gameforce
+
+Unsupported Devices:   
+* Super Console X (Any models)
+* RK2020
+* Powkiddy RGB10
+* RG351p/m/v
+* Any device that ships with either BIOS or ROM's pre-installed (or any other copyrighted work without permission) 
+* Any copy of EmuELEC that comes as a pre-configured image
+
 
 ## Common Questions [here!](https://github.com/EmuELEC/EmuELEC/wiki/Common-Questions)
 
