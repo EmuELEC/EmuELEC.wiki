@@ -14,7 +14,7 @@ Supported CPU's:
 * S912 (only up to v3.9)
 
 Officially Supported devices:    
-Any device from [Hardkernel](https://www.hardkernel.com/), [Khadas](https://www.khadas.com/), [Beelink](https://www.bee-link.com/), [Libre Computer](https://libre.computer/) (an others) that use a supported CPU.
+Any device from [Hardkernel](https://www.hardkernel.com/), [Khadas](https://www.khadas.com/), [Beelink](https://www.bee-link.com/), [Libre Computer](https://libre.computer/) (and others) that use a supported CPU.
 
 Officially Supported Hand-Held Devices:   
 * Odroid Go Advance, Go Advance Super
