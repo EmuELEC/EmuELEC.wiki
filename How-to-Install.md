@@ -4,7 +4,7 @@ This is a very quick and rough guide to get you started.
 
 # How to install
 
-1. Download the image that corresponds to your device, if there is no image for your device, try one of the generic versions
+1. [Download](https://github.com/EmuELEC/EmuELEC/releases) the image that corresponds to your device, if there is no image for your device, try one of the generic versions
 * EmuELEC-Amlogic.aarch64-x.x.x-generic.img.gz is for S905 (and variants, S905x, S905y, S905w, etc)
 * EmuELEC-Amlogic-ng.aarch64-x.x.x-generic.img.gz is for S905x2,S905x3,S922x/A311D (notice the `ng` in the name)  
 * EmuELEC-OdroidGoAdvance.aarch64-x.x.x-odroidgo2.img.gz is for Odroid-GO Advance and Odroid-GO Super  
