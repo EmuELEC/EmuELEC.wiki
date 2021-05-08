@@ -53,7 +53,6 @@
 * [Inicio](Inicio)  
 * [Preguntas Comunes](https://github.com/EmuELEC/EmuELEC/wiki/Preguntas-comunes)
 * [Instalación y Actualizaciones](https://github.com/EmuELEC/EmuELEC/wiki/Instalaci%C3%B3n-y-Actualizaciones)
-* [Sistema Ficheros EEROMS] (https://github.com/EmuELEC/EmuELEC/wiki/Seleccion-de-sistemas-de-ficheros-para-EEROMS=
 * [¿Como poner en Español EmuELEC?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-poner-EmuELEC-en-Espa%C3%B1ol%3F)
 * [Bios necesarias(con md5sum y sus rutas)](https://github.com/EmuELEC/EmuELEC/wiki/Bios-necesarias-(con-md5sum-y-sus-rutas))
 * [¿Como conectarse por WiFi?](¿Como-conectarse-por-WiFi%3F)
@@ -101,6 +100,7 @@
 * [Activar Netplay (ONLINE)](https://github.com/EmuELEC/EmuELEC/wiki/Activar-Netplay-(ONLINE))
 * [Instalación en memoria interna](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-de-EmuELEC-en-la-memoria-interna)
   * [Volver a instalar Android en interna](https://github.com/EmuELEC/EmuELEC/wiki/Volver-a-instalar-Android-en-la-Interna)
+* [Sistema Ficheros EEROMS](https://github.com/EmuELEC/EmuELEC/wiki/Seleccion-de-sistemas-de-ficheros-para-EEROMS)
 -------------------
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
