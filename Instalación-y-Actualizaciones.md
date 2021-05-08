@@ -42,8 +42,10 @@ También puedes intentar buscar tu dispositivo en esta lista: https://pastebin.c
 
 Ahora que ya sabes cuál es tu DTB cópialo a la raíz de tu tarjeta SD y renómbralo a `dtb.img` sobrescribiendo el que ya existe (en caso de que exista). 
 
-4. Introduce tu tarjeta SD al dispositivo, si es la primera vez que ejecutas EmuELEC es necesario que presiones el botón de “reset” antes de encender tu dispositivo, (algunas veces llamado recovery) que en muchos casos se encuentra por la parte de abajo. Utiliza un palillo, presiona el botón y conecta el dispositivo a la fuente de alimentación. 
-5. Esperamos un poco a que se expandan las particiones, el dispositivo se reiniciará y si todo salió bien, verás el video de introducción seguido por una pantalla que te dejará configurar tu control (mando/gamepad). 
+4. **OPCIONAL**  Desde EmuELEC 4.2 se permite decidir el tipo de formato que tenga la partición EEROMS (Partición donde se aloja las roms), para mas información: https://github.com/EmuELEC/EmuELEC/wiki/Seleccion-de-sistemas-de-ficheros-para-EEROMS
+
+5. Introduce tu tarjeta SD al dispositivo, si es la primera vez que ejecutas EmuELEC es necesario que presiones el botón de “reset” antes de encender tu dispositivo, (algunas veces llamado recovery) que en muchos casos se encuentra por la parte de abajo. Utiliza un palillo, presiona el botón y conecta el dispositivo a la fuente de alimentación. 
+6. Esperamos un poco a que se expandan las particiones, el dispositivo se reiniciará y si todo salió bien, verás el video de introducción seguido por una pantalla que te dejará configurar tu control (mando/gamepad). 
 
 **NOTA:** Dependiendo de la velocidad de tu tarjeta y algunos otros factores, en algunas ocasiones la expansión de las particiones puede ser muy lenta. Por lo que se recomienda que la SD como mínimo clase 10.
 
