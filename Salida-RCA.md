@@ -38,10 +38,10 @@ Requisitos:
 
 
 # Adaptar Crystal Theme
-El tema por defecto de EmuELEC, Crystal. Se puede adaptar para que se muestre correctamente en las pantallas CRT que tienen una relación de aspecto 4.3. 
+El tema por defecto de EmuELEC es Crystal. Se puede adaptar para que se muestre correctamente en las pantallas CRT que tienen una relación de aspecto 4.3. 
 **Instrucciones:**
-1. Pulsamos `Start` en el menú de selección de sistema y nos aparecerá un menú emergente, llamado `Menu Principal`. 
-2. Nos vamos a `Configuración de la interfaz` y luego a Configuración del tema.
+1. Pulsamos `Start` en el menú de selección de sistema y nos aparecerá un menú emergente, llamado `Menú Principal`. 
+2. Nos vamos a `Configuración de la interfaz` y luego a `Configuración del tema`.
 3. Posteriormente buscamos `Relación de Pantalla` y la ponemos en `4:3 (CRT)`.
 
 **Agradecimientos a:**
