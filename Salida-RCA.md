@@ -20,9 +20,8 @@ Requisitos:
 2. Nos vamos a `EmuELEC Setting` y presionamos a `Video Mode`.
 3. Aquí seleccionamos `576CVBS` si nuestra pantalla es `PAL de 50HZ` y sino `480CVBS`, si es `NTSC de 60Hz`.
 4. Volvemos a `Menu Principal` y se nos advertirá si estamos seguros del cambio que hemos realizado, presionamos `Si`.
-5. Después de presionar `Si`. En la parte superior, nos saldra un bocadillo advirtiéndonos que el cambio se realizara cuando reiniciemos.
-6. Apagamos el Tvbox y la conectamos a nuestro televisor con entrada RCA/AV.
-7. Encendemos el tvbox y la tele. Y comprobaremos que ya se visualiza correctamente en nuestro televisor CRT o con entrada AV/RCA.
+5. Después de presionar `Si`. En la parte superior, nos saldra un bocadillo advirtiéndonos que el cambio se realizara cuando reiniciemos. Apagamos el Tvbox y la conectamos a nuestro televisor con entrada RCA/AV.
+6. Encendemos el tvbox y la tele. Y comprobaremos que ya se visualiza correctamente en nuestro televisor con entrada AV/RCA.
 
 
 ## Método 2
