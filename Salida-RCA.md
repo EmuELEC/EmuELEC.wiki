@@ -54,7 +54,7 @@ Algunos cables, vienen invertidos el cable de color blanco con el de color amari
 La resolución que has puesto no la soporta tu televisión. Así que si has puesto 480cvbs, cámbiala por 576cvb y vuelve a probar si ya se visualiza correctamente.
 
 # No tengo audio
-Para ello, nos vamos al menú principal -> EmuELEC Setting -> Dispositivo de Audio. Cambiamos de AUTO a 0,1 y reiniciamos. Y ya deberíamos tener sonido.
+Para ello, nos vamos al `Menú Principal` -> `EmuELEC Setting` -> `Dispositivo de Audio`. Cambiamos de `AUTO` a `0,1` y reiniciamos. Y ya deberíamos tener sonido.
 
 **P.D:** 0,1 es la salida Analógica y la 0,0 el HDMI
 
