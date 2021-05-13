@@ -42,7 +42,8 @@ El tema por defecto de EmuELEC, Crystal. Se puede adaptar para que se muestre co
 **Instrucciones:**
 1. Pulsamos `Start` en el menú de selección de sistema y nos aparecerá un menú emergente, llamado `Menu Principal`. 
 2. Nos vamos a `Configuración de la interfaz` y luego a Configuración del tema.
-3. Posteriormente buscamos `Relación de Pantalla` y la ponemos en `4:3 (CRT)`
+3. Posteriormente buscamos `Relación de Pantalla` y la ponemos en `4:3 (CRT)`.
+
 **Agradecimientos a:**
 Dim, creador del tema Crystal. Por ofrecernos esta posibilidad en su tema.
 
