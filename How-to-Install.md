@@ -1,3 +1,5 @@
+You can also check out this how to install video: https://youtu.be/5WfC_pNIBE4
+
 First, make sure you read the [Supported Devices](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Devices) page. For the moment EmuELEC **only** works on Amlogic devices, S905, S912 (only on V3.9 and lower), S905x2, S905x3, S922x, A311D, Odroid-GO Advance, Odroid-GO Super
 
 This is a very quick and rough guide to get you started.
