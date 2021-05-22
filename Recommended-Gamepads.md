@@ -15,7 +15,7 @@ Other controllers I have personally tested and sorted by most recommended to lea
 * Sony DS4
 * Sony DS3
 * Xbox S (Original)
-* Switch joycons (Really not recommended at all!)
+* Switch joycons (They do not work and really not recommended at all!)
 
 Note that the way I am rating these controllers is in how easy they are to use with EmuELEC and how good they control retro games, I know the DS3 and DS4 have a great following, but the dpad on those things is HORRIBLE for older NES platform games and they are not easy to set up for all emulators in EmuELEC, but if you like it then by all means use the one you like the most/have at hand!
 
