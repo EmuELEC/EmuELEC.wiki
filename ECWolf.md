@@ -8,6 +8,8 @@ If you just want to play the original games, place the files of those games to "
 * sd3 (Spear of destiny Mission Pack 3)
 * n3d (Super 3D Noah's Ark)
 
+For more info on game data visit http://maniacsvault.net/ecwolf/wiki/Game_data
+
 # Mods/Addons
 If you want to play any mods or addons, you have to put special files with the extension ".ecwolf" in "roms/ports/ecwolf/games/".
 ## Format of .ecwolf files
