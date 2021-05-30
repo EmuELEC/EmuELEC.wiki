@@ -19,7 +19,7 @@ S905x2, S905x3, S922x/A311D
 Rockchip
 * [Odroid-GO Advance](https://www.hardkernel.com/shop/odroid-go-advance/) (v1.0 and V1.1 BE)
 * [Odroid-GO Super](https://www.hardkernel.com/shop/odroid-go-super/) 
-* GameForce - Chi
+* [GameForce - Chi](https://gameforce.fun/?ref=emuelec) (Use coupon `EMUELEC` for a 5% off)
 
 **PLEASE NOTE:** Most clones of the OGA **ARE NOT SUPPORTED!** (RGB10, RK2020, RG351P, etc) as they break licenses and copyright laws.
 
