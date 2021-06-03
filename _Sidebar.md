@@ -39,7 +39,7 @@
 
 # Other
 * [Wiimote Lightgun Guide](Wiimote-Lightgun-Guide)
-* [HotKeys Odroid Go Advance](https://github.com/EmuELEC/EmuELEC/wiki/HotKeys-Odroid-Go-Advance)
+* [HotKeys Odroid Go / GameForce](https://github.com/EmuELEC/EmuELEC/wiki/HotKeys-for-Odroid-Go-Advance,-Odroid-Go-Super-and-GameForce-Chi)
 * [FAQ](Common-Questions)  
 * [Freely downloadable games](Freely-downloadable-games)
 * [Libretro General Questions?](General-Emulation-Questions)  
@@ -94,7 +94,7 @@
 * [Descargar caratulas 3D](https://github.com/EmuELEC/EmuELEC/wiki/Descargar-Caratulas-3D)
 * [¿Cómo usar el mando del tvbox?](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFComo-usar-el-mando-del-tvbox%3F)
 * [Bezels y pantalla de Splash](https://github.com/EmuELEC/EmuELEC/wiki/Bezels-y-pantalla-de-Splash)
-* [Hotkeys en Odroid Go Advance](https://github.com/EmuELEC/EmuELEC/wiki/Hotkeys-en-Odroid-Go-Advance)
+* [Hotkeys en Odroid Go / Gameforce](https://github.com/EmuELEC/EmuELEC/wiki/Hotkeys-en-Odroid---Gameforce)
 * [Salida RCA](https://github.com/EmuELEC/EmuELEC/wiki/Salida-RCA)
 * [Zona de Peligro](https://github.com/EmuELEC/EmuELEC/wiki/ZONA-DE-PELIGRO-(copias-de-seguridad,restablecer-configuraci%C3%B3nes-EmuELEC))
 * [Activar Netplay (ONLINE)](https://github.com/EmuELEC/EmuELEC/wiki/Activar-Netplay-(ONLINE))
