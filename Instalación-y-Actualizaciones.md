@@ -1,4 +1,6 @@
-EmuELEC **solamente** funciona en dispositivos Amlogic S905, S912, S905x2, S905x3, S922x, A311D y Odroid Go Advance.
+EmuELEC **solamente** funciona en dispositivos Amlogic S905, S912, S905x2, S905x3, S922x, A311D y GameForce y Odroid Go Advance.
+
+Tambien pueden ver un video en españols aqui: https://www.youtube.com/watch?v=EcrtBBQoq-Q
 
 # Cómo instalar
 
