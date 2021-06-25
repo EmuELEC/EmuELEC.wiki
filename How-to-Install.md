@@ -13,7 +13,7 @@ This is a very quick and rough guide to get you started.
 * EmuELEC-GameForce.aarch64-x.x.x-chi.img.gz is for GameForce Chi
 
 
-2. Use the fastest SD card you can find, it does make a difference! not all SD cards/USB drives are created equal  this will impact how fast EmuELEC loads and performs when file read/write operations are done. Then use [Etcher](https://www.balena.io/etcher/) (or a similar program, like Win32DiskImager) to burn the image to the SD Card. 
+2. Use the fastest SD card you can find, it does make a difference! not all SD cards/USB drives are created equal this will impact how fast EmuELEC loads and performs when file read/write operations are done. Then use [Etcher](https://www.balena.io/etcher/) (or a similar program, like Win32DiskImager) to burn the image to the SD Card. A minimum SD card size of 8GB is recommended.
 
 3. (Skip to step 6 if using the Odroid-Go Advance or Super) Once the image is written if you are using a generic version, make sure you are using the correct DTB for your device, you can find them in the "device_trees" directory in the root of the SD card your just burned.
 
