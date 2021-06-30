@@ -29,7 +29,7 @@ Unsupported Devices:
 * Any copy of EmuELEC that comes as a pre-configured image
 
 
-## Common Questions [here!](https://github.com/EmuELEC/EmuELEC/wiki/Common-Questions)
+## Common Questions [here!](https://github.com/EmuELEC/EmuELEC/wiki/Common-Questions---FAQ)
 
 # Need help? 
 
