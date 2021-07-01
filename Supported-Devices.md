@@ -1,5 +1,3 @@
-# **WE DO NOT SUPPORT PRE-MADE IMAGES! any image that comes with roms, pre-configured or is shiped pre-installed with any device is considered a pre-made image, in other words we only give support for images you downloaded from this github repo!**
-
 Almost any Amlogic S905, S905x2, S905x3, S922x/A311D and variants these include:
 
 S905/S905x/etc
@@ -21,8 +19,6 @@ Rockchip
 * [Odroid-GO Super](https://www.hardkernel.com/shop/odroid-go-super/) 
 * [GameForce - Chi](https://gameforce.fun/?ref=emuelec) (Use coupon `EMUELEC` for a 5% off)
 
-**PLEASE NOTE:** Most clones of the OGA **ARE NOT SUPPORTED!** (RGB10, RK2020, RG351P, etc) as they break licenses and copyright laws.
-
 Although you may run into a few variants/boxes where it does not work.  
 
 **SPECIAL NOTE:** Recently the market has been flooded with cloned/generic TV boxes that use known names like X88, H96, X96, S96, T95, with sub-models like king/Mini/Pro/Max/Max+/Pro+. These devices use many different internals, your device will most likely boot to EmuELEC but some of them are not even using Amlogic SOC and some of them are not compatible with EmuELEC at all. If your device does boot into EmuELEC, note that you will most likely run into some problems, from WiFi/Ethernet not working, to the device not booting at all, so buyer beware.  
@@ -34,3 +30,13 @@ Support for S912 has been removed as of v4.0 this includes Pandora arcades (The 
 Also note that if you are purchasing a device to run EmuELEC we recommend **not** to get a S912 variant(poor driver support and it will be removed in v4.0) and we **HIGHLY** recommend you get a device with at least 2GB of RAM (1GB of ram will give you a lot of issues). For more details, you can also watch this [EmuELEC Buying Guide](https://www.youtube.com/watch?v=ebdoKgUdUfg).
 
 **There are no plans to expand to other SOCS at the moment.** But there is an unofficial version of [Neo-EmuELEC-H3](https://github.com/asakous/Neo-EmuELEC-H3) for H3 devices, but we do not offer technical support for it.
+
+
+# SPECIAL NOTE: EmuELEC is NOT in favor of companies that break licenses and violate copyright laws, we provide no support for these, so please don't ask!
+
+# **WE DO NOT SUPPORT PRE-MADE IMAGES! any image that comes with roms, pre-configured or is shiped pre-installed with any device is considered a pre-made image, in other words we only give support for images you downloaded from this github repo!** 
+
+# Examples of devices that are not supported:
+* Super Console X (all versions)
+* Retrostation (all versions)
+* Most OGA Clones (RGB10, RK2020, RG351P, etc)
