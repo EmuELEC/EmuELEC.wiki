@@ -32,9 +32,9 @@ Also note that if you are purchasing a device to run EmuELEC we recommend **not*
 **There are no plans to expand to other SOCS at the moment.** But there is an unofficial version of [Neo-EmuELEC-H3](https://github.com/asakous/Neo-EmuELEC-H3) for H3 devices, but we do not offer technical support for it.
 
 
-# SPECIAL NOTE: EmuELEC is NOT in favor of companies that break licenses and violate copyright laws, we provide no support for these, so please don't ask!
+# SPECIAL NOTE: 
 
-# **WE DO NOT SUPPORT PRE-MADE IMAGES! any image that comes with roms, pre-configured or is shiped pre-installed with any device is considered a pre-made image, in other words we only give support for images you downloaded from this github repo!** 
+# EmuELEC is NOT in favor of companies that break licenses and violate copyright laws, we provide no support for these companies, for this reason **WE DO NOT SUPPORT PRE-MADE IMAGES! any image that comes with roms, pre-configured or is shiped pre-installed with any device is considered a pre-made image, in other words we only give support for images you downloaded from this github repo!** 
 
 # Examples of devices that are not supported:
 * Super Console X (all versions)
