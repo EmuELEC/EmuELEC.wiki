@@ -1,5 +1,7 @@
 To update your EmuELEC installation: 
 
+NOTE: Keep in mind you need at least 2GB of free space on your SD to properly update. 
+
 * Check the releases page in https://github.com/EmuELEC/EmuELEC/releases
 * Download and copy the corresponding `.tar` file as is (do not uncompress) to the update samba share (using Samba/network shares `//EMUELEC/Update` or by sftp/winscp `/storage/.update`). Using a Linux machine you can copy it directly to the `.update` directory, but it needs to be opened with root privileges. 
 * Press "Start" to open the main ES menu.
