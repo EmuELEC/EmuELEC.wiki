@@ -7,7 +7,7 @@
 ## [How To Install](How-to-Install)  
 ## [How To Update](How-to-update)  
 ## [Backup and recovery options](Backup-and-Recovery-options)  
-* [Common Questions](Common-Questions)  
+* [Common Questions FAQ](Common Questions FAQ)  
 * [Supported emulators and paths](Supported-Platforms-And--Correct-Rom-Path)
 * [Needed BIOS (with md5sum and paths)](bios)
 * [WiFI-Ethernet](WiFI)  
