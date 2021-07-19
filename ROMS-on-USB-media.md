@@ -1,6 +1,6 @@
 EmuELEC can mount your ROMS from a USB pen-drive/hdd.
 
-NTFS formatted drive is recommended, but fat32 and ext4 should also work.
+NTFS/EXFAT formatted drive is recommended, but fat32 and ext4 should also work.
 
 To do this just create a directory in the root of your USB media called "roms" and include a **file** (not a directory) named "emuelecroms" (no extension!) inside the roms directory.
 
@@ -12,7 +12,7 @@ for example:
 USB/  
    /roms
     /roms/nes
-            (nes games gohere)
+            (nes games go here)
     /roms/snes
             (snes games go here)
     /roms/genesis
@@ -25,4 +25,8 @@ You do not need to create all the folders you are not using.
 Connect your USB and restart Emulationstation from the quit menu
 
 Note that is it not posible to have roms in internal and external media.
+
+If you did everything right but the external drive is not mounted you can try this:
+
+Edit `/emuelec/configs/emuelec.conf` and change `#ee_load.delay=0` to `ee_load.delay=x` where `x` is the amount of seconds to wait for the drive to mount. If it still not mounting maybe the device cannot provide enough power to the drive, try changing USB ports or adding external power.
 
