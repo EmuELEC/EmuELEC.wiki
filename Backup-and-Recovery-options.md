@@ -1,7 +1,7 @@
 Starting with version 3.2 there are a few options to backup your settings and reset the system to default, on the EmuELEC menu (start, EmuELEC settings) inside the Danger Zone section you will find the following options:
 
 * BACKUP EMUELEC CONFIGS  
--- This will let you backup the most important settings to the `/storage/roms/backup` (note that this is the mounted path, if you are using a computer to read this file it will be in the third partition EEROMS or on your roms folder in the external drive if you use one) folder (From samba/network share is "Downloads") on a file called `ee_backup_config.zip` but please note that some emulator options are not included in the backup.    
+-- This will let you backup the most important settings to the `/storage/roms/backup` folder (note that this is the mounted path, if you are using a computer to read this file it will be in the third partition EEROMS or on your roms folder in the external drive if you use one or from samba/network share is "roms") on a file called `ee_backup_config.zip` but please note that some emulator options are not included in the backup.    
 
 **WARNING!: Make sure you copy this file to a safe place as it will be deleted on next reboot!**
 
