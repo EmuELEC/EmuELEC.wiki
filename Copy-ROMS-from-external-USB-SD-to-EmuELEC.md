@@ -11,7 +11,7 @@ USB
    /roms/emuelec_copy_roms_from_here
 ```
 
-Insert your media and wait for it to be mounted, make sure you have enough space on the destination and select the script and follow the instructions.
+Insert your media and wait for it to be mounted, make sure you have enough space on the destination and select the script and follow the instructions. note that you need to select `OK` with button `A` (or `B` depends on your settings) do not use `start` as this will just cancel and exit. 
 
 After its finished copying, remove the external drive and restart your device, all of your ROMS should appear.
       
