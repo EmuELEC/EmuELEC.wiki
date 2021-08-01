@@ -2,7 +2,7 @@
 
 Many people that want to help are turned off because they think they need to compile the whole distro to do so, well its time I explain how to help, without compiling the whole distro.
 
-First follow the steps on github, with some slight changes. I will compile for Amlogic-ng, these instructions are for Ubuntu but I am sure they work for any Linux distro, even on WSL2 (tried it on 18.04 and 20.04):
+First follow the steps on github, with some slight changes. I will compile for Amlogic-ng, these instructions are for Ubuntu but I am sure they work for any Linux distro (although I cannot guarantee it), even on WSL2 (tried it on 18.04 and 20.04):
 
 ```
 sudo apt update && sudo apt upgrade
