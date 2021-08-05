@@ -7,7 +7,7 @@ Starting with version 3.2 there are a few options to backup your settings and re
 
 To recover your settings, just copy this file to the same path `/storage/roms/backup/ee_backup_config.zip` and reboot, **warning** the file will be deleted after it has been applied so make sure you have copy of it.
 
-* RESET RETROARCH CONFIG TO DEFAULT
+* RESET RETROARCH CONFIG TO DEFAULT  
 -- This will reset just retroarch to the default config, in case you are having issues with launching libretro cores. 
 
 * RESET EMUELEC SCRIPTS AND BINARIES TO DEFAULT  
