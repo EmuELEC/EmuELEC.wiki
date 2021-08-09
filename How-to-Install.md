@@ -41,6 +41,8 @@ Now that you already know which file is the correct dtb for your device copy it 
 
 NOTE: Sometimes the first boot after the partition expansion might be slow as the files are being prepared, this depends on many factors so you might not even notice it. 
 
+You can also read this post on the CoreELEC forum for alternative instructions. https://discourse.coreelec.org/t/how-to-install-coreelec/677
+
 # Running games
 
 Please copy your game ROM files and media for ports such as Doom, Quake, XRick etc to the correct locations as shown in [Supported Platforms And Correct Rom Path](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path). Note that ports will often require copyrighted media to function and these are not distributed with EmuELEC, you must transfer these from your own copy of the game (e.g. Doom WAD files).
