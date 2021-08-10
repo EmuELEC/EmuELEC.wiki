@@ -2,6 +2,18 @@
 
 Many people that want to help are turned off because they think they need to compile the whole distro to do so, well its time I explain how to help, without compiling the whole distro.
 
+## Note about disk space
+Before you start, keep in mind this is a big project, so a lot of disk space is needed, for example for one project this is the disk space:
+
+```
+21G	sources/
+63G	build.EmuELEC-Amlogic-ng.aarch64-4.2/
+```
+So around 84GB is needed just for the sources and one project folder EmuELEC has 4 projects, so divide 63GB times 4 and that is you need to build all the projects. But remember this is not counting everything else that might be needed in your computer. 
+
+But for just the `toolchain` the space needed is about 25GB per project counting sources and the build folder
+
+## Building the toolchain 
 First follow the steps on github, with some slight changes. I will compile for Amlogic-ng, these instructions are for Ubuntu but I am sure they work for any Linux distro (although I cannot guarantee it), even on WSL2 (tried it on 18.04 and 20.04):
 
 ```
