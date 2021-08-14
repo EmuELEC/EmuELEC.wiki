@@ -9,6 +9,8 @@ Those wads are playable with Chocolate Doom, LZDoom and prboom.
 If you want to play any mods or addons, you have to put special files with the extension ".doom" in "roms/ports/doom/".
 .doom files only run with Chocolate Doom and LZDoom. If you select prboom as the default core for Doom, you will get errors!
 ## Format of .doom files
+.doom files have to be in Unix format, line endings have to be just LF. If you use files in DOS format (CR+LF) you will get errors. Put a line feed (LF) on the last line.
+
 .doom files can contain three keywords
 * GAMETYPE (can be "doom", "hexen", "heretic" or "strife" and will choose the corresponding executable. Only needed for Chocolate Doom, leave empty for LZDoom)
 * SUBDIR (the directory from where chocolate-* or lzdoom is started, some mods need to be started in its own folder. Leave empty if not used)
