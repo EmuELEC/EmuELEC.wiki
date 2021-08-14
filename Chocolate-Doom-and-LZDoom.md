@@ -28,7 +28,7 @@ After restarting emulationstation there is a new entry "Chex 1" in system doom. 
 ### Strife
 * create a subfolder "roms/ports/doom-mods/strife/"
 * place all wads for strife into this subfolder
-* create a file "roms/ports/doom-mods/Strife.doom" with this content
+* create a file "roms/ports/doom/Strife.doom" with this content
 > GAMETYPE=strife<br>
 > SUBDIR=<br>
 > PARAMS=-iwad /storage/roms/ports/doom/strife/strife.wad
@@ -39,7 +39,7 @@ After restarting emulationstation there is a new entry "Strife" in system doom. 
 * create a subfolder "roms/ports/doom-mods/Doom64_for_Doom2/"
 * place all wads for Doom64 for Doom2 into this subfolder
 * place doom2.wad in "roms/ports/doom/"
-* create a file "roms/ports/doom-mods/Doom64.doom" with this content
+* create a file "roms/ports/doom/Doom64.doom" with this content
 > GAMETYPE=doom<br>
 > SUBDIR=<br>
 > PARAMS=-iwad /storage/roms/ports/doom/doom2.wad -merge /storage/roms/ports/doom-mods/Doom64_for_Doom2/D64D2.wad -deh /storage/roms/ports/doom-mods/Doom64_for_Doom2/d64d2.deh
