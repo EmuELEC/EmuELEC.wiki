@@ -31,7 +31,7 @@ After restarting emulationstation there is a new entry "Chex 1" in system doom. 
 * create a file "roms/ports/doom/Strife.doom" with this content
 > GAMETYPE=strife<br>
 > SUBDIR=<br>
-> PARAMS=-iwad /storage/roms/ports/doom/strife/strife.wad
+> PARAMS=-iwad /storage/roms/ports/doom-mods/strife/strife.wad
 
 After restarting emulationstation there is a new entry "Strife" in system doom. This works with Chocolate Doom and LZDoom.
 
