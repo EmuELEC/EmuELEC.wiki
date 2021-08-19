@@ -71,6 +71,7 @@
 * [Guía Instalación PICO-8](https://github.com/EmuELEC/EmuELEC/wiki/Gu%C3%ADa-de-instalaci%C3%B3n-de-Pico-8)
 * [Temas](https://github.com/EmuELEC/EmuELEC/wiki/Temas)
 * [Instalación EmuELEC Addon](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-EmuELEC-Addon)
+  * [Fix EmuELEC Addon en CE Matrix](https://github.com/EmuELEC/EmuELEC/wiki/Fix-EmuELEC-Addon-en-CE-Matrix)
 ### Emuladores:
 * [Arcade ,FB Neo ,Mame](https://github.com/EmuELEC/EmuELEC/wiki/Arcade,-FbNeo(NeoGeo)-,Mame)
 * [OpenBOR](https://github.com/EmuELEC/EmuELEC/wiki/OpenBOR-(Espa%C3%B1ol))
