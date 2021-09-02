@@ -1,33 +1,7 @@
 # Preguntas y respuestas comunes
 
 ## ¿En que dispositivos funciona Emuelec?
-Actualmente funciona en la mayoría de amlogic s905, s912, s905x2, s922x/A311D y sus variantes.
-
-**S905x/S905x/s912/etc**
-*	En la mayoría de TV box y SBC con s905, s905x. etc
-*  TvBox y SBC con S912 (No tienen soporte desde EmuELEC 4.0)
-* [Hardkernel Odroid C2](https://www.hardkernel.com/shop/odroid-c2/)
-* [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
-*	Algunas Pandora Arcades (Solo el modelo S912) (Dejo de tener soporte desde EmuELEC 4.0)
-
-**S905x2/S905x3/S922x/A311D**
-* [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (Tambien la version 2GB CE edition/4gb)
-* [Khadas VIM3](https://www.khadas.com/shop-vim3)
-* [Beelink Gt-King](http://www.bee-link.com/portal.php?mod=view&aid=129) / [Gt-King Pro](http://www.bee-link.com/portal.php?mod=view&aid=132)
-*	Otros Tvbox con S922x.
-
-
-Aunque te puedes encontrar con alguna variante o tvbox, donde no funcione EmuElec.
-Tenga en cuenta, que si esta apunto de comprar un tvbox o SBC para correr este sistema, le **recomendamos que no compre un S912** (Ya que tiene unos drivers deficientes y dejara de tener soporte en EmuELEC 4.0) y que el dispositivo tenga **al menos 2GB de RAM o mas**.
-
-**Otros dispositivos no Amlogic**
-* [Odroid Go Advance](https://www.hardkernel.com/shop/odroid-go-advance-black-edition-clear-white/#)
-* [Odroid Go Super](https://www.hardkernel.com/shop/odroid-go-super-clear-white/)
-* Gameforce Chi
-
-**AVISO:** ¡Los clones de la OGA **NO SON ADMITIDOS** en EmuELEC y los tvbox que vienen con EmuELEC modificado **TAMPOCO**! (RGB10, RK2020, RG351P, SuperConsole X y etc). Ya que violan las licencias y las leyes de derechos de autor.
-
-**De momento, no hay planes de ofrecer soporte a otros SOCS.** Pero existe una version no oficial para dispositivos con Allwinner H3, EmuELEC-H3. Pero no ofrecemo soporte tecnico para ello. 
+Aqui indicamos los dispositivos que soporta EmuELEC: https://github.com/EmuELEC/EmuELEC/wiki/Dispositivos-soportados
 
 ## ¿Cómo se instala?
 Aqui tienes una [pequeña guia de como instalarlo.](https://github.com/EmuELEC/EmuELEC/wiki/%C2%BFC%C3%B3mo-instalar%3F)
