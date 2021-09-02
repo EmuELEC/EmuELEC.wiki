@@ -6,7 +6,7 @@ S905/S905x/etc
 * [Libre Computer Le Potato](https://libre.computer/products/boards/aml-s905x-cc/)
 
 S905x2, S905x3, S922x/A311D
-* [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (2GB CE edition/4gb also work)
+* [Hardkernel Odroid N2](https://www.hardkernel.com/shop/odroid-n2-with-2gbyte-ram/) (2GB CE edition/4gb también funcionan!)
 * [Khadas VIM3](https://www.khadas.com/shop-vim3)
 * [Beelink Gt-King](http://www.bee-link.com/portal.php?mod=view&aid=129) / [Gt-King Pro](http://www.bee-link.com/portal.php?mod=view&aid=132)
 * [Beelink GS-King X](http://www.bee-link.com/portal.php?mod=view&aid=139)
