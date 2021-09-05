@@ -103,6 +103,7 @@
 * [Instalación en memoria interna](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-de-EmuELEC-en-la-memoria-interna)
   * [Volver a instalar Android en interna](https://github.com/EmuELEC/EmuELEC/wiki/Volver-a-instalar-Android-en-la-Interna)
 * [Sistema Ficheros EEROMS](https://github.com/EmuELEC/EmuELEC/wiki/Seleccion-de-sistemas-de-ficheros-para-EEROMS)
+* [Fix USBs en TvBox Ugoos](https://github.com/EmuELEC/EmuELEC/wiki/Fix-USB-en-TvBox-UGOOS)
 -------------------
 ## русский (Russian)
 * [Настройка-WiFI](Настройка-WiFI)  
