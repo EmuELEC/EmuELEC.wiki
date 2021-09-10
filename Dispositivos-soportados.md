@@ -21,8 +21,6 @@ Rockchip
 
 
 ## ACERCA DE DISPOSITIVOS BARATOS:
-Recientemente el mercado se ha inundado de tvbox clonado o generico que usan nombres conocidos como X88, H96, S96, T95, con submodelos como ing/Mini/Pro/Max
-
 Recientemente, el mercado se ha inundado con TV Box clonados o genéricos que usan nombres conocidos como X88, H96, X96, S96, T95, con submodelos como king / Mini / Pro / Max / Max + / Pro +. Estos dispositivos usan muchos componentes internos diferentes, lo más probable es que su dispositivo se inicie en EmuELEC, pero algunos de ellos ni siquiera usan Amlogic SOC y algunos de ellos no son compatibles con EmuELEC en absoluto. Si su dispositivo arranca en EmuELEC, tenga en cuenta que lo más probable es que tenga algunos problemas, desde WiFi / Ethernet que no funciona, hasta que el dispositivo no arranca en absoluto, así que tenga cuidado con el comprador.
 
 También tenga en cuenta que algunos dispositivos tienen el bootloader bloqueado (como MeCool y MiBox) y a menos que encuentre una manera de desbloquearlo, estos dispositivos no funcionarán con EmuELEC.
@@ -38,5 +36,7 @@ EmuELEC NO está a favor de las empresas que rompen las licencias y violan las l
 
 ## Ejemplo de dispositivos no soportados:
 - Super Console X (todas las versiones)
-- Retrostación (todas las versiones)
+- Retrostation (todas las versiones)
+- Pawky Box  (todas las versiones)
 - La mayoría de los clones OGA (RGB10, RK2020, RG351P, etc.)
+
