@@ -20,5 +20,17 @@ Select the platform you would like to install bezels for and wait until they dow
 
 IMPORTANT NOTE: The bezels will compare the name to your current ROM, if the names do not match no bezel will be installed, names are based on No-intro.
 
-If you would like to manually install bezels or splash screens you can do it by using the `Bezels` or `Splash` network share (samba, or if using winscp/ssh in `/storage/roms/bezels` and `/storage/roms/splash`) create a folder for the platform you would like to use (e.g /storage/roms/bezels/nes) and place your bezels in there, default.cfg is for the default bezel for that system (e.g `/storage/roms/bezels/nes/default.cfg`), and rom names also apply here, only .cfg and .png files
+# Manual Install Bezels and Splash
+
+If you would like to manually install bezels or splash screens you can do it by using the `Bezels` or `Splash` network share (samba, or if using winscp/ssh in `/storage/roms/bezels` and `/storage/roms/splash`) 
+
+## Bezels
+Create a folder for the platform you would like to use (e.g /storage/roms/bezels/nes) and place your game bezels in there default.cfg is for the default bezel for that system (e.g `/storage/roms/bezels/nes/default.cfg`), for games you need to name the bezel exactly as your ROM file (minus the extension), only .cfg and .png files
+
+## Splash 
+Create a folder for the platform you would like to use (e.g /storage/roms/splash/nes) and place your game splash screens in there, they need to be the exact same name (minus the extension) as the ROM file (e.g. for `Super Mario (USA).nes` it needs to be called `Super Mario (USA).png`, you can also copy a png/mp4 with the platform name (e.g nes.mp4) and copy it too /storage/roms/splash and it will show for that platform. Only .png and .mp4 files are accepted, alternatively you can copy a a png/mp4 named `launching.png` or `launching.mp4` to `/storage/roms/splash/[PLATFORM]`
+
+If you would like to change the splash screen for ALL platforms copy a png/mp4 named `launching.png` or `launching.mp4` to `/storage/roms/splash/`
+
+
 
