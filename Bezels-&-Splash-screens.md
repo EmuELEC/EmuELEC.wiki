@@ -33,4 +33,6 @@ Create a folder for the platform you would like to use (e.g /storage/roms/splash
 If you would like to change the splash screen for ALL platforms copy a png/mp4 named `launching.png` or `launching.mp4` to `/storage/roms/splash/`
 
 
+## NOTE
 
+Bootlogo CANNOT be changed unless you compile from source.
