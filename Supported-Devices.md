@@ -22,7 +22,7 @@ Rockchip
 Although you may run into a few variants/boxes where it does not work.  
 
 # ABOUT CHEAP DEVICES:  
-Recently the market has been flooded with cloned/generic TV boxes that use known names like X88, H96, X96, S96, T95, with sub-models like king/Mini/Pro/Max/Max+/Pro+. These devices use many different internals, your device will most likely boot to EmuELEC but some of them are not even using Amlogic SOC and some of them are not compatible with EmuELEC at all. If your device does boot into EmuELEC, note that you will most likely run into some problems, from WiFi/Ethernet not working, to the device not booting at all, so buyer beware.  
+Recently the market has been flooded with cloned/generic TV boxes that use known names like X88, H96, X96, S96, T95, with sub-models like king/Mini/Pro/Max/Max+/Pro+. These devices use many different internals, some of them even have [fake RAM](https://discourse.coreelec.org/t/x88-pro-x3-with-fake-4gb-ram/15921) or storage, your device will most likely boot to EmuELEC with the correct DTB (correct meaning the REAL RAM value) but some of them are not even using Amlogic SOC and some of them are not compatible with EmuELEC at all. If your device does boot into EmuELEC, note that you will most likely run into some problems, from WiFi/Ethernet not working, to the device not booting at all, so buyer beware.  
 
 Also keep in mind some devices have a locked boot-loader (like MeCool and MiBox) unless you find a way to unlock it, these will not work with EmuELEC.
 
