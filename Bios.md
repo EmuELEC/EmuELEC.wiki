@@ -64,6 +64,13 @@ Diablo 1 (devilutionx) :
 Dinothawr:
  /storage/roms/ports/dinothawr/dinothawr.game
 
+Diablo 1: Hellfire (devilutionx) :
+ /storage/roms/ports/diablo/hellfire.mpq
+ /storage/roms/ports/diablo/hfmonk.mpq
+ /storage/roms/ports/diablo/hfmusic.mpq
+ /storage/roms/ports/diablo/hfvoice.mpq
+68f049866b44688a7af65ba766bef75a /storage/roms/ports/diablo/diabdat.mpq
+
 OpenTyrian:
  /storage/roms/ports/opentyrian/cubetxt1.dat
  /storage/roms/ports/opentyrian/cubetxt2.dat
@@ -163,10 +170,18 @@ Flashback (REminiscence):
 Rick Dangerous (xrick):
  /storage/roms/ports/xrick/data.zip
 
+Duke Nukem 2:
+ /storage/roms/ports/rigelengine/NUKEM2.CMP
+ /storage/roms/ports/rigelengine/NUKEM2.F1
+ /storage/roms/ports/rigelengine/NUKEM2.F2
+ /storage/roms/ports/rigelengine/NUKEM2.F3
+ /storage/roms/ports/rigelengine/NUKEM2.F4
+ /storage/roms/ports/rigelengine/NUKEM2.F5
+
 VVVVVV:
  /storage/roms/ports/VVVVVV/data.zip
 
-Amiga:
+Amiga/CD32:
 89da1838a24460e4b93f4f0c5d92d48d /storage/roms/bios/CDTV Extended-ROM v1.0 (1991)(Commodore)(CDTV)[!].rom
 85ad74194e87c08904327de1a9443b7a /storage/roms/bios/Kickstart v1.2 r33.180 (1986)(Commodore)(A500-A1000-A2000)[!].rom
 68c9c0826f6c0ca20546d588ee77391c /storage/roms/bios/Kickstart v1.2 rev 33.166 (1986)(Commodore)(A1000).rom
@@ -186,9 +201,6 @@ bb72565701b1b6faece07d68ea5da639 /storage/roms/bios/kick40060.CD32.ext
 e40a5dfb3d017ba8779faba30cbd1c8e /storage/roms/bios/kick40063.A600
 646773759326fbac3b2311fd8c8793ee /storage/roms/bios/kick40068.A1200
 9bdedde6a4f33555b4a270c8ca53297d /storage/roms/bios/kick40068.A4000
-bb72565701b1b6faece07d68ea5da639 /storage/roms/bios/CD32 Extended-ROM r40.60 (1993)(Commodore)(CD32).rom
-
-Amiga CD32:
 bb72565701b1b6faece07d68ea5da639 /storage/roms/bios/CD32 Extended-ROM r40.60 (1993)(Commodore)(CD32).rom
 
 Atari 5200:
@@ -595,8 +607,6 @@ NeoGeo:
 
 NeoGeo CD:
  /storage/roms/neogeo/neogeo.zip
- /storage/roms/bios/neocdz.zip
-e255264d85d5765013b1b2fa8109dd53 /storage/roms/bios/neocd/ng-lo.rom
 f39572af7584cb5b3f70ae8cc848aba2 /storage/roms/bios/neocd/neocd_z.rom
 
 Odyssey 2:
@@ -634,6 +644,15 @@ Sega CD:
 e66fa1dc5820d254611fdcdba0662372 /storage/roms/bios/bios_CD_E.bin
 854b9150240a198070150e4566ae1290 /storage/roms/bios/bios_CD_U.bin
 278a9397d192149e84e820ac621a8edd /storage/roms/bios/bios_CD_J.bin
+
+Sonic 1:
+ /storage/roms/ports/sonic1/Data.rsdk
+
+Sonic 2:
+ /storage/roms/ports/sonic2/Data.rsdk
+
+Sonic CD:
+ /storage/roms/ports/soniccd/Data.rsdk
 
 Sufami:
 d3a44ba7d42a74d3ac58cb9c14c6a5ca /storage/roms/bios/STBIOS.bin
