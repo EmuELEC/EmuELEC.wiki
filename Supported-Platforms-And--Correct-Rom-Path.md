@@ -96,7 +96,6 @@ SHARP X68000|px68k|x68000| .dim, .m3u|
 
 | Platform |  Core/Emu  | ROM Path  |
 |---|---|---|
-CAPCOM|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|capcom
 CPS1|fbneo|cps1
 CPS2|fbneo|cps2
 CPS3|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|cps3
@@ -111,11 +110,6 @@ SNES HACKS|fceumm,nestopia|snesh
 ## BIOS 
 Some platforms need bios files, these should go in /storage/roms/bios
 (A list of needed bios needs to be compiled)
-
-## OTHERS
-Platforms that are included but not supported as they do not run very well on EmuELEC and probably never will.
-
-SATURN
 
 **WHAT DOESN'T RUN (maybe never will, but hopeful?)**
 * PS2
