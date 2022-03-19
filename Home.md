@@ -6,7 +6,7 @@ You are more than welcome to edit/add to the wiki, but PLEASE DO NOT DELETE any 
 While 1GB RAM devices will work, they are not fully supported and you will most likely have issues with some emulators. 
 
 Supported CPU's:   
-* S905 (and almost all variants)
+* S905 (and almost all variants) NOTE: Starting with v4.4 s905 (original, no variant, no letter at the end) will no longer be compatible
 * S905x
 * S905x2
 * S905x3
