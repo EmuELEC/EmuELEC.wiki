@@ -4,10 +4,10 @@ This small guide comes from M1L05 on the EmuELEC Discord:
 
 I have used several tools in the past for this but now I do everything via exports from Arcade database - http://adb.arcadeitalia.net/lista_mame.phpA 
 
-Example: A typical filter setup to eliminate non-working games based on Mame 2010 (0.139). https://freeimage.host/i/GVwLF4
-
 I go there and make a search applying several filters (additional filters)
 here I filter all non working MAME games plus some other categories (like mechanical, device and screeen-less)- I leave all working and imperfect games
+
+Example: A typical filter setup to eliminate non-working games based on Mame 2010 (0.139). https://freeimage.host/i/GVwLF4
 
 After I get the list, I export it to Detailed (csv) and import it into Excel (Google sheets works as well)
 I use Excel to further trim-down ROM  list by excluding all categories which I don't need (e.g. console, handhelds, mahjong, mature, casino, cards etc...)
