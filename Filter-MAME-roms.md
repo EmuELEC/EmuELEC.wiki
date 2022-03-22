@@ -2,7 +2,7 @@ This small guide comes from M1L05 on the EmuELEC Discord:
 
 # How to filter MAME ROMS and how to remove non working ones.
 
-I have used several tools in the past for this but now I do everything via exports from Arcade database - http://adb.arcadeitalia.net/lista_mame.phpA 
+I have used several tools in the past for this but now I do everything via exports from Arcade database - http://adb.arcadeitalia.net/lista_mame.php
 
 I go there and make a search applying several filters (additional filters)
 here I filter all non working MAME games plus some other categories (like mechanical, device and screeen-less)- I leave all working and imperfect games
