@@ -80,6 +80,7 @@
 * [Juegos Daphne(Laserdisc) con Hypseus](https://github.com/EmuELEC/EmuELEC/wiki/Como-jugar-a-juegos-Daphne(laserdisc)-mediante-Hypseus)
 * [Filtrar ROMS de Mame](https://github.com/EmuELEC/EmuELEC/wiki/Filtrar-ROMS-de-MAME)
 * [DOSBox Configuración Individual](https://github.com/EmuELEC/EmuELEC/wiki/DOSBOX-Configuracion-Individual-para-los-Juegos)
+* [ADVmame SDL en vez de FB](https://github.com/EmuELEC/EmuELEC/wiki/ADVMame-SDL-en-vez-de-FB)
 ### Ports:
 * [Juegos Gratuitos](https://github.com/EmuELEC/EmuELEC/wiki/Juegos-gratuitos-disponibles-para-descargar)
 * [Doom](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-Doom)
