@@ -15,3 +15,5 @@ Los siguientes son opcioanles, pero podeis configurarlo por si hubiera problemas
 El siguieten setting es también sugerido y opcional
 
 * display_expand 1
+
+Para más información sobre advmame por favor revisar [Documentación Oficial ADVMame](https://www.advancemame.it/doc-advmame)
