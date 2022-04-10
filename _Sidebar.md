@@ -29,6 +29,7 @@
 * [DOSBox Configuration for individual games](https://github.com/EmuELEC/EmuELEC/wiki/DOSBox-Configuration-for-Individual-Games)
 * [Daphne games (laserdisc) with Hypseus](How-to-play-Daphne-games-(laserdisc)-with-Hypseus)
 * [Amiga IPF support on PUAE](https://github.com/EmuELEC/EmuELEC/wiki/Amiga-IPF-Support)
+* [ADVMame SDL setup instead of FB](https://github.com/EmuELEC/EmuELEC/wiki/ADVMame-SDL-instead-of-FB)
 
 # Ports (and getting them to work)
 * [Cave Story](https://github.com/EmuELEC/EmuELEC/wiki/Cave-Story)
