@@ -18,4 +18,5 @@ below are optional, you can tried it
 This settting is also suggested and optional
 
 * display_expand 1
---------------------
+
+For more information pls check [Official ADVMame documentation](https://www.advancemame.it/doc-advmame)
