@@ -1,3 +1,5 @@
+# NOTA: Despues de la version 4.4 esto ya no es posible. 
+
 Antes que nada, **no damos soporte a las instalaciones de EmuELEC en la memoria interna**. Ya que dependiendo del tvbox se puede comportar mal, incluso provocando brikeos. Por ello, se recomienda utilizarlo desde un medio externo (tarjetas USB, SD o HDD). Igualmente se mostrara como se hace la instalación en la memoria interna, ya que varios usuarios solicitáis como se realiza. 
 
 **AVISO: Ni el equipo de EmuELEC ni el que ha escrito este hilo. No nos hacemos responsables, si brikeas tu tvbox utilizando este método.**
