@@ -1,6 +1,17 @@
 Chocolate Doom is a Doom source port that accurately reproduces the experience of Doom as it was played in the 1990s.
 LZDoom is a fork of GZDoom which itself is a modder-friendly source port based on the DOOM engine
 
+# A few words about file locations
+There are two directories you need to be aware of:
+1. The first one is called "roms/ports/doom" in the rest of this document. This directory can be found in different ways.
+    * As the path "/storage/roms/ports/doom" if you ssh into the device.
+    * Via samba as "\\YOUR_IP\roms\ports\doom
+    * If you put the sd card into a pc it is EEROMS:\ports\doom
+1. The second one is called "roms/ports/doom-mods" in the rest of this document. This directory can also be found in different ways.
+    * As the path "/storage/roms/ports/doom-mods" if you ssh into the device.
+    * Via samba as "\\YOUR_IP\roms\ports\doom-mods
+    * If you put the sd card into a pc it is EEROMS:\ports\doom-mods
+
 # Original Games
 If you just want to play single-wad/megawad games, copy those wads, iwads or pwads to "roms/ports/doom/" and you are done.
 Those wads are playable with Chocolate Doom, LZDoom and prboom.
