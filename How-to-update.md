@@ -8,12 +8,12 @@ NOTE: Keep in mind you need at least 2GB of free space on your SD to properly up
 * Navigate to "EmuELEC settings" -> "Danger Zone" -> "RESET EMUELEC SCRIPTS AND BINARIES TO DEFAULT" 
 * The device will reboot, wait for the update to finish. 
 
-Alternate method 1: Force Update
+### Alternate method 1: Force Update
 * In your device go into `Updates & Downloads` set `update type` to `Stable` or `Beta` depending on what you want
 * Open "EmuELEC Settings" > "Danger Zone" select "Force Update" 
 * Follow the instructions
 
-Alternate method 2: directly to SD
+### Alternate method 2: directly to SD
 * Check the releases page in https://github.com/EmuELEC/EmuELEC/releases
 * Remove the SD card from your device and insert it to a computer.
 * Download and copy the corresponding `.tar` file as is (do not uncompress it) to the `EEROMS` partition in the `.update` folder
