@@ -41,7 +41,7 @@ Prerequisites
 
 # Setting up the External Display - Marquee Computer
 1. Download and install Raspberry Pi OS Lite on your device
-2. SSH into the Primary Display Computer (If you try to use a Samba File transfer over FTP, you'll get errors in the scripts and none will run.  It's preferred to SSH into the Primary Display Computer and perform all setup from the command line.)
+2. SSH into the External Display Computer (If you try to use a Samba File transfer over FTP, you'll get errors in the scripts and none will run.  It's preferred to SSH into the External Display Computer and perform all setup from the command line.)
 3. Update the Raspberry Pi via the following commands<br/>
 `sudo apt-get update`<br/>
 `sudo apt-get upgrade`<br/>
