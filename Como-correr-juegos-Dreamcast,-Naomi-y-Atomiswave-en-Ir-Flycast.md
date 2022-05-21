@@ -54,11 +54,11 @@ Descarga un pack de BIOS de Mame y guardas los ficheros en el directorio:
 * naomi.zip
 
 ### Selección de BIOS
-El emulador permite seleccionar la BIOS apropiada mediante la interfaz de retroarch en `Options` -> `Region`. Por defecto esta en `USA`. Pedo puede seleccionar `Japan` o `Europe` de las bios exportadas.
+El emulador permite seleccionar la BIOS apropiada mediante la interfaz de retroarch en `Options` -> `Region`. Por defecto esta en `USA`. Pero puede seleccionar `Japan` o `Europe` de las bios exportadas.
 
-Retroarch permite guardar las opciones por rom, selecionando el nombre de la ROM en el menu `Options` (La opcion se encuentra entre las primeras opciones)
+Retroarch permite guardar las opciones por rom, seleccionando el nombre de la ROM en el menú `Options` (La opción se encuentra entre las primeras opciones)
 
-Eso si, algunas Roms necesitaran usar la region `Japan` como pueden ser:
+Eso si, algunas Roms necesitaran usar la región `Japan` como pueden ser:
 * ausfache
 * azumanga
 * bdrdown
@@ -117,7 +117,7 @@ Eso si, algunas Roms necesitaran usar la region `Japan` como pueden ser:
 ## Atomiswave/Naomi Roms
 
 ### Formato de Roms
-Las roms de Mame (0.198 o superior) ahora son compatibles despues de actualizar el core. Permitiendo cargar ficheros BIN/DATA y usar la "Seleccion de BIOS, previamente comentada.
+Las roms de Mame (0.198 o superior) ahora son compatibles después de actualizar el core. Permitiendo cargar ficheros BIN/DATA y usar la "Selección de BIOS, previamente comentada.
 
 Los ficheros `.bin`, `.dat`, o `.zip` deben estar en el directorio:
 
@@ -131,7 +131,7 @@ Para ficheros .chd, en los que se haya usado chdman.exe de MAME. Se debe guardar
 
 En caso, de que no prefiera separar las ROMs de Naomi y Atomiswave en diferentes carpetas. Puedes usar el mismo directorio para ambas. Es decir, que puedes guardar roms de NAOMI en el directorio de Atomiswave y roms de Atomiswave en Naomi.
 
-## Codigos de Errores
+## Bodigos de Errores
 
 En caso, de que te de un código de error en el arranque del juego, necesitaras entrar en modo TEST. Para ello vete a la interfaz de retroarch, vete a `Options` y carga `Allow Naomi service buttons`. Ahora podrás entrar en modo TEST y moverte presionando los botones L3 y R3 para moverte en las opciones del menú.
 
@@ -158,7 +158,7 @@ Display: GAME ASSIGNMENTS ARE INCORRECT. SET CORRECTLY IN SYSTEM ASSIGNMENTS OF 
 
 Traducción: La asignación del juego es incorrecta, Selecciona la correcta en el modo test.
 
-Solución: Entra en el modo Test. Vete a `System Assignments` -> `Monitor Type` -> `Vertical`. Esto provocara que el juego se vea de la lado. Por lo que en las opciones de Retroarch, por la orientacion de pantalla en  `Vertical`.
+Solución: Entra en el modo Test. Vete a `System Assignments` -> `Monitor Type` -> `Vertical`. Esto provocara que el juego se vea de la lado. Por lo que en las opciones de Retroarch, por la orientación de pantalla en  `Vertical`.
 
 ## Lista de compatibilidad de Atomiswave/Naomi 
 [Click here](https://docs.google.com/spreadsheets/d/1DAFY-dUV4UgJVQ7_f3c-xo9gKSroeOID-f6rQksi0p0)
