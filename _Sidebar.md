@@ -81,6 +81,7 @@
 * [Filtrar ROMS de Mame](https://github.com/EmuELEC/EmuELEC/wiki/Filtrar-ROMS-de-MAME)
 * [DOSBox Configuración Individual](https://github.com/EmuELEC/EmuELEC/wiki/DOSBOX-Configuracion-Individual-para-los-Juegos)
 * [ADVmame SDL en vez de FB](https://github.com/EmuELEC/EmuELEC/wiki/ADVMame-SDL-en-vez-de-FB)
+* [Como correr juegos Dreamcast, Naomi y Atomiswave en Ir-Flycast](https://github.com/EmuELEC/EmuELEC/wiki/Como-correr-juegos-Dreamcast,-Naomi-y-Atomiswave-en-Ir-Flycast)
 ### Ports:
 * [Juegos Gratuitos](https://github.com/EmuELEC/EmuELEC/wiki/Juegos-gratuitos-disponibles-para-descargar)
 * [Doom](https://github.com/EmuELEC/EmuELEC/wiki/Instalacion-Doom)
