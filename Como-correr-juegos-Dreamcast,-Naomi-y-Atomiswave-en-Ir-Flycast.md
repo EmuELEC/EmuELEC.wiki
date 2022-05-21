@@ -131,9 +131,9 @@ Para ficheros .chd, en los que se haya usado chdman.exe de MAME. Se debe guardar
 
 En caso, de que no prefiera separar las ROMs de Naomi y Atomiswave en diferentes carpetas. Puedes usar el mismo directorio para ambas. Es decir, que puedes guardar roms de NAOMI en el directorio de Atomiswave y roms de Atomiswave en Naomi.
 
-## Bodigos de Errores
+## Codigos de Errores
 
-En caso, de que te de un código de error en el arranque del juego, necesitaras entrar en modo TEST. Para ello vete a la interfaz de retroarch, vete a `Options` y carga `Allow Naomi service buttons`. Ahora podrás entrar en modo TEST y moverte presionando los botones L3 y R3 para moverte en las opciones del menú.
+En caso, de que te de un código de error en el arranque del juego, necesitaras entrar en modo TEST. Para ello vete a la interfaz de retroarch, luego a `Options` y seleccionar `Allow Naomi service buttons`. Ahora podrás entrar en modo TEST y moverte presionando los botones L3 y R3 para moverte en las opciones del menú.
 
 
 ### ERROR 02
@@ -142,7 +142,7 @@ Display: THIS GAME IS NOT ACCEPTABLE BY MAIN BOARD.
 
 Traducción: El juego no es aceptado por la placa base.
 
-Solución:Este juego no es compatible con tu Bios. Por lo que cambia la región en las opciones de Retroarch.
+Solución:Este juego no es compatible con tu BIOS. Por lo que tendrás que cambiar la región en las opciones de Retroarch.
 
 ### CAUTION 51
 
@@ -150,7 +150,7 @@ Display: GAME ASSIGNMENTS ARE INCORRECT. SET CORRECTLY IN SYSTEM ASSIGNMENTS OF 
 
 Traducción: La asignación del juego es incorrecta, Selecciona la correcta en el modo test.
 
-Solución: Entrar en modo Test. Vete a `System Assignments` -> `Cabinet Type` -> `1Player(s)`
+Solución: Entrar en modo Test. Y luego irte a `System Assignments` -> `Cabinet Type` -> `1Player(s)`
 
 ### CAUTION 54
 
@@ -158,7 +158,7 @@ Display: GAME ASSIGNMENTS ARE INCORRECT. SET CORRECTLY IN SYSTEM ASSIGNMENTS OF 
 
 Traducción: La asignación del juego es incorrecta, Selecciona la correcta en el modo test.
 
-Solución: Entra en el modo Test. Vete a `System Assignments` -> `Monitor Type` -> `Vertical`. Esto provocara que el juego se vea de la lado. Por lo que en las opciones de Retroarch, por la orientación de pantalla en  `Vertical`.
+Solución: Entra en el modo Test. Y luego irte a `System Assignments` -> `Monitor Type` -> `Vertical`. Esto provocara que el juego se vea de la lado. Por lo que en las opciones de Retroarch, tendrás que poner la orientación de pantalla en  `Vertical`.
 
 ## Lista de compatibilidad de Atomiswave/Naomi 
-[Click here](https://docs.google.com/spreadsheets/d/1DAFY-dUV4UgJVQ7_f3c-xo9gKSroeOID-f6rQksi0p0)
+[Click aquí](https://docs.google.com/spreadsheets/d/1DAFY-dUV4UgJVQ7_f3c-xo9gKSroeOID-f6rQksi0p0)
