@@ -29,7 +29,8 @@ Y los ficheros correspondientes de la BIOS se deben llamar:
 | dc_flash.bin | Free | 93a9766f14159b403178ac77417c6b68 | e0d202a2 | Hack |
 | dc_boot.bin | Free | d552d8b577faa079e580659cd3517f86 | 558f456e | atreyu187 Hack |
 | dc_flash.bin | Free | 74e3f69c2bb92bc1fc5d9a53dcf6ffe2 | bda0e9aa | atreyu187 Hack |
-* A MAME format BIOS file (naomi.zip) from a recent (post 0.154) MAME build can be used instead of naomi_boot.bin
+
+* Se puede usar un fichero en formato MAME (naomi.zip) de una version de mame reciente (Posterior a 0.154), en vez de usar naomi_boot.bin
 
 ## Dreamcast Roms
 Las rom deben estar en formato `.cdi`, `.gdi`, or `.chd` y se deben guardar en:
@@ -131,30 +132,33 @@ Para ficheros .chd, en los que se haya usado chdman.exe de MAME. Se debe guardar
 En caso, de que no prefiera separar las ROMs de Naomi y Atomiswave en diferentes carpetas. Puedes usar el mismo directorio para ambas. Es decir, que puedes guardar roms de NAOMI en el directorio de Atomiswave y roms de Atomiswave en Naomi.
 
 ## Codigos de Errores
-# PENDIENTE TRADUCIR
 
-If you get an error code during boot, you will need to enter TEST mode. To do this, go to RetroArch RGUI then `Options` and enable `Allow Naomi service buttons`. You can enter TEST mode via L3 button and R3 to cycle thru menu items.
+En caso, de que te de un código de error en el arranque del juego, necesitaras entrar en modo TEST. Para ello vete a la interfaz de retroarch, vete a `Options` y carga `Allow Naomi service buttons`. Ahora podrás entrar en modo TEST y moverte presionando los botones L3 y R3 para moverte en las opciones del menú.
+
 
 ### ERROR 02
 
-Display: THIS GAME IS NOT ACCEPTABLE BY MAIN BOARD.
+Display: THIS GAME IS NOT ACCEPTABLE BY MAIN BOARD. 
 
-Resolution: The game isn't compatible with the USA BIOS, Select `Japan` as the Region in RetroArch RGUI Options.
+Traducción: El juego no es aceptado por la placa base.
+
+Solución:Este juego no es compatible con tu Bios. Por lo que cambia la región en las opciones de Retroarch.
 
 ### CAUTION 51
 
 Display: GAME ASSIGNMENTS ARE INCORRECT. SET CORRECTLY IN SYSTEM ASSIGNMENTS OF TEST MODE.
 
-Resolution: Enter TEST mode. Go to `System Assignments` -> `Cabinet Type` -> `1Player(s)`
+Traducción: La asignación del juego es incorrecta, Selecciona la correcta en el modo test.
+
+Solución: Entrar en modo Test. Vete a `System Assignments` -> `Cabinet Type` -> `1Player(s)`
 
 ### CAUTION 54
 
 Display: GAME ASSIGNMENTS ARE INCORRECT. SET CORRECTLY IN SYSTEM ASSIGNMENTS OF TEST MODE.
 
-Resolution: Enter TEST mode. Go to `System Assignments` -> `Monitor Type` -> `Vertical`. This will cause the game to display sideways, set the Screen Orientation to `Vertical` in RetroArch RGUI Options menu.
+Traducción: La asignación del juego es incorrecta, Selecciona la correcta en el modo test.
 
-## Atomiswave/Naomi Compatibility List
+Solución: Entra en el modo Test. Vete a `System Assignments` -> `Monitor Type` -> `Vertical`. Esto provocara que el juego se vea de la lado. Por lo que en las opciones de Retroarch, por la orientacion de pantalla en  `Vertical`.
 
-The spreadsheet has been updated with BIN and Mame tabs. The BIN tab is outdated. The Mame tab has a list of roms to stay away from as they have issues.
-
+## Lista de compatibilidad de Atomiswave/Naomi 
 [Click here](https://docs.google.com/spreadsheets/d/1DAFY-dUV4UgJVQ7_f3c-xo9gKSroeOID-f6rQksi0p0)
