@@ -40,4 +40,6 @@ Also note that if you are purchasing a device to run EmuELEC we recommend **not*
 # Examples of devices that are not supported:
 * Super Console X (all versions)
 * Retrostation (all versions)
+* Powkiddy (all versions)
+* Anbernic (all versions)
 * Most OGA Clones (RGB10, RK2020, RG351P, etc)
