@@ -15,6 +15,7 @@
 * [Bluetooth](Bluetooth)
   * [Using PS3 Gamepads](Using-PS3-Gamepads)
 * [ROMS on external USB media](ROMS-on-external-USB-media) 
+  * [Mixing ROMS from multiple drives](Mixing-ROMs-from-multiple-drives)
   * [Copy ROMS from external USB/SD to EmuELEC](Copy-ROMS-from-external-USB-SD-to-EmuELEC) 
 * [ROMS on CIFS/SAMBA shares](ROMS-on-CIFS-SAMBA-shares)
 * [Scraping ROMS](How-to-Scrape-Roms)  
