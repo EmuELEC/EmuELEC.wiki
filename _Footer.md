@@ -1,1 +1,1 @@
-hello everyone......which version and dtb is fit for  S905W2 4g RAM???
+.
