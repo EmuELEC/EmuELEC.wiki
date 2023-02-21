@@ -24,7 +24,9 @@ You do not need to create all the folders you are not using.
 
 Connect your USB and restart Emulationstation from the quit menu
 
-Note that is it not posible to have roms in internal and external media.
+Note that it is not posible to have roms on both internal and external medias with just this setup: only ROMs from the external media will be accessible.
+
+If you want to mix ROMs from several medias, be it internal + external, or multiple external, and you're on EmuELEC v4.6 or newer, you can read further on [the next document](https://github.com/EmuELEC/EmuELEC/wiki/Mixing-ROMs-from-multiple-drives) to set up a mixed ROMs storage.
 
 If you did everything right but the external drive is not mounted you can try this:
 
