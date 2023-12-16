@@ -20,7 +20,7 @@ This list is based on the standalone distro, the add-on does not support all pla
 AMIGA|amiberry*, puae, uae4arm|amiga| .zip .uae .adf .dms .fdi .ipf .hdf .hdz .m3u|
 AMSTRADCPC|cap32,crocods|amstradcpc| .dsk .cpc|
 ARCADE|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|arcade, mame| .zip|
-ATARI26000|stella2014|atari2600| .a26 .bin .gz .rom .zip|
+ATARI2600|stella2014|atari2600| .a26 .bin .gz .rom .zip|
 ATARI5200(800)|atari800|atari5200| .7z .a52 .atr .bas .bin .car .dcm .xex .xfd .zip .atr.gz .xfd.gz|
 ATARI7800|prosystem|atari7800| .7z .a78 .bin .zip|
 ATARILYNX|handy, mednafen_lynx|atarilynx|.7z .lnx .zip|
