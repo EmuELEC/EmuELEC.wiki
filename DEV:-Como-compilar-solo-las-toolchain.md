@@ -33,7 +33,7 @@ Una vez que tenga las toolchain que tarda unos 15 minutos en compilarse, dependi
 
 Por ejemplo: `PROJECT=Amlogic-ng ARCH=aarch64 DISTRO=EmuELEC ./scripts/build flycast`
 
-Dando como resultado el núcleo flycast que estará en la carpeta build.xxxxxxxxx/flycast-xxxxxxx
+Dando como resultado el núcleo flycast que estará en la carpeta `build.xxxxxxxxx/install_pkg/flycast-xxxxxxx` 
 
 En este punto, ya podras crear su propio `package.mk` para cualquier nucleo/emulador/programa. Pero no entrare en detalle, ya que depende de lo que quieras compilar. Pero hay un README muy completo (en Ingles) sobre `package.mk` aquí: https://github.com/EmuELEC/EmuELEC/tree/master/packages 
 
