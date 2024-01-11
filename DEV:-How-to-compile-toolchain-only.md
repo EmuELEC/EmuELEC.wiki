@@ -43,7 +43,7 @@ Once you have the toolchain, which takes about 15 minutes to build depending on 
 for example: 
 `PROJECT=Amlogic-ng ARCH=aarch64 DISTRO=EmuELEC ./scripts/build flycast`
 
-resulting core will be in build.xxxxxxxxx/flycast-xxxxxxx folder
+resulting core will be in `build.xxxxxxxxx/install_pkg/flycast-xxxxxxx` folder
 
 At this point you can now create your own package.mk for any core/emulator/program but I won't go into detail as it depends on what you want to compile but there is a very comprehensive README about packages.mk here https://github.com/EmuELEC/EmuELEC/tree/master/packages as well as some templates.  
 
