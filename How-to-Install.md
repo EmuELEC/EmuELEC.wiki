@@ -1,6 +1,6 @@
 You can also check out this how to install video: https://youtu.be/5WfC_pNIBE4
 
-First, make sure you read the [Supported Devices](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Devices) page. For the moment EmuELEC **only** works on Amlogic devices, S905, S912 (only on V3.9 and lower), S905x2, S905x3, S922x, A311D, Odroid-GO Advance, Odroid-GO Super
+First, make sure you read the [Supported Devices](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Devices) page. For the moment EmuELEC **only** works on Amlogic devices, S905, S905x2, S905x3, S922x, A311D, Odroid-GO Advance, Odroid-GO Super
 
 This is a very quick and rough guide to get you started.
 
@@ -25,7 +25,6 @@ DO NOT USE A DTB FROM AN OLDER VERSION OR FROM ANY OTHER DISTRO!
 * Amlogic S905X = p212
 * Amlogic S905D = p230/231
 * Amlogic S905W  = p281
-* Amlogic S912 = q200/q201 (Only in version v3.9 or lower)
 * Amlogic S905X3 = sm1_s905x3
 
 Note: You can find more information about the DTB that you need by running android and Terminal Emulator type: 
@@ -47,9 +46,8 @@ You can also read this post on the CoreELEC forum for alternative instructions. 
 
 Please copy your game ROM files and media for ports such as Doom, Quake, XRick etc to the correct locations as shown in [Supported Platforms And Correct Rom Path](https://github.com/EmuELEC/EmuELEC/wiki/Supported-Platforms-And--Correct-Rom-Path). Note that ports will often require copyrighted media to function and these are not distributed with EmuELEC, you must transfer these from your own copy of the game (e.g. Doom WAD files).
 
-# Pandora's Key 7 
+# s912/Pandora
 
-If you want to install EmuELEC on Pandora's Key 7 (Amlogic S912) follow this tutorial:
-http://www.emuline.org/topic/1436-tuto-modding-of-s912-based-pandora%C2%B4s-key-7-treasure-3d-and-clones/
+While s912 still works on v3.9 and lower, no support will be given, it is highly recommended to NOT use EmuELEC on s912. 
 
 
