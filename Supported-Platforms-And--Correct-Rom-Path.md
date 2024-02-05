@@ -157,9 +157,9 @@ Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
 
 | Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
 |--|-|-|--|---|
-Capcom PlaySystem 1|arcade|AdvanceMame|cps1|.7z .zip
-Capcom PlaySystem 2|arcade|AdvanceMame|cps2|.7z .zip
-Capcom PlaySystem 3|arcade|AdvanceMame|cps3|.7z .zip
+Capcom PlaySystem 1|arcade|fbneo (default), AdvanceMame, mame2003_plus, mame2010, mame2016, fbalpha2012, FbneoSA|cps1|.7z .zip
+Capcom PlaySystem 2|arcade|fbneo (default), AdvanceMame, mame2003_plus, mame2010, mame2016, fbalpha2012, FbneoSA|cps2|.7z .zip
+Capcom PlaySystem 3|arcade|fbneo (default), AdvanceMame, mame2003_plus, mame2010, mame2016, fbalpha2012, FbneoSA|cps3|.7z .zip
 Near's Super Nintendo MSU1|snes|snes9x|snesmsu1|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
 Nintendo Entertainment System Hacks|nes|nestopia (default), fceumm, fceumm_mod, mesen|nesh|.7z .nes .nesm .unf .unif .zip
 Nintendo Game Boy Advance hacks|gba|mgba (default), gpsp, vbam, vba_next|gbah|.7z .gba .zip
@@ -167,7 +167,7 @@ Nintendo Game Boy Color Hacks|gbc|gambatte (default), gearboy, mesen-s***, mgba,
 Nintendo Game Boy Hacks|gb|gambatte (default), gearboy, mesen-s***, mgba, tgbdual, vbam, vba_next|gbh|.7z .gb .zip
 Nintendo Super Nintendo Hacks|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010|snesh|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
 Sega Game Gear Hacks|gamegear|gearsystem (default), genesis_plus_gx, picodrive|gamegearh|.7z .bin .gg .zip
-Sega Genesis Hacks|genesis|genesis_plus_gx|genh|.68k .7z .bin .gen .md .sg .sgd .smd .zip
+Sega Genesis Hacks|genesis|genesis_plus_gx (default), genesis_plus_gx_wide, picodrive``````|genh|.68k .7z .bin .gen .md .sg .sgd .smd .zip
 Sega Mega Drive Japan|megadrive|genesis_plus_gx (default), genesis_plus_gx_wide, picodrive|megadrive-japan|.68k .7z .bin .gen .md .sg .sgd .smd .zip
 Sega Mega Drive MSU|megadrive|genesis_plus_gx_wide (default), genesis_plus_gx|megadrivemsu|.7z .bin .gen .md .sg .smd .zip
 
