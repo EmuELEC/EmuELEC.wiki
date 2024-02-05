@@ -13,108 +13,166 @@ You will also find the correct extensions, almost all cores support .zip and .7z
 This list is based on the standalone distro, the add-on does not support all platforms listed here, more info will be added soon.
 
 
-| Platform  |  Core/Emu  | ROM Path  |  Extension | 
-|-|-|--|---|
-2048| 2048|
-3DO|opera|3do| .bin .chd .cue .iso .zip .7z|
-AMIGA|AMIBERRY, puae, uae4arm_32b|amiga| .adf .adz .dms .hdf .ipf .lha .m3u .uae .zip|
-AMIGACD32|AMIBERRY, puae, uae4arm_32b|amigacd32| .cue .hdf .iso .lha .zip|
-AMSTRADCPC|cap32|amstradcpc|.cdt .dsk .m3u .sna .tap .voc .zip .7z|
-AMSTRADGX4000|cap32|amstradgx4000|.cdt .cpr .dsk .m3u .sna .tap .voc .zip|
-ARCADE|mame2003_plus, mame2010, mame2016, AdvanceMame, FbneoSA, fbalpha2012, fbneo|arcade, fbneo, mame| .zip .7z|
-ATARI2600|stella, STELLASA|atari2600|.a26 .bin .zip .7z|
-ATARI5200|a5200, atari800|atari5200| .a52 .atr .atx .bin .cas .cdm .rom .xfd .xex .zip .7z|
-ATARI7800|prosystem|atari7800| .a78 .bin .zip .7z|
-ATARI800|atari800|atari800| .a52 .atr .atx .bin .cas .cdm .rom .xfd .xex .zip .7z|
-ATARILYNX|handy, mednafen_lynx|atarilynx| .lnx .zip .7z|
-ATARIST|hatari, HATARISA|atarist| .dim .ipf .m3u .msa .st .stx .zip .7z|
-ATOMISWAVE|flycast, flycastsa, flycast_32b|atomiswave| .bin .dat .lst .zip .7z|
-BANDAI WONDERSWAN|mednafen_wswan|wonderswan| .ws .zip .7z|
-BANDAI WONDERSWAN COLOR|mednafen_wswan|wonderswancolor| .wsc .zip .7z|
-C16/Plus4|vice_xplus4|c16| .d64 .g64 .t64 .x64 .zip|
-C64|vice_x64, vice_x64sc|c64| .crt .d64 .m3u .prg .t64 .tap .zip .7z|
-C128|vice_x128|c128| .crt .d64 .g64 .m3u .prg .t64 .x64 .zip .7z|
-CANNONBALL|cannonball|ports/cannonball |.game .88|
-CAVESTORY|nxengine| ports/CaveStory|.exe|
-CDI|same_cdi|cdi| .chd .iso|
-CHAILOVE|chailove| n/a |.chai .chailove|
-COLECO|bluemsx, gearcoleco|coleco| .bin .col .rom .zip .7z|
-DAPHNE|HYPSEUS|daphne| .daphne|
-DOOM|prboom| ports/doom |.wad .pwad .iwad|
-DOOM 2|prboom| ports/doom2 |.wad .pwad .iwad|
-EASYRPG|easyrpg|easyrpg| .ldb|
-FLASHBACK|reminiscence| ports/reminiscence |.map .aba .seq lev|
-FREEJ2ME|freej2me|freej2me| .jar|
-GAMEANDWATCH|gw|gameandwatch| .mgw .zip .7z|
-GMLOADER|gmlaoder| ports/gmloader| .apk .zip|
-INTELLIVISION|freeintv, jzintv|intellivision| .bin .int .rom .zip .7z|
-KARAOKE|pocketcdg|karaoke| .cdg|
-MICROSOFT MSX|bluemsx, fmsx|msx| .cas .dsk .mx1 .mx2 .m3u .rom .zip .7z|
-MICROSOFT MSX2|bluemsx, fmsx|msx2| .cas .dsk .mx1 .mx2 .m3u .rom .zip .7z|
-NEC PC 8800|lr-quasi88| pc88| .d88 .88d .cmt .t88|
-NEC PC 9800|nekop2, np2kai|pc98| d88 .d98 .88d .98d .fdi .xdf .hdm .dup .2hd .tfd .hdi .thd .nhd .hdd .fdd .cmd .hdn .zip|
-NEC PCENGINE|mednafen_pce_fast, mednafen_supergrafx|pcengine| .7z .ccd .chd .cue .pce .zip|
-NEC PCFX|mednafen_pcfx|pcfx| .img .iso .ccd .cue| .img .iso .ccd .cue|
-NEC SGFX|mednafen_pce_fast, mednafen_supergrafx|sgfx| .7z .ccd .chd .cue .pce .zip|
-NEC TG16|mednafen_pce_fast, mednafen_supergrafx|tg16| .7z .ccd .chd .cue .pce .zip|
-NEC TG16CD|mednafen_pce_fast, mednafen_supergrafx|tg16cd| .pce .cue .ccd .iso .img .bin .chd|
-NINTENDO FAMICOM|fceumm, nestopia, quicknes|famicom| .nes .fds .unf .unif|
-NINTENDO FDS|nestopia, fceumm, fceumm_mod, mesen|fds| .fds .zip .7z|
-NINTENDO GAMEBOY|gambatte, mgba, tgbdual, gearboy, sameboy|gb| .7z .gb .zip|
-NINTENDO GAME BOY ADVANCE|mgba, gpsp, vba_next, vbam|gba| .7z .gba .zip|
-NINTENDO GBC|gambatte, mgba, tgbdual, gearboy, sameboy|gbc| .7z .gbc .zip|
-NINTENDO N64|m64p, mupen64plus, mupen64plus_next, parallel_n64|n64| .z64 .n64 .v64|
-NINTENDO NDS|drastic* (needs to be installed by user)|nds| .nds .zip|
-NINTENDO NES|fceumm,nestopia|nes| .7z .fds .nes .zip|
-NINTENDO SNES|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|snes| .7z .bin .bs .fig .mgd .sfc .smc .swc .zip|
-NINTENDO SFC|snes9x2002, snes9x2005, snes9x2005_plus, snes9x2010,snes9x|sfc| .7z .bin .bs .fig .mgd .sfc .smc .swc .zip|
-NINTENDO VIRTUALBOY|mednafen_vb|virtualboy| .vb .vboy .bin|
-OPENBOR|openbor*|openbor| .pak|
-VIDEOPAC ODYSSEY 2|o2em|videopac| .bin|
-PC|dosbox|pc| .com .sh .bat .exe .conf|
-PICO-8|pico8|pico-8|.png .p8|
-QUAKE|tyrquake|ports/quake|.pak|
-RICKDANGEROUS|xrick|ports/xrick| .zip|
-SEGA DREAMCAST|flycast, flycastsa, flycast_32b|dreamcast| .cdi .chd .gdi .m3u .zip .7z|
-SEGA GAMEGEAR|genesis_plus_gx|gamegear| .7z .bin .gg .sms .zip|
-SEGA GENESIS|genesis_plus_gx, picodrive|genesis| .7z .bin .gen .md .sg .smd .zip|
-SEGA NAOMI|flycast|naomi| .zip|
-SEGA MASTERSYSTEM|genesis_plus_gx, masterboy, picodrive|mastersystem| .7z .bin .sms .zip|
-SEGA MEGADRIVE|genesis_plus_gx, picodrive|megadrive| .7z .bin .gen .md .sg .smd .zip||
-SEGA 32X|picodrive|sega32x|.32x .7z .bin .md .smd .zip|
-SEGA SATURN**|yabasanshiro|saturn|.bin .cue .iso .chd .mdf|
-SEGACD|genesis_plus_gx, picodrive|segacd| .bin .chd .cue .iso|
-SEGA SG-1000|genesis_plus_gx|sg-1000|.7z .bin .sg .zip|
-SNK NEOCD|libneocd,fbneo|neocd| .cue .bin|
-SNK NEO-GEO|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|neogeo| .zip|
-SNK NGP|mednafen_ngp|ngp|.7z .ngp .zip|
-SNK NGPC|mednafen_ngp|ngpc|.7z .ngc .zip|
-SONY PSP|PPSSPPSDL*, ppsspp|psp| .cso .iso .pbp|
-SONY PSX|pcsx_rearmed|psx| .cue .cbn .chd .img .iso .m3u .mdf .pbp .toc .z .znx|
-SCUMMVM|scummvm|scummvm| .scummvm
-UZEBOX|uzem| |.uze|
-VECTREX|vecx|vectrex| .7z .bin .gam .vec .zip|
-SHARP X68000|px68k|x68000| .dim, .m3u|
-|ZX81|81|zx81|.p .tzx .t81|
-|ZXSPECTRUM|fuse|zxspectrum| .sna .szx .z80 .tap .tzx .gz .udi .mgt .img .trd .scl .dsk|
+| Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
+|--|-|-|--|---|
+Amstrad CPC|amstradcpc|cap32|amstradcpc|.7z .cdt .dsk .m3u .sna .tap .voc .zip
+Amstrad GX4000|amstradgx4000|cap32|amstradgx4000|.cdt .cpr .dsk .m3u .sna .tap .voc .zip
+Arcade|arcade|mame2003_plus (default), AdvanceMame, mame2010, mame2016, fbalpha2012, fbneo, FbneoSA|arcade|.7z .zip
+Arcade MAME|arcade|mame2003_plus (default), AdvanceMame, mame2010, mame2016, fbalpha2012, fbneo, FbneoSA|mame|.7z .zip
+Atari 2600|atari2600|Stella (default), STELLASA|atari2600|.7z .a26 .bin .zip 
+Atari 5200|atari5200|a5200 (default), atari800|atari5200|.7z .a52 .atr .atx .bin .cas .cdm .rom .xex .xfd .zip
+Atari 7800|atari7800|prosystem|atari7800|.7z .a78 .bin .zip
+Atari 800|atari800|atari800|atari800|.7z .a52 .atr .atx .bin .cas .cdm .rom .xex .xfd .zip
+Atari Lynx|atarilynx|handy (default), mednafen_lynx|atarilynx|.7z .lnx .zip
+Atari ST|atarist|hatari (default), HATARISA|atarist|.7z .dim .ipf .m3u .msa .st .stx .zip
+Atomiswave|atomiswave|flycast (default), flycastsa, flycast_32b|atomiswave|.7z .bin .dat .lst .zip
+Bandai Wonderswan|wonderswan|mednafen_wswan|wonderswan|.7z .ws .zip
+Bandai Wonderswan Color|wonderswancolor|mednafen_wswan|wonderswancolor|.7z .wsc .zip
+ColecoVision|colecovision|bluemsx (default), gearcoleco|coleco|.7z .bin .col .rom .zip
+Commodore 128|c128|vice_x128|c128|.7z .crt .d64 .g64 .m3u .prg .t64 .x64 .zip
+Commodore 64|c64|vice_x64 (default), vice_x64sc|c64|.7z .crt .d64 .m3u .prg .t64 .tap .zip
+Commodore Amiga|amiga|AMIBERRY* (default), puae, uae4arm_32b|amiga|.adf .adz .dms .hdf .ipf .lha .m3u .uae .zip
+Commodore Amiga CD 32|amigacd32|AMIBERRY* (default), puae, uae4arm_32b|amigacd32|.cue .hdf .iso .lha .zip
+Commodore Plus4|c16|vice_xplus4|c16|.d64 .g64 .t64 .x64 .zip
+Commodore Vic 20|vic20|vice_xvic|vic20|.d64 .g64 .t64 .x64 .zip
+Daphne|daphne|HYPSEUS (default), daphne|daphne|.daphne
+DOS x86|pc|dosbox_pure (default), DOSBOXSDL2, dosbox_svn|pc|.bat .com .exe .sh .zip
+EasyRPG|easyrpg|easyrpg|easyrpg|.ldb
+Final Burn Neo|arcade|fbneo (default), fbalpha2012, FbneoSA, mame2003_plus|fbneo|.7z .zip
+Java Games|freej2me|freej2me|freej2me|.jar
+Karaoke|karaoke|pocketcdg|karaoke|.cdg
+Magnavox Odyssey 2|odyssey2|o2em|odyssey|.7z .bin .zip
+Mattel Intellivision|intellivision|freeintv (default), jzintv|intellivision|.7z .bin .int .rom .zip
+Media Player|mplayer|ffplay, mpv|mplayer|.avi .m3u .mkv .mp4 .mov .mpg .sh .twi .wmv .ytb
+Milton Bradley Vectrex|vectrex|vecx|vectrex|.7z .bin .gam .vec .zip
+MSX|msx|bluemsx (default), fmsx|msx|.7z .cas .dsk .m3u .mx1 .mx2 .rom .zip
+MSX2|msx|bluemsx (default), fmsx|msx2|.7z .cas .dsk .m3u .mx1 .mx2 .rom .zip
+NEC PC-9800|pc98|np2kai (default), nekop2|pc98|.2hd .88d .98d .d88 .d98 .dup .fdd .fdi .hdd .hdi .hdm .hdn .nhd .tfd .thd .xdf .zip
+NEC PC-Engine|pcengine|mednafen_pce_fast (default), mednafen_supergrafx|pcengine|.7z .bin .pce .zip
+NEC PC-Engine CD|pcenginecd|mednafen_pce_fast (default), mednafen_supergrafx|pcenginecd|.7z .bin .ccd .chd .cue .img .iso .pce .zip
+NEC PC-FX|pcfx|mednafen_pcfx|pcfx|.ccd .chd .cue .toc .zip
+NEC Super Grafx|supergrafx|mednafen_supergrafx (default), mednafen_pce_fast|sgfx|.7z .ccd .chd .cue .pce .sgx .zip
+NEC TurboGrafx 16|pcengine|mednafen_pce_fast (default), mednafen_supergrafx|tg16|.7z .bin .pce .zip
+NEC TurboGrafx 16-CD|pcenginecd|mednafen_pce_fast (default), mednafen_supergrafx|tg16cd|.7z .bin .ccd .chd .cue .img .iso .pce .zip
+Nintendo 64|n64|mupen64plus_next (default), glide64mk2, mupen64plus_32b, mupen64plus_next_alt, parallel_n64_32b, rice|n64|.7z .n64 .v64 .z64 .zip
+Nintendo DS|nds|drastic* (needs to be installed by user)|nds|.nds .zip
+Nintendo Entertainment System|nes|nestopia (default), fceumm, fceumm_mod, mesen|nes|.7z .nes .nesm .unf .unif .zip
+Nintendo Famicom|nes|nestopia (default), fceumm, fceumm_mod, mesen|famicom|.7z .nes .nesm .unf .unif .zip
+Nintendo Famicom Disk System|fds|nestopia (default), fceumm, fceumm_mod, mesen|fds|.7z .fds .zip
+Nintendo Game and Watch|gameandwatch|gw|gameandwatch|.7z .mgw .zip
+Nintendo Game Boy|gb|gambatte (default), gearboy, mesen-s***, mgba, tgbdual, vbam, vba_next|gb|.7z .gb .zip
+Nintendo Game Boy Advance|gba|mgba (default), gpsp, vbam, vba_next|gba|.7z .gba .zip
+Nintendo Game Boy Color|gbc|gambatte (default), gearboy, mesen-s***, mgba, tgbdual, vbam, vba_next|gbc|.7z .gb .gbc .zip
+Nintendo GameCube|gc|dolphin|gamecube|.ciso .gcm .gcz .iso .rvz .wbfs
+Nintendo Super Famicom|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010|sfc|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
+Nintendo Super Nintendo|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010|snes|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
+Nintendo Virtual Boy|virtualboy|mednafen_vb|virtualboy|.7z .vb .zip
+Nintendo Wii|wii|dolphin|wii|.ciso .gcm .gcz .iso .rvz .wad .wbfs
+Panasonic 3DO|3do|opera|3do|.7z .bin .chd .cue .iso .zip
+Philips VideoPac|videopac|o2em|videopac|.bin
+Phillips CDI|cdi|same_cdi|cdi|.chd .iso
+PICO-8 fantasy console|pico8|Pico-8 (default), fake08|pico-8|.p8 .png
+Pokemon Mini|pokemini|pokemini|pokemini|.7z .min .zip
+ScummVM|pc|SCUMMVMSA (default), scummvm|scummvm|.scummvm
+Sega 32X|sega32x|picodrive|sega32x|.32x .32X .7z .bin .md .smd .zip
+Sega CD|segacd|genesis_plus_gx (default), picodrive|segacd|.7z .chd .cue .m3u .iso .zip
+Sega Dreamcast|dreamcast|flycast (default), flycastsa, flycast_32b|dreamcast|.7z .chd .cdi .gdi .m3u .zip
+Sega Game Gear|gamegear|gearsystem (default), genesis_plus_gx, picodrive|gamegear|.7z .bin .gg .zip
+Sega Genesis|genesis|genesis_plus_gx (default), genesis_plus_gx_wide, picodrive|genesis|.68k .7z .bin .gen .md .sg .sgd .smd .zip
+Sega Master System|mastersystem|gearsystem (default), genesis_plus_gx, picodrive|mastersystem|.7z .bin .sms .zip
+Sega Mega Drive|megadrive|genesis_plus_gx (default), genesis_plus_gx_wide, picodrive|megadrive|.68k .7z .bin .gen .md .sg .sgd .smd .zip
+Sega Naomi|naomi|flycast (default), flycastsa, flycast_32b|naomi|.7z .bin .dat .lst .zip
+Sega Saturn**|saturn|yabasanshiroSA|saturn|.bin .chd .cue .iso .mds .zip
+Sega SC-3000|sc-3000|bluemsx|sc-3000|.7z .bin .sg .zip
+Sega SG-1000|sg-1000|gearsystem (default), genesis_plus_gx, picodrive|sg-1000|.7z .bin .sg .zip
+Sharp X68000|x68000|px68k|x68000|.2hd .7z .88d .cmd .d88 .dim .dup .hdf .hdm .img .m3u .xdf .zip
+Sinclair ZX Spectrum|zxspectrum|fuse|zxspectrum|.7z .rzx .scl .tap .trd .tzx .z80 .zip
+Sinclair ZX81|zx81|81|zx81|.7z .p .tzx .zip
+SNK Neo-Geo|neogeo|fbneo|neogeo|.7z .zip
+SNK Neo-Geo CD|neogeocd|neocd|neocd|.7z .chd .cue .iso .zip
+SNK Neo-Geo Pocket|ngp|mednafen_ngp|ngp|.7z .ngp .zip
+SNK Neo-Geo Pocket Color|ngpc|mednafen_ngp|ngpc|.7z .ngpc .zip
+Solarus|solarus|solarus|solarus|.solarus
+Sony Playstation|psx|pcsx_rearmed_32b (default), duckstation, pcsx_rearmed, swanstation|psx|.7z .bin .cbn .ccd .chd .cue .img .m3u .mdf .pbp .toc .zip
+Sony Playstation Portable|psp|PPSSPPSDL* (default). Ppsspp|psp|.cso .iso .pbp
+Sony Playstation Portable Minis|psp|PPSSPPSDL* (default). Ppsspp|pspminis|.cso .iso .pbp
+Supervision|supervision|potator|supervision|.7z .bin .sv .zip
+TIC-80|tic-80|tic80|tic-80|.tic
+uzebox|uzebox|uzem|uzebox|.hex .uze
+
+
+
+## PORTS
+
+| Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
+|--|-|-|--|---|
+2048|2048|||
+Abuse||||
+Bermuda Syndrome|||ports/bermuda|
+Blake Stone|||ports/bstone/aog|
+Blake Stone Planet Strike|||ports/bstone/ps|
+Cannonball|cannonball||ports/cannonball|.88 .game
+Cave Story|nxengine||ports/CaveStory|.exe
+Cdogs-sdl|||ports/cdogs-sdl|
+Chailove|chailove||n/a|.chai .chailove
+Commander Keen|||ports/cgenius|
+Diablo|devilutionx||ports/diablo|.mpq
+Diablo Hellfire|devilutionx||ports/diablo|.mpq
+Dinothawr|||ports/dinothawr|.game
+Doom||Chocolate-Doom (default), LZDoom, prboom|ports/doom|.iwad .pwad .wad
+Doom 2||Chocolate-Doom (default), LZDoom, prboom|ports/doom2|.iwad .pwad .wad
+Duke Nukem|||ports/eduke|
+Flashback|reminiscence||ports/reminiscence|.aba .map .seq lev
+Gamemaker Loader|gmloader|gmloader|ports/gmloader|.apk .zip
+Half-Life||||
+Heart of Darkness|||ports/hode|
+Heroes of Might and Magic II|||ports/fheroes2|
+Hurrican|||ports/hurrican/data|
+Hydra Castle Labyrinth||||
+Mr. Boom||||
+OpenBOR|openbor|OPENBOR*|openbor|.pak
+OpenJazz****|||ports/openjazz|
+OpenTyrian||||
+Prince of Persia||||
+Quake|tyrquake||ports/quake|.pak
+Rick Dangerous|xrick||ports/xrick|.zip
+RigelEngine|||ports/rigelengine|
+Shovel Knight||||
+Sonic 1|||ports/sonic1|
+Sonic 2|||ports/sonic2|
+Sonic CD|||ports/soniccd|
+Sonic Mania|||ports/sonicmania|.so
+Sorr|||ports/sorr|.dat
+Supermariowar|||ports/smw/data|
+SuperTux|||ports/supertux|
+SuperTuxKart|||ports/supertuxkart|
+TMNTSR|||ports/tmntsr|.exe
+VVVVVV||||
+Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
+
+
 
 ## COLLECTIONS
 
-*FOR THESE THE EXTENSIONS ARE THE SAME AS THE OTHERS ABOVE FOR EACH PLATFORM*
 
-| Platform |  Core/Emu  | ROM Path  |
-|---|---|---|
-CPS1|fbneo|cps1
-CPS2|fbneo|cps2
-CPS3|AdvMame, fba4arm, fbneo, mame2003_plus, mame2010, mame2015|cps3
-GAMEGEAR HACKS|genesis_plus_gx|gamegearh
-GB HACKS|gambatte, mgba, tgbdual, gearboy, sameboy|gbh
-GBA HACKS|mgba, gpsp, vba_next, vbam|gbah
-GENESIS HACKS|genesis_plus_gx, picodrive|genh
-MEGADRIVE-JAPAN|genesis_plus_gx, picodrive|megadrive-japan
-NES HACKS|fceumm,nestopia|nesh
-SNES HACKS|fceumm,nestopia|snesh
- 
+| Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
+|--|-|-|--|---|
+Capcom PlaySystem 1|arcade|AdvanceMame|cps1|.7z .zip
+Capcom PlaySystem 2|arcade|AdvanceMame|cps2|.7z .zip
+Capcom PlaySystem 3|arcade|AdvanceMame|cps3|.7z .zip
+Near's Super Nintendo MSU1|snes|snes9x|snesmsu1|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
+Nintendo Entertainment System Hacks|nes|nestopia (default), fceumm, fceumm_mod, mesen|nesh|.7z .nes .nesm .unf .unif .zip
+Nintendo Game Boy Advance hacks|gba|mgba (default), gpsp, vbam, vba_next|gbah|.7z .gba .zip
+Nintendo Game Boy Color Hacks|gbc|gambatte (default), gearboy, mesen-s***, mgba, tgbdual, vbam, vba_next|gbch|.7z .gb .gbc .zip
+Nintendo Game Boy Hacks|gb|gambatte (default), gearboy, mesen-s***, mgba, tgbdual, vbam, vba_next|gbh|.7z .gb .zip
+Nintendo Super Nintendo Hacks|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010|snesh|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
+Sega Game Gear Hacks|gamegear|gearsystem (default), genesis_plus_gx, picodrive|gamegearh|.7z .bin .gg .zip
+Sega Genesis Hacks|genesis|genesis_plus_gx|genh|.68k .7z .bin .gen .md .sg .sgd .smd .zip
+Sega Mega Drive Japan|megadrive|genesis_plus_gx (default), genesis_plus_gx_wide, picodrive|megadrive-japan|.68k .7z .bin .gen .md .sg .sgd .smd .zip
+Sega Mega Drive MSU|megadrive|genesis_plus_gx_wide (default), genesis_plus_gx|megadrivemsu|.7z .bin .gen .md .sg .smd .zip
+
+
+
 ## BIOS 
 Some platforms need bios files, these should go in /storage/roms/bios
 (A list of needed bios needs to be compiled)
@@ -122,9 +180,7 @@ Some platforms need bios files, these should go in /storage/roms/bios
 **WHAT DOESN'T RUN (maybe never will, but hopeful?)**
 * PS2
 * PS3
-* GAMECUBE
 * 3DS
-* WII (any)
 * XBOX (any)|
 * ANYTHING NEWER
 
@@ -134,3 +190,5 @@ https://docs.google.com/spreadsheets/d/1T962LmL0ci7Hs88TZT3iMtqdvzug4tL3ayTb0uox
 
 *Does not run on S912/PK7 boards  
 ** Only works on Amlogic-NG (S905x2, S905x3, S922x, A311D)
+*** Only available om S922x
+**** Only available on ODROID-GO Advance & GameForce
