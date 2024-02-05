@@ -190,5 +190,6 @@ https://docs.google.com/spreadsheets/d/1T962LmL0ci7Hs88TZT3iMtqdvzug4tL3ayTb0uox
 
 *Does not run on S912/PK7 boards  
 ** Only works on Amlogic-NG (S905x2, S905x3, S922x, A311D)
-*** Only available om S922x
+*** Only available on S922x
 **** Only available on ODROID-GO Advance & GameForce
+
