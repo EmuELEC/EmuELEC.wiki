@@ -9,10 +9,6 @@ Every platform needs to have the correct folder structure inside the base path (
 
 You will also find the correct extensions, almost all cores support .zip and .7z files as well as those listed.
    
-**ADD-ON NOTE**  
-This list is based on the standalone distro, the add-on does not support all platforms listed here, more info will be added soon.
-
-
 | Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
 |--|-|-|--|---|
 Amstrad CPC|amstradcpc|cap32|amstradcpc|.7z .cdt .dsk .m3u .sna .tap .voc .zip
