@@ -1,7 +1,5 @@
-# This list is outdated, there are some missing systems and incorrect paths, use it as reference only, it will be updated ASAP but as of right now if you have any doubts please use Discord to ask for help.
+# This list is up to date as of the latest release (4.6),  if you have any questions please use Discord to ask for help.
 
-
-This is an incomplete list of supported platforms and the emulators/cores to run them, it will be updated regularly.
 
 Note that because of lack of time, not all of these platforms have been thoroughly tested, help is always appreciated if you want to test them and report back!
 
@@ -84,8 +82,8 @@ Sega SG-1000|sg-1000|gearsystem (default), genesis_plus_gx, picodrive|sg-1000|.7
 Sharp X68000|x68000|px68k|x68000|.2hd .7z .88d .cmd .d88 .dim .dup .hdf .hdm .img .m3u .xdf .zip
 Sinclair ZX Spectrum|zxspectrum|fuse|zxspectrum|.7z .rzx .scl .tap .trd .tzx .z80 .zip
 Sinclair ZX81|zx81|81|zx81|.7z .p .tzx .zip
-SNK Neo-Geo|neogeo|fbneo|neogeo|.7z .zip
-SNK Neo-Geo CD|neogeocd|neocd|neocd|.7z .chd .cue .iso .zip
+SNK Neo-Geo|neogeo|fbneo (default), fbalpha2012, mame2003_plus|neogeo|.7z .zip
+SNK Neo-Geo CD|neogeocd (default), fbneo|neocd|neocd|.7z .chd .cue .iso .zip
 SNK Neo-Geo Pocket|ngp|mednafen_ngp|ngp|.7z .ngp .zip
 SNK Neo-Geo Pocket Color|ngpc|mednafen_ngp|ngpc|.7z .ngpc .zip
 Solarus|solarus|solarus|solarus|.solarus
@@ -177,7 +175,7 @@ Some platforms need bios files, these should go in /storage/roms/bios
 * PS2
 * PS3
 * 3DS
-* XBOX (any)|
+* XBOX (any)
 * ANYTHING NEWER
 
 You can also view this (WIP) spreadsheet with information for each core, as well as if it requires BIOS or not.
@@ -185,7 +183,6 @@ You can also view this (WIP) spreadsheet with information for each core, as well
 https://docs.google.com/spreadsheets/d/1T962LmL0ci7Hs88TZT3iMtqdvzug4tL3ayTb0uoxijQ
 
 *Does not run on S912/PK7 boards  
-** Only works on Amlogic-NG (S905x2, S905x3, S922x, A311D)
-*** Only available on S922x
-**** Only available on ODROID-GO Advance & GameForce
-
+** Only works on Amlogic-NG (S905x2, S905x3, S922x, A311D)  
+*** Only available on S922x  
+**** Only available on ODROID-GO Advance & GameForce  
