@@ -83,7 +83,7 @@ Sharp X68000|x68000|px68k|x68000|.2hd .7z .88d .cmd .d88 .dim .dup .hdf .hdm .im
 Sinclair ZX Spectrum|zxspectrum|fuse|zxspectrum|.7z .rzx .scl .tap .trd .tzx .z80 .zip
 Sinclair ZX81|zx81|81|zx81|.7z .p .tzx .zip
 SNK Neo-Geo|neogeo|fbneo (default), fbalpha2012, mame2003_plus|neogeo|.7z .zip
-SNK Neo-Geo CD|neogeocd (default), fbneo|neocd|neocd|.7z .chd .cue .iso .zip
+SNK Neo-Geo CD|neogeocd|neocd (default), fbneo|neocd|.7z .chd .cue .iso .zip
 SNK Neo-Geo Pocket|ngp|mednafen_ngp|ngp|.7z .ngp .zip
 SNK Neo-Geo Pocket Color|ngpc|mednafen_ngp|ngpc|.7z .ngpc .zip
 Solarus|solarus|solarus|solarus|.solarus
