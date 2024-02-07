@@ -4,73 +4,73 @@ This is a list of needed bios and paths (as of v4.6), note that in some cases no
 
 ```
 Atari 5200:	
-281f20ea4320404ec820fb7ec0693b38	/storage/roms//storage/roms/bios/5200.rom
+281f20ea4320404ec820fb7ec0693b38	/storage/roms/bios/5200.rom
 	
 Atari 800:	
-06daac977823773a3eea3422fd26a703	/storage/roms//storage/roms/bios/ATARIXL.ROM
-0bac0c6a50104045d902df4503a4c30b	/storage/roms//storage/roms/bios/ATARIBAS.ROM
-eb1f32f5d9f382db1bbfb8d7f9cb343a	/storage/roms//storage/roms/bios/ATARIOSA.ROM
-a3e8d617c95d08031fe1b20d541434b2	/storage/roms//storage/roms/bios/ATARIOSB.ROM
+06daac977823773a3eea3422fd26a703	/storage/roms/bios/ATARIXL.ROM
+0bac0c6a50104045d902df4503a4c30b	/storage/roms/bios/ATARIBAS.ROM
+eb1f32f5d9f382db1bbfb8d7f9cb343a	/storage/roms/bios/ATARIOSA.ROM
+a3e8d617c95d08031fe1b20d541434b2	/storage/roms/bios/ATARIOSB.ROM
 	
 Atari 7800:	
-0763f1ffb006ddbe32e52d497ee848ae	/storage/roms//storage/roms/bios/7800 BIOS (U).rom
+0763f1ffb006ddbe32e52d497ee848ae	/storage/roms/bios/7800 BIOS (U).rom
 	
 Atari Lynx:	
-fcd403db69f54290b51035d82f835e7b	/storage/roms//storage/roms/bios/lynxboot.img
+fcd403db69f54290b51035d82f835e7b	/storage/roms/bios/lynxboot.img
 	
 Atari ST:	
-b2a8570de2e850c5acf81cb80512d9f6	/storage/roms//storage/roms/bios/tos.img
+b2a8570de2e850c5acf81cb80512d9f6	/storage/roms/bios/tos.img
 	
-Atomiswave:
+Atomiswave:	
 0ec5ae5b5a5c4959fa8b43fcf8687f7c	/storage/roms/bios/dc/awbios.zip
 	
-ColecoVision:
-/storage/roms//storage/roms/bios/Databases/colecodb.xml	
-/storage/roms//storage/roms/bios/Machines/COL - Bit Corporation Dina/config.ini	
-1de922acdd742d31349c2801e9768c35	/storage/roms//storage/roms/bios/Machines/COL - Bit Corporation Dina/czz50-1.rom
-72b089dc55b7fe7ffb5028f365e8c045	/storage/roms//storage/roms/bios/Machines/COL - Bit Corporation Dina/czz50-2.rom
-2c66f5911e5b42b8ebe113403548eee7	/storage/roms//storage/roms/bios/Machines/COL - ColecoVision/coleco.rom
-/storage/roms//storage/roms/bios/Machines/COL - ColecoVision/config.ini	
-2c66f5911e5b42b8ebe113403548eee7	/storage/roms//storage/roms/bios/Machines/COL - ColecoVision with Opcode Memory Extension/coleco.rom
-/storage/roms//storage/roms/bios/Machines/COL - ColecoVision with Opcode Memory Extension/config.ini	
-/storage/roms//storage/roms/bios/Machines/COL - Spectravideo SVI-603 Coleco/config.ini	
-c60a2e85572c0ccb69505a7646d5c1b6	/storage/roms//storage/roms/bios/Machines/COL - Spectravideo SVI-603 Coleco/SVI603.ROM
+ColecoVision:	
+/storage/roms/bios/Databases/colecodb.xml	
+/storage/roms/bios/Machines/COL - Bit Corporation Dina/config.ini	
+1de922acdd742d31349c2801e9768c35	/storage/roms/bios/Machines/COL - Bit Corporation Dina/czz50-1.rom
+72b089dc55b7fe7ffb5028f365e8c045	/storage/roms/bios/Machines/COL - Bit Corporation Dina/czz50-2.rom
+2c66f5911e5b42b8ebe113403548eee7	/storage/roms/bios/Machines/COL - ColecoVision/coleco.rom
+/storage/roms/bios/Machines/COL - ColecoVision/config.ini	
+2c66f5911e5b42b8ebe113403548eee7	/storage/roms/bios/Machines/COL - ColecoVision with Opcode Memory Extension/coleco.rom
+/storage/roms/bios/Machines/COL - ColecoVision with Opcode Memory Extension/config.ini	
+/storage/roms/bios/Machines/COL - Spectravideo SVI-603 Coleco/config.ini	
+c60a2e85572c0ccb69505a7646d5c1b6	/storage/roms/bios/Machines/COL - Spectravideo SVI-603 Coleco/SVI603.ROM
 	
-Commodore Amiga/Commodore Amiga CD 32:
-bb72565701b1b6faece07d68ea5da639	/storage/roms//storage/roms/bios/CD32 Extended-ROM r40.60 (1993)(Commodore)(CD32).rom
-89da1838a24460e4b93f4f0c5d92d48d	/storage/roms//storage/roms/bios/CDTV Extended-ROM v1.0 (1991)(Commodore)(CDTV)[!].rom
-85ad74194e87c08904327de1a9443b7a	/storage/roms//storage/roms/bios/kick33180.A500
-82a21c1890cae844b3df741f2762d48d	/storage/roms//storage/roms/bios/kick34005.A500
-dc10d7bdd1b6f450773dfb558477c230	/storage/roms//storage/roms/bios/kick37175.A500
-5f8924d013dd57a89cf349f4cdedc6b1	/storage/roms//storage/roms/bios/kick40060.CD32
-bb72565701b1b6faece07d68ea5da639	/storage/roms//storage/roms/bios/kick40060.CD32.ext
-e40a5dfb3d017ba8779faba30cbd1c8e	/storage/roms//storage/roms/bios/kick40063.A600
-646773759326fbac3b2311fd8c8793ee	/storage/roms//storage/roms/bios/kick40068.A1200
-9bdedde6a4f33555b4a270c8ca53297d	/storage/roms//storage/roms/bios/kick40068.A4000
-85ad74194e87c08904327de1a9443b7a	/storage/roms//storage/roms/bios/Kickstart v1.2 r33.180 (1986)(Commodore)(A500-A1000-A2000)[!].rom
-68c9c0826f6c0ca20546d588ee77391c	/storage/roms//storage/roms/bios/Kickstart v1.2 rev 33.166 (1986)(Commodore)(A1000).rom
-192d6d950d0ed3df8040b788502831c2	/storage/roms//storage/roms/bios/Kickstart v1.3 r34.5 (1987)(Commodore)(A500-A1000-A2000-CDTV)[o].rom
-82a21c1890cae844b3df741f2762d48d	/storage/roms//storage/roms/bios/Kickstart v1.3 r34.5 (1987)(Commodore)(A500-A1000-A2000-CDTV)[!].rom
-dc10d7bdd1b6f450773dfb558477c230	/storage/roms//storage/roms/bios/Kickstart v2.04 r37.175 (1991)(Commodore)(A500+)[!].rom
-465646c9b6729f77eea5314d1f057951	/storage/roms//storage/roms/bios/Kickstart v2.05 r37.350 (1992)(Commodore)(A600HD)[!].rom
-5f8924d013dd57a89cf349f4cdedc6b1	/storage/roms//storage/roms/bios/Kickstart v3.1 r40.60 (1993)(Commodore)(CD32).rom
-646773759326fbac3b2311fd8c8793ee	/storage/roms//storage/roms/bios/Kickstart v3.1 r40.68 (1993)(Commodore)(A1200)[!].rom
-413590e50098a056cfec418d3df0212d	/storage/roms//storage/roms/bios/Kickstart v3.1 r40.68 (1993)(Commodore)(A3000).rom
-9bdedde6a4f33555b4a270c8ca53297d	/storage/roms//storage/roms/bios/Kickstart v3.1 r40.68 (1993)(Commodore)(A4000).rom
+Commodore Amiga/Commodore Amiga CD 32:	
+bb72565701b1b6faece07d68ea5da639	/storage/roms/bios/CD32 Extended-ROM r40.60 (1993)(Commodore)(CD32).rom
+89da1838a24460e4b93f4f0c5d92d48d	/storage/roms/bios/CDTV Extended-ROM v1.0 (1991)(Commodore)(CDTV)[!].rom
+85ad74194e87c08904327de1a9443b7a	/storage/roms/bios/kick33180.A500
+82a21c1890cae844b3df741f2762d48d	/storage/roms/bios/kick34005.A500
+dc10d7bdd1b6f450773dfb558477c230	/storage/roms/bios/kick37175.A500
+5f8924d013dd57a89cf349f4cdedc6b1	/storage/roms/bios/kick40060.CD32
+bb72565701b1b6faece07d68ea5da639	/storage/roms/bios/kick40060.CD32.ext
+e40a5dfb3d017ba8779faba30cbd1c8e	/storage/roms/bios/kick40063.A600
+646773759326fbac3b2311fd8c8793ee	/storage/roms/bios/kick40068.A1200
+9bdedde6a4f33555b4a270c8ca53297d	/storage/roms/bios/kick40068.A4000
+85ad74194e87c08904327de1a9443b7a	/storage/roms/bios/Kickstart v1.2 r33.180 (1986)(Commodore)(A500-A1000-A2000)[!].rom
+68c9c0826f6c0ca20546d588ee77391c	/storage/roms/bios/Kickstart v1.2 rev 33.166 (1986)(Commodore)(A1000).rom
+192d6d950d0ed3df8040b788502831c2	/storage/roms/bios/Kickstart v1.3 r34.5 (1987)(Commodore)(A500-A1000-A2000-CDTV)[o].rom
+82a21c1890cae844b3df741f2762d48d	/storage/roms/bios/Kickstart v1.3 r34.5 (1987)(Commodore)(A500-A1000-A2000-CDTV)[!].rom
+dc10d7bdd1b6f450773dfb558477c230	/storage/roms/bios/Kickstart v2.04 r37.175 (1991)(Commodore)(A500+)[!].rom
+465646c9b6729f77eea5314d1f057951	/storage/roms/bios/Kickstart v2.05 r37.350 (1992)(Commodore)(A600HD)[!].rom
+5f8924d013dd57a89cf349f4cdedc6b1	/storage/roms/bios/Kickstart v3.1 r40.60 (1993)(Commodore)(CD32).rom
+646773759326fbac3b2311fd8c8793ee	/storage/roms/bios/Kickstart v3.1 r40.68 (1993)(Commodore)(A1200)[!].rom
+413590e50098a056cfec418d3df0212d	/storage/roms/bios/Kickstart v3.1 r40.68 (1993)(Commodore)(A3000).rom
+9bdedde6a4f33555b4a270c8ca53297d	/storage/roms/bios/Kickstart v3.1 r40.68 (1993)(Commodore)(A4000).rom
 	
-Magnavox Odyssey 2:
-f1071cdb0b6b10dde94d3bc8a6146387	/storage/roms//storage/roms/bios/c52.bin
-c500ff71236068e0dc0d0603d265ae76	/storage/roms//storage/roms/bios/g7400.bin
-279008e4a0db2dc5f1c048853b033828	/storage/roms//storage/roms/bios/jopac.bin
-562d5ebf9e030a40d6fabfc2f33139fd	/storage/roms//storage/roms/bios/o2rom.bin
+Magnavox Odyssey 2:	
+f1071cdb0b6b10dde94d3bc8a6146387	/storage/roms/bios/c52.bin
+c500ff71236068e0dc0d0603d265ae76	/storage/roms/bios/g7400.bin
+279008e4a0db2dc5f1c048853b033828	/storage/roms/bios/jopac.bin
+562d5ebf9e030a40d6fabfc2f33139fd	/storage/roms/bios/o2rom.bin
 	
-Mattel Intellivision:
+Mattel Intellivision:	
 62e761035cb657903761800f4437b8af	/storage/roms/bios/exec.bin
 0cd5946c6473e42e8e4c2137785e427f	/storage/roms/bios/grom.bin
 2e72a9a2b897d330a35c8b07a6146c52	/storage/roms/bios/ECS.bin
 d5530f74681ec6e0f282dab42e6b1c5f	/storage/roms/bios/IVOICE.bin
 	
-MSX/MSX2:
+MSX/MSX2:	
 /storage/roms/bios/Machines/Forte II Games - Pesadelo/config.ini	
 /storage/roms/bios/Machines/Forte II Games - Pesadelo/pesadelo.rom	
 /storage/roms/bios/Machines/MSX - Al Alamiah AX-170/config.ini	
@@ -385,81 +385,81 @@ MSX/MSX2:
 /storage/roms/bios/Machines/SVI - Spectravideo SVI-328/svi328.rom	
 /storage/roms/bios/Machines/Turbo-R/hardwareconfig.xml	
 	
-NEC PC Engine:
+NEC PC Engine:	
 ff1a674273fe3540ccef576376407d1d	/storage/roms/bios/syscard3.pce
 	
-NEC PC-FX:
+NEC PC-FX:	
 08e36edbea28a017f79f8d4f7ff9b6d7	/storage/roms/bios/pcfx.rom
 	
-NEC Supergrafx:
+NEC Supergrafx:	
 /storage/roms/bios/gexpress.pce	
 /storage/roms/bios/syscard1.pce	
 /storage/roms/bios/syscard2.pce	
 ff1a674273fe3540ccef576376407d1d	/storage/roms/bios/syscard3.pce
 	
-Nintendo 64:
+Nintendo 64:	
 8d3d9f294b6e174bc7b1d2fd1c727530	/storage/roms/bios/64DD_IPL.bin
 	
-Nintendo DS:
+Nintendo DS:	
 df692a80a5b1bc90728bc3dfc76cd948	/storage/roms/bios/bios7.bin
 a392174eb3e572fed6447e956bde4b25	/storage/roms/bios/bios9.bin
 145eaef5bd3037cbc247c213bb3da1b3	/storage/roms/bios/firmware.bin
 	
-Nintendo Family Computer Disk System:
+Nintendo Family Computer Disk System:	
 ca30b50f880eb660a320674ed365ef7a	/storage/roms/bios/disksys.rom
 7bfe8c0540ed4bd6a0f1e2a0f0118ced	/storage/roms/bios/NstDatabase.xml
 	
-Nintendo Game Boy:
+Nintendo Game Boy:	
 32fbbd84168d3482956eb3c5051637f5	/storage/roms/bios/gb_bios.bin
 dbfce9db9deaa2567f6a84fde55f9680	/storage/roms/bios/gbc_bios.bin
 	
-Nintendo Game Boy Advance:
+Nintendo Game Boy Advance:	
 32fbbd84168d3482956eb3c5051637f5	/storage/roms/bios/gb_bios.bin
 a860e8c0b6d573d191e4ec7db1b1e4f6	/storage/roms/bios/gba_bios.bin
 dbfce9db9deaa2567f6a84fde55f9680	/storage/roms/bios/gbc_bios.bin
 d574d4f9c12f305074798f54c091a8b4	/storage/roms/bios/sgb_bios.bin
 	
-Nintendo Game Boy Color:
+Nintendo Game Boy Color:	
 32fbbd84168d3482956eb3c5051637f5	/storage/roms/bios/gb_bios.bin
 dbfce9db9deaa2567f6a84fde55f9680	/storage/roms/bios/gbc_bios.bin
 	
-Panasonic 3DO:
+Panasonic 3DO:	
 8970fc987ab89a7f64da9f8a8c4333ff	/storage/roms/bios/3do_arcade_saot.bin
 8639fd5e549bd6238cfee79e3e749114	/storage/roms/bios/goldstar.bin
 f47264dd47fe30f73ab3c010015c155b	/storage/roms/bios/panafz1.bin
 51f2f43ae2f3508a14d9f56597e2d3ce	/storage/roms/bios/panafz10.bin
 35fa1a1ebaaeea286dc5cd15487c13ea	/storage/roms/bios/sanyotry.bin
 	
-Phillips CDI:
+Phillips CDI:	
 /storage/roms/bios/same_cdi//storage/roms/bios/cdibios.zip	
 /storage/roms/bios/same_cdi//storage/roms/bios/cdimono1.zip	
 /storage/roms/bios/same_cdi//storage/roms/bios/cdimono2.zip	
 	
-Satellaview:
+Satellaview:	
 fed4d8242cfbed61343d53d48432aced	/storage/roms/bios/BS-X.bin
 	
-Sega CD:
+Sega CD:	
 e66fa1dc5820d254611fdcdba0662372	/storage/roms/bios/bios_CD_E.bin
 278a9397d192149e84e820ac621a8edd	/storage/roms/bios/bios_CD_J.bin
 854b9150240a198070150e4566ae1290	/storage/roms/bios/bios_CD_U.bin
 	
-Sega Dreamcast:
+Sega Dreamcast:	
 e10c53c2f8b90bab96ead2d368858623	/storage/roms/bios/dc/dc_boot.bin
 0a93f7940c455905bea6e392dfde92a4	/storage/roms/bios/dc/dc_flash.bin
 	
-Sega Game Gear:
+Sega Game Gear:	
 672e104c3be3a238301aceffc3b23fd6	/storage/roms/bios/bios.gg
 	
-Sega MasterSystem:
+Sega MasterSystem:	
 840481177270d5642a14ca71ee72844c	/storage/roms/bios/bios_E.sms
 24a519c53f67b00640d0048ef7089105	/storage/roms/bios/bios_J.sms
 840481177270d5642a14ca71ee72844c	/storage/roms/bios/bios_U.sms
 	
-Sega Naomi:
+Sega Naomi:	
 e63d892cdb8b532351dc7020bb60b6f4	/storage/roms/bios/dc/naomi.zip
 3bffafac42a7767d8dcecf771f5552ba	/storage/roms/bios/dc/naomi_boot.bin
 	
-Sega Saturn:
+Sega Saturn:	
 3240872c70984b6cbfda1586cab68dbe	/storage/roms/bios/mpr-17933.bin
 255113ba943c92a54facd25a10fd780c	/storage/roms/bios/mpr-18811-mx.ic1
 1cd19988d1d72a3e7caa0b73234c96b4	/storage/roms/bios/mpr-19367-mx.ic1
@@ -467,29 +467,29 @@ af5828fdff51384f99b3c4926be27762	/storage/roms/bios/saturn_bios.bin
 85ec9ca47d8f6807718151cbcca8b964	/storage/roms/bios/sega_101.bin
 53a094ad3a188f86de4e64624fe9b3ca	/storage/roms/bios/stvbios.zip
 	
-Sega SC-3000:
+Sega SC-3000:	
 /storage/roms/bios/Machines/SEGA - SC-3000/config.ini	
 	
-Sharp x68000:
+Sharp x68000:	
 /storage/roms/bios/keropi/cgrom.dat	
 /storage/roms/bios/keropi/iplrom30.dat	
 /storage/roms/bios/keropi/iplrom.dat	
 /storage/roms/bios/keropi/iplromco.dat	
 /storage/roms/bios/keropi/iplromxv.dat	
 	
-SNK Neo-Geo:
+SNK Neo-Geo:	
 /storage/roms/neogeo/neogeo.zip	
 	
-SNK Neo-Geo CD:
+SNK Neo-Geo CD:	
 /storage/roms/neogeo/neogeo.zip	
 f39572af7584cb5b3f70ae8cc848aba2	/storage/roms/bios/neocd/neocd_z.rom
 	
-Sony Playstation:
+Sony Playstation:	
 8dd7d5296a650fac7319bce665a6a53c	/storage/roms/bios/scph5500.bin
 490f666e1afb15b7362b406ed1cea246	/storage/roms/bios/scph5501.bin
 32736f17079d0b2b7024407c39bd3050	/storage/roms/bios/scph5502.bin
 	
-Sufami:
+Sufami:	
 d3a44ba7d42a74d3ac58cb9c14c6a5ca	/storage/roms/bios/STBIOS.bin
 ```
 
