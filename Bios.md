@@ -1,4 +1,4 @@
-This is a list of needed bios and paths (as of v4.6), note that in some cases not all bios are required, it depends on what system and sometimes what game you want to run. Checksums are in MD5
+This is a list of needed bios and paths (as of v4.7), note that in some cases not all bios are required, it depends on what system and sometimes what game you want to run. Checksums are in MD5
 
 ### Systems
 
@@ -57,7 +57,28 @@ dc10d7bdd1b6f450773dfb558477c230	/storage/roms/bios/Kickstart v2.04 r37.175 (199
 646773759326fbac3b2311fd8c8793ee	/storage/roms/bios/Kickstart v3.1 r40.68 (1993)(Commodore)(A1200)[!].rom
 413590e50098a056cfec418d3df0212d	/storage/roms/bios/Kickstart v3.1 r40.68 (1993)(Commodore)(A3000).rom
 9bdedde6a4f33555b4a270c8ca53297d	/storage/roms/bios/Kickstart v3.1 r40.68 (1993)(Commodore)(A4000).rom
-	
+
+Fujistu FM-Towns	
+8fa4e553f28cfc0c30a0a1e589799942	/storage/roms/bios/fmtowns/FMT_DIC.ROM
+0585b19930d4a7f4c71bcc8a33746588	/storage/roms/bios/fmtowns/FMT_DOS.ROM
+ac0c7021e9bf48ca84b51ab651169a88	/storage/roms/bios/fmtowns/FMT_F20.ROM
+b91300e55b70227ce98b59c5f02fa8dd	/storage/roms/bios/fmtowns/FMT_FNT.ROM
+86fb6f7280689259f0ca839dd3dd6cde	/storage/roms/bios/fmtowns/FMT_SYS.ROM
+/storage/roms/bios/fmtmarty.zip containing the below files	
+6618519b2c104cf9b7e71a48381b44a9	mrom.m36
+75a5c7afb4bc8221bab8cf24db417950	mrom.m37
+/storage/roms/bios/fmtowns.zip containing the below files	
+34847786d7de94b5d1133c956ab1d75d	fmt_dic.rom
+0585b19930d4a7f4c71bcc8a33746588	fmt_dos.rom
+eb44f2093f51eb7159f03e170b13af76	fmt_fnt.rom
+feaf8c5675151e00cfe3ad27673bff29	fmt_sys.rom
+/storage/roms/bios/fmtownsux.zip containing the below files	
+8fa4e553f28cfc0c30a0a1e589799942	fmt_dic.rom
+03c8fac9a5f5f5f35fb5de5a5d0d018f	fmt_dos_a.rom
+b91300e55b70227ce98b59c5f02fa8dd	fmt_fnt.rom
+90b5e01d42aaa93e8f4503a5e94e120b	fmt_sys_a.rom
+1a15f6c1b58ec7e5f850118610a787a7	mytownsux.rom
+
 Magnavox Odyssey 2:	
 f1071cdb0b6b10dde94d3bc8a6146387	/storage/roms/bios/c52.bin
 c500ff71236068e0dc0d0603d265ae76	/storage/roms/bios/g7400.bin
@@ -431,9 +452,9 @@ f47264dd47fe30f73ab3c010015c155b	/storage/roms/bios/panafz1.bin
 35fa1a1ebaaeea286dc5cd15487c13ea	/storage/roms/bios/sanyotry.bin
 	
 Phillips CDI:	
-/storage/roms/bios/same_cdi//storage/roms/bios/cdibios.zip	
-/storage/roms/bios/same_cdi//storage/roms/bios/cdimono1.zip	
-/storage/roms/bios/same_cdi//storage/roms/bios/cdimono2.zip	
+/storage/roms/bios/cdibios.zip	
+/storage/roms/bios/cdimono1.zip	
+/storage/roms/bios/cdimono2.zip	
 	
 Satellaview:	
 fed4d8242cfbed61343d53d48432aced	/storage/roms/bios/BS-X.bin
