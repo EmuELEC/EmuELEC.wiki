@@ -23,8 +23,8 @@ Officially Supported Hand-Held Devices:
 Unsupported Devices:   
 * Super Console X (Any models)
 * RK2020
-* Powkiddy RGB10
-* RG351p/m/v
+* Powkiddy (Example: RGB10..)
+* Ambernic (Example: RG351p/m/v)
 * Any device that ships with either BIOS or ROM's pre-installed (or any other copyrighted work without permission) 
 * Any copy of EmuELEC that comes as a pre-configured image
 
