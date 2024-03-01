@@ -31,6 +31,7 @@ Commodore Amiga CD 32|amigacd32|AMIBERRY* (default), puae, uae4arm_32b|amigacd32
 Commodore Plus4|c16|vice_xplus4|c16|.d64 .g64 .t64 .x64 .zip
 Commodore Vic 20|vic20|vice_xvic|vic20|.d64 .g64 .t64 .x64 .zip
 Daphne|daphne|HYPSEUS (default), daphne|daphne|.daphne
+Doom|pc|chocolate-doom (default), lzdoom, prboom|ports/doom|.doom .iwad .pwad .wad
 DOS x86|pc|dosbox_pure (default), DOSBOXSDL2, dosbox_svn|pc|.bat .com .exe .sh .zip
 EasyRPG|easyrpg|easyrpg|easyrpg|.ldb
 Final Burn Neo|arcade|fbneo (default), fbalpha2012, FbneoSA, mame2003_plus|fbneo|.7z .zip
@@ -100,55 +101,58 @@ Sony Playstation Portable Minis|psp|PPSSPPSDL* (default). Ppsspp|pspminis|.cso .
 Supervision|supervision|potator|supervision|.7z .bin .sv .zip
 TIC-80|tic-80|tic80|tic-80|.tic
 uzebox|uzebox|uzem|uzebox|.hex .uze
+Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
 
 
 
 ## PORTS (WIP)
 
-| Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
-|--|-|-|--|---|
-2048|2048|||
-Abuse||||
-Bermuda Syndrome|||ports/bermuda|
-Blake Stone|||ports/bstone/aog|
-Blake Stone Planet Strike|||ports/bstone/ps|
-Cannonball|cannonball||ports/cannonball|.88 .game
-Cave Story|nxengine||ports/CaveStory|.exe
-Cdogs-sdl|||ports/cdogs-sdl|
-Chailove|chailove||n/a|.chai .chailove
-Commander Keen|||ports/cgenius|
-Diablo|devilutionx||ports/diablo|.mpq
-Diablo Hellfire|devilutionx||ports/diablo|.mpq
-Dinothawr|||ports/dinothawr|.game
-Doom||Chocolate-Doom (default), LZDoom, prboom|ports/doom|.iwad .pwad .wad
-Doom 2||Chocolate-Doom (default), LZDoom, prboom|ports/doom2|.iwad .pwad .wad
-Duke Nukem|||ports/eduke|
-Flashback|reminiscence||ports/reminiscence|.aba .map .seq lev
-Half-Life||||
-Heart of Darkness|||ports/hode|
-Heroes of Might and Magic II|||ports/fheroes2|
-Hurrican|||ports/hurrican/data|
-Hydra Castle Labyrinth||||
-Mr. Boom||||
-OpenJazz****|||ports/openjazz|
-OpenTyrian||||
-Prince of Persia||||
-Quake|tyrquake||ports/quake|.pak
-Rick Dangerous|xrick||ports/xrick|.zip
-RigelEngine|||ports/rigelengine|
-Shovel Knight||||
-Sonic 1|||ports/sonic1|
-Sonic 2|||ports/sonic2|
-Sonic CD|||ports/soniccd|
-Sonic Mania|||ports/sonicmania|.so
-Sorr|||ports/sorr|.dat
-Supermariowar|||ports/smw/data|
-SuperTux|||ports/supertux|
-SuperTuxKart|||ports/supertuxkart|
-TMNTSR|||ports/tmntsr|.exe
-VVVVVV||||
-Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
-
+| Full Name |  Core/Emu  | ROM Path  |  Setup Info | 
+|--|-|--|---|
+2048|2048|N/A|Ready to play
+Abuse|abuse|N/A|Ready to play
+Bermuda Syndrome|bermuda|ports/bermuda|Info
+Blake Stone|bstone|ports/bstone/aog|Info
+Blake Stone Planet Strike|bstone|ports/bstone/ps|Info
+Bomberman (Mr. Boom)|mrboom|N/A|Ready to play
+C-Dogs (Cdogs-sdl)|cdogs-sdl|ports/cdogs-sdl|Can be downloaded – 1.5.0 (35MB)
+Cave Story|nxengine|ports/CaveStory|Info
+Celeste|mono|ports/celeste|Info
+Celeste Classic|ccleste|N/A|Ready to play
+Commander Keen|commander-genius|ports/cgenius|Info
+Diablo|devilutionx|ports/diablo|Info
+Diablo Hellfire|devilutionx|ports/diablo|Info
+Dinothawr|dinothawr|ports/dinothawr|Info
+Doom|prboom|ports/doom|Info
+Doom 2|prboom|ports/doom2|Info
+Duke Nukem 2 (RigelEngine)|rigelengine|ports/rigelengine|Info
+Duke Nukem 3D|eduke|ports/eduke|Info
+Fallout|falloutce1|ports/falloutce1|Info
+Fallout 2|falloutce2|ports/falloutce2|Info
+Flashback|reminiscence|ports/reminiscence|Info
+Half-Life|xash3d|ports/half-life|Info
+Heart of Darkness|hodesdl|ports/hode|Info
+Heroes of Might and Magic II|fheroes2|ports/fheroes2|Demo can be downloaded (20 MB)-Info
+Hydra Castle Labyrinth|hydracastlelabyrinth|N/A|Ready to play
+Jazz Jackrabbit (OpenJazz)|OpenJazz****|ports/openjazz|Info
+Out Run (Cannonball)|cannonball|ports/cannonball|Info
+Portmaster|PortMaster-GUI|ports/|Can be downloaded
+Prince of Persia|sdlpop|N/A|Ready to play
+Quake|tyrquake|ports/quake/id1|Info
+Rick Dangerous|xrick|ports/xrick|Info
+Shovel Knight|box64/gl4es|ports/shovelknight|Info
+Sonic 1|sonic2013|ports/sonic1|Info
+Sonic 2|sonic2013|ports/sonic2|Info
+Sonic CD|soniccd|ports/soniccd|Info
+Sonic Mania|sonicmania|ports/sonicmania|Info
+Streets of Rage Remake (Sorr)|sorr|ports/sorr|Info
+Supermariowar|supermariowar|ports/smw/data|Can be downloaded – 2.0 (35MB)
+SuperTux|supertux|ports/supertux|Can be downloaded – 0.6.3 (200 MB)
+SuperTuxKart|supertuxkart|ports/supertuxkart|Can be downloaded – 1.4 (250 MB)
+TMNTSR|mono|ports/tmntsr|Info
+Turrican (Hurrican)|hurrican|ports/hurrican/data|Can be downloaded (95MB)
+Tyrian (OpenTyrian)|opentyrian|ports/opentyrian|Info
+VVVVVV|VVVVVV|ports/VVVVVV|Info
 
 
 ## COLLECTIONS
@@ -190,4 +194,4 @@ https://docs.google.com/spreadsheets/d/1T962LmL0ci7Hs88TZT3iMtqdvzug4tL3ayTb0uox
 *Does not run on S912/PK7 boards  
 ** Only works on Amlogic-NG (S905x2, S905x3, S922x, A311D)  
 *** Only available on S922x  
-**** Only available on ODROID-GO Advance & GameForce  
+**** Only available on ODROID-GO Advance & GameForce Chi 
