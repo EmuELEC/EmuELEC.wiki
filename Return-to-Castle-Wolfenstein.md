@@ -1,3 +1,4 @@
+# Installation of the Game
 * Install Game from PortMaster menu.
 * Copy Steam game files sp_pak1.pk3,sp_pak2.pk3, sp_pak3.pk3,sp_pak4.pk3 and pak0.pk3 to folder /storage/roms/ports/iortcw/main
 * Run the game and exit the game
