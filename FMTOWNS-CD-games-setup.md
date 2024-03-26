@@ -36,7 +36,7 @@ It is mandatory to have a special TownOS disk to run the game called disk1.hdm
 * Click on the Top Left screen Icon Box where you can read Icon. It will toggle to a disk.
 * Double Click on Autoexec.bat
 
-#kyuukyoku tiger (japan)
+# kyuukyoku tiger (japan)
 ~~~
 fmtownsux -ramsize 2M -flop1 "/storage/roms/fmtownsux/ktiger/disk1.hdm" -ui_active
 ~~~
