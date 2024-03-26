@@ -6,6 +6,7 @@
 # Xbox 360 controller setup
 * For setting up xbox 360 controller, create file 360.cfg on folder /storage/roms/ports/iortcw/main and add following lines
 
+'''
 in_joystick 1
 in_restart
 
@@ -44,6 +45,7 @@ bind PAD0_RIGHTTRIGGER "+attack"
 in_joystickuseanalog 1
 seta j_pitch "0.005"
 seta j_yaw "-0.008"
+'''
 
 * Run the game and on the keyboard press tilde ~ key (English Keyboard) or ºª\ key (Spanish Keyboard)
 * Type Exec 360.cfg
