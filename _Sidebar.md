@@ -39,6 +39,7 @@
 * [ECWolf](https://github.com/EmuELEC/EmuELEC/wiki/ECWolf)
 * [OpenTyrian](https://github.com/EmuELEC/EmuELEC/wiki/OpenTyrian)
 * [VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/VVVVVV)
+* [Return to Castle Wolfstein] (https://github.com/EmuELEC/EmuELEC/wiki/Return-to-Castle-Wolfenstein)
 
 # Other
 * [Wiimote Lightgun Guide](Wiimote-Lightgun-Guide)
