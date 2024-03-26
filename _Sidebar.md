@@ -41,6 +41,7 @@
 * [OpenTyrian](https://github.com/EmuELEC/EmuELEC/wiki/OpenTyrian)
 * [VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/VVVVVV)
 * [Return to Castle Wolfstein](https://github.com/EmuELEC/EmuELEC/wiki/Return-to-Castle-Wolfenstein)
+* [Wipeout]https://github.com/EmuELEC/EmuELEC/wiki/Wipeout-setup
 
 # Other
 * [Wiimote Lightgun Guide](Wiimote-Lightgun-Guide)
