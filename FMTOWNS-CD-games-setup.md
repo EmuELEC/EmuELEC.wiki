@@ -21,7 +21,7 @@ For your reference you can check
 * https://wiki.mamedev.org/index.php/Driver:FMTowns
 
 # Alltynex
-*You will need to create the alltynexhr.cmd file
+* You will need to create the alltynexhr.cmd file
 ~~~
 fmtownshr -ramsize 6M -cdrom /storage/roms/fmtownsux/alltynex/alltynex.chd -pad1 townspad -pad2 mouse -rp /storage/roms/fmtownsux
 ~~~
