@@ -24,17 +24,17 @@ https://www.reddit.com/r/RetroArch/comments/v085s0/guide_how_to_play_fm_towns_cd
 ~~~
 fmtownshr -ramsize 6M -cdrom /storage/roms/fmtownsux/alltynex/alltynex.chd -pad1 townspad -pad2 mouse -rp /storage/roms/fmtownsux
 ~~~
-*You will need to have a mouse plug in to navigate in the TownOS to select Altynex game. Sometimes is needed to set it up in the Retro Arch menu => input
+* You will need to have a mouse plug in to navigate in the TownOS to select Altynex game. Sometimes is needed to set it up in the Retro Arch menu => input
 
-#Rainbow Island
-*You will need to create the rainbow.cmd as follows
+# Rainbow Island
+* You will need to create the rainbow.cmd as follows
 ~~~
 fmtownshr -ramsize 2M -flop1 "/storage/roms/fmtownsux/rbisland/disk1.hdm" -pad1 townspad -pad2 mouse -cdrm "/storage/roms/fmtownsux/rbisland/rainbow islands - the story of bubble bobble 2 - extra version (japan).chd" -ui_active
 ~~~
 It is mandatory to have a special TownOS disk to run the game called disk1.hdm
-*Go to the Cd Icon
-*Click on the Top Left screen Icon Box where you can read Icon. It will toggle to a disk.
-*Double Click on Autoexec.bat
+* Go to the Cd Icon
+* Click on the Top Left screen Icon Box where you can read Icon. It will toggle to a disk.
+* Double Click on Autoexec.bat
 
 #kyuukyoku tiger (japan)
 ~~~
