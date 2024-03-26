@@ -17,8 +17,8 @@ CAVEAT
 There are some games like alltynex, rainbow island, ktiger that needs special setup.
 
 For your reference you can check
-https://www.reddit.com/r/RetroArch/comments/v085s0/guide_how_to_play_fm_towns_cd_games_with_mame_core/
-https://wiki.mamedev.org/index.php/Driver:FMTowns
+* https://www.reddit.com/r/RetroArch/comments/v085s0/guide_how_to_play_fm_towns_cd_games_with_mame_core/
+* https://wiki.mamedev.org/index.php/Driver:FMTowns
 
 # Alltynex
 *You will need to create the alltynexhr.cmd file
