@@ -41,6 +41,7 @@ It is mandatory to have a special TownOS disk to run the game called disk1.hdm
 fmtownsux -ramsize 2M -flop1 "/storage/roms/fmtownsux/ktiger/disk1.hdm" -ui_active
 ~~~
 It is mandatory to have a special TownOS disk to run the game called disk1.hdm
+
 *It will open the TownsOS operating system, if not click select + X button on your pad, go to file manager, click on cd-rom and select empty stot. Close everything and restart the system.
 *You should be now in TownsOS then click select + X button on your pad, go to file manager, click on cd-rom and select ktyger.chd located on /storage/roms/fmtownsux/ktiger.
 *Go back to TownsOS leaving Mame menu.
