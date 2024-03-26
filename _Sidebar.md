@@ -32,6 +32,7 @@
 * [Amiga IPF support on PUAE](https://github.com/EmuELEC/EmuELEC/wiki/Amiga-IPF-Support)
 * [ADVMame SDL setup instead of FB](https://github.com/EmuELEC/EmuELEC/wiki/ADVMame-SDL-instead-of-FB)
 * [FMTowns](https://github.com/EmuELEC/EmuELEC/wiki/FMTOWNS-CD-games-setup)
+* [Mt32 Emulation](https://github.com/EmuELEC/EmuELEC/wiki/MT32-emulation-Dosbox-Pure-and-Sccummvm)
 
 # Ports (and getting them to work)
 * [Cave Story](https://github.com/EmuELEC/EmuELEC/wiki/Cave-Story)
