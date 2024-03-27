@@ -1,5 +1,5 @@
 # Dosbox Pure
-* Drop the files MT32_CONTROL.ROM and MT32_PCM.ROM on the folder /storage/.config/retroarch/system
+* Drop the files MT32_CONTROL.ROM and MT32_PCM.ROM on the folder /storage/roms/bios
 * Run the game using dosbox pure core
 * Open RetroArch menu -> Quick Menu -> Core options -> Audio
 * Select Midi Output -> Any Roland MT-32 option is valid.
