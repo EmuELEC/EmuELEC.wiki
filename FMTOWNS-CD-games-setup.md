@@ -48,4 +48,12 @@ It is mandatory to have a special TownOS disk to run the game called disk1.hdm
 *Go back to TownsOS leaving Mame menu.
 *Select Cd icon and select the tiger icon
 
+# mahou daisakusen 
+It's a very bad port so per default it has a bad performance. You can try to overclock to 32 in settings menu and it is needed to be run with this command
+~~~
+fmtownshr -ramsize 28M mahoudai -pad1 townspad -rp /storage/roms/fmtownsux
 
+#Bubble Bobble
+~~~
+fmtownshr -ramsize 8M bublbobl -rp /storage/roms/fmtownsux/
+~~~
