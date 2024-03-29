@@ -53,7 +53,7 @@ It's a very bad port so per default it has a bad performance. You can try to ove
 ~~~
 fmtownshr -ramsize 28M mahoudai -pad1 townspad -rp /storage/roms/fmtownsux
 
-#Bubble Bobble
+# Bubble Bobble
 ~~~
 fmtownshr -ramsize 8M bublbobl -rp /storage/roms/fmtownsux/
 ~~~
