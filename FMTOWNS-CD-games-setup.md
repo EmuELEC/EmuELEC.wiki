@@ -37,7 +37,7 @@ It is mandatory to have a special TownOS disk to run the game called disk1.hdm
 * Click on the Top Left screen Icon Box where you can read Icon. It will toggle to a disk.
 * Double Click on Autoexec.bat
 
-# kyuukyoku tiger (japan)
+# Kyuukyoku Tiger
 ~~~
 fmtownsux -ramsize 2M -flop1 "/storage/roms/fmtownsux/ktiger/disk1.hdm" -ui_active
 ~~~
@@ -48,7 +48,7 @@ It is mandatory to have a special TownOS disk to run the game called disk1.hdm
 *Go back to TownsOS leaving Mame menu.
 *Select Cd icon and select the tiger icon
 
-# mahou daisakusen 
+# Mahou Daisakusen 
 It's a very bad port so per default it has a bad performance. You can try to overclock to 32 in settings menu and it is needed to be run with this command
 ~~~
 fmtownshr -ramsize 28M mahoudai -pad1 townspad -rp /storage/roms/fmtownsux
