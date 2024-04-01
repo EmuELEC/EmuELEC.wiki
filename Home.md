@@ -11,7 +11,9 @@ Supported CPU's:
 * S905x2
 * S905x3
 * S922/A311D
-* S912 (only up to v3.9)
+* S912 (only up to v3.9) 
+
+Keep in mind we only support the current version available, so for example if you are running 3.9 and find an issue/bug you will need to update to the latest version before opening an issue on Github or asking for support on Discord, as we cannot fix issues with older releases! 
 
 Officially Supported devices:    
 Any device from [Hardkernel](https://www.hardkernel.com/), [Khadas](https://www.khadas.com/), [Beelink](https://www.bee-link.com/), [Libre Computer](https://libre.computer/) (and others) that use a supported CPU.
