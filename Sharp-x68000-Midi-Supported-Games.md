@@ -79,4 +79,5 @@ This is a list of MIDI supported games for the X68000 computer. Specific modules
 * Yami No Ketsuzoku | 闇の血族 | MT-32, CM-64
 * Yami No Ketsuzoku Kanketsuhen | 完結編 | MT-32, CM-64
 
+https://alchetron.com/List-of-MT-32-compatible-computer-games
 https://bitchinbits.foolproofdesigns.com/x68000/x68000-game-settings/
