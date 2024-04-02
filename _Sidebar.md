@@ -33,6 +33,7 @@
 * [ADVMame SDL setup instead of FB](https://github.com/EmuELEC/EmuELEC/wiki/ADVMame-SDL-instead-of-FB)
 * [FMTowns](https://github.com/EmuELEC/EmuELEC/wiki/FMTOWNS-CD-games-setup)
 * [Mt32 Emulation](https://github.com/EmuELEC/EmuELEC/wiki/MT32-emulation-Dosbox-Pure-and-Sccummvm)
+* [SHARP X68000 MDIDI SUPPORT LIST](https://github.com/EmuELEC/EmuELEC/wiki/Sharp-x68000-Midi-Supported-Games)
 
 # Ports (and getting them to work)
 * [Cave Story](https://github.com/EmuELEC/EmuELEC/wiki/Cave-Story)
