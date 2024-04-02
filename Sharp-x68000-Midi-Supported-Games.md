@@ -2,8 +2,8 @@
 
 This is a list of MIDI supported games for the X68000 computer. Specific modules which are unlisted under a particular game may be incompatible or sound otherwise incorrect with that game. List is in the format: (Romanized Name | Japanese Name | Officially Supported Modules)
 
-38Man Kiro no Kokuu | ３８万キロの虚空 | MT-32
-38Man Kiro no Kokuu CM-64Ver | ３８万キロの虚空 | CM-64 (alternate version)
+* 38Man Kiro no Kokuu | ３８万キロの虚空 | MT-32
+* 38Man Kiro no Kokuu CM-64Ver | ３８万キロの虚空 | CM-64 (alternate version)
 Akumajou Dracula | 悪魔城ドラキュラ | MT-32, SC-55 (unofficial support of GM compatibles)
 Asuka 120% Burning Fest | あすか120％ BURNING Fest．| SC-55, Yamaha TG-100
 Alshark | アルシャーク | MT-32
