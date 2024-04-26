@@ -20,6 +20,7 @@ Other controllers I have personally tested and sorted by most recommended to lea
   * CuleedTec Wireless Switch Game Controller (Does not connect in ES so NOT working).
 * Gamesir T3 (Works via dongle, no issues so far).
 * Gamesir T4 Pro (Works but the dongle connectivity is not the greatest).
+* SHANWAN PS3 GamePad, a 3rd-party DS3-type controller 
 
 
 Note that the way I am rating these controllers is in how easy they are to use with EmuELEC and how good they control retro games, I know the DS3 and DS4 have a great following, but the dpad on those things is HORRIBLE for older NES platform games and they are not easy to set up for all emulators in EmuELEC, but if you like it then by all means use the one you like the most/have at hand!
