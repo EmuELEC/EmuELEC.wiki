@@ -12,15 +12,16 @@ Other controllers I have personally tested and sorted by most recommended to lea
 * USB RetroPad Adapter (to use original gamepads)
 * Xbox one (wired) **It does NOT work over BT!**
 * Xbox 360 (Most compatible, but the dpad is bad)
-* Sony DS4
 * Sony DS5
+* Sony DS4
 * Sony DS3
+* SHANWAN PS3 GamePad, a 3rd-party DS3-type controller 
 * Xbox S (Original)
 * Switch joycons (They do not work and really not recommended at all!)
   * CuleedTec Wireless Switch Game Controller (Does not connect in ES so NOT working).
 * Gamesir T3 (Works via dongle, no issues so far).
 * Gamesir T4 Pro (Works but the dongle connectivity is not the greatest).
-* SHANWAN PS3 GamePad, a 3rd-party DS3-type controller 
+
 
 
 Note that the way I am rating these controllers is in how easy they are to use with EmuELEC and how good they control retro games, I know the DS3 and DS4 have a great following, but the dpad on those things is HORRIBLE for older NES platform games and they are not easy to set up for all emulators in EmuELEC, but if you like it then by all means use the one you like the most/have at hand!
