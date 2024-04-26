@@ -13,6 +13,7 @@ Other controllers I have personally tested and sorted by most recommended to lea
 * Xbox one (wired) **It does NOT work over BT!**
 * Xbox 360 (Most compatible, but the dpad is bad)
 * Sony DS4
+* Sony DS5
 * Sony DS3
 * Xbox S (Original)
 * Switch joycons (They do not work and really not recommended at all!)
