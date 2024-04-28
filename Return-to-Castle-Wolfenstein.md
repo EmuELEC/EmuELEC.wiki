@@ -3,6 +3,12 @@
 * Copy Steam game files sp_pak1.pk3,sp_pak2.pk3, sp_pak3.pk3,sp_pak4.pk3 and pak0.pk3 to folder /storage/roms/ports/iortcw/main
 * Run the game and exit the game
 * Adjust the screen to proper resolution editing wolfconfig.cfg on folder /storage/roms/ports/iortcw/conf/.wolf/main
+~~~
+seta r_customWidth "1920"
+seta r_customHeight "1080"
+seta r_mode "-1"
+~~~
+
 
 # Xbox 360 controller setup
 * For setting up xbox 360 controller, create file 360.cfg on folder /storage/roms/ports/iortcw/main and add following lines
