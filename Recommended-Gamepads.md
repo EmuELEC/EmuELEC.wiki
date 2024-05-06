@@ -15,7 +15,8 @@ Other controllers I have personally tested and sorted by most recommended to lea
 * Sony DS5
 * Sony DS4
 * Sony DS3
-* SHANWAN PS3 GamePad, a 3rd-party DS3-type controller 
+* SHANWAN PS3 GamePad, a 3rd-party DS3-type controller
+* Amazon Fire TV-Gamecontroller 
 * Xbox S (Original)
 * Switch joycons (They do not work and really not recommended at all!)
   * CuleedTec Wireless Switch Game Controller (Does not connect in ES so NOT working).
