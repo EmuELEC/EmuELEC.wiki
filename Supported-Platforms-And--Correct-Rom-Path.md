@@ -32,7 +32,7 @@ Commodore Plus4|c16|vice_xplus4|c16|.d64 .g64 .t64 .x64 .zip
 Commodore Vic 20|vic20|vice_xvic|vic20|.d64 .g64 .t64 .x64 .zip
 Daphne|daphne|HYPSEUS (default), daphne|daphne|.daphne
 Doom|pc|chocolate-doom (default), lzdoom, prboom|ports/doom|.doom .iwad .pwad .wad
-DOS x86|pc|dosbox_pure (default), DOSBOXSDL2, dosbox_svn|pc|.bat .com .exe .sh .zip
+DOS x86|pc|dosbox_pure (default), DOSBOXSDL2, dosbox_svn|pc|.bat .com .exe .sh .zip .dosz
 EasyRPG|easyrpg|easyrpg|easyrpg|.ldb
 Final Burn Neo|arcade|fbneo (default), fbalpha2012, FbneoSA, mame2003_plus|fbneo|.7z .zip
 Fujitsu FM-Towns|fmtmarty|multiemu***|fmtownsux|.cmd
