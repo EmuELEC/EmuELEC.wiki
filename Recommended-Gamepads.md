@@ -20,8 +20,8 @@ Other controllers I have personally tested and sorted by most recommended to lea
 * **Xbox S** (Original)
 * **Switch joycons** (They do not work and really not recommended at all!)
   * CuleedTec Wireless Switch Game Controller (Does not connect in ES so NOT working).
-* **Gamesir T3** (Works via dongle, no issues so far).
-* **Gamesir T4 Pro** (Works but the dongle connectivity is not the greatest).
+* **Gamesir T3** (Works via dongle, no issues so far). https://www.amazon.com/GameSir-T3-Controller-Wireless-Android/dp/B09N94JZNY?th=1
+* **Gamesir T4 Pro** (Works but the dongle connectivity is not the greatest). https://www.gamesir.hk/products/gamesir-t4-pro
 * **GameSir Nova Lite** (Works via dongle, Manually remap in Emulation Station, retroarch need to set the hotkey button manually in menu settings, AdvMame error which will be fixed very soon). https://www.gamesir.hk/products/gamesir-nova-lite
 
 
