@@ -1,0 +1,662 @@
+This is a list of all current ports (09.09.2024) that are available via Portmaster. 
+
+The idea is to provide a complete list of ports that are working under EmuElec. 
+
+All EmuElec-users are asked to participate and add to this list which games are definiteley running and which ones aren't.
+
+== A ==
+- 2048: **RUNNING**
+- A7Xpg
+- AM2R
+- Abe's Amazing Adventure
+- Abombniball
+- Absolute Reflex
+- Abu Simbel Profanation Deluxe
+- Abuse: **RUNNING**
+- Air
+- Alchemy Quest
+- Aleph-One Marathon 1
+- Aleph-One Marathon 2
+- Aleph-One Marathon Infinity
+- Alien Blaster
+- Alien Pogs From Outer Space
+- Alien Squatter
+- Alien vs Predator
+- Anarch
+- Angband
+- Annalynn
+- Anodyne
+- Apoc Runner
+- Apotris: **RUNNING**
+- Apricots
+- Arkovs Tower
+- Armagetron Advanced
+- Asylum
+- Augustus
+- Axiom Verge: **RUNNING**
+
+
+== B ==
+- BIT.TRIP Presents... Runner2: Future Legend of Rhythm Alien
+- BLUE REVOLVER
+- BYTEPATH
+- BZFlag
+- Balatro
+- Banana Duck
+- Bananaguy 2
+- Bananaguy Classic
+- Barbarian: **RUNNING**
+- Battalion
+- Beat of The PixelHeat
+- Beat2x
+- Benbo Quest
+- Bermuda Syndrome: **RUNNING**
+- Billy Frontier
+- Bitsybox
+- Blake Stone Aliens of Gold
+- Blake Stone Planet Strike
+- Blastius
+- Bleed
+- Bleed 2
+- Blob Wars: Metal Blob Solid
+- Blobby Volley 2
+- Block Attack
+- BlockOut II
+- Blockdude Playdate
+- Blood
+- Blossom Tales II
+- Blues Brothers: **RUNNING**
+- Blues Brothers: Jukebox Adventure
+- Boneraiser Minions
+- Boni+
+- Bootleg Box
+- Bos Wars
+- Bot Vice
+- Botbreak
+- Bowling Cross
+- Brave Dogs Road
+- Breaker
+- Brogue
+- Bugdom
+- Bugscraper
+- Bumpers & Broadswords
+- Bumpers & Broadswords Maximum
+- Bumpers & Broadswords Tournament
+- Bunny's Flowers
+- Burst
+
+== C ==
+- C-Dogs: **RUNNING**
+- Cannonball: **RUNNING**
+- Cannonball Standalone: **RUNNING**
+- Cards with Personalities
+- Carmageddon
+- Carries' Order Up
+- Castlevania 2 Simon's Quest Revamped
+- Cat Tactics
+- Cataclysm: Dark Days Ahead
+- Catacomb (1989)
+- Catacomb II
+- Cave Buster
+- Cave Crawler
+- Cave Express
+- Cave Packer
+- Cave Story (Evo): **RUNNING**
+- Cave Story lr: **RUNNING**
+- Celeste Classic: **RUNNING**
+- Charge Kid
+- Chasm
+- Chess is Stupid
+- Chip n Dale Rescue Rangers: Remastered
+- Clannad
+- Clannad: Tomoyo After - It's A Wonderful Life
+- ClassiCube
+- Cleaving Caliber
+- Cliff Hanger
+- Climb
+- Clockwind
+- ColorLines
+- Commander Genius: **RUNNING**
+- Community: Journey to the Center of Hawkthorne
+- CorsixTH
+- Cosmo-Engine
+- Cro-Mag Rally
+- Cropsmare!
+- Crysalis
+- Crystals of Amalgam
+- Curse of the Arrow
+- Curseball
+- Cybarian
+
+== D ==
+- D-FENCER VS THE ORB
+- DEVOLVER Bootleg
+- DROID7
+- Daikatana
+- Dark Sheep
+- Dave Gnukem
+- Daydreamer
+- Dead Ice Deluxe
+- Deep Sleep
+- Defshot
+- Demon Keep
+- Demonizer
+- Demonstone64
+- Depths of Limbo
+- Der Clou!
+- Descent
+- Descent II
+- Descent III
+- Destructivator
+- Destructivator 2
+- DevilutionX
+- Dinothawr: **RUNNING**
+- Diver Down
+- Dome Romantik: **RUNNING**
+- Donut Dodo: **RUNNING**
+- Doom 3
+- Downwell
+- Dr. Bloodshot
+- Drilbert II Diggeredoo
+- Drink'n'Drive
+- Duke Nukem 3D: **RUNNING**
+- Duke Nukem 3D - Alien World Order
+- Dungeon Souls
+- DungeonRush
+- Dynamate Playdate
+
+== E ==
+- E.Z
+- Echo Chamber
+- Edna - Out of Sight
+- Eity
+- Elec Dude
+- Emoji Merge
+- Endless Dungeon
+- Enigma
+- Escape
+- Everpatch
+- Exhumed
+- Exult
+
+== F ==
+- F-Zero Pocket
+- F1 Race
+- F1 Spirit
+- F2bgl
+- FAITH: Demon Siege
+- Falling Time
+- Fallout 1: **RUNNING**
+- Fallout 2: **RUNNING**
+- Farmner
+- Feather Park
+- Fheroes 2
+- Fight or Perish
+- Final Quest
+- Finding Paradise
+- Fire Arrow (Remastered)
+- Fire and Fondness 2
+- Flare Engine
+- Flywrench
+- Forager
+- Forgodden
+- Formula 1 Playdate
+- Fox Tower
+- FreeSerf
+- FreeSiege
+- Freedom Planet
+- FreedroidRPG
+- Freegemas
+- Freesynd
+- Frozen Bubble
+- Fungus Reaper
+
+== G ==
+- GNU Robbo
+- GUM GIRL Gameboy Edition
+- Galaxy Forces 2
+- Gaurodan
+- GemRB
+- Geometry Crash
+- Geometry Strike
+- Gigalomania
+- Gmu Music Player
+- Going Home Revisited
+- Grafx2
+- Grand Theft Auto 3: **RUNNING**
+- Grand Theft Auto Vice City: **RUNNING**
+- Gravity Circuit: **RUNNING**
+- Grimstorm
+- Gumgem
+- Guns and Guns
+
+== H ==
+- HELP! NO BRAKE
+- Hakopalace
+- Half-Life: **RUNNING**
+- Hallow's Eve
+- Heart Of The Alien Redux
+- Heart of Darkness: **RUNNING**
+- Hebi Hebi
+- Heboris C7-EX
+- Hex-A-Hop: **RUNNING**
+- Hexen 2
+- Hijinx
+- Hocoslamfy
+- Holonomy
+- Honey Guardian
+- Hotline Sanzu
+- Hovertank 3D
+- Humming Out
+- Hunt for the Shadow Rider
+- Hunters
+- Hurrican: **RUNNING**
+- Hydra Castle Labyrinth: **RUNNING**
+- Hyper Princess Pitch
+- Hyperfight
+
+== I ==
+- ICONOCLASTS: **RUNNING**
+- If On A Winter's Night, Four Travelers: **RUNNING**
+- Inertia Blast
+- Infra Arcana
+- Insert Three Coins
+- Invaders
+- Isles of Sea and Sky
+
+== J ==
+- JUGGLRX
+- Jazz2 Resurrection: **RUNNING**
+- Jester's Helper
+- Jet Set Willy
+- Jump Off The Bridge
+- Jump n Bump
+- Just Another Pong
+
+== K ==
+- Kaima
+- Kanon
+- Kemono Rogue
+- Ken's Labyrinth
+- Kikai
+- King of Machines
+- Klorets
+- Kobo Deluxe
+
+== L ==
+- L'Abbaye des Morts
+- LBreakoutHD
+- LISA: The Bashful
+- LISA: The Hopeful
+- LISA: The Joyful
+- LISA: The Painful
+- LISA: The Pointless
+- LISA: The Timeless
+- LISA: The Unbreakable
+- LISA: The Undone
+- LOVE 3
+- LOVE by Fred Wood
+- Lab Remnants
+- Labyrinth of Legendary Loot
+- Laser Kombat
+- Lawn Buster for Hire
+- Legbreaker
+- LieroLibre
+- Lil Tanks
+- Lineoff
+- Little Busters!
+- Little Frog Game
+- Little Runmo: **RUNNING**
+- Lode
+- Lode Runner Online
+- Loop Cat
+- Luck be a Landlord
+- Luminous Slash
+
+== M ==
+- Mable and the Wood
+- Magic Vigilante
+- Magnibox
+- Maldita Castilla
+- Manic Miner
+- Margot-Béatrice Adventure
+- Max Downforce
+- Maximilien Adventure
+- Me and My Shadow
+- Megaman Rock N Roll
+- Megaman X8 16-bit
+- Meritous
+- Metal Slug FB Fanthology
+- Metanet Hunter G4
+- Mighty Mike
+- Mimi's Delivery Dash
+- MineSector
+- Minetest
+- Minit: **RUNNING**
+- Mire
+- Mirror Magic
+- Miss Driller
+- Missile Dancer
+- Mobility
+- Mojotron - Robot Wars
+- Moonlight New: **RUNNING**
+- Moonlight Old
+- Mr Boom: **RUNNING**
+- Mr. Rescue
+- Multi Player Manic Miner
+- Multris
+- Murtop
+- Mutant Tank Knights
+- Mystik Belle
+- Mythos
+
+== N ==
+- NAM
+- NAi NAi Nights-Nokia Edition
+- NOT VERY PRO WRESTLING
+- NPuzzle
+- Nanobounce
+- Nanosaur
+- Nanosaur 2
+- Nebulus: **RUNNING**
+- Need For Speed II SE: **RUNNING**
+- Neo-Gensokyo
+- Neon City Riders
+- Ner
+- NetSurf Web Browser: **RUNNING**
+- Neverball
+- Nidhogg
+- No Parachute
+- No Transmission
+- Non-Stop Space Probe
+- Nonny
+- Nothing
+- Nova Pinball
+- Nuclear Throne Mobile
+- Null Drifter
+
+== O ==
+- OCDA
+- Ocean's Heart
+- Oddworld: Abes Oddysee Exoddus
+- Omega Strike
+- Open Great Giana Sisters
+- OpenBlok
+- OpenClaw
+- OpenFodder
+- OpenJazz
+- OpenMRac
+- OpenOMF
+- OpenRCT2
+- OpenSupaplex
+- OpenSyobon
+- OpenTyrian
+- OpenXcom Extended
+- Operius
+- Oquonie: **RUNNING**
+- Osana's Revenge
+- Otto Matic: **RUNNING**
+- Out of Ammo
+- OverGun
+- Owlboy
+
+== P ==
+- PAUSED
+- Pacman
+- Panic Room
+- Panzer Paladin
+- Pekka Kana 2
+- Pepper Pengui
+- Pigeon Ascent
+- Pinball Disc Room
+- Pingo
+- Planet Waves
+- Planetarian
+- Plaque Attack Remake
+- Plumbers Don't Wear Ties
+- Pocket Crystal League
+- Pocket Tactics
+- Pocket Wonder Sport
+- Post Void
+- Powder
+- Power Level
+- Prehistorik 2
+- Prototype
+- Psebay: **RUNNING**
+- PuPaiPo Space Deluxe
+- Pulstario
+- Pure Metal: Feature 1
+- Putrid Shot Ultra
+- Puztrix Playdate
+- Pyk
+
+== Q ==
+- Quake 1: **RUNNING**
+- Quake 2
+- Quake 3
+- Quakespasm
+
+== R ==
+- R&Watch-Dobtopus
+- RAWGL
+- REDO!
+- RITE
+- ROTA: **RUNNING**
+- RVGL
+- RagingBlasters
+- Rakuen
+- Randungeon
+- Raptor
+- Rebound
+- Red Handsome Hood
+- Red Trees
+- Redneck Rampage 1
+- Redneck Rampage 2
+- Relic Hunters
+- Reminiscence
+- Render96ex
+- Restore PortMaster
+- Retro Time
+- Return to Castle Wolfenstein
+- Reverse Bros
+- Ri-li
+- Rick Dangerous: **RUNNING**
+- Rigel Engine: **RUNNING**
+- Riptale
+- Rise of the Triad
+- Risk of Rain (2013)
+- Rlone: A Rogue Clone
+- Rlvm (deprecated)
+- Road Invaders
+- Rocks N Diamonds
+- Roguelight
+- Rotational Shift
+- Russian Subway Dogs
+
+== S ==
+- SDL Sopwith
+- SDLPoP
+- SNKRX
+- Satryn
+- Savant Ascent
+- Scale the Skull Tower
+- Secret Tea Garden
+- Serious Sam - The First Encounter
+- Serious Sam - The Second Encounter
+- Seven Kingdoms - Ancient Adversaries
+- Shadow Warrior
+- Ship of Harkinian
+- Ship of Harkinian 2
+- Shippy
+- Shipwreck
+- Shovel Knight Treasure Trove: **RUNNING**
+- Shrubnaut
+- Siege of Osaka
+- Simple Sokoban
+- SkiFree
+- SkiJump3
+- Smoothie Galaxy
+- SnOut
+- Snaklipse
+- SneakR
+- Sneggpit
+- Sokobrawn
+- Sonic 1: **RUNNING**
+- Sonic 1 SMS Remake
+- Sonic 2: **RUNNING**
+- Sonic 2 SMS Remake
+- Sonic 3 SMS Remake
+- Sonic CD: **RUNNING**
+- Sonic Mania: **RUNNING**
+- Sonic RB2 Kart
+- Sonic Robo Blast 2
+- Sonic Triple Trouble - 16-Bit
+- SorR
+- Space Cadet Pinball
+- Spacewing War
+- Spearmint Mountain
+- Spectral Slash
+- Spell Sling
+- Spell Tower
+- Spelunky: **RUNNING**
+- Spinch
+- Spooky Ghosts Dot Com
+- Star Wars Jedi Knight - Jedi Academy
+- Star Wars Jedi Knight II - Jedi Outcast
+- Star vs. the Game
+- StarBoy
+- Starcatcher
+- Stardew Valley
+- Stargrove Scramble
+- Static
+- Steel Assault
+- Stop The Egg Eggspress
+- Strange Adventures in Infinite Space
+- Streets of Claus
+- Strikey Sisters
+- SuDokuL
+- Sulka
+- Sunset Shaped
+- Sunset Witch Classic
+- Super Cakeboy
+- Super Crate Box
+- Super Dungeon Muncher
+- Super Gaelic Dodgeball
+- Super Hydorah
+- Super Mario War
+- Super Mario World (and All Stars)
+- Super Meat Boy
+- Super Mega Zero
+- Super Metroid (Redux Included)
+- Super Raft Boat Classic
+- Super Robot Ninja Girl
+- Super Star Path
+- SuperDrome Bugs
+- SuperTux: **RUNNING**
+- SuperTuxKart: **RUNNING**
+- SuperXYX
+
+== T ==
+- TMNT: Shredder's Revenge: **RUNNING**
+- Tails Adventure Remake
+- Tamatool
+- Temple of Kashteki
+- The Curse Of Issyos
+- The Legend Of Lumina
+- The Legend of Sword and Fairy
+- The Legend of Zelda: Mercuris Chess
+- The Legend of Zelda: Mercuris' Chest (DEMO)
+- The Legend of Zelda: Mystery of Solarus DX
+- The Legend of Zelda: Mystery of Solarus XD
+- The Legend of Zelda: Return of the Hylian SE
+- The Legend of Zelda: The Book of Mudora
+- The Legend of Zelda: Zeldo's Challenge
+- The Legend of Zelda: Zeldo's Challenge 2
+- The Starlit Escape
+- The Sun and Moon
+- TheXTech
+- Thermomorph
+- Thwack
+- Tile World
+- Timespinner: **RUNNING**
+- Tiny Crate
+- TinySTG
+- Titan Tactics
+- To the Moon
+- Tomb Raider 1
+- Tower Fortress
+- TowerFall Ascension
+- Tricky Keys
+- Tricky Keys 2
+- Trogdor Reburninated
+- Trolley Delayma
+- Tube64
+- Tunics!
+- TurboTableTennis
+- Two Die
+
+== U ==
+- UDLR_Modify
+- Ubermosh Collection
+- Ultimate Stunts
+- Ultimate Tapan Kaikki
+- Undertale: **RUNNING**
+- Undertale Yellow
+- Upo
+- Ur-Quan Masters
+
+== V ==
+- VA-11 Hall-A: Cyberpunk Bartender Action
+- VCMI - Heroes of Might and Magic III
+- VVVVV: **RUNNING**
+- VanillaRA
+- VanillaTD
+- Viral Reload
+- Void Stranger
+
+== W ==
+- Waking Mars
+- Waternet
+- Wetspot 2
+- Widelands
+- Wipeout
+- Wizard Orb
+- Wizardchase
+- Wizznic
+- Wordle SDL
+- Words With Freds
+- World War II GI
+- World of Goo
+- Worship Vector
+
+== X ==
+- Xenon Valkyrie
+
+== Y ==
+- Y E L L O W - J A C K E T
+- Yarntown
+- Yatka: **RUNNING**
+- You Died But a Necromancer Revived You
+- You Have 10 Seconds (2023)
+
+== Z ==
+- Z-Warp
+- ZGloom
+- Zelda A Link to The Past
+- Zelda II: Enhanced
+- Zelda Navi's Quest
+- Zelda Oni Link Begins
+- Zelda Return Of The Hylian
+- Zelda Time to Triumph
+- ZeroRanger
+- Ziggurat
+- Znax
+
+== Other ==
+- cityglitch
+- dRally
+- hyper JUMP
+- iiChantra
+- mReader
+- nKaruga
+- xkcd Hoverboard
