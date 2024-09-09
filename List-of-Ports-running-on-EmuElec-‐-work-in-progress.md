@@ -622,7 +622,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Waking Mars
 - Waternet: **RUNNING**
 - Wetspot 2: **RUNNING**
-- Widelands
+- Widelands: **RUNNING**
 - Wipeout: **RUNNING**
 - Wizard Orb
 - Wizardchase: **RUNNING**
