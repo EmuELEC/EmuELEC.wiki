@@ -543,7 +543,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Super Dungeon Muncher
 - Super Gaelic Dodgeball
 - Super Hydorah
-- Super Mario War
+- Super Mario War: **RUNNING**
 - Super Mario World (and All Stars)
 - Super Meat Boy
 - Super Mega Zero
