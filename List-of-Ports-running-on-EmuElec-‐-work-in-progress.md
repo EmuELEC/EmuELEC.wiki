@@ -119,7 +119,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - ColorLines
 - Commander Genius: **RUNNING**
 - Community: Journey to the Center of Hawkthorne: **RUNNING**
-- CorsixTH
+- CorsixTH: **RUNNING**
 - Cosmo-Engine: **RUNNING**
 - Cro-Mag Rally: **RUNNING**
 - Cropsmare!
@@ -137,46 +137,46 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Dark Sheep
 - Dave Gnukem
 - Daydreamer
-- Dead Ice Deluxe
-- Deep Sleep
+- Dead Ice Deluxe: **RUNNING**
+- Deep Sleep: **RUNNING**
 - Defshot
 - Demon Keep
 - Demonizer
 - Demonstone64
 - Depths of Limbo
 - Der Clou!
-- Descent
-- Descent II
+- Descent: **RUNNING**
+- Descent II: **RUNNING**
 - Descent III
 - Destructivator
 - Destructivator 2
 - DevilutionX
 - Dinothawr: **RUNNING**
-- Diver Down
+- Diver Down: **RUNNING**
 - Dome Romantik: **RUNNING**
 - Donut Dodo: **RUNNING**
 - Doom 3
 - Downwell
-- Dr. Bloodshot
+- Dr. Bloodshot: **RUNNING**
 - Drilbert II Diggeredoo
 - Drink'n'Drive
 - Duke Nukem 3D: **RUNNING**
 - Duke Nukem 3D - Alien World Order
 - Dungeon Souls
-- DungeonRush
-- Dynamate Playdate
+- DungeonRush: **RUNNING**
+- Dynamate Playdate: **RUNNING**
 
 ### == E ==
 - E.Z
-- Echo Chamber
+- Echo Chamber: **RUNNING**
 - Edna - Out of Sight
 - Eity
 - Elec Dude
-- Emoji Merge
+- Emoji Merge: **RUNNING**
 - Endless Dungeon
-- Enigma
-- Escape
-- Everpatch
+- Enigma: **RUNNING**
+- Escape: **RUNNING**
+- Everpatch: **RUNNING**
 - Exhumed
 - Exult
 
