@@ -42,48 +42,49 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - BYTEPATH
 - BZFlag
 - Balatro
-- Banana Duck
-- Bananaguy 2
-- Bananaguy Classic
+- Banana Duck: **RUNNING**
+- Bananaguy 2: **RUNNING**
+- Bananaguy Classic: **RUNNING**
 - Barbarian: **RUNNING**
-- Battalion
+- Battalion: **RUNNING**
 - Beat of The PixelHeat
-- Beat2x
-- Benbo Quest
+- Beat2x: **RUNNING**
+- Benbo Quest: **RUNNING**
 - Bermuda Syndrome: **RUNNING**
-- Billy Frontier
-- Bitsybox
+- Billy Frontier: **RUNNING**
+- Bitsybox: **RUNNING**
 - Blake Stone Aliens of Gold: **RUNNING**
 - Blake Stone Planet Strike: **RUNNING**
 - Blastius
 - Bleed
 - Bleed 2
 - Blob Wars: Metal Blob Solid
-- Blobby Volley 2
-- Block Attack
+- Blobby Volley 2: **RUNNING**
+- Block Attack: **RUNNING**
 - BlockOut II
-- Blockdude Playdate
+- Blockdude Playdate: **RUNNING**
 - Blood
 - Blossom Tales II
 - Blues Brothers: **RUNNING**
 - Blues Brothers: Jukebox Adventure
 - Boneraiser Minions
 - Boni+
-- Bootleg Box
-- Bos Wars
+- Bootleg Box: **RUNNING**
+- Bos Wars: **RUNNING**
 - Bot Vice
-- Botbreak
-- Bowling Cross
+- Botbreak: **RUNNING**
+- Bowling Cross: **RUNNING**
 - Brave Dogs Road
 - Breaker
-- Brogue
+- Brogue: **RUNNING**
 - Bugdom
-- Bugscraper
-- Bumpers & Broadswords
-- Bumpers & Broadswords Maximum
-- Bumpers & Broadswords Tournament
+- Bugscraper: **RUNNING**
+- Bumpers & Broadswords: **RUNNING**
+- Bumpers & Broadswords Maximum: **RUNNING**
+- Bumpers & Broadswords Tournament: **RUNNING**
 - Bunny's Flowers
-- Burst
+- Burst: **RUNNING**
+- Bytepath: **RUNNING**
 
 ### == C ==
 - C-Dogs: **RUNNING**
