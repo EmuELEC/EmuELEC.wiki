@@ -4,7 +4,7 @@ The idea is to provide a complete list of ports that are working under EmuElec.
 
 All EmuElec-users are asked to participate and add to this list. Thank you!
 
-== A ==
+### == A ==
 - 2048: **RUNNING**
 - A7Xpg
 - AM2R
@@ -36,7 +36,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Axiom Verge: **RUNNING**
 
 
-== B ==
+### == B ==
 - BIT.TRIP Presents... Runner2: Future Legend of Rhythm Alien
 - BLUE REVOLVER
 - BYTEPATH
@@ -85,7 +85,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Bunny's Flowers
 - Burst
 
-== C ==
+### == C ==
 - C-Dogs: **RUNNING**
 - Cannonball: **RUNNING**
 - Cannonball Standalone: **RUNNING**
@@ -128,7 +128,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Curseball
 - Cybarian
 
-== D ==
+### == D ==
 - D-FENCER VS THE ORB
 - DEVOLVER Bootleg
 - DROID7
@@ -165,7 +165,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - DungeonRush
 - Dynamate Playdate
 
-== E ==
+### == E ==
 - E.Z
 - Echo Chamber
 - Edna - Out of Sight
@@ -179,7 +179,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Exhumed
 - Exult
 
-== F ==
+### == F ==
 - F-Zero Pocket
 - F1 Race
 - F1 Spirit
@@ -211,7 +211,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Frozen Bubble
 - Fungus Reaper
 
-== G ==
+### == G ==
 - GNU Robbo
 - GUM GIRL Gameboy Edition
 - Galaxy Forces 2
@@ -230,7 +230,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Gumgem
 - Guns and Guns
 
-== H ==
+### == H ==
 - HELP! NO BRAKE
 - Hakopalace
 - Half-Life: **RUNNING**
@@ -255,7 +255,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Hyper Princess Pitch
 - Hyperfight
 
-== I ==
+### == I ==
 - ICONOCLASTS: **RUNNING**
 - If On A Winter's Night, Four Travelers: **RUNNING**
 - Inertia Blast
@@ -264,7 +264,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Invaders
 - Isles of Sea and Sky
 
-== J ==
+### == J ==
 - JUGGLRX
 - Jazz2 Resurrection: **RUNNING**
 - Jester's Helper
@@ -273,7 +273,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Jump n Bump
 - Just Another Pong
 
-== K ==
+### == K ==
 - Kaima
 - Kanon
 - Kemono Rogue
@@ -283,7 +283,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Klorets
 - Kobo Deluxe
 
-== L ==
+### == L ==
 - L'Abbaye des Morts
 - LBreakoutHD
 - LISA: The Bashful
@@ -313,7 +313,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Luck be a Landlord
 - Luminous Slash
 
-== M ==
+### == M ==
 - Mable and the Wood
 - Magic Vigilante
 - Magnibox
@@ -350,7 +350,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Mystik Belle
 - Mythos
 
-== N ==
+### == N ==
 - NAM
 - NAi NAi Nights-Nokia Edition
 - NOT VERY PRO WRESTLING
@@ -375,7 +375,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Nuclear Throne Mobile
 - Null Drifter
 
-== O ==
+### == O ==
 - OCDA
 - Ocean's Heart
 - Oddworld: Abes Oddysee Exoddus
@@ -400,7 +400,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - OverGun
 - Owlboy
 
-== P ==
+### == P ==
 - PAUSED
 - Pacman
 - Panic Room
@@ -430,13 +430,13 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Puztrix Playdate
 - Pyk
 
-== Q ==
+### == Q ==
 - Quake 1: **RUNNING**
 - Quake 2
 - Quake 3
 - Quakespasm
 
-== R ==
+### == R ==
 - R&Watch-Dobtopus
 - RAWGL
 - REDO!
@@ -473,7 +473,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Rotational Shift
 - Russian Subway Dogs
 
-== S ==
+### == S ==
 - SDL Sopwith
 - SDLPoP
 - SNKRX
@@ -519,7 +519,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Spell Sling
 - Spell Tower
 - Spelunky: **RUNNING**
-- Spinch
+- Spinch: **RUNNING**
 - Spooky Ghosts Dot Com
 - Star Wars Jedi Knight - Jedi Academy
 - Star Wars Jedi Knight II - Jedi Outcast
@@ -556,7 +556,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - SuperTuxKart: **RUNNING**
 - SuperXYX
 
-== T ==
+### == T ==
 - TMNT: Shredder's Revenge: **RUNNING**
 - Tails Adventure Remake
 - Tamatool
@@ -595,7 +595,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - TurboTableTennis
 - Two Die
 
-== U ==
+### == U ==
 - UDLR_Modify
 - Ubermosh Collection
 - Ultimate Stunts
@@ -605,7 +605,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Upo
 - Ur-Quan Masters
 
-== V ==
+### == V ==
 - VA-11 Hall-A: Cyberpunk Bartender Action
 - VCMI - Heroes of Might and Magic III
 - VVVVV: **RUNNING**
@@ -614,7 +614,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Viral Reload
 - Void Stranger
 
-== W ==
+### == W ==
 - Waking Mars
 - Waternet
 - Wetspot 2
@@ -629,17 +629,17 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - World of Goo
 - Worship Vector
 
-== X ==
+### == X ==
 - Xenon Valkyrie
 
-== Y ==
+### == Y ==
 - Y E L L O W - J A C K E T
 - Yarntown
 - Yatka: **RUNNING**
 - You Died But a Necromancer Revived You
 - You Have 10 Seconds (2023)
 
-== Z ==
+### == Z ==
 - Z-Warp
 - ZGloom
 - Zelda A Link to The Past
