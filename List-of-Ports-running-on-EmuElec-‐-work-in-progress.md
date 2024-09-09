@@ -511,7 +511,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Sonic RB2 Kart
 - Sonic Robo Blast 2
 - Sonic Triple Trouble - 16-Bit
-- SorR
+- SorR: **RUNNING**
 - Space Cadet Pinball
 - Spacewing War
 - Spearmint Mountain
