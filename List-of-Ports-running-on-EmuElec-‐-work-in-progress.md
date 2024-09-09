@@ -93,40 +93,40 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Cards with Personalities
 - Carmageddon
 - Carries' Order Up
-- Castlevania 2 Simon's Quest Revamped
-- Cat Tactics
-- Cataclysm: Dark Days Ahead
+- Castlevania 2 Simon's Quest Revamped: **RUNNING**
+- Cat Tactics: **RUNNING**
+- Cataclysm: Dark Days Ahead: **RUNNING**
 - Catacomb (1989)
 - Catacomb II
 - Cave Buster
-- Cave Crawler
-- Cave Express
-- Cave Packer
+- Cave Crawler: **RUNNING**
+- Cave Express: **RUNNING**
+- Cave Packer: **RUNNING**
 - Cave Story (Evo): **RUNNING**
 - Cave Story lr: **RUNNING**
 - Celeste Classic: **RUNNING**
-- Charge Kid
+- Charge Kid: **RUNNING**
 - Chasm: **RUNNING**
-- Chess is Stupid
-- Chip n Dale Rescue Rangers: Remastered
+- Chess is Stupid: **RUNNING**
+- Chip n Dale Rescue Rangers: Remastered: **RUNNING**
 - Clannad
 - Clannad: Tomoyo After - It's A Wonderful Life
 - ClassiCube
-- Cleaving Caliber
-- Cliff Hanger
+- Cleaving Caliber: **RUNNING**
+- Cliff Hanger: **RUNNING**
 - Climb
-- Clockwind
+- Clockwind: **RUNNING**
 - ColorLines
 - Commander Genius: **RUNNING**
 - Community: Journey to the Center of Hawkthorne: **RUNNING**
 - CorsixTH
-- Cosmo-Engine
-- Cro-Mag Rally
+- Cosmo-Engine: **RUNNING**
+- Cro-Mag Rally: **RUNNING**
 - Cropsmare!
 - Crysalis
-- Crystals of Amalgam
-- Curse of the Arrow
-- Curseball
+- Crystals of Amalgam: **RUNNING**
+- Curse of the Arrow: **RUNNING**
+- Curseball: **RUNNING**
 - Cybarian
 
 ### == D ==
