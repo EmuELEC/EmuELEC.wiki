@@ -8,13 +8,13 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - 2048: **RUNNING**
 - A7Xpg
 - AM2R
-- Abe's Amazing Adventure
-- Abombniball
+- Abe's Amazing Adventure: **RUNNING**
+- Abombniball: **RUNNING**
 - Absolute Reflex
 - Abu Simbel Profanation Deluxe
 - Abuse: **RUNNING**
 - Air
-- Alchemy Quest
+- Alchemy Quest: **RUNNING**
 - Aleph-One Marathon 1
 - Aleph-One Marathon 2
 - Aleph-One Marathon Infinity
@@ -23,13 +23,13 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Alien Squatter
 - Alien vs Predator
 - Anarch
-- Angband
+- Angband: **RUNNING**
 - Annalynn
 - Anodyne
 - Apoc Runner
 - Apotris: **RUNNING**
-- Apricots
-- Arkovs Tower
+- Apricots: **RUNNING**
+- Arkovs Tower: **RUNNING**
 - Armagetron Advanced
 - Asylum
 - Augustus
