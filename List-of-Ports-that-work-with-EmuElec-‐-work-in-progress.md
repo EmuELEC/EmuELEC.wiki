@@ -2,7 +2,7 @@ This is a list of all current ports (09.09.2024) that are available via Portmast
 
 The idea is to provide a complete list of ports that are working under EmuElec. 
 
-All EmuElec-users are asked to participate and add to this list which games are definiteley running and which ones aren't.
+All EmuElec-users are asked to participate and add to this list. Thank you!
 
 == A ==
 - 2048: **RUNNING**
