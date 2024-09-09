@@ -287,8 +287,8 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Kobo Deluxe: **RUNNING**
 
 ### == L ==
-- L'Abbaye des Morts
-- LBreakoutHD
+- L'Abbaye des Morts: **RUNNING**
+- LBreakoutHD: **RUNNING**
 - LISA: The Bashful
 - LISA: The Hopeful
 - LISA: The Joyful
@@ -300,58 +300,58 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - LOVE 3
 - LOVE by Fred Wood
 - Lab Remnants
-- Labyrinth of Legendary Loot
-- Laser Kombat
+- Labyrinth of Legendary Loot: **RUNNING**
+- Laser Kombat: **RUNNING**
 - Lawn Buster for Hire
 - Legbreaker
 - LieroLibre
 - Lil Tanks
-- Lineoff
+- Lineoff: **RUNNING**
 - Little Busters!
 - Little Frog Game
 - Little Runmo: **RUNNING**
 - Lode
-- Lode Runner Online
-- Loop Cat
+- Lode Runner Online: **RUNNING**
+- Loop Cat: **RUNNING**
 - Luck be a Landlord
-- Luminous Slash
+- Luminous Slash: **RUNNING**
 
 ### == M ==
 - Mable and the Wood
 - Magic Vigilante
 - Magnibox
-- Maldita Castilla
-- Manic Miner
-- Margot-Béatrice Adventure
-- Max Downforce
-- Maximilien Adventure
-- Me and My Shadow
-- Megaman Rock N Roll
+- Maldita Castilla: **RUNNING**
+- Manic Miner: **RUNNING**
+- Margot-Béatrice Adventure: **RUNNING**
+- Max Downforce: **RUNNING**
+- Maximilien Adventure: **RUNNING**
+- Me and My Shadow: **RUNNING**
+- Megaman Rock N Roll: **RUNNING**
 - Megaman X8 16-bit
-- Meritous
+- Meritous: **RUNNING**
 - Metal Slug FB Fanthology
 - Metanet Hunter G4
 - Mighty Mike
 - Mimi's Delivery Dash
-- MineSector
+- MineSector: **RUNNING**
 - Minetest
 - Minit: **RUNNING**
-- Mire
-- Mirror Magic
-- Miss Driller
+- Mire: **RUNNING**
+- Mirror Magic: **RUNNING**
+- Miss Driller: **RUNNING**
 - Missile Dancer
 - Mobility
-- Mojotron - Robot Wars
+- Mojotron - Robot Wars: **RUNNING**
 - Moonlight New: **RUNNING**
 - Moonlight Old
 - Mr Boom: **RUNNING**
 - Mr. Rescue
-- Multi Player Manic Miner
-- Multris
+- Multi Player Manic Miner: **RUNNING**
+- Multris: **RUNNING**
 - Murtop
-- Mutant Tank Knights
+- Mutant Tank Knights: **RUNNING**
 - Mystik Belle
-- Mythos
+- Mythos: **RUNNING**
 
 ### == N ==
 - NAM
@@ -660,6 +660,6 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - dRally
 - hyper JUMP
 - iiChantra
-- mReader
+- mReader: **RUNNING**
 - nKaruga
 - xkcd Hoverboard
