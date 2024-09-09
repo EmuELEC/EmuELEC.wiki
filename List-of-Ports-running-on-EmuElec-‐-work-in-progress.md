@@ -53,8 +53,8 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Bermuda Syndrome: **RUNNING**
 - Billy Frontier
 - Bitsybox
-- Blake Stone Aliens of Gold
-- Blake Stone Planet Strike
+- Blake Stone Aliens of Gold: **RUNNING**
+- Blake Stone Planet Strike: **RUNNING**
 - Blastius
 - Bleed
 - Bleed 2
