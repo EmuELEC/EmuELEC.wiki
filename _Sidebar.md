@@ -45,7 +45,8 @@
 * [VVVVVV](https://github.com/EmuELEC/EmuELEC/wiki/VVVVVV)
 * [Return to Castle Wolfstein](https://github.com/EmuELEC/EmuELEC/wiki/Return-to-Castle-Wolfenstein)
 * [Wipeout](https://github.com/EmuELEC/EmuELEC/wiki/Wipeout-setup)
-* [Porstmaster games setup](https://github.com/EmuELEC/EmuELEC/wiki/PortsMaster-setup)
+* [Portmaster games setup](https://github.com/EmuELEC/EmuELEC/wiki/PortsMaster-setup)
+* [Portmaster games list for Emuelec](https://github.com/EmuELEC/EmuELEC/wiki/List-of-Ports-that-work-with-EmuElec-%E2%80%90-work-in-progress)
 
 # Other
 * [Wiimote Lightgun Guide](Wiimote-Lightgun-Guide)
