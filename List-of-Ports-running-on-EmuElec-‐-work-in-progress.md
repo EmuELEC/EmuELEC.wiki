@@ -117,7 +117,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Clockwind
 - ColorLines
 - Commander Genius: **RUNNING**
-- Community: Journey to the Center of Hawkthorne
+- Community: Journey to the Center of Hawkthorne: **RUNNING**
 - CorsixTH
 - Cosmo-Engine
 - Cro-Mag Rally
