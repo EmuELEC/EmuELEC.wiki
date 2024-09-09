@@ -207,82 +207,84 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - FreeSiege
 - Freedom Planet
 - FreedroidRPG
-- Freegemas
+- Freegemas: **RUNNING**
 - Freesynd
 - Frozen Bubble: **RUNNING**
 - Fungus Reaper
 
 ### == G ==
-- GNU Robbo
-- GUM GIRL Gameboy Edition
-- Galaxy Forces 2
-- Gaurodan
+- GNU Robbo: **RUNNING**
+- GUM GIRL Gameboy Edition: **RUNNING**
+- Galaxy Forces 2: **RUNNING**
+- Gaurodan: **RUNNING**
 - GemRB
 - Geometry Crash
-- Geometry Strike
-- Gigalomania
+- Geometry Strike: **RUNNING**
+- Gigalomania: **RUNNING**
 - Gmu Music Player
-- Going Home Revisited
-- Grafx2
+- Going Home Revisited: **RUNNING**
+- Grafx2: **RUNNING**
 - Grand Theft Auto 3: **RUNNING**
 - Grand Theft Auto Vice City: **RUNNING**
 - Gravity Circuit: **RUNNING**
 - Grimstorm
 - Gumgem
-- Guns and Guns
+- Guns and Guns: **RUNNING**
 
 ### == H ==
-- HELP! NO BRAKE
+- HELP! NO BRAKE: **RUNNING**
 - Hakopalace
 - Half-Life: **RUNNING**
 - Hallow's Eve
 - Heart Of The Alien Redux
 - Heart of Darkness: **RUNNING**
-- Hebi Hebi
-- Heboris C7-EX
+- Hebi Hebi: **RUNNING**
+- Heboris C7-EX: **RUNNING**
 - Hex-A-Hop: **RUNNING**
 - Hexen 2
-- Hijinx
-- Hocoslamfy
-- Holonomy
+- Hijinx: **RUNNING**
+- Hocoslamfy: **RUNNING**
+- Holonomy: **RUNNING**
 - Honey Guardian
 - Hotline Sanzu
 - Hovertank 3D
 - Humming Out
-- Hunt for the Shadow Rider
-- Hunters
+- Hunt for the Shadow Rider: **RUNNING**
+- Hunters: **RUNNING**
 - Hurrican: **RUNNING**
 - Hydra Castle Labyrinth: **RUNNING**
-- Hyper Princess Pitch
-- Hyperfight
+- Hyper Princess Pitch: **RUNNING**
+- Hyperfight: **RUNNING**
+- Hyper Jump: **RUNNING**
 
 ### == I ==
 - ICONOCLASTS: **RUNNING**
 - If On A Winter's Night, Four Travelers: **RUNNING**
-- Inertia Blast
-- Infra Arcana
-- Insert Three Coins
+- Inertia Blast: **RUNNING**
+- Infra Arcana: **RUNNING**
+- Insert Three Coins: **RUNNING**
 - Invaders
+- Iron Ferret: **RUNNING**
 - Isles of Sea and Sky
 
 ### == J ==
 - JUGGLRX
 - Jazz2 Resurrection: **RUNNING**
-- Jester's Helper
-- Jet Set Willy
+- Jester's Helper: **RUNNING**
+- Jet Set Willy: **RUNNING**
 - Jump Off The Bridge
-- Jump n Bump
-- Just Another Pong
+- Jump n Bump: **RUNNING**
+- Just Another Pong: **RUNNING**
 
 ### == K ==
 - Kaima
 - Kanon
-- Kemono Rogue
-- Ken's Labyrinth
-- Kikai
-- King of Machines
+- Kemono Rogue: **RUNNING**
+- Ken's Labyrinth: **RUNNING**
+- Kikai: **RUNNING**
+- King of Machines: **RUNNING**
 - Klorets
-- Kobo Deluxe
+- Kobo Deluxe: **RUNNING**
 
 ### == L ==
 - L'Abbaye des Morts
