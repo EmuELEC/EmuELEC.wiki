@@ -369,7 +369,6 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - NetSurf Web Browser: **RUNNING**
 - Neverball: **RUNNING**
 - Neverputt: **RUNNING**
-- Nkaruga:: **RUNNING**
 - Nidhogg
 - No Parachute
 - No Transmission
@@ -388,8 +387,8 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Open Great Giana Sisters: **RUNNING**
 - OpenBlok: **RUNNING**
 - OpenClaw
-- OpenFodder
-- OpenJazz
+- OpenFodder: **RUNNING**
+- OpenJazz: 
 - OpenMRac: **RUNNING**
 - OpenOMF: **RUNNING**
 - OpenRCT2
@@ -614,22 +613,22 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - VA-11 Hall-A: Cyberpunk Bartender Action
 - VCMI - Heroes of Might and Magic III
 - VVVVV: **RUNNING**
-- VanillaRA
-- VanillaTD
+- VanillaRA: **RUNNING**
+- VanillaTD: **RUNNING**
 - Viral Reload
 - Void Stranger
 
 ### == W ==
 - Waking Mars
-- Waternet
-- Wetspot 2
+- Waternet: **RUNNING**
+- Wetspot 2: **RUNNING**
 - Widelands
 - Wipeout: **RUNNING**
 - Wizard Orb
-- Wizardchase
+- Wizardchase: **RUNNING**
 - Wizznic
-- Wordle SDL
-- Words With Freds
+- Wordle SDL: **RUNNING**
+- Words With Freds: **RUNNING**
 - World War II GI
 - World of Goo
 - Worship Vector
@@ -646,16 +645,16 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 
 ### == Z ==
 - Z-Warp
-- ZGloom
+- ZGloom: **RUNNING**
 - Zelda A Link to The Past
 - Zelda II: Enhanced
 - Zelda Navi's Quest
-- Zelda Oni Link Begins
+- Zelda Oni Link Begins: **RUNNING**
 - Zelda Return Of The Hylian
 - Zelda Time to Triumph
 - ZeroRanger
 - Ziggurat
-- Znax
+- Znax: **RUNNING**
 
 == Other ==
 - cityglitch
@@ -663,5 +662,5 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - hyper JUMP
 - iiChantra
 - mReader: **RUNNING**
-- nKaruga
-- xkcd Hoverboard
+- nKaruga: **RUNNING**
+- xkcd Hoverboard: **RUNNING**
