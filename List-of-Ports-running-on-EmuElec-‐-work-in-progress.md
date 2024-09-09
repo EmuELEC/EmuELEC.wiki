@@ -181,35 +181,35 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Exult
 
 ### == F ==
-- F-Zero Pocket
-- F1 Race
-- F1 Spirit
+- F-Zero Pocket: **RUNNING**
+- F1 Race: **RUNNING**
+- F1 Spirit: **RUNNING**
 - F2bgl
 - FAITH: Demon Siege
-- Falling Time
+- Falling Time: **RUNNING**
 - Fallout 1: **RUNNING**
 - Fallout 2: **RUNNING**
-- Farmner
-- Feather Park
-- Fheroes 2
-- Fight or Perish
-- Final Quest
+- Farmner: **RUNNING**
+- Feather Park: **RUNNING**
+- Fheroes 2: **RUNNING**
+- Fight or Perish: **RUNNING**
+- Final Quest: **RUNNING**
 - Finding Paradise
 - Fire Arrow (Remastered)
-- Fire and Fondness 2
-- Flare Engine
+- Fire and Fondness 2: **RUNNING**
+- Flare Engine: **RUNNING**
 - Flywrench
 - Forager
-- Forgodden
-- Formula 1 Playdate
-- Fox Tower
+- Forgodden: **RUNNING**
+- Formula 1 Playdate: **RUNNING**
+- Fox Tower: **RUNNING**
 - FreeSerf
 - FreeSiege
 - Freedom Planet
 - FreedroidRPG
 - Freegemas
 - Freesynd
-- Frozen Bubble
+- Frozen Bubble: **RUNNING**
 - Fungus Reaper
 
 ### == G ==
