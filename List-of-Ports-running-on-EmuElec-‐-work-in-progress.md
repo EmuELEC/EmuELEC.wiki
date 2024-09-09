@@ -105,7 +105,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Cave Story lr: **RUNNING**
 - Celeste Classic: **RUNNING**
 - Charge Kid
-- Chasm
+- Chasm: **RUNNING**
 - Chess is Stupid
 - Chip n Dale Rescue Rangers: Remastered
 - Clannad
@@ -378,7 +378,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 ### == O ==
 - OCDA
 - Ocean's Heart
-- Oddworld: Abes Oddysee Exoddus
+- Oddworld: Abes Oddysee Exoddus: **RUNNING**
 - Omega Strike
 - Open Great Giana Sisters
 - OpenBlok
@@ -457,7 +457,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Render96ex
 - Restore PortMaster
 - Retro Time
-- Return to Castle Wolfenstein
+- Return to Castle Wolfenstein: **RUNNING**
 - Reverse Bros
 - Ri-li
 - Rick Dangerous: **RUNNING**
@@ -502,15 +502,15 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Sneggpit
 - Sokobrawn
 - Sonic 1: **RUNNING**
-- Sonic 1 SMS Remake
+- Sonic 1 SMS Remake: **RUNNING**
 - Sonic 2: **RUNNING**
-- Sonic 2 SMS Remake
-- Sonic 3 SMS Remake
+- Sonic 2 SMS Remake: **RUNNING**
+- Sonic 3 SMS Remake: **RUNNING**
 - Sonic CD: **RUNNING**
 - Sonic Mania: **RUNNING**
 - Sonic RB2 Kart
 - Sonic Robo Blast 2
-- Sonic Triple Trouble - 16-Bit
+- Sonic Triple Trouble - 16-Bit: **RUNNING**
 - SorR: **RUNNING**
 - Space Cadet Pinball
 - Spacewing War
@@ -619,7 +619,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Waternet
 - Wetspot 2
 - Widelands
-- Wipeout
+- Wipeout: **RUNNING**
 - Wizard Orb
 - Wizardchase
 - Wizznic
