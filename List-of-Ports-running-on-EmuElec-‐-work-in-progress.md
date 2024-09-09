@@ -355,27 +355,29 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 
 ### == N ==
 - NAM
-- NAi NAi Nights-Nokia Edition
-- NOT VERY PRO WRESTLING
-- NPuzzle
-- Nanobounce
+- NAi NAi Nights-Nokia Edition: **RUNNING**
+- NOT VERY PRO WRESTLING: **RUNNING**
+- NPuzzle: **RUNNING**
+- Nanobounce: **RUNNING**
 - Nanosaur
-- Nanosaur 2
+- Nanosaur 2: **RUNNING**
 - Nebulus: **RUNNING**
 - Need For Speed II SE: **RUNNING**
-- Neo-Gensokyo
+- Neo-Gensokyo: **RUNNING**
 - Neon City Riders
 - Ner
 - NetSurf Web Browser: **RUNNING**
-- Neverball
+- Neverball: **RUNNING**
+- Neverputt: **RUNNING**
+- Nkaruga:: **RUNNING**
 - Nidhogg
 - No Parachute
 - No Transmission
 - Non-Stop Space Probe
-- Nonny
-- Nothing
-- Nova Pinball
-- Nuclear Throne Mobile
+- Nonny: **RUNNING**
+- Nothing: **RUNNING**
+- Nova Pinball: **RUNNING**
+- Nuclear Throne Mobile: **RUNNING**
 - Null Drifter
 
 ### == O ==
@@ -383,45 +385,45 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Ocean's Heart
 - Oddworld: Abes Oddysee Exoddus: **RUNNING**
 - Omega Strike
-- Open Great Giana Sisters
-- OpenBlok
+- Open Great Giana Sisters: **RUNNING**
+- OpenBlok: **RUNNING**
 - OpenClaw
 - OpenFodder
 - OpenJazz
-- OpenMRac
-- OpenOMF
+- OpenMRac: **RUNNING**
+- OpenOMF: **RUNNING**
 - OpenRCT2
-- OpenSupaplex
+- OpenSupaplex: **RUNNING**
 - OpenSyobon
-- OpenTyrian
+- OpenTyrian: **RUNNING**
 - OpenXcom Extended
-- Operius
+- Operius: **RUNNING**
 - Oquonie: **RUNNING**
 - Osana's Revenge
 - Otto Matic: **RUNNING**
-- Out of Ammo
-- OverGun
+- Out of Ammo: **RUNNING**
+- OverGun: **RUNNING**
 - Owlboy
 
 ### == P ==
-- PAUSED
-- Pacman
+- PAUSED: **RUNNING**
+- Pacman: **RUNNING**
 - Panic Room
 - Panzer Paladin
-- Pekka Kana 2
-- Pepper Pengui
-- Pigeon Ascent
-- Pinball Disc Room
-- Pingo
+- Pekka Kana 2: **RUNNING**
+- Pepper Pengui: **RUNNING**
+- Pigeon Ascent: **RUNNING**
+- Pinball Disc Room: **RUNNING**
+- Pingo: **RUNNING**
 - Planet Waves
 - Planetarian
 - Plaque Attack Remake
 - Plumbers Don't Wear Ties
-- Pocket Crystal League
-- Pocket Tactics
-- Pocket Wonder Sport
+- Pocket Crystal League: **RUNNING**
+- Pocket Tactics: **RUNNING**
+- Pocket Wonder Sport: **RUNNING**
 - Post Void
-- Powder
+- Powder: **RUNNING**
 - Power Level
 - Prehistorik 2
 - Prototype
@@ -430,7 +432,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Pulstario
 - Pure Metal: Feature 1
 - Putrid Shot Ultra
-- Puztrix Playdate
+- Puztrix Playdate: **RUNNING**
 - Pyk
 
 ### == Q ==
@@ -449,61 +451,61 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - RagingBlasters
 - Rakuen
 - Randungeon
-- Raptor
+- Raptor: **RUNNING**
 - Rebound
-- Red Handsome Hood
+- Red Handsome Hood: **RUNNING**
 - Red Trees
 - Redneck Rampage 1
 - Redneck Rampage 2
 - Relic Hunters
 - Reminiscence
 - Render96ex
-- Restore PortMaster
-- Retro Time
+- Retro Time: **RUNNING**
 - Return to Castle Wolfenstein: **RUNNING**
-- Reverse Bros
-- Ri-li
+- Reverse Bros: **RUNNING**
+- Ri-li: **RUNNING**
 - Rick Dangerous: **RUNNING**
 - Rigel Engine: **RUNNING**
 - Riptale
-- Rise of the Triad
+- Rise of the Triad: The Hunt begins: **RUNNING**
 - Risk of Rain (2013)
-- Rlone: A Rogue Clone
+- Rlone: A Rogue Clone: **RUNNING**
 - Rlvm (deprecated)
-- Road Invaders
-- Rocks N Diamonds
+- Road Invaders: **RUNNING**
+- Rocks N Diamonds: **RUNNING**
 - Roguelight
 - Rotational Shift
 - Russian Subway Dogs
 
 ### == S ==
-- SDL Sopwith
+- SDL Sopwith: **RUNNING**
 - SDLPoP
 - SNKRX
-- Satryn
+- Satryn: **RUNNING**
 - Savant Ascent
 - Scale the Skull Tower
 - Secret Tea Garden
 - Serious Sam - The First Encounter
 - Serious Sam - The Second Encounter
-- Seven Kingdoms - Ancient Adversaries
+- Seven Kingdoms - Ancient Adversaries: **RUNNING**
 - Shadow Warrior
 - Ship of Harkinian
 - Ship of Harkinian 2
-- Shippy
+- Shippy: **RUNNING**
 - Shipwreck
 - Shovel Knight Treasure Trove: **RUNNING**
 - Shrubnaut
-- Siege of Osaka
-- Simple Sokoban
+- Siege of Osaka: **RUNNING**
+- Simple Sokoban: **RUNNING**
 - SkiFree
-- SkiJump3
-- Smoothie Galaxy
-- SnOut
-- Snaklipse
+- SkiJump3: **RUNNING**
+- Smoothie Galaxy: **RUNNING**
+- SnOut: **RUNNING**
+- Snapwood Quest R: **RUNNING**
+- Snaklipse: **RUNNING**
 - SneakR
-- Sneggpit
-- Sokobrawn
+- Sneggpit: **RUNNING**
+- Sokobrawn: **RUNNING**
 - Sonic 1: **RUNNING**
 - Sonic 1 SMS Remake: **RUNNING**
 - Sonic 2: **RUNNING**
@@ -511,8 +513,8 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Sonic 3 SMS Remake: **RUNNING**
 - Sonic CD: **RUNNING**
 - Sonic Mania: **RUNNING**
-- Sonic RB2 Kart
-- Sonic Robo Blast 2
+- Sonic RB2 Kart: **RUNNING**
+- Sonic Robo Blast 2: **RUNNING**
 - Sonic Triple Trouble - 16-Bit: **RUNNING**
 - SorR: **RUNNING**
 - Space Cadet Pinball
@@ -528,24 +530,24 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Star Wars Jedi Knight II - Jedi Outcast
 - Star vs. the Game
 - StarBoy
-- Starcatcher
+- Starcatcher: **RUNNING**
 - Stardew Valley
-- Stargrove Scramble
+- Stargrove Scramble: **RUNNING**
 - Static
 - Steel Assault
-- Stop The Egg Eggspress
-- Strange Adventures in Infinite Space
-- Streets of Claus
+- Stop The Egg Eggspress: **RUNNING**
+- Strange Adventures in Infinite Space: **RUNNING**
+- Streets of Claus: **RUNNING**
 - Strikey Sisters
-- SuDokuL
-- Sulka
-- Sunset Shaped
+- SuDokuL: **RUNNING**
+- Sulka: **RUNNING**
+- Sunset Shaped: **RUNNING**
 - Sunset Witch Classic
-- Super Cakeboy
-- Super Crate Box
+- Super Cakeboy: **RUNNING**
+- Super Crate Box: **RUNNING**
 - Super Dungeon Muncher
 - Super Gaelic Dodgeball
-- Super Hydorah
+- Super Hydorah: **RUNNING**
 - Super Mario War: **RUNNING**
 - Super Mario World (and All Stars)
 - Super Meat Boy
@@ -561,7 +563,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 
 ### == T ==
 - TMNT: Shredder's Revenge: **RUNNING**
-- Tails Adventure Remake
+- Tails Adventure Remake: **RUNNING**
 - Tamatool
 - Temple of Kashteki
 - The Curse Of Issyos
@@ -578,35 +580,35 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - The Starlit Escape
 - The Sun and Moon
 - TheXTech
-- Thermomorph
-- Thwack
-- Tile World
+- Thermomorph: **RUNNING**
+- Thwack: **RUNNING**
+- Tile World: **RUNNING**
 - Timespinner: **RUNNING**
-- Tiny Crate
-- TinySTG
-- Titan Tactics
+- Tiny Crate: **RUNNING**
+- TinySTG: **RUNNING**
+- Titan Tactics: **RUNNING**
 - To the Moon
 - Tomb Raider 1
 - Tower Fortress
 - TowerFall Ascension
-- Tricky Keys
-- Tricky Keys 2
-- Trogdor Reburninated
+- Tricky Keys: **RUNNING**
+- Tricky Keys 2: **RUNNING**
+- Trogdor Reburninated: **RUNNING**
 - Trolley Delayma
-- Tube64
+- Tube64: **RUNNING**
 - Tunics!
-- TurboTableTennis
+- TurboTableTennis: **RUNNING**
 - Two Die
 
 ### == U ==
-- UDLR_Modify
+- UDLR_Modify: **RUNNING**
 - Ubermosh Collection
-- Ultimate Stunts
-- Ultimate Tapan Kaikki
+- Ultimate Stunts: **RUNNING**
+- Ultimate Tapan Kaikki: **RUNNING**
 - Undertale: **RUNNING**
 - Undertale Yellow
 - Upo
-- Ur-Quan Masters
+- Ur-Quan Masters: **RUNNING**
 
 ### == V ==
 - VA-11 Hall-A: Cyberpunk Bartender Action
