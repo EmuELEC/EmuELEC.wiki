@@ -221,6 +221,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Geometry Crash
 - Geometry Strike: **RUNNING**
 - Gigalomania: **RUNNING**
+- Globaba: "**RUNNING**"
 - Gmu Music Player
 - Going Home Revisited: **RUNNING**
 - Grafx2: **RUNNING**
@@ -335,6 +336,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Mimi's Delivery Dash
 - MineSector: **RUNNING**
 - Minetest
+- MiniDoom: "**RUNNING**"
 - Minit: **RUNNING**
 - Mire: **RUNNING**
 - Mirror Magic: **RUNNING**
