@@ -203,6 +203,7 @@ All EmuElec-users are asked to participate and add to this list. Thank you!
 - Forgodden: **RUNNING**
 - Formula 1 Playdate: **RUNNING**
 - Fox Tower: **RUNNING**
+- FreeDink: "**RUNNING**"
 - FreeSerf
 - FreeSiege
 - Freedom Planet
