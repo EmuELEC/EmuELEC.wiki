@@ -517,7 +517,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Sonic Mania: **RUNNING**
 - Sonic RB2 Kart: **RUNNING**
 - Sonic Robo Blast 2: **RUNNING**
-- Sonic Triple Trouble - 16-Bit: **RUNNING**
+- Sonic Triple Trouble - 16-Bit
 - SorR: **RUNNING**
 - Space Cadet Pinball
 - Spacewing War
