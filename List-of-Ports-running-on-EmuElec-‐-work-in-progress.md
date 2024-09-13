@@ -400,7 +400,8 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - OpenTyrian: **RUNNING**
 - OpenXcom Extended
 - Operius: **RUNNING**
-- Oquonie: **RUNNING**
+- Oquonie: **RUNNING** / for fullscreen mode, edit the entry in oquonie.sh: $GPTOKEYB "uxnemu" -c "$GAMEDIR/oquonie.gptk" &
+./uxnemu **-f** oquonie.rom
 - Osana's Revenge
 - Otto Matic: **RUNNING**
 - Out of Ammo: **RUNNING**
