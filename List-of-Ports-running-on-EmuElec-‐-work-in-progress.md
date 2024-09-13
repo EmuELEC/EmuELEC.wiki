@@ -400,7 +400,8 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - OpenTyrian: **RUNNING**
 - OpenXcom Extended
 - Operius: **RUNNING**
-- Oquonie: **RUNNING** / for fullscreen mode, edit the entry in oquonie.sh: $GPTOKEYB "uxnemu" -c "$GAMEDIR/oquonie.gptk" &
+- Oquonie: **RUNNING** / for fullscreen mode, edit the entry in oquonie.sh: 
+  $GPTOKEYB "uxnemu" -c "$GAMEDIR/oquonie.gptk" &
 ./uxnemu **-f** oquonie.rom
 - Osana's Revenge
 - Otto Matic: **RUNNING**
@@ -518,7 +519,8 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Sonic Mania: **RUNNING**
 - Sonic RB2 Kart: **RUNNING**
 - Sonic Robo Blast 2: **RUNNING**
-- Sonic Triple Trouble - 16-Bit: **RUNNING** when using original commit (https://github.com/JeodC/PortMaster-SonicTT16B/tree/0f481588bd7a968fcee28ac6df4a18a49bf998db)
+- Sonic Triple Trouble - 16-Bit: **RUNNING** when using original commit 
+  (https://github.com/JeodC/PortMaster-SonicTT16B/tree/0f481588bd7a968fcee28ac6df4a18a49bf998db)
 - SorR: **RUNNING**
 - Space Cadet Pinball
 - Spacewing War
