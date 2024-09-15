@@ -244,7 +244,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Heart of Darkness: **RUNNING**
 - Hebi Hebi: **RUNNING**
 - Heboris C7-EX: **RUNNING**
-- Heroes: ?
+- Heroes: 
 - Hex-A-Hop: **RUNNING**
 - Hexen 2
 - Hijinx: **RUNNING**
@@ -290,7 +290,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - King of Machines: **RUNNING**
 - Klorets
 - Kobo Deluxe: **RUNNING**
-- Kuklomenos: ?
+- Kuklomenos: **RUNNING**
 
 ### == L ==
 - L'Abbaye des Morts: **RUNNING**
@@ -524,7 +524,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Sonic Mania: **RUNNING**
 - Sonic RB2 Kart: **RUNNING**
 - Sonic Robo Blast 2: **RUNNING**
-- Sonic Time Twisted: ?
+- Sonic Time Twisted: **RUNNING**
 - Sonic Triple Trouble - 16-Bit: **RUNNING** when using original commit 
   (https://github.com/JeodC/PortMaster-SonicTT16B/tree/0f481588bd7a968fcee28ac6df4a18a49bf998db)
 - SorR: **RUNNING**
@@ -538,7 +538,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Spelunky: **RUNNING**
 - Spinch: **RUNNING**
 - Spooky Ghosts Dot Com
-- Spookynakki: ?
+- Spookynakki: **RUNNING**
 - Star Wars Jedi Knight - Jedi Academy
 - Star Wars Jedi Knight II - Jedi Outcast
 - Star vs. the Game
@@ -620,7 +620,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Ultimate Tapan Kaikki: **RUNNING**
 - Undertale: **RUNNING**
 - Undertale Yellow
-- Unlikely: ?
+- Unlikely: 
 - Upo
 - Ur-Quan Masters: **RUNNING**
 
