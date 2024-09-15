@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (11.09.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (15.09.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec. 
 
@@ -186,6 +186,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - F1 Spirit: **RUNNING**
 - F2bgl
 - FAITH: Demon Siege
+- Fallen Leaf:
 - Falling Time: **RUNNING**
 - Fallout 1: **RUNNING**
 - Fallout 2: **RUNNING**
@@ -225,6 +226,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Globaba: "**RUNNING**"
 - Gmu Music Player
 - Going Home Revisited: **RUNNING**
+- Golden Hornet
 - Grafx2: **RUNNING**
 - Grand Theft Auto 3: **RUNNING**
 - Grand Theft Auto Vice City: **RUNNING**
@@ -242,6 +244,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Heart of Darkness: **RUNNING**
 - Hebi Hebi: **RUNNING**
 - Heboris C7-EX: **RUNNING**
+- Heroes: ?
 - Hex-A-Hop: **RUNNING**
 - Hexen 2
 - Hijinx: **RUNNING**
@@ -287,6 +290,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - King of Machines: **RUNNING**
 - Klorets
 - Kobo Deluxe: **RUNNING**
+- Kuklomenos: ?
 
 ### == L ==
 - L'Abbaye des Morts: **RUNNING**
@@ -514,15 +518,18 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Sonic 1 SMS Remake: **RUNNING**
 - Sonic 2: **RUNNING**
 - Sonic 2 SMS Remake: **RUNNING**
+- Sonic 3 Air: 
 - Sonic 3 SMS Remake: **RUNNING**
 - Sonic CD: **RUNNING**
 - Sonic Mania: **RUNNING**
 - Sonic RB2 Kart: **RUNNING**
 - Sonic Robo Blast 2: **RUNNING**
+- Sonic Time Twisted: ?
 - Sonic Triple Trouble - 16-Bit: **RUNNING** when using original commit 
   (https://github.com/JeodC/PortMaster-SonicTT16B/tree/0f481588bd7a968fcee28ac6df4a18a49bf998db)
 - SorR: **RUNNING**
 - Space Cadet Pinball
+- Space Gladiator
 - Spacewing War
 - Spearmint Mountain
 - Spectral Slash
@@ -531,6 +538,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Spelunky: **RUNNING**
 - Spinch: **RUNNING**
 - Spooky Ghosts Dot Com
+- Spookynakki: ?
 - Star Wars Jedi Knight - Jedi Academy
 - Star Wars Jedi Knight II - Jedi Outcast
 - Star vs. the Game
@@ -612,6 +620,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Ultimate Tapan Kaikki: **RUNNING**
 - Undertale: **RUNNING**
 - Undertale Yellow
+- Unlikely: ?
 - Upo
 - Ur-Quan Masters: **RUNNING**
 
@@ -621,6 +630,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - VVVVV: **RUNNING**
 - VanillaRA: **RUNNING**
 - VanillaTD: **RUNNING**
+- Vertical Drop Heroes HD: 
 - Viral Reload
 - Void Stranger
 
