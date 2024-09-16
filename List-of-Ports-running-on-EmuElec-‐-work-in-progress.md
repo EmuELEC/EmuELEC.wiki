@@ -171,6 +171,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Echo Chamber: **RUNNING**
 - Edna - Out of Sight
 - Eity
+- ElecHead
 - Elec Dude
 - Emoji Merge: **RUNNING**
 - Endless Dungeon
