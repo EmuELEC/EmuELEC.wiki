@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (15.09.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (16.09.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec. 
 
