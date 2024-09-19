@@ -1,6 +1,6 @@
 This is an overview of all the ports that are currently (19.09.2024) available via Portmaster. 
 
-The idea is to provide a complete list of ports that are definitely working under EmuElec ([Download here](https://github.com/EmuELEC/EmuELEC-tests/releases/tag/v4.8-TEST-04212024)). 
+The idea is to provide a complete list of ports that are definitely working under EmuElec (). 
 
 All EmuElec-users are kindly asked to participate and add to this list. Thank you!
 
