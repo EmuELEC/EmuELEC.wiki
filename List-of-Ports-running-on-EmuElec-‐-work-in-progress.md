@@ -295,6 +295,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Kuklomenos: **RUNNING**
 
 ### == L ==
+- Last Mission
 - L'Abbaye des Morts: **RUNNING**
 - LBreakoutHD: **RUNNING**
 - LISA: The Bashful
@@ -412,6 +413,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Osana's Revenge
 - Otto Matic: **RUNNING**
 - Out of Ammo: **RUNNING**
+- OutlawN
 - OverGun: **RUNNING**
 - Owlboy
 
@@ -604,6 +606,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Titan Tactics: **RUNNING**
 - To the Moon
 - Tomb Raider 1
+- TowerBag
 - Tower Fortress
 - TowerFall Ascension
 - Tricky Keys: **RUNNING**
