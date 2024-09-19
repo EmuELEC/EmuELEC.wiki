@@ -413,7 +413,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Osana's Revenge
 - Otto Matic: **RUNNING**
 - Out of Ammo: **RUNNING**
-- OutlawN
+- OutlawN: **RUNNING**
 - OverGun: **RUNNING**
 - Owlboy
 
@@ -606,7 +606,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Titan Tactics: **RUNNING**
 - To the Moon
 - Tomb Raider 1
-- TowerBag
+- TowerBag: **RUNNING**
 - Tower Fortress
 - TowerFall Ascension
 - Tricky Keys: **RUNNING**
