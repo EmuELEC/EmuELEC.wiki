@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (19.09.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (20.09.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -13,6 +13,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Absolute Reflex
 - Abu Simbel Profanation Deluxe
 - Abuse: **RUNNING**
+- Afternoon Stalker: **RUNNING**
 - Air
 - Alchemy Quest: **RUNNING**
 - Aleph-One Marathon 1
@@ -234,6 +235,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Grand Theft Auto Vice City: **RUNNING**
 - Gravity Circuit: **RUNNING**
 - Grimstorm
+- Gumchu Girl: **RUNNING*
 - Gumgem
 - Guns and Guns: **RUNNING**
 
