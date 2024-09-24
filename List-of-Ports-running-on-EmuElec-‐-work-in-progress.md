@@ -500,6 +500,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Savant Ascent
 - Scale the Skull Tower
 - Secret Tea Garden
+- Septuple: **RUNNING**
 - Serious Sam - The First Encounter
 - Serious Sam - The Second Encounter
 - Seven Kingdoms - Ancient Adversaries: **RUNNING**
