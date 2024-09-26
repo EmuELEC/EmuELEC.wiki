@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (24.09.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (26.09.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -51,6 +51,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Battalion: **RUNNING**
 - Beat of The PixelHeat
 - Beat2x: **RUNNING**
+- Belle Boomerang
 - Benbo Quest: **RUNNING**
 - Bermuda Syndrome: **RUNNING**
 - Billy Frontier: **RUNNING**
@@ -164,6 +165,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Drink'n'Drive
 - Duke Nukem 3D: **RUNNING**
 - Duke Nukem 3D - Alien World Order
+- Dungeon Crawl Stone Soup: **RUNNING**
 - Dungeon Souls
 - DungeonRush: **RUNNING**
 - Dynamate Playdate: **RUNNING**
@@ -430,6 +432,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Pigeon Ascent: **RUNNING**
 - Pinball Disc Room: **RUNNING**
 - Pingo: **RUNNING**
+- Plague: **RUNNING**
 - Planet Waves
 - Planetarian
 - Plaque Attack Remake
@@ -498,6 +501,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - SNKRX
 - Satryn: **RUNNING**
 - Savant Ascent
+- Saving Princess
 - Scale the Skull Tower
 - Secret Tea Garden
 - Septuple: **RUNNING**
