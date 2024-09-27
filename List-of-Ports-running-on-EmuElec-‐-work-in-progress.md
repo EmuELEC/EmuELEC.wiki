@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (26.09.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (27.09.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -581,6 +581,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Super Raft Boat Classic
 - Super Robot Ninja Girl
 - Super Star Path
+- Super Transball 2
 - SuperDrome Bugs
 - SuperTux: **RUNNING**
 - SuperTuxKart: **RUNNING**
