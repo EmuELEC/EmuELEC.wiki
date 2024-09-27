@@ -216,6 +216,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - FreedroidRPG
 - Freegemas: **RUNNING**
 - Freesynd
+- Frogfall: **RUNNING**
 - Frozen Bubble: **RUNNING**
 - Fungus Reaper
 
@@ -411,6 +412,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - OpenSyobon
 - OpenTyrian: **RUNNING**
 - OpenXcom Extended
+- Operation S.T.E.E.L
 - Operius: **RUNNING**
 - Oquonie: **RUNNING** / for fullscreen mode, edit the entry in oquonie.sh: 
   $GPTOKEYB "uxnemu" -c "$GAMEDIR/oquonie.gptk" &
