@@ -120,6 +120,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Cliff Hanger: **RUNNING**
 - Climb
 - Clockwind: **RUNNING**
+- Cognizance: **RUNNING**
 - ColorLines
 - Commander Genius: **RUNNING**
 - Community: Journey to the Center of Hawkthorne: **RUNNING**
