@@ -648,7 +648,8 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - VVVVV: **RUNNING**
 - VanillaRA: **RUNNING**
 - VanillaTD: **RUNNING**
-- Vertical Drop Heroes HD: 
+- Vertical Drop Heroes HD
+- Vikings of Midgard: **RUNNING**
 - Viral Reload
 - VitaSnake
 - Void Stranger
