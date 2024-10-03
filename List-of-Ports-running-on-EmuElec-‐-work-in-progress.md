@@ -472,11 +472,11 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 
 ### == R ==
 - R&Watch-Dobtopus
-- RAWGL
+- RAWGL: **RUNNING**
 - REDO!
 - RITE
 - ROTA: **RUNNING**
-- RVGL
+- RVGL: **RUNNING**
 - RagingBlasters
 - Rakuen
 - Randungeon
