@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (01.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (03.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -88,6 +88,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Bumpers & Broadswords Maximum: **RUNNING**
 - Bumpers & Broadswords Tournament: **RUNNING**
 - Bunny's Flowers
+- Burger Space: **RUNNING**
 - Burst: **RUNNING**
 - Bytepath: **RUNNING**
 
@@ -127,6 +128,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Community: Journey to the Center of Hawkthorne: **RUNNING**
 - CorsixTH: **RUNNING**
 - Cosmo-Engine: **RUNNING**
+- Cosmosmash: **RUNNING**
 - Cro-Mag Rally: **RUNNING**
 - Cropsmare!
 - Crysalis
@@ -435,6 +437,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Panzer Paladin
 - Passage: **RUNNING**
 - Pekka Kana 2: **RUNNING**
+- Penguin Command
 - Pepper Pengui: **RUNNING**
 - Pigeon Ascent: **RUNNING**
 - Pinball Disc Room: **RUNNING**
@@ -461,6 +464,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Pyk
 
 ### == Q ==
+- Quadrupleback: **RUNNING**
 - Quake 1: **RUNNING**
 - Quake 2
 - Quake 3
