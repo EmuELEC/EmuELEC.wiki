@@ -234,7 +234,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Geometry Crash
 - Geometry Strike: **RUNNING**
 - Gigalomania: **RUNNING**
-- Globaba: "**RUNNING**"
+- Globeba: "**RUNNING**"
 - Gmu Music Player
 - Going Home Revisited: **RUNNING**
 - Golden Hornet
