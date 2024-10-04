@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (03.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (04.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -297,6 +297,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 
 ### == K ==
 - Kaima
+- Kaiju Big Battel: Fighto Fantasy: **RUNNING**
 - Kanon
 - Kemono Rogue: **RUNNING**
 - Ken's Labyrinth: **RUNNING**
@@ -562,6 +563,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Spinch: **RUNNING**
 - Spooky Ghosts Dot Com
 - Spookynakki: **RUNNING**
+- Squeek the Meek: **RUNNING**
 - Star Wars Jedi Knight - Jedi Academy
 - Star Wars Jedi Knight II - Jedi Outcast
 - Star vs. the Game
@@ -604,6 +606,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Tamatool
 - Temple of Kashteki
 - The Curse Of Issyos
+- The Hordes: **RUNNING**
 - The Legend Of Lumina
 - The Legend of Sword and Fairy
 - The Legend of Zelda: Mercuris Chess
@@ -634,6 +637,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Trogdor Reburninated: **RUNNING**
 - Trolley Delayma
 - Tube64: **RUNNING**
+- Tumbledown Drive: **RUNNING**
 - Tunics!
 - TurboTableTennis: **RUNNING**
 - Two Die
