@@ -209,6 +209,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Fire Arrow (Remastered)
 - Fire and Fondness 2: **RUNNING**
 - Flare Engine: **RUNNING**
+- Flaskoman
 - Flywrench
 - Forager
 - Forgodden: **RUNNING**
