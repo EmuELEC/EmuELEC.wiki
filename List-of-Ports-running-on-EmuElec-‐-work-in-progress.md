@@ -337,6 +337,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Lode
 - Lode Runner Online: **RUNNING**
 - Loop Cat: **RUNNING**
+- Locust USA: **RUNNING**
 - Luck be a Landlord
 - Luminous Slash: **RUNNING**
 
