@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (04.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (05.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -264,6 +264,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Hijinx: **RUNNING**
 - Hocoslamfy: **RUNNING**
 - Holonomy: **RUNNING**
+- Holotz Castle
 - Honey Guardian
 - Hotline Sanzu
 - Hovertank 3D
