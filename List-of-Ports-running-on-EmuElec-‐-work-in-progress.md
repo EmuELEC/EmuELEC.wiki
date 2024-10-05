@@ -396,6 +396,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Neverball: **RUNNING**
 - Neverputt: **RUNNING**
 - Nidhogg
+- Nikwi Deluxe: **RUNNING**
 - No Parachute
 - No Transmission
 - Non-Stop Space Probe
