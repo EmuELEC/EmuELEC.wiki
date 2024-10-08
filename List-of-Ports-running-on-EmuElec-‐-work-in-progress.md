@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (07.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (08.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -122,6 +122,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Cliff Hanger: **RUNNING**
 - Climb
 - Clockwind: **RUNNING**
+- CMDungeon: **RUNNING**
 - Cognizance: **RUNNING**
 - ColorLines
 - Commander Genius: **RUNNING**
@@ -313,6 +314,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Last Mission
 - L'Abbaye des Morts: **RUNNING**
 - LBreakoutHD: **RUNNING**
+- Librespot: **RUNNING**
 - LISA: The Bashful
 - LISA: The Hopeful
 - LISA: The Joyful
@@ -333,6 +335,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Lineoff: **RUNNING**
 - Little Busters!
 - Little Frog Game
+- LittleGPTracker: **RUNNING**
 - Little Runmo: **RUNNING**
 - Lode
 - Lode Runner Online: **RUNNING**
@@ -444,6 +447,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Pekka Kana 2: **RUNNING**
 - Penguin Command
 - Pepper Pengui: **RUNNING**
+- Phantasy Star RL: **RUNNING**
 - Pigeon Ascent: **RUNNING**
 - Pinball Disc Room: **RUNNING**
 - Pingo: **RUNNING**
