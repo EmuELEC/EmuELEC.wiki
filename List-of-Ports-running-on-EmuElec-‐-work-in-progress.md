@@ -6,6 +6,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 
 ### == A ==
 - 2048: **RUNNING**
+ 
 - A7Xpg
 - AM2R
 - Abe's Amazing Adventure: **RUNNING**
@@ -33,6 +34,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Arengius: **RUNNING**
 - Arkovs Tower: **RUNNING**
 - Armagetron Advanced
+- ASSAULT SHELL
 - Asylum
 - Augustus
 - Axiom Verge: **RUNNING**
