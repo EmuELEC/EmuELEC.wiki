@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (08.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (10.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -38,6 +38,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - ASSAULT SHELL
 - Asylum
 - Augustus
+- Axe Cop: **RUNNING**
 - Axiom Verge: **RUNNING**
 
 
@@ -212,6 +213,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Finding Paradise
 - Fire Arrow (Remastered)
 - Fire and Fondness 2: **RUNNING**
+- Fistbump; **RUNNING**
 - Flare Engine: **RUNNING**
 - Flaskoman
 - Flywrench
@@ -241,6 +243,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Gigalomania: **RUNNING**
 - Globeba: "**RUNNING**"
 - Gmu Music Player
+- Goblin Dungeoneer: **RUNNING**
 - Going Home Revisited: **RUNNING**
 - Golden Hornet
 - Grafx2: **RUNNING**
@@ -614,6 +617,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 ### == T ==
 - TMNT: Shredder's Revenge: **RUNNING**
 - Tails Adventure Remake: **RUNNING**
+- Tailspin: **RUNNING**
 - Tamatool
 - Temple of Kashteki
 - The Curse Of Issyos
