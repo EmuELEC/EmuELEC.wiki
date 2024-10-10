@@ -620,6 +620,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Tailspin: **RUNNING**
 - Tamatool
 - Temple of Kashteki
+- Tempus locus: **RUNNING**
 - The Curse Of Issyos
 - The Hordes: **RUNNING**
 - The Legend Of Lumina
