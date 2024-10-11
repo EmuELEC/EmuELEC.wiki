@@ -296,6 +296,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Isles of Sea and Sky
 
 ### == J ==
+- Jet Lancer
 - JUGGLRX
 - Jazz2 Resurrection: **RUNNING**
 - Jester's Helper: **RUNNING**
