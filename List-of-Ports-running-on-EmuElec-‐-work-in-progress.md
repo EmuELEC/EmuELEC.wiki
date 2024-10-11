@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (10.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (11.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -168,6 +168,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Diver Down: **RUNNING**
 - Dome Romantik: **RUNNING**
 - Donut Dodo: **RUNNING**
+- Doom RPG
 - Doom 3
 - Downwell
 - Dr. Bloodshot: **RUNNING**
@@ -221,6 +222,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Forgodden: **RUNNING**
 - Formula 1 Playdate: **RUNNING**
 - Fox Tower: **RUNNING**
+- Franken: **RUNNING**
 - FreeDink: "**RUNNING**"
 - FreeSerf
 - FreeSiege
@@ -261,6 +263,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Hakopalace
 - Half-Life: **RUNNING**
 - Hallow's Eve
+- Hawk Island: **RUNNING**
 - Heart Of The Alien Redux
 - Heart of Darkness: **RUNNING**
 - Hebi Hebi: **RUNNING**
@@ -620,6 +623,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Tails Adventure Remake: **RUNNING**
 - Tailspin: **RUNNING**
 - Tamatool
+- Techmaniac: **RUNNING**
 - Temple of Kashteki
 - Tempus locus: **RUNNING**
 - The Curse Of Issyos
@@ -646,6 +650,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Titan Tactics: **RUNNING**
 - To the Moon
 - Tomb Raider 1
+- Towards The Pantheon: Escaping Eternity
 - TowerBag: **RUNNING**
 - Tower Fortress
 - TowerFall Ascension
