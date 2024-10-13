@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (11.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (13.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -57,6 +57,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Battalion: **RUNNING**
 - Beat of The PixelHeat
 - Beat2x: **RUNNING**
+- Beemis: The Curse of God: **RUNNING**
 - Belle Boomerang
 - Benbo Quest: **RUNNING**
 - Bermuda Syndrome: **RUNNING**
@@ -119,6 +120,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Chasm: **RUNNING**
 - Chess is Stupid: **RUNNING**
 - Chip n Dale Rescue Rangers: Remastered: **RUNNING**
+- Chromavescence: **RUNNING**
 - Clannad
 - Clannad: Tomoyo After - It's A Wonderful Life
 - ClassiCube
@@ -151,6 +153,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Dave Gnukem
 - Daydreamer
 - Dead Ice Deluxe: **RUNNING**
+- Deathchase 3D: **RUNNING**
 - Deep Sleep: **RUNNING**
 - Defshot
 - Demon Keep
@@ -347,6 +350,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Little Frog Game
 - LittleGPTracker: **RUNNING**
 - Little Runmo: **RUNNING**
+- Livid Meadow: **RUNNING**
 - Lode
 - Lode Runner Online: **RUNNING**
 - Loop Cat: **RUNNING**
@@ -469,6 +473,8 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Pocket Crystal League: **RUNNING**
 - Pocket Tactics: **RUNNING**
 - Pocket Wonder Sport: **RUNNING**
+- Pokemon Reborn
+- Pokemon Rejuvenation
 - Post Void
 - Powder: **RUNNING**
 - Power Level
@@ -519,6 +525,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Risk of Rain (2013)
 - Rlone: A Rogue Clone: **RUNNING**
 - Rlvm (deprecated)
+- Rockdodger
 - Road Invaders: **RUNNING**
 - Rocks N Diamonds: **RUNNING**
 - Roguelight
@@ -526,6 +533,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Russian Subway Dogs
 
 ### == S ==
+- SDL Bomber
 - SDL Sopwith: **RUNNING**
 - SDLPoP
 - SNKRX
@@ -668,6 +676,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - UDLR_Modify: **RUNNING**
 - Ubermosh Collection
 - UFO 50
+- Ultima VI
 - Ultimate Stunts: **RUNNING**
 - Ultimate Tapan Kaikki: **RUNNING**
 - Undertale: **RUNNING**
