@@ -453,6 +453,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Owlboy
 
 ### == P ==
+- Pachi el Marciano
 - PAUSED: **RUNNING**
 - Pacman: **RUNNING**
 - Panic Room
