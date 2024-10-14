@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (13.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (14.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -62,6 +62,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Benbo Quest: **RUNNING**
 - Bermuda Syndrome: **RUNNING**
 - Billy Frontier: **RUNNING**
+- Biomass: Growth: **RUNNING**
 - Bitsybox: **RUNNING**
 - Blake Stone Aliens of Gold: **RUNNING**
 - Blake Stone Planet Strike: **RUNNING**
@@ -70,6 +71,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Bleed 2
 - Blob Wars: Metal Blob Solid
 - Blobby Volley 2: **RUNNING**
+- Bloboats
 - Block Attack: **RUNNING**
 - BlockOut II
 - Blockdude Playdate: **RUNNING**
@@ -161,6 +163,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Demonstone64
 - Depths of Limbo
 - Der Clou!
+- Derelict: **RUNNING**
 - Descent: **RUNNING**
 - Descent II: **RUNNING**
 - Descent III
@@ -194,6 +197,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Emoji Merge: **RUNNING**
 - Endless Dungeon
 - Enigma: **RUNNING**
+- Entwined Time: **RUNNING**
 - Escape: **RUNNING**
 - Everpatch: **RUNNING**
 - Exhumed
