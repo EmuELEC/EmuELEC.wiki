@@ -30,8 +30,6 @@ DO NOT USE A DTB FROM AN OLDER VERSION OR FROM ANY OTHER DISTRO!
 Note: You can find more information about the DTB that you need by running android and Terminal Emulator type: 
 `cat /proc/device-tree/amlogic-dt-id` It won't give you the exact DTB but you will get enough information to figure it out. Experiment with things like RAM size (1G/2G/3G/4G) and try a _gibt variant if your box has a gigabit NIC.
 
-You could also see if your device is listed here: https://pastebin.com/MzcGntYB
-
 Now that you already know which file is the correct dtb for your device copy it to the root of the SD card and rename it to `dtb.img`.
 
 4. **THIS IS A VERY IMPORTANT STEP!** Insert the SD card in your device, if this is the first time you will run EmuELEC on the device you need to press and hold the "reset" button during power on. Sometimes the reset button is hidden under the device or in the 3.5mm jack, you will need a toothpick or something similar. Press carefully until you feel a button click at the base of the 3.5mm jack while powering on the device. Pressing the reset button only has to be done once during the first boot of EmuELEC. Alternatively if your device has no reset button, you can boot into android and use an app called "Reboot to CoreELEC" (Or "[Reboot to LibreELEC](https://play.google.com/store/apps/details?id=me.thomastv.rebootupdate)") while the SD is inserted, this can also be done via terminal emulator, just type "reboot update"
