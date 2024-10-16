@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (14.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (16.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -8,6 +8,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - 2048: **RUNNING**
 
 ### == A ==
+- A Key(s) Path: **RUNNING**
 - A7Xpg
 - AM2R
 - Abe's Amazing Adventure: **RUNNING**
@@ -88,6 +89,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Bowling Cross: **RUNNING**
 - Brave Dogs Road
 - Breaker
+- Brittle Blade: **RUNNING**
 - Brogue: **RUNNING**
 - Bugdom
 - Bugscraper: **RUNNING**
@@ -158,6 +160,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Deathchase 3D: **RUNNING**
 - Deep Sleep: **RUNNING**
 - Defshot
+- Demolition Dome: **RUNNING**
 - Demon Keep
 - Demonizer
 - Demonstone64
@@ -238,6 +241,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Freegemas: **RUNNING**
 - Freesynd
 - Frogfall: **RUNNING**
+- Frogger 2: **RUNNING**
 - Frozen Bubble: **RUNNING**
 - Fungus Reaper
 
@@ -482,6 +486,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Pokemon Rejuvenation
 - Post Void
 - Powder: **RUNNING**
+- PowerPutt Legend: **RUNNING**
 - Power Level
 - Prehistorik 2
 - Prototype
@@ -509,6 +514,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - RVGL: **RUNNING**
 - RagingBlasters
 - Rakuen
+- Ramble Planet: **RUNNING**
 - Randungeon
 - Raptor: **RUNNING**
 - Rebound
@@ -720,6 +726,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 
 ### == X ==
 - Xenon Valkyrie
+- Xoo: Xeno Xafari: **RUNNING**
 
 ### == Y ==
 - Y E L L O W - J A C K E T
