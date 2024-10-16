@@ -725,6 +725,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Y E L L O W - J A C K E T
 - Yarntown
 - Yatka: **RUNNING**
+- Yolk Heroes: A Long Tamago
 - You Died But a Necromancer Revived You
 - You Have 10 Seconds (2023)
 
