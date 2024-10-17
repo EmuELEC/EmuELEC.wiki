@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (16.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (17.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -137,6 +137,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - ColorLines
 - Commander Genius: **RUNNING**
 - Community: Journey to the Center of Hawkthorne: **RUNNING**
+- Cook, Serve, Delicious!
 - CorsixTH: **RUNNING**
 - Cosmo-Engine: **RUNNING**
 - Cosmosmash: **RUNNING**
@@ -151,6 +152,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 ### == D ==
 - D-FENCER VS THE ORB
 - DEVOLVER Bootleg
+- Don Ceferino Hazaña
 - DROID7
 - Daikatana
 - Dark Sheep
@@ -176,6 +178,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Dinothawr: **RUNNING**
 - Diver Down: **RUNNING**
 - Dome Romantik: **RUNNING**
+- Don Ceferino Hazaña
 - Donut Dodo: **RUNNING**
 - Doom RPG
 - Doom 3
@@ -657,6 +660,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - The Legend of Zelda: The Book of Mudora
 - The Legend of Zelda: Zeldo's Challenge
 - The Legend of Zelda: Zeldo's Challenge 2
+- The Night Shift: **RUNNING**
 - The Starlit Escape
 - The Sun and Moon
 - TheXTech
