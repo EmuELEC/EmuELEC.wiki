@@ -14,9 +14,20 @@ Download a SSH Client. For windows I recommend the easiest which is Putty. https
 
 Follow the instructions on how to SSH Here:
 
-https://www.hostinger.com/tutorials/how-to-use-putty-ssh
+Step 1 of 5
+Start by opening PuTTy.
 
+Step 2 of 5
 IP Address is the address of your EmuELEC Network Settings.
+Enter the IP address into the provided field and set the SSH port to 22. Next, click the Open button to open the command line window.
+
+Step 3 of 5
+In the command line window, type in the SSH username "root" at the login as prompt and then press enter on your keyboard.
+
+Step 4 of 5
+In the command line window, type in the SSH password "emuelec" at the login as prompt and then press enter on your keyboard.
+
+
 
 Username: root
 
