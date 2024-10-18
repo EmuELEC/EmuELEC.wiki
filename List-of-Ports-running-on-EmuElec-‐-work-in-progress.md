@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (17.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (18.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -110,6 +110,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Carries' Order Up
 - Castlevania 2 Simon's Quest Revamped: **RUNNING**
 - Cat Tactics: **RUNNING**
+- Cats on Mars: **RUNNING**
 - Cataclysm: Dark Days Ahead: **RUNNING**
 - Catacomb (1989)
 - Catacomb II
@@ -164,6 +165,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Defshot
 - Demolition Dome: **RUNNING**
 - Demon Keep
+- Demon of Sakura Pass
 - Demonizer
 - Demonstone64
 - Depths of Limbo
@@ -277,6 +279,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Hakopalace
 - Half-Life: **RUNNING**
 - Hallow's Eve
+- Halloween Forever
 - Hawk Island: **RUNNING**
 - Heart Of The Alien Redux
 - Heart of Darkness: **RUNNING**
@@ -305,6 +308,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - ICONOCLASTS: **RUNNING**
 - Icy Tower
 - If On A Winter's Night, Four Travelers: **RUNNING**
+- iii: **RUNNING**
 - Inertia Blast: **RUNNING**
 - Infra Arcana: **RUNNING**
 - Insert Three Coins: **RUNNING**
@@ -495,6 +499,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Prototype
 - Psebay: **RUNNING**
 - PuPaiPo Space Deluxe
+- Pullywog: **RUNNING**
 - Pulstario
 - Pure Metal: Feature 1
 - Putrid Shot Ultra
@@ -626,6 +631,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Super Dungeon Muncher
 - Super Gaelic Dodgeball
 - Super Hydorah: **RUNNING**
+- Super Skelemania
 - Super Mario War: **RUNNING**
 - Super Mario World (and All Stars)
 - Super Meat Boy
