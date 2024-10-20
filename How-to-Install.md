@@ -21,11 +21,16 @@ DO NOT USE A DTB FROM AN OLDER VERSION OR FROM ANY OTHER DISTRO!
 
  Example of DTB files and platforms:
 
-* Amlogic S905 = p200/p201
-* Amlogic S905X = p212
-* Amlogic S905D = p230/231
-* Amlogic S905W  = p281
-* Amlogic S905X3 = sm1_s905x3
+| Amlogic | DTB |
+| --- | --- |
+| S905 | p200/p201 |
+| S905X | p212 |
+| S905D | p230/p231 |
+| S905W | p281 |
+| S912 | q200/q201 |
+| S905X3 | sm1 |
+| S905X2 | g12a |
+| S922/A311D | g12b |
 
 Note: You can find more information about the DTB that you need by running android and Terminal Emulator type: 
 `cat /proc/device-tree/amlogic-dt-id` It won't give you the exact DTB but you will get enough information to figure it out. Experiment with things like RAM size (1G/2G/3G/4G) and try a _gibt variant if your box has a gigabit NIC.
