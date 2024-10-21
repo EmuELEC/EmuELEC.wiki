@@ -256,6 +256,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Garden Story
 - Galaxy Forces 2: **RUNNING**
 - Gaurodan: **RUNNING**
+- Gato Roboto
 - GemRB
 - Geometry Crash
 - Geometry Strike: **RUNNING**
