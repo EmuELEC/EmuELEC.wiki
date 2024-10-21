@@ -283,6 +283,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Half-Life: **RUNNING**
 - Hallow's Eve
 - Halloween Forever
+- Haunted Lands Burial Grounds: **RUNNING**
 - Hawk Island: **RUNNING**
 - Heart Of The Alien Redux
 - Heart of Darkness: **RUNNING**
@@ -354,6 +355,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - LISA: The Timeless
 - LISA: The Unbreakable
 - LISA: The Undone
+- Lose95: **RUNNING**
 - LOVE 3
 - LOVE by Fred Wood
 - Lab Remnants
@@ -559,6 +561,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - SDL Sopwith: **RUNNING**
 - SDLPoP
 - SNKRX
+- SATAN LOVES CAKE
 - Satryn: **RUNNING**
 - Savant Ascent
 - Saving Princess
@@ -573,6 +576,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Ship of Harkinian 2
 - Shippy: **RUNNING**
 - Shipwreck
+- Shirobi: Metal Ninja: **RUNNING**
 - Shovel Knight Treasure Trove: **RUNNING**
 - Shrubnaut
 - Siege of Osaka: **RUNNING**
@@ -688,6 +692,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - TowerFall Ascension
 - Tricky Keys: **RUNNING**
 - Tricky Keys 2: **RUNNING**
+- Trigger Rally
 - Trogdor Reburninated: **RUNNING**
 - Trolley Delayma
 - Tube64: **RUNNING**
