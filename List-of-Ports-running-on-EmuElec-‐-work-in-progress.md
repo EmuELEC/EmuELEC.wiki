@@ -692,7 +692,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - TowerFall Ascension
 - Tricky Keys: **RUNNING**
 - Tricky Keys 2: **RUNNING**
-- Trigger Rally
+- Trigger Rally: **RUNNING**
 - Trogdor Reburninated: **RUNNING**
 - Trolley Delayma
 - Tube64: **RUNNING**
