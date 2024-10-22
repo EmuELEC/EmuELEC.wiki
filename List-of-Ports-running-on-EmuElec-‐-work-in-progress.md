@@ -592,6 +592,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - SneakR
 - Sneggpit: **RUNNING**
 - Sokobrawn: **RUNNING**
+- Somnokid: **RUNNING**
 - Sonic 1: **RUNNING**
 - Sonic 1 SMS Remake: **RUNNING**
 - Sonic 2: **RUNNING**
