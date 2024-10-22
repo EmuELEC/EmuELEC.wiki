@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (21.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (22.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -554,6 +554,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Rocks N Diamonds: **RUNNING**
 - Roguelight
 - Rotational Shift
+- rRootage
 - Russian Subway Dogs
 
 ### == S ==
@@ -643,6 +644,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Super Mario World (and All Stars)
 - Super Meat Boy
 - Super Mega Zero
+- Super Methane Brothers: **RUNNING**
 - Super Metroid (Redux Included)
 - Super Raft Boat Classic
 - Super Robot Ninja Girl
