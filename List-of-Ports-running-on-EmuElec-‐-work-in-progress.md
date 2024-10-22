@@ -140,6 +140,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Community: Journey to the Center of Hawkthorne: **RUNNING**
 - Cook, Serve, Delicious!
 - CorsixTH: **RUNNING**
+- Cosmic Cleaning Crew: **RUNNING**
 - Cosmo-Engine: **RUNNING**
 - Cosmosmash: **RUNNING**
 - Cro-Mag Rally: **RUNNING**
