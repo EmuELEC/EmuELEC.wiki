@@ -664,6 +664,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Tails Adventure Remake: **RUNNING**
 - Tailspin: **RUNNING**
 - Tamatool
+- Tamiku
 - Techmaniac: **RUNNING**
 - Temple of Kashteki
 - Tempus locus: **RUNNING**
