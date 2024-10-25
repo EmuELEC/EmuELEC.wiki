@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (24.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (25.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -401,6 +401,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - MineSector: **RUNNING**
 - Minetest
 - MiniDoom: "**RUNNING**"
+- MiniDoom II
 - Minit: **RUNNING**
 - Mire: **RUNNING**
 - Mirror Magic: **RUNNING**
@@ -660,7 +661,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - SuperXYX
 
 ### == T ==
-- TMNT: Shredder's Revenge: **RUNNING**
+- Table Tanks: **RUNNING**
 - Tails Adventure Remake: **RUNNING**
 - Tailspin: **RUNNING**
 - Tamatool
@@ -691,6 +692,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Tiny Crate: **RUNNING**
 - TinySTG: **RUNNING**
 - Titan Tactics: **RUNNING**
+- TMNT: Shredder's Revenge: **RUNNING**
 - To the Moon
 - Tomb Raider 1
 - Towards The Pantheon: Escaping Eternity
@@ -732,6 +734,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Vikings of Midgard: **RUNNING**
 - Viral Reload
 - VitaSnake
+- Vodovod
 - Void Stranger
 
 ### == W ==
