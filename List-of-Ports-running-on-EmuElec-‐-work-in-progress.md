@@ -617,6 +617,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - SorR: **RUNNING**
 - Space Cadet Pinball
 - Space Gladiator
+- Space Moth DX
 - Spacewing War
 - Spearmint Mountain
 - Spectral Slash
