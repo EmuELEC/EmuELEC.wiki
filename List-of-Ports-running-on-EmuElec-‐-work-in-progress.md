@@ -322,6 +322,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Infra Arcana: **RUNNING**
 - Insert Three Coins: **RUNNING**
 - Invaders
+- Ion Fury
 - Iron Ferret: **RUNNING**
 - Isles of Sea and Sky
 
