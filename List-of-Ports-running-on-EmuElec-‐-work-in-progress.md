@@ -625,6 +625,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Spell Tower
 - Spelunky: **RUNNING**
 - Spinch: **RUNNING**
+- Splinter Zone
 - Spooky Ghosts Dot Com
 - Spookynakki: **RUNNING**
 - Squeek the Meek: **RUNNING**
