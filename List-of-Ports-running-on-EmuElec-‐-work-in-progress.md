@@ -590,6 +590,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Shrubnaut
 - Siege of Osaka: **RUNNING**
 - Simple Sokoban: **RUNNING**
+- Skeleton Boomerang
 - SkiFree
 - SkiJump3: **RUNNING**
 - Smoothie Galaxy: **RUNNING**
