@@ -333,6 +333,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Jester's Helper: **RUNNING**
 - Jet Set Willy: **RUNNING**
 - Jump Off The Bridge
+- Jump on Head
 - Jump n Bump: **RUNNING**
 - Just Another Pong: **RUNNING**
 
