@@ -236,6 +236,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Flare Engine: **RUNNING**
 - Flaskoman
 - Flywrench
+- FNAF NES STYLED
 - Forager
 - Forgodden: **RUNNING**
 - Formula 1 Playdate: **RUNNING**
