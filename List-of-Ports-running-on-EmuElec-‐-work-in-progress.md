@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (27.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (28.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -236,7 +236,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Flare Engine: **RUNNING**
 - Flaskoman
 - Flywrench
-- FNAF NES STYLED
+- FNAF NES STYLED: **RUNNING**
 - Forager
 - Forgodden: **RUNNING**
 - Formula 1 Playdate: **RUNNING**
@@ -264,6 +264,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - GemRB
 - Geometry Crash
 - Geometry Strike: **RUNNING**
+- Ghostris: **RUNNING**
 - Gigalomania: **RUNNING**
 - Globeba: "**RUNNING**"
 - Gmu Music Player
@@ -559,6 +560,8 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Rlvm (deprecated)
 - Rockdodger
 - Road Invaders: **RUNNING**
+- Road Warriors 2
+- Road Warriors 2: **RUNNING**
 - Rocks N Diamonds: **RUNNING**
 - Roguelight
 - Rotational Shift
@@ -743,6 +746,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Viral Reload
 - VitaSnake
 - Vodovod
+- Void Pyramid: **RUNNING**
 - Void Stranger
 
 ### == W ==
@@ -767,6 +771,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 
 ### == Y ==
 - Y E L L O W - J A C K E T
+- Yar's Revenge: **RUNNING**
 - Yarntown
 - Yatka: **RUNNING**
 - Yolk Heroes: A Long Tamago
