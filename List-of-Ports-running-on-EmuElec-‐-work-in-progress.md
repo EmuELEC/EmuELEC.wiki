@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (3010.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (30.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -267,10 +267,12 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Geometry Strike: **RUNNING**
 - Ghostris: **RUNNING**
 - Gigalomania: **RUNNING**
+- Gish
 - Globeba: "**RUNNING**"
 - Gmu Music Player
 - Goblin Dungeoneer: **RUNNING**
 - Going Home Revisited: **RUNNING**
+- Gold Miner: **RUNNING**
 - Golden Hornet
 - Grafx2: **RUNNING**
 - Grand Theft Auto 3: **RUNNING**
@@ -327,6 +329,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Ion Fury
 - Iron Ferret: **RUNNING**
 - Isles of Sea and Sky
+- It Came from the Forest: **RUNNING**
 
 ### == J ==
 - Jet Lancer
@@ -365,6 +368,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - LISA: The Unbreakable
 - LISA: The Undone
 - Lose95: **RUNNING**
+- Lost Ethereal
 - LOVE 3
 - LOVE by Fred Wood
 - Lab Remnants
@@ -380,10 +384,11 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - LittleGPTracker: **RUNNING**
 - Little Runmo: **RUNNING**
 - Livid Meadow: **RUNNING**
+- Locust USA: **RUNNING**
 - Lode
 - Lode Runner Online: **RUNNING**
 - Loop Cat: **RUNNING**
-- Locust USA: **RUNNING**
+- Lost Ethereal
 - Luck be a Landlord
 - Luminous Slash: **RUNNING**
 
@@ -695,6 +700,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - The Night Shift: **RUNNING**
 - The Starlit Escape
 - The Sun and Moon
+- The Wind
 - TheXTech
 - Thermomorph: **RUNNING**
 - Thwack: **RUNNING**
@@ -788,6 +794,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Zelda Oni Link Begins: **RUNNING**
 - Zelda Return Of The Hylian
 - Zelda Time to Triumph
+- Zeroptian Invasion
 - ZeroRanger
 - Ziggurat
 - Znax: **RUNNING**
