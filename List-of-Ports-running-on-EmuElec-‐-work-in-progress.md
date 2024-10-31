@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (30.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (31.10.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -44,6 +44,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 
 
 ### == B ==
+- Binarystar Infinity
 - Biolab Disaster: **RUNNING**
 - BIT.TRIP Presents... Runner2: Future Legend of Rhythm Alien
 - Blackout: **RUNNING**
