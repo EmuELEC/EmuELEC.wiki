@@ -167,6 +167,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Deathchase 3D: **RUNNING**
 - Deep Sleep: **RUNNING**
 - Defshot
+- Deltarune: **RUNNING**
 - Demolition Dome: **RUNNING**
 - Demon Keep
 - Demon of Sakura Pass
