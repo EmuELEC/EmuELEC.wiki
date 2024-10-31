@@ -388,7 +388,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Lode
 - Lode Runner Online: **RUNNING**
 - Loop Cat: **RUNNING**
-- Lost Ethereal
+- Lost Ethereal: **RUNNING**
 - Luck be a Landlord
 - Luminous Slash: **RUNNING**
 
@@ -700,7 +700,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - The Night Shift: **RUNNING**
 - The Starlit Escape
 - The Sun and Moon
-- The Wind
+- The Wind: **RUNNING**
 - TheXTech
 - Thermomorph: **RUNNING**
 - Thwack: **RUNNING**
