@@ -702,6 +702,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - The Night Shift: **RUNNING**
 - The Starlit Escape
 - The Sun and Moon
+- The Void Rains Upon Her Heart
 - The Wind: **RUNNING**
 - TheXTech
 - Thermomorph: **RUNNING**
