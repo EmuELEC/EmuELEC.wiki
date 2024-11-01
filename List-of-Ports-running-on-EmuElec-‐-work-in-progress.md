@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (31.10.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (01.11.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -476,6 +476,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - OpenSupaplex: **RUNNING**
 - OpenSyobon
 - OpenTyrian: **RUNNING**
+- Open Tyrian 2000: **RUNNING**
 - OpenXcom Extended
 - Operation S.T.E.E.L
 - Operius: **RUNNING**
