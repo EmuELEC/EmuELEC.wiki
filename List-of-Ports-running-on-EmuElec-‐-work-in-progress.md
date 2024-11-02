@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (01.11.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (02.11.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (v4.8-TEST-04212024). 
 
@@ -188,6 +188,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Don Ceferino Hazaña
 - Donut Dodo: **RUNNING**
 - Doom RPG
+- Doom II RPG: **RUNNING** / If you experience a black screen with sound, modify the second last entry in the Doom II RPG.sh file to "./$BINARY -f", then start the game and change the video resolutions in Options to "fullscreen"
 - Doom 2D: *RUNNING**
 - Doom 3
 - Downwell
@@ -397,6 +398,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 ### == M ==
 - Mable and the Wood
 - Magic Vigilante
+- Magical Broom Extreme: **RUNNING**
 - Magnibox
 - Maldita Castilla: **RUNNING**
 - Manic Miner: **RUNNING**
@@ -449,6 +451,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - NetSurf Web Browser: **RUNNING**
 - Neverball: **RUNNING**
 - Neverputt: **RUNNING**
+- Next Door: **RUNNING** / You have to manually create a "gamedata" folder and then copy NextDoor_v1.00.exe in it
 - Nidhogg
 - Nikwi Deluxe: **RUNNING**
 - No Parachute
