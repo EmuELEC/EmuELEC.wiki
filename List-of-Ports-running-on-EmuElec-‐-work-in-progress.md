@@ -623,7 +623,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Sonic 1 SMS Remake: **RUNNING**
 - Sonic 2: **RUNNING**
 - Sonic 2 SMS Remake: **RUNNING**
-- Sonic 3 Air: 
+- Sonic 3 Air: **RUNNING**
 - Sonic 3 SMS Remake: **RUNNING**
 - Sonic CD: **RUNNING**
 - Sonic Mania: **RUNNING**
