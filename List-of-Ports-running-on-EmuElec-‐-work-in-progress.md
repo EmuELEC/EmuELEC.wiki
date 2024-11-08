@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (05.11.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (08.11.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). 
 
@@ -184,6 +184,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Destructivator
 - Destructivator 2
 - DevilutionX
+- Dimension Tripper Neptune TOP NEP
 - Dinothawr: **RUNNING**
 - Diver Down: **RUNNING**
 - Dome Romantik: **RUNNING**
@@ -283,6 +284,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Grand Theft Auto 3: **RUNNING**
 - Grand Theft Auto Vice City: **RUNNING**
 - Gravity Circuit: **RUNNING**
+- Griel's Quest for the Sangraal: **RUNNING**
 - Grimstorm
 - Guacamelee
 - Guage Of Rage: **RUNNING**
@@ -295,6 +297,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Hakopalace
 - Half-Life: **RUNNING**
 - Hallow's Eve
+- Hallowe'en: **RUNNING**
 - Halloween Forever
 - Hatchwell
 - Haunted Lands Burial Grounds: **RUNNING**
@@ -694,6 +697,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Techmaniac: **RUNNING**
 - Temple of Kashteki
 - Tempus locus: **RUNNING**
+- Terminus: **RUNNING**
 - The Curse Of Issyos
 - The Hordes: **RUNNING**
 - The Legend Of Lumina
@@ -759,6 +763,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - VanillaTD: **RUNNING**
 - Vdrift: **RUNNING**
 - Vertical Drop Heroes HD
+- Victory Heat Rally
 - Vikings of Midgard: **RUNNING**
 - Viral Reload
 - VitaSnake
