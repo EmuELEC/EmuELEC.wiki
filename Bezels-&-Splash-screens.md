@@ -36,7 +36,9 @@ Only .png and .mp4 files are accepted
 
 ## Modifying the SPLASH-LOADING-Screen
 
-If you want to personalize the EmuElec-loading screen (when the progress bar loads all the systems), you need to create a splash.xml file and put it in the root folder of your theme. Here's an example of the content of the splash.xml: https://github.com/EmuELEC/es-theme-EmuELEC-carbon/blob/master/_splash.xml
+If you want to personalize the EmuElec-loading screen (when the progress bar loads all the systems), you need to create a splash.xml file and put it in the root folder of your theme. You can change the background, the colors, the font and the size and position of the progressbar.
+
+Here's an example of the content of a splash.xml: https://github.com/EmuELEC/es-theme-EmuELEC-carbon/blob/master/_splash.xml
 
 
 
