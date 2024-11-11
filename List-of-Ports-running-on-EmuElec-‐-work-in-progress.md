@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (08.11.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (11.11.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). 
 
@@ -512,6 +512,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Pigeon Ascent: **RUNNING**
 - Pinball Disc Room: **RUNNING**
 - Pingo: **RUNNING**
+- Pingus
 - Plague: **RUNNING**
 - Planet D4rk: **RUNNING**
 - Planet Waves
@@ -582,6 +583,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Road Warriors 2: **RUNNING**
 - Rocks N Diamonds: **RUNNING**
 - Roguelight
+- Roswyn & The Dragons: **RUNNING**
 - Rotational Shift
 - rRootage
 - Russian Subway Dogs
@@ -728,6 +730,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Tomb Raider 1
 - Towards The Pantheon: Escaping Eternity
 - TowerBag: **RUNNING**
+- Tower Babe: **RUNNING**
 - Tower Fortress
 - TowerFall Ascension
 - Tricky Keys: **RUNNING**
@@ -735,10 +738,12 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Trigger Rally: **RUNNING**
 - Trogdor Reburninated: **RUNNING**
 - Trolley Delayma
+- TS Underswap
 - Tube64: **RUNNING**
 - Tumbledown Drive: **RUNNING**
 - Tunics!
 - TurboTableTennis: **RUNNING**
+- Tux Football: **RUNNING**
 - TuxPuck: **RUNNING**
 - Two Die
 
