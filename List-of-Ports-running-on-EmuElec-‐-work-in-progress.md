@@ -473,6 +473,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - OCDA
 - Ocean's Heart
 - Oddworld: Abes Oddysee Exoddus: **RUNNING**
+- OH MY GOD, look at this knight: **RUNNING**
 - Omega Strike
 - Open Great Giana Sisters: **RUNNING**
 - OpenBlok: **RUNNING**
