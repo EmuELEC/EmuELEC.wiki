@@ -563,6 +563,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Rebound
 - Red Handsome Hood: **RUNNING**
 - Red Trees
+- Red Triangle Super Collection: **RUNNING**
 - Redneck Rampage 1
 - Redneck Rampage 2
 - Relic Hunters
