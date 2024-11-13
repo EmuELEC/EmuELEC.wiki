@@ -459,6 +459,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Next Door: **RUNNING** / You have to manually create a "gamedata" folder and then copy NextDoor_v1.00.exe in it
 - Nidhogg
 - Nikwi Deluxe: **RUNNING**
+- NjAM
 - No Parachute
 - No Transmission
 - Non-Stop Space Probe
