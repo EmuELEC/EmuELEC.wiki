@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (13.11.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (16.11.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). 
 
@@ -239,6 +239,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Finding Paradise
 - Fire Arrow (Remastered)
 - Fire and Fondness 2: **RUNNING**
+- Fish Fillets NG
 - Fistbump; **RUNNING**
 - Flare Engine: **RUNNING**
 - Flaskoman
@@ -249,6 +250,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Formula 1 Playdate: **RUNNING**
 - Fox Tower: **RUNNING**
 - Franken: **RUNNING**
+- FreeCiv: **RUNNING**
 - FreeDink: "**RUNNING**"
 - FreeSerf
 - FreeSiege
@@ -595,6 +597,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - SDL Bomber
 - SDL Sopwith: **RUNNING**
 - SDLPoP
+- SDLZombies 
 - SNKRX
 - SATAN LOVES CAKE
 - Satryn: **RUNNING**
@@ -736,6 +739,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Tower Babe: **RUNNING**
 - Tower Fortress
 - TowerFall Ascension
+- Touhou: Cirno in Streets of Frog: **RUNNING**
 - Tricky Keys: **RUNNING**
 - Tricky Keys 2: **RUNNING**
 - Trigger Rally: **RUNNING**
@@ -799,6 +803,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 ### == X ==
 - Xenon Valkyrie
 - Xoo: Xeno Xafari: **RUNNING**
+- Xye: **RUNNING**
 
 ### == Y ==
 - Y E L L O W - J A C K E T
