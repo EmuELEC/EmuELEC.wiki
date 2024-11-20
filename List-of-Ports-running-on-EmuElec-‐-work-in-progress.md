@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (16.11.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (20.11.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). 
 
@@ -190,6 +190,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Dome Romantik: **RUNNING**
 - Don Ceferino Hazaña
 - Donut Dodo: **RUNNING**
+- DoomRL: **RUNNING**
 - Doom RPG
 - Doom II RPG: **RUNNING** / If you experience a black screen with sound, modify the second last entry in the Doom II RPG.sh file to "./$BINARY -f", then start the game and change the video resolutions in Options to "fullscreen"
 - Doom 2D: *RUNNING**
@@ -328,6 +329,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Hyper Jump: **RUNNING**
 
 ### == I ==
+- Ichorous: **RUNNING**
 - ICONOCLASTS: **RUNNING**
 - Icy Tower
 - If On A Winter's Night, Four Travelers: **RUNNING**
