@@ -710,6 +710,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Table Tanks: **RUNNING**
 - Tails Adventure Remake: **RUNNING**
 - Tailspin: **RUNNING**
+- Tamashii
 - Tamatool
 - Tamiku
 - Techmaniac: **RUNNING**
