@@ -105,6 +105,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 
 ### == C ==
 - C-Dogs: **RUNNING**
+- Cally's Trials
 - Candy Bag: **RUNNING**
 - Cannonball: **RUNNING**
 - Cannonball Standalone: **RUNNING**
