@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (20.11.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (28.11.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely working under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). 
 
@@ -131,9 +131,11 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Chasm: **RUNNING**
 - Chess is Stupid: **RUNNING**
 - Chip n Dale Rescue Rangers: Remastered: **RUNNING**
+- Chroma: **RUNNING**
 - Chromavescence: **RUNNING**
 - Clannad
 - Clannad: Tomoyo After - It's A Wonderful Life
+- Clash Mastery: **RUNNING**
 - ClassiCube
 - Cleaving Caliber: **RUNNING**
 - Cliff Hanger: **RUNNING**
@@ -151,6 +153,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Cosmosmash: **RUNNING**
 - Cro-Mag Rally: **RUNNING**
 - Cropsmare!
+- Crypt of Baconthulhu: **RUNNING** / After the first start, the game exits. Just start it again and it works
 - Crysalis
 - Crystals of Amalgam: **RUNNING**
 - Curse of the Arrow: **RUNNING**
@@ -168,6 +171,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Daydreamer
 - Dead Ice Deluxe: **RUNNING**
 - Deathchase 3D: **RUNNING**
+- Deep Rune: **RUNNING**
 - Deep Sleep: **RUNNING**
 - Defshot
 - Deltarune: **RUNNING**
@@ -219,6 +223,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Enigma: **RUNNING**
 - Entwined Time: **RUNNING**
 - Escape: **RUNNING**
+- ESTIGMA: **RUNNING**
 - Everpatch: **RUNNING**
 - Exhumed
 - Exult
