@@ -350,6 +350,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Iron Ferret: **RUNNING**
 - Isles of Sea and Sky
 - It Came from the Forest: **RUNNING**
+- ITTA
 
 ### == J ==
 - Jet Lancer
@@ -581,6 +582,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Relic Hunters
 - Reminiscence
 - Render96ex
+- Residentvania: **RUNNING**
 - Retro Time: **RUNNING**
 - Return to Castle Wolfenstein: **RUNNING**
 - Reverse Bros: **RUNNING**
@@ -718,6 +720,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Tempus locus: **RUNNING**
 - Terminus: **RUNNING**
 - The Curse Of Issyos
+- The Happyhills Homicide: **
 - The Hordes: **RUNNING**
 - The Legend Of Lumina
 - The Legend of Sword and Fairy
@@ -751,6 +754,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Tower Fortress
 - TowerFall Ascension
 - Touhou: Cirno in Streets of Frog: **RUNNING**
+- Toziuha Night: Dracula's Revenge
 - Tricky Keys: **RUNNING**
 - Tricky Keys 2: **RUNNING**
 - Trigger Rally: **RUNNING**
@@ -772,6 +776,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Ultima VI
 - Ultimate Stunts: **RUNNING**
 - Ultimate Tapan Kaikki: **RUNNING**
+- Undergrave: **RUNNING**
 - Undertale: **RUNNING**
 - Undertale Yellow
 - Ungrateful Birds: No Good Deed
