@@ -135,7 +135,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Chromavescence: **RUNNING**
 - Clannad
 - Clannad: Tomoyo After - It's A Wonderful Life
-- Clash Mastery: **RUNNING**
+- Clash Mastery: **RUNNING** / As the fullscreen-option inside the menu is not working and the game is shown in a small part on the screen, modify the entries "baseWindowWidth" and "baseWindowHeight" in the conf.lua" file to your resolution, for example: baseWindowWidth = 1920 and baseWindowHeight = 1080
 - ClassiCube
 - Cleaving Caliber: **RUNNING**
 - Cliff Hanger: **RUNNING**
