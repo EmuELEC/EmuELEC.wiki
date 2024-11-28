@@ -294,6 +294,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Grand Theft Auto 3: **RUNNING**
 - Grand Theft Auto Vice City: **RUNNING**
 - Gravity Circuit: **RUNNING**
+- Gravity Defied: **RUNNING**
 - Griel's Quest for the Sangraal: **RUNNING**
 - Grimstorm
 - Guacamelee
