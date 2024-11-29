@@ -301,8 +301,7 @@ All EmuElec-users are kindly asked to participate and add to this list as some g
 - Guage Of Rage: **RUNNING**
 - Gumchu Girl: **RUNNING**
 - Gumgem
-- Gunroar: **RUNNING** / If you experience sound with a black screen, modify the second last entry in the "Gunroar.sh" file (from "./$BINARY" to "
-./$BINARY -window")
+- Gunroar: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Gunroar.sh" file (from "./$BINARY" to "./$BINARY -window")
 - Guns and Guns: **RUNNING**
 
 ### == H ==
