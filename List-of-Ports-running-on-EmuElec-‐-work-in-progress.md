@@ -283,7 +283,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Ghostris: **RUNNING**
 - Gigalomania: **RUNNING**
 - Gish: **RUNNING** - If you experience only a black screen with sound, open the file "config.txt" in "\ROMS\ports\freegish\conf\.freegish" and change the line "fullscreen=0" to "fullscreen=1"
-- Globeba: "**RUNNING**"
+- Globeba: **RUNNING**
 - Gloom Reducer
 - Gmu Music Player: **RUNNING**
 - Goblin Dungeoneer: **RUNNING**
