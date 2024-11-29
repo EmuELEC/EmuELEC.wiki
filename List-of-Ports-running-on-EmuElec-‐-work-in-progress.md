@@ -299,7 +299,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Grimstorm
 - Guacamelee
 - Guage Of Rage: **RUNNING**
-- Gumchu Girl: **RUNNING*
+- Gumchu Girl: **RUNNING**
 - Gumgem
 - Guns and Guns: **RUNNING**
 
