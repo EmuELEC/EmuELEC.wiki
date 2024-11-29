@@ -301,13 +301,8 @@ All EmuElec-users are kindly asked to participate and add to this list as some g
 - Guage Of Rage: **RUNNING**
 - Gumchu Girl: **RUNNING**
 - Gumgem
-- Gunroar: **RUNNING** / If you experience sound, but only a black screen, modify the "Gunroar.sh" file and add "-window" to the run command. 
-So the end of the file looks like this: 
-$GPTOKEYB "$BINARY" -c ./$BINARY.gptk &
-pm_platform_helper "$GAMEDIR/$BINARY"
-./$BINARY -window
-pm_finish
-
+- Gunroar: **RUNNING** / If you experience sound with a black screen, modify the second last entry in the "Gunroar.sh" file (from "./$BINARY" to "
+./$BINARY -window")
 - Guns and Guns: **RUNNING**
 
 ### == H ==
