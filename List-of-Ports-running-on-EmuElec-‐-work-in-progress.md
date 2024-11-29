@@ -720,7 +720,7 @@ All EmuElec-users are kindly asked to participate and add to this list. Thank yo
 - Tempus locus: **RUNNING**
 - Terminus: **RUNNING**
 - The Curse Of Issyos
-- The Happyhills Homicide: **
+- The Happyhills Homicide: **RUNNING**
 - The Hordes: **RUNNING**
 - The Legend Of Lumina
 - The Legend of Sword and Fairy
