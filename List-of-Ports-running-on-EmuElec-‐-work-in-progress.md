@@ -533,6 +533,7 @@ Thank you!
 - Pingus
 - Plague: **RUNNING**
 - Planet D4rk: **RUNNING**
+- Planet Merge: **RUNNING**
 - Planet Waves
 - Planetarian
 - Plaque Attack Remake
