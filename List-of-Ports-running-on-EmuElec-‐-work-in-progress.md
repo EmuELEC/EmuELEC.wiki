@@ -2,7 +2,7 @@ This is an overview of all the ports that are currently (28.11.2024) available v
 
 The idea is to provide a complete list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). 
 
-All EmuElec-users are kindly asked to participate and add to this list. Thank you!
+All EmuElec-users are kindly asked to participate and add to this list as some games are commercial and not free available... Thank you!
 
 ### == 0-9 ==
 - 2048: **RUNNING**
