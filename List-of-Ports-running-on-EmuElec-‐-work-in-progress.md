@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (29.11.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (03.12.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -168,6 +168,7 @@ Thank you!
 - Don Ceferino Hazaña
 - DROID7
 - Daikatana
+- Dark Moon: **RUNNING**
 - Dark Sheep
 - Dave Gnukem
 - Daydreamer
@@ -310,6 +311,7 @@ Thank you!
 - HELP! NO BRAKE: **RUNNING**
 - Hakopalace
 - Half-Life: **RUNNING**
+- Hallowed Candy: **RUNNING**
 - Hallow's Eve
 - Hallowe'en: **RUNNING**
 - Halloween Forever
@@ -424,6 +426,7 @@ Thank you!
 - Maldita Castilla: **RUNNING**
 - Manic Miner: **RUNNING**
 - Margot-Béatrice Adventure: **RUNNING**
+- Maskless: **RUNNING**
 - Max Downforce: **RUNNING**
 - Maximilien Adventure: **RUNNING**
 - Me and My Shadow: **RUNNING**
