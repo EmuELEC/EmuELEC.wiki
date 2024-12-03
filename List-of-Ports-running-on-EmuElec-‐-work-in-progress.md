@@ -448,6 +448,7 @@ Thank you!
 - Missile Dancer
 - Mobility
 - Mojotron - Robot Wars: **RUNNING**
+- Monolith / Star of Providence
 - Moonlight New: **RUNNING**
 - Moonlight Old
 - Mr Boom: **RUNNING**
@@ -562,6 +563,7 @@ Thank you!
 - Pyk
 
 ### == Q ==
+- Q-YO Blaster
 - Quadrupleback: **RUNNING**
 - Quake 1: **RUNNING**
 - Quake 2
