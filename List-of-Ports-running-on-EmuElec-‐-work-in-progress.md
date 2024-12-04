@@ -758,7 +758,7 @@ Thank you!
 - Tiny Crate: **RUNNING**
 - TinySTG: **RUNNING**
 - Titan Tactics: **RUNNING**
-- Titanion
+- Titanion: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Titanion.sh" file (from "./$BINARY -fullscreen" to "./$BINARY")
 - TMNT: Shredder's Revenge: **RUNNING**
 - To the Moon
 - Tomb Raider 1
