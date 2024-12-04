@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (03.12.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (04.12.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -736,6 +736,7 @@ Thank you!
 - The Hordes: **RUNNING**
 - The Legend Of Lumina
 - The Legend of Sword and Fairy
+- The Legend of Zelda: Dungeons of Infinity: **RUNNING**
 - The Legend of Zelda: Mercuris Chess
 - The Legend of Zelda: Mercuris' Chest (DEMO)
 - The Legend of Zelda: Mystery of Solarus DX
@@ -757,6 +758,7 @@ Thank you!
 - Tiny Crate: **RUNNING**
 - TinySTG: **RUNNING**
 - Titan Tactics: **RUNNING**
+- Titanion
 - TMNT: Shredder's Revenge: **RUNNING**
 - To the Moon
 - Tomb Raider 1
