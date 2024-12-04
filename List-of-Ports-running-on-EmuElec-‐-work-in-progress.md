@@ -582,6 +582,7 @@ Thank you!
 - Ramble Planet: **RUNNING**
 - Randungeon
 - Raptor: **RUNNING**
+- Raven's Hike
 - Rebound
 - Red Handsome Hood: **RUNNING**
 - Red Trees
@@ -649,6 +650,7 @@ Thank you!
 - Snaklipse: **RUNNING**
 - SneakR
 - Sneggpit: **RUNNING**
+- Snowyland
 - Sokobrawn: **RUNNING**
 - Somnokid: **RUNNING**
 - Sonic 1: **RUNNING**
@@ -696,6 +698,7 @@ Thank you!
 - Sulka: **RUNNING**
 - Sunset Shaped: **RUNNING**
 - Sunset Witch Classic
+- Super Amazing Wagon Adventure
 - Super Cakeboy: **RUNNING**
 - Super Crate Box: **RUNNING**
 - Super Dungeon Muncher
