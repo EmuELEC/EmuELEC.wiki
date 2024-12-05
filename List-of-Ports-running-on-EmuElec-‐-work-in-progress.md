@@ -544,6 +544,7 @@ Thank you!
 - Planetarian
 - Plaque Attack Remake
 - Plumbers Don't Wear Ties
+- Plunder Islands
 - Pocket Crystal League: **RUNNING**
 - Pocket Tactics: **RUNNING**
 - Pocket Wonder Sport: **RUNNING**
