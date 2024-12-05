@@ -6,6 +6,7 @@ All EmuElec-users are kindly asked to participate and add their experience and a
 
 Thank you!
 
+
 ### == 0-9 ==
 - 2048: **RUNNING**
 
@@ -13,6 +14,7 @@ Thank you!
 - A Key(s) Path: **RUNNING**
 - A7Xpg
 - AM2R
+- ASSAULT SHELL
 - Abe's Amazing Adventure: **RUNNING**
 - Abombniball: **RUNNING**
 - Absolute Reflex
@@ -38,7 +40,6 @@ Thank you!
 - Arengius: **RUNNING**
 - Arkovs Tower: **RUNNING**
 - Armagetron Advanced
-- ASSAULT SHELL
 - Asylum
 - Augustus
 - Axe Cop: **RUNNING**
@@ -46,12 +47,8 @@ Thank you!
 
 
 ### == B ==
-- Binarystar Infinity
-- Biolab Disaster: **RUNNING**
 - BIT.TRIP Presents... Runner2: Future Legend of Rhythm Alien
-- Blackout: **RUNNING**
 - BLUE REVOLVER
-- Broken Pipes: **RUNNING**
 - BYTEPATH
 - BZFlag
 - Balatro
@@ -67,8 +64,11 @@ Thank you!
 - Benbo Quest: **RUNNING**
 - Bermuda Syndrome: **RUNNING**
 - Billy Frontier: **RUNNING**
+- Binarystar Infinity
+- Biolab Disaster: **RUNNING**
 - Biomass: Growth: **RUNNING**
 - Bitsybox: **RUNNING**
+- Blackout: **RUNNING**
 - Blake Stone Aliens of Gold: **RUNNING**
 - Blake Stone Planet Strike: **RUNNING**
 - Blastius
@@ -95,11 +95,12 @@ Thank you!
 - Breaker
 - Brittle Blade: **RUNNING**
 - Brogue: **RUNNING**
+- Broken Pipes: **RUNNING**
 - Bugdom
 - Bugscraper: **RUNNING**
-- Bumpers & Broadswords: **RUNNING**
 - Bumpers & Broadswords Maximum: **RUNNING**
 - Bumpers & Broadswords Tournament: **RUNNING**
+- Bumpers & Broadswords: **RUNNING**
 - Bunny's Flowers
 - Burger Space: **RUNNING**
 - Burst: **RUNNING**
@@ -107,21 +108,22 @@ Thank you!
 
 ### == C ==
 - C-Dogs: **RUNNING**
+- CMDungeon: **RUNNING**
 - Cally's Trials
 - Candy Bag: **RUNNING**
-- Cannonball: **RUNNING**
 - Cannonball Standalone: **RUNNING**
+- Cannonball: **RUNNING**
 - Cards with Personalities
 - Carmageddon
 - Carries' Order Up
 - Castlevania 2 Simon's Quest Revamped: **RUNNING**
-- Catacomb 3D
 - Cat Tactics: **RUNNING**
 - Cat Warrior
-- Cats on Mars: **RUNNING**
 - Cataclysm: Dark Days Ahead: **RUNNING**
 - Catacomb (1989)
+- Catacomb 3D
 - Catacomb II
+- Cats on Mars: **RUNNING**
 - Cave Buster
 - Cave Crawler: **RUNNING**
 - Cave Express: **RUNNING**
@@ -143,7 +145,6 @@ Thank you!
 - Cliff Hanger: **RUNNING**
 - Climb
 - Clockwind: **RUNNING**
-- CMDungeon: **RUNNING**
 - Cognizance: **RUNNING**
 - ColorLines
 - Commander Genius: **RUNNING**
@@ -165,7 +166,6 @@ Thank you!
 ### == D ==
 - D-FENCER VS THE ORB
 - DEVOLVER Bootleg
-- Don Ceferino Hazaña
 - DROID7
 - Daikatana
 - Dark Moon: **RUNNING**
@@ -186,9 +186,9 @@ Thank you!
 - Depths of Limbo
 - Der Clou!
 - Derelict: **RUNNING**
-- Descent: **RUNNING**
 - Descent II: **RUNNING**
 - Descent III
+- Descent: **RUNNING**
 - Destructivator
 - Destructivator 2
 - DevilutionX
@@ -197,18 +197,19 @@ Thank you!
 - Diver Down: **RUNNING**
 - Dome Romantik: **RUNNING**
 - Don Ceferino Hazaña
+- Don Ceferino Hazaña
 - Donut Dodo: **RUNNING**
-- DoomRL: **RUNNING**
-- Doom RPG
-- Doom II RPG: **RUNNING** / If you experience a black screen with sound, modify the second last entry in the Doom II RPG.sh file to "./$BINARY -f", then start the game and change the video resolutions in Options to "fullscreen"
 - Doom 2D: *RUNNING**
 - Doom 3
+- Doom II RPG: **RUNNING** / If you experience a black screen with sound, modify the second last entry in the Doom II RPG.sh file to "./$BINARY -f", then start the game and change the video resolutions in Options to "fullscreen"
+- Doom RPG
+- DoomRL: **RUNNING**
 - Downwell
 - Dr. Bloodshot: **RUNNING**
 - Drilbert II Diggeredoo
 - Drink'n'Drive
-- Duke Nukem 3D: **RUNNING**
 - Duke Nukem 3D - Alien World Order
+- Duke Nukem 3D: **RUNNING**
 - Dungeon Crawl Stone Soup: **RUNNING**
 - Dungeon Souls
 - DungeonRush: **RUNNING**
@@ -216,17 +217,17 @@ Thank you!
 
 ### == E ==
 - E.Z
+- ESTIGMA: **RUNNING**
 - Echo Chamber: **RUNNING**
 - Edna - Out of Sight
 - Eity
-- ElecHead
 - Elec Dude
+- ElecHead
 - Emoji Merge: **RUNNING**
 - Endless Dungeon
 - Enigma: **RUNNING**
 - Entwined Time: **RUNNING**
 - Escape: **RUNNING**
-- ESTIGMA: **RUNNING**
 - Everpatch: **RUNNING**
 - Exhumed
 - Exult
@@ -237,6 +238,7 @@ Thank you!
 - F1 Spirit: **RUNNING**
 - F2bgl
 - FAITH: Demon Siege
+- FNAF NES STYLED: **RUNNING**
 - Fallen Leaf:
 - Falling Time: **RUNNING**
 - Fallout 1: **RUNNING**
@@ -254,7 +256,6 @@ Thank you!
 - Flare Engine: **RUNNING**
 - Flaskoman
 - Flywrench
-- FNAF NES STYLED: **RUNNING**
 - Forager
 - Forgodden: **RUNNING**
 - Formula 1 Playdate: **RUNNING**
@@ -274,9 +275,11 @@ Thank you!
 - Fungus Reaper
 
 ### == G ==
-- Garden Story
+- GNU Robbo: **RUNNING**
+- GUM GIRL Gameboy Edition: **RUNNING**
 - Galaxy Champions TV
 - Galaxy Forces 2: **RUNNING**
+- Garden Story
 - Gato Roboto
 - Gaurodan: **RUNNING**
 - GemRB
@@ -288,7 +291,6 @@ Thank you!
 - Globeba: **RUNNING**
 - Gloom Reducer
 - Gmu Music Player: **RUNNING**
-- GNU Robbo: **RUNNING**
 - Goblin Dungeoneer: **RUNNING**
 - Going Home Revisited: **RUNNING**
 - Gold Miner: **RUNNING**
@@ -304,7 +306,6 @@ Thank you!
 - Guage Of Rage: **RUNNING**
 - Gumchu Girl: **RUNNING**
 - Gumgem
-- GUM GIRL Gameboy Edition: **RUNNING**
 - Gunroar: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Gunroar.sh" file (from "./$BINARY" to "./$BINARY -window")
 - Guns and Guns: **RUNNING**
 
@@ -312,9 +313,9 @@ Thank you!
 - HELP! NO BRAKE: **RUNNING**
 - Hakopalace
 - Half-Life: **RUNNING**
-- Hallowed Candy: **RUNNING**
 - Hallow's Eve
 - Hallowe'en: **RUNNING**
+- Hallowed Candy: **RUNNING**
 - Halloween Forever
 - Hatchwell
 - Haunted Lands Burial Grounds: **RUNNING**
@@ -338,16 +339,16 @@ Thank you!
 - Hunters: **RUNNING**
 - Hurrican: **RUNNING**
 - Hydra Castle Labyrinth: **RUNNING**
+- Hyper Jump: **RUNNING**
 - Hyper Princess Pitch: **RUNNING**
 - Hyperfight: **RUNNING**
-- Hyper Jump: **RUNNING**
 
 ### == I ==
-- Ichorous: **RUNNING**
 - ICONOCLASTS: **RUNNING**
+- ITTA
+- Ichorous: **RUNNING**
 - Icy Tower
 - If On A Winter's Night, Four Travelers: **RUNNING**
-- iii: **RUNNING**
 - Inertia Blast: **RUNNING**
 - Infra Arcana: **RUNNING**
 - Insert Three Coins: **RUNNING**
@@ -356,22 +357,21 @@ Thank you!
 - Iron Ferret: **RUNNING**
 - Isles of Sea and Sky
 - It Came from the Forest: **RUNNING**
-- ITTA
+- JUGGLRX
 
 ### == J ==
-- Jet Lancer
-- JUGGLRX
 - Jazz2 Resurrection: **RUNNING**
 - Jester's Helper: **RUNNING**
+- Jet Lancer
 - Jet Set Willy: **RUNNING**
 - Jump Off The Bridge
-- Jump on Head
 - Jump n Bump: **RUNNING**
+- Jump on Head
 - Just Another Pong: **RUNNING**
+- Kaiju Big Battel: Fighto Fantasy: **RUNNING**
 
 ### == K ==
 - Kaima
-- Kaiju Big Battel: Fighto Fantasy: **RUNNING**
 - Kanon
 - Kemono Rogue: **RUNNING**
 - Ken's Labyrinth: **RUNNING**
@@ -380,12 +380,10 @@ Thank you!
 - Klorets
 - Kobo Deluxe: **RUNNING**
 - Kuklomenos: **RUNNING**
+- L'Abbaye des Morts: **RUNNING**
 
 ### == L ==
-- Last Mission
-- L'Abbaye des Morts: **RUNNING**
 - LBreakoutHD: **RUNNING**
-- Librespot: **RUNNING**
 - LISA: The Bashful
 - LISA: The Hopeful
 - LISA: The Joyful
@@ -394,33 +392,35 @@ Thank you!
 - LISA: The Timeless
 - LISA: The Unbreakable
 - LISA: The Undone
-- Lose95: **RUNNING**
-- Lost Ethereal
 - LOVE 3
 - LOVE by Fred Wood
 - Lab Remnants
 - Labyrinth of Legendary Loot: **RUNNING**
 - Laser Kombat: **RUNNING**
+- Last Mission
 - Lawn Buster for Hire
 - Legbreaker
+- Librespot: **RUNNING**
 - LieroLibre
 - Lil Tanks
 - Lineoff: **RUNNING**
 - Little Busters!
 - Little Frog Game
-- LittleGPTracker: **RUNNING**
 - Little Runmo: **RUNNING**
+- LittleGPTracker: **RUNNING**
 - Livid Meadow: **RUNNING**
 - Locust USA: **RUNNING**
 - Lode
 - Lode Runner Online: **RUNNING**
 - Loop Cat: **RUNNING**
+- Lose95: **RUNNING**
+- Lost Ethereal
 - Lost Ethereal: **RUNNING**
 - Luck be a Landlord
 - Luminous Slash: **RUNNING**
+- Mable and the Wood
 
 ### == M ==
-- Mable and the Wood
 - Magic Vigilante
 - Magical Broom Extreme: **RUNNING**
 - Magnibox
@@ -440,8 +440,8 @@ Thank you!
 - Mimi's Delivery Dash
 - MineSector: **RUNNING**
 - Minetest
-- MiniDoom: "**RUNNING**"
 - MiniDoom II
+- MiniDoom: "**RUNNING**"
 - Minit: **RUNNING**
 - Mire: **RUNNING**
 - Mirror Magic: **RUNNING**
@@ -460,9 +460,9 @@ Thank you!
 - Mutant Tank Knights: **RUNNING**
 - Mystik Belle
 - Mythos: **RUNNING**
+- NAM
 
 ### == N ==
-- NAM
 - NAi NAi Nights-Nokia Edition: **RUNNING**
 - NOT VERY PRO WRESTLING: **RUNNING**
 - NPuzzle: **RUNNING**
@@ -489,14 +489,15 @@ Thank you!
 - Nova Pinball: **RUNNING**
 - Nuclear Throne Mobile: **RUNNING**
 - Null Drifter
+- OCDA
 
 ### == O ==
-- OCDA
+- OH MY GOD, look at this knight: **RUNNING**
 - Ocean's Heart
 - Oddworld: Abes Oddysee Exoddus: **RUNNING**
-- OH MY GOD, look at this knight: **RUNNING**
 - Omega Strike
 - Open Great Giana Sisters: **RUNNING**
+- Open Tyrian 2000: **RUNNING**
 - OpenBlok: **RUNNING**
 - OpenClaw
 - OpenFodder: **RUNNING**
@@ -507,23 +508,22 @@ Thank you!
 - OpenSupaplex: **RUNNING**
 - OpenSyobon
 - OpenTyrian: **RUNNING**
-- Open Tyrian 2000: **RUNNING**
 - OpenXcom Extended
 - Operation S.T.E.E.L
 - Operius: **RUNNING**
 - Oquonie: **RUNNING** / for fullscreen mode, edit the entry in oquonie.sh: 
+- Osana's Revenge
   $GPTOKEYB "uxnemu" -c "$GAMEDIR/oquonie.gptk" &
 ./uxnemu **-f** oquonie.rom
-- Osana's Revenge
 - Otto Matic: **RUNNING**
 - Out of Ammo: **RUNNING**
 - OutlawN: **RUNNING**
 - OverGun: **RUNNING**
 - Owlboy
+- PAUSED: **RUNNING**
 
 ### == P ==
 - Pachi el Marciano
-- PAUSED: **RUNNING**
 - Pacman: **RUNNING**
 - Panic Room
 - Panzer Paladin
@@ -551,8 +551,8 @@ Thank you!
 - Pokemon Rejuvenation
 - Post Void
 - Powder: **RUNNING**
-- PowerPutt Legend: **RUNNING**
 - Power Level
+- PowerPutt Legend: **RUNNING**
 - Prehistorik 2
 - Prototype
 - Psebay: **RUNNING**
@@ -563,17 +563,17 @@ Thank you!
 - Putrid Shot Ultra
 - Puztrix Playdate: **RUNNING**
 - Pyk
+- Q-YO Blaster
 
 ### == Q ==
-- Q-YO Blaster
 - Quadrupleback: **RUNNING**
 - Quake 1: **RUNNING**
 - Quake 2
 - Quake 3
 - Quakespasm
+- R&Watch-Dobtopus
 
 ### == R ==
-- R&Watch-Dobtopus
 - RAWGL: **RUNNING**
 - REDO!
 - RITE
@@ -606,24 +606,23 @@ Thank you!
 - Risk of Rain (2013)
 - Rlone: A Rogue Clone: **RUNNING**
 - Rlvm (deprecated)
-- Rockdodger
 - Road Invaders: **RUNNING**
 - Road Warriors 2
 - Road Warriors 2: **RUNNING**
+- Rockdodger
 - Rocks N Diamonds: **RUNNING**
 - Roguelight
 - Roswyn & The Dragons: **RUNNING**
 - Rotational Shift
-- rRootage
 - Russian Subway Dogs
+- SATAN LOVES CAKE
+- SDL Bomber
 
 ### == S ==
-- SDL Bomber
 - SDL Sopwith: **RUNNING**
 - SDLPoP
 - SDLZombies 
 - SNKRX
-- SATAN LOVES CAKE
 - Satryn: **RUNNING**
 - Savant Ascent
 - Saving Princess
@@ -648,17 +647,17 @@ Thank you!
 - SkiJump3: **RUNNING**
 - Smoothie Galaxy: **RUNNING**
 - SnOut: **RUNNING**
-- Snapwood Quest R: **RUNNING**
 - Snaklipse: **RUNNING**
+- Snapwood Quest R: **RUNNING**
 - SneakR
 - Sneggpit: **RUNNING**
 - Snowyland
 - Sokobrawn: **RUNNING**
 - Somnokid: **RUNNING**
-- Sonic 1: **RUNNING**
 - Sonic 1 SMS Remake: **RUNNING**
-- Sonic 2: **RUNNING**
+- Sonic 1: **RUNNING**
 - Sonic 2 SMS Remake: **RUNNING**
+- Sonic 2: **RUNNING**
 - Sonic 3 Air: **RUNNING**
 - Sonic 3 SMS Remake: **RUNNING**
 - Sonic CD: **RUNNING**
@@ -667,9 +666,9 @@ Thank you!
 - Sonic Robo Blast 2: **RUNNING**
 - Sonic Time Twisted: **RUNNING**
 - Sonic Triple Trouble - 16-Bit: **RUNNING** when using original commit 
-  (https://github.com/JeodC/PortMaster-SonicTT16B/tree/0f481588bd7a968fcee28ac6df4a18a49bf998db)
 - SorR: **RUNNING**
 - Space Cadet Pinball
+  (https://github.com/JeodC/PortMaster-SonicTT16B/tree/0f481588bd7a968fcee28ac6df4a18a49bf998db)
 - Space Gladiator
 - Space Moth DX
 - Spacewing War
@@ -706,7 +705,6 @@ Thank you!
 - Super Dungeon Muncher
 - Super Gaelic Dodgeball
 - Super Hydorah: **RUNNING**
-- Super Skelemania
 - Super Mario War: **RUNNING**
 - Super Mario World (and All Stars)
 - Super Meat Boy
@@ -715,12 +713,15 @@ Thank you!
 - Super Metroid (Redux Included)
 - Super Raft Boat Classic
 - Super Robot Ninja Girl
+- Super Skelemania
 - Super Star Path
 - Super Transball 2
 - SuperDrome Bugs
 - SuperTux: **RUNNING**
 - SuperTuxKart: **RUNNING**
 - SuperXYX
+- TMNT: Shredder's Revenge: **RUNNING**
+- TS Underswap
 
 ### == T ==
 - Table Tanks: **RUNNING**
@@ -761,22 +762,20 @@ Thank you!
 - TinySTG: **RUNNING**
 - Titan Tactics: **RUNNING**
 - Titanion: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Titanion.sh" file (from "./$BINARY -fullscreen" to "./$BINARY")
-- TMNT: Shredder's Revenge: **RUNNING**
 - To the Moon
 - Tomb Raider 1
+- Touhou: Cirno in Streets of Frog: **RUNNING**
 - Towards The Pantheon: Escaping Eternity
-- TowerBag: **RUNNING**
 - Tower Babe: **RUNNING**
 - Tower Fortress
+- TowerBag: **RUNNING**
 - TowerFall Ascension
-- Touhou: Cirno in Streets of Frog: **RUNNING**
 - Toziuha Night: Dracula's Revenge
-- Tricky Keys: **RUNNING**
 - Tricky Keys 2: **RUNNING**
+- Tricky Keys: **RUNNING**
 - Trigger Rally: **RUNNING**
 - Trogdor Reburninated: **RUNNING**
 - Trolley Delayma
-- TS Underswap
 - Tube64: **RUNNING**
 - Tumbledown Drive: **RUNNING**
 - Tunics!
@@ -784,25 +783,25 @@ Thank you!
 - Tux Football: **RUNNING**
 - TuxPuck: **RUNNING**
 - Two Die
+- UDLR_Modify: **RUNNING**
+- UFO 50
 
 ### == U ==
-- UDLR_Modify: **RUNNING**
 - Ubermosh Collection
-- UFO 50
 - Ultima VI
 - Ultimate Stunts: **RUNNING**
 - Ultimate Tapan Kaikki: **RUNNING**
 - Undergrave: **RUNNING**
-- Undertale: **RUNNING**
 - Undertale Yellow
+- Undertale: **RUNNING**
 - Ungrateful Birds: No Good Deed
 - Unlikely
 - Upo
 - Ur-Quan Masters: **RUNNING**
-
-### == V ==
 - VA-11 Hall-A: Cyberpunk Bartender Action
 - VCMI - Heroes of Might and Magic III
+
+### == V ==
 - VVVVV: **RUNNING**
 - VanillaRA: **RUNNING**
 - VanillaTD: **RUNNING**
@@ -815,10 +814,10 @@ Thank you!
 - Vodovod
 - Void Pyramid: **RUNNING**
 - Void Stranger
-
-### == W ==
 - Waking Mars
 - Walthros: Renewal: **RUNNING**
+
+### == W ==
 - Waternet: **RUNNING**
 - Wetspot 2: **RUNNING**
 - Widelands: **RUNNING**
@@ -831,40 +830,43 @@ Thank you!
 - World War II GI
 - World of Goo
 - Worship Vector
-
-### == X ==
 - Xenon Valkyrie
 - Xoo: Xeno Xafari: **RUNNING**
-- Xye: **RUNNING**
 
-### == Y ==
+### == X ==
+- Xye: **RUNNING**
 - Y E L L O W - J A C K E T
 - Yar's Revenge: **RUNNING**
+
+### == Y ==
 - Yarntown
 - Yatka: **RUNNING**
 - Yolk Heroes: A Long Tamago
 - You Died But a Necromancer Revived You
 - You Have 10 Seconds (2023)
-
-### == Z ==
 - Z-Warp
 - ZGloom: **RUNNING**
+
+### == Z ==
 - Zelda A Link to The Past
 - Zelda II: Enhanced
 - Zelda Navi's Quest
 - Zelda Oni Link Begins: **RUNNING**
 - Zelda Return Of The Hylian
 - Zelda Time to Triumph
-- Zeroptian Invasion
 - ZeroRanger
+- Zeroptian Invasion
 - Ziggurat
 - Znax: **RUNNING**
+
 
 == Other ==
 - cityglitch
 - dRally
 - hyper JUMP
 - iiChantra
+- iii: **RUNNING**
 - mReader: **RUNNING**
 - nKaruga: **RUNNING**
+- rRootage
 - xkcd Hoverboard: **RUNNING**
