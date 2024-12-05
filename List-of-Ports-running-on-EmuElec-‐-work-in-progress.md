@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (04.12.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (05.12.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -274,12 +274,11 @@ Thank you!
 - Fungus Reaper
 
 ### == G ==
-- GNU Robbo: **RUNNING**
-- GUM GIRL Gameboy Edition: **RUNNING**
 - Garden Story
+- Galaxy Champions TV
 - Galaxy Forces 2: **RUNNING**
-- Gaurodan: **RUNNING**
 - Gato Roboto
+- Gaurodan: **RUNNING**
 - GemRB
 - Geometry Crash
 - Geometry Strike: **RUNNING**
@@ -289,6 +288,7 @@ Thank you!
 - Globeba: **RUNNING**
 - Gloom Reducer
 - Gmu Music Player: **RUNNING**
+- GNU Robbo: **RUNNING**
 - Goblin Dungeoneer: **RUNNING**
 - Going Home Revisited: **RUNNING**
 - Gold Miner: **RUNNING**
@@ -304,6 +304,7 @@ Thank you!
 - Guage Of Rage: **RUNNING**
 - Gumchu Girl: **RUNNING**
 - Gumgem
+- GUM GIRL Gameboy Edition: **RUNNING**
 - Gunroar: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Gunroar.sh" file (from "./$BINARY" to "./$BINARY -window")
 - Guns and Guns: **RUNNING**
 
