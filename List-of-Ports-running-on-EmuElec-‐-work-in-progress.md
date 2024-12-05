@@ -536,6 +536,7 @@ Thank you!
 - Pinball Disc Room: **RUNNING**
 - Pingo: **RUNNING**
 - Pingus
+- Pixel Descent
 - Plague: **RUNNING**
 - Planet D4rk: **RUNNING**
 - Planet Merge: **RUNNING**
