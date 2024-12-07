@@ -496,6 +496,7 @@ Thank you!
 - OH MY GOD, look at this knight: **RUNNING**
 - Ocean's Heart
 - Oddworld: Abes Oddysee Exoddus: **RUNNING**
+- Of Mice and Moggies
 - Omega Strike
 - Open Great Giana Sisters: **RUNNING**
 - Open Tyrian 2000: **RUNNING**
