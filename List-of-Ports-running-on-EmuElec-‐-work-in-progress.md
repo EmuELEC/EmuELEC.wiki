@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (05.12.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (07.12.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -169,6 +169,7 @@ Thank you!
 - DEVOLVER Bootleg
 - DROID7
 - Daikatana
+- Dark Deity
 - Dark Moon: **RUNNING**
 - Dark Sheep
 - Dave Gnukem
@@ -193,6 +194,7 @@ Thank you!
 - Destructivator
 - Destructivator 2
 - DevilutionX
+- Digger: **RUNNING**
 - Dimension Tripper Neptune TOP NEP
 - Dinothawr: **RUNNING**
 - Diver Down: **RUNNING**
@@ -437,6 +439,7 @@ Thank you!
 - Meritous: **RUNNING**
 - Metal Slug FB Fanthology
 - Metanet Hunter G4
+- MEZZER: **RUNNING**
 - Mighty Mike
 - Mimi's Delivery Dash
 - MineSector: **RUNNING**
@@ -626,6 +629,7 @@ Thank you!
 - SDLPoP
 - SDLZombies 
 - SNKRX
+- Santa's Surprise: **RUNNING**
 - Satryn: **RUNNING**
 - Savant Ascent
 - Saving Princess
