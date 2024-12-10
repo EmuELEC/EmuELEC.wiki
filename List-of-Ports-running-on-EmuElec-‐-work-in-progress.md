@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (07.12.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (10.12.2024) available via Portmaster. 
 
 The idea is to provide a complete list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -512,6 +512,7 @@ Thank you!
 - OpenRCT2
 - OpenSupaplex: **RUNNING**
 - OpenSyobon
+- OpenTTD: **RUNNING**
 - OpenTyrian: **RUNNING**
 - OpenXcom Extended
 - Operation S.T.E.E.L
