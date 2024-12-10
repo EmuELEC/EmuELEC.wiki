@@ -367,6 +367,7 @@ Thank you!
 - Jester's Helper: **RUNNING**
 - Jet Lancer
 - Jet Set Willy: **RUNNING**
+- Joken Blast: **RUNNING** 
 - Jump Off The Bridge
 - Jump n Bump: **RUNNING**
 - Jump on Head
