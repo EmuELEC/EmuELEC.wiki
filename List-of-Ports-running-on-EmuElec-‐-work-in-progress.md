@@ -164,6 +164,8 @@ Thank you!
 - Curse of the Arrow: **RUNNING**
 - Curseball: **RUNNING**
 - Cybarian
+- Cyber Seraph
+
 
 ### == D ==
 - D-FENCER VS THE ORB
