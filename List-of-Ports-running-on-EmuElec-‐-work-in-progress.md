@@ -716,6 +716,7 @@ Thank you!
 - Super Crate Box: **RUNNING**
 - Super Dungeon Muncher
 - Super Gaelic Dodgeball
+- Super Glitter Rush
 - Super Hydorah: **RUNNING**
 - Super Mario War: **RUNNING**
 - Super Mario World (and All Stars)
@@ -825,6 +826,7 @@ Thank you!
 - Viral Reload
 - VitaSnake
 - Vodovod
+- Void Breach
 - Void Pyramid: **RUNNING**
 - Void Stranger
 - Waking Mars
