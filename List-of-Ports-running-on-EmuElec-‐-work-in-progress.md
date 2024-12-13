@@ -647,6 +647,7 @@ Thank you!
 - Serious Sam - The Second Encounter
 - Seven Kingdoms - Ancient Adversaries: **RUNNING**
 - Shadow Warrior
+- Sheepo
 - Ship of Harkinian
 - Ship of Harkinian 2
 - Shippy: **RUNNING**
