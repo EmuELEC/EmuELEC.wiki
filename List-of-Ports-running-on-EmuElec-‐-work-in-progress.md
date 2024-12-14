@@ -773,6 +773,7 @@ Thank you!
 - TheXTech
 - Thermomorph: **RUNNING**
 - Thwack: **RUNNING**
+- Thy Sword
 - Tile World: **RUNNING**
 - Timespinner: **RUNNING**
 - Tiny Crate: **RUNNING**
