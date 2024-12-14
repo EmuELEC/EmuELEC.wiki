@@ -1,6 +1,6 @@
 This is an overview of all the ports that are currently (13.12.2024) available via Portmaster. 
 
-The idea is to provide a complete list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
+The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
 All EmuElec-users are kindly asked to participate and add their experience and advice to this list as some games are commercial and not available for free and thus couldn't be tested.
 
