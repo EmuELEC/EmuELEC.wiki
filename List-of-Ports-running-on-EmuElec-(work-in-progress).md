@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (13.12.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (15.12.2024) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -352,10 +352,10 @@ Thank you!
 
 ### == I ==
 - ICONOCLASTS: **RUNNING**
-- ITTA
 - Ichorous: **RUNNING**
 - Icy Tower
 - If On A Winter's Night, Four Travelers: **RUNNING**
+- Image Striker: **RUNNING**
 - Inertia Blast: **RUNNING**
 - Infra Arcana: **RUNNING**
 - Insert Three Coins: **RUNNING**
@@ -364,7 +364,7 @@ Thank you!
 - Iron Ferret: **RUNNING**
 - Isles of Sea and Sky
 - It Came from the Forest: **RUNNING**
-- JUGGLRX
+- ITTA
 
 ### == J ==
 - Jazz2 Resurrection: **RUNNING**
@@ -372,6 +372,7 @@ Thank you!
 - Jet Lancer
 - Jet Set Willy: **RUNNING**
 - Joken Blast: **RUNNING** 
+- JUGGLRX
 - Jump Off The Bridge
 - Jump n Bump: **RUNNING**
 - Jump on Head
@@ -833,6 +834,7 @@ Thank you!
 - Void Breach
 - Void Pyramid: **RUNNING**
 - Void Stranger
+- Vortexion: **RUNNING**
 - Waking Mars
 - Walthros: Renewal: **RUNNING**
 
