@@ -840,6 +840,7 @@ Thank you!
 - Waternet: **RUNNING**
 - Wetspot 2: **RUNNING**
 - Widelands: **RUNNING**
+- Will you snail 
 - Wipeout: **RUNNING**
 - Wizard Orb
 - Wizardchase: **RUNNING**
