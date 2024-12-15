@@ -46,7 +46,7 @@
 * [Return to Castle Wolfstein](https://github.com/EmuELEC/EmuELEC/wiki/Return-to-Castle-Wolfenstein)
 * [Wipeout](https://github.com/EmuELEC/EmuELEC/wiki/Wipeout-setup)
 * [Portmaster games setup](https://github.com/EmuELEC/EmuELEC/wiki/PortsMaster-setup)
-* [Portmaster games list for Emuelec](https://github.com/EmuELEC/EmuELEC/wiki/List-of-Ports-running-on-EmuElec-(work-in-progress)
+* [Portmaster games list for Emuelec](https://github.com/EmuELEC/EmuELEC/wiki/List-of-Ports-running-on-EmuElec-(work-in-progress))
 
 # Other
 * [Wiimote Lightgun Guide](Wiimote-Lightgun-Guide)
