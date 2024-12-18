@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (16.12.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (18.12.2024) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -305,6 +305,7 @@ Thank you!
 - Grafx2: **RUNNING**
 - Grand Theft Auto 3: **RUNNING**
 - Grand Theft Auto Vice City: **RUNNING**
+- Gravity Blocks: **RUNNING**
 - Gravity Circuit: **RUNNING**
 - Gravity Defied: **RUNNING**
 - Griel's Quest for the Sangraal: **RUNNING**
@@ -441,6 +442,7 @@ Thank you!
 - Max Downforce: **RUNNING**
 - Maximilien Adventure: **RUNNING**
 - Me and My Shadow: **RUNNING**
+- Megaball: **RUNNING**
 - Megaman Rock N Roll: **RUNNING**
 - Megaman X8 16-bit
 - Meritous: **RUNNING**
@@ -574,6 +576,7 @@ Thank you!
 - Pullywog: **RUNNING**
 - Pulstario
 - Pure Metal: Feature 1
+- Push! **RUNNING**
 - Putrid Shot Ultra
 - Puztrix Playdate: **RUNNING**
 - Pyk
@@ -857,20 +860,20 @@ Thank you!
 - Xoo: Xeno Xafari: **RUNNING**
 
 ### == X ==
+- Xeno Fighters R: **RUNNING**
 - Xye: **RUNNING**
-- Y E L L O W - J A C K E T
-- Yar's Revenge: **RUNNING**
 
 ### == Y ==
+- Yar's Revenge: **RUNNING**
 - Yarntown
 - Yatka: **RUNNING**
+- Y E L L O W - J A C K E T
 - Yolk Heroes: A Long Tamago
 - You Died But a Necromancer Revived You
 - You Have 10 Seconds (2023)
-- Z-Warp
-- ZGloom: **RUNNING**
 
 ### == Z ==
+- Z-Warp
 - Zelda A Link to The Past
 - Zelda II: Enhanced
 - Zelda Navi's Quest
@@ -880,6 +883,7 @@ Thank you!
 - ZeroRanger
 - Zeroptian Invasion
 - Ziggurat
+- ZGloom: **RUNNING**
 - Znax: **RUNNING**
 
 
