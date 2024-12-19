@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (18.12.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (19.12.2024) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -542,6 +542,7 @@ Thank you!
 - Pacman: **RUNNING**
 - Panic Room
 - Panzer Paladin
+- PARSEC47: **RUNNING**
 - Passage: **RUNNING**
 - Pekka Kana 2: **RUNNING**
 - Penguin Command
@@ -801,6 +802,7 @@ Thank you!
 - Trolley Delayma
 - Tube64: **RUNNING**
 - Tumbledown Drive: **RUNNING**
+- TUMIKI Fighters: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Tumiki Fighters.sh" file (from ./$BINARY to ./$BINARY -res 800 600)
 - Tunics!
 - TurboTableTennis: **RUNNING**
 - Tux Football: **RUNNING**
