@@ -378,9 +378,9 @@ Thank you!
 - Jump n Bump: **RUNNING**
 - Jump on Head
 - Just Another Pong: **RUNNING**
-- Kaiju Big Battel: Fighto Fantasy: **RUNNING**
 
 ### == K ==
+- Kaiju Big Battel: Fighto Fantasy: **RUNNING**
 - Kaima
 - Kanon
 - Kemono Rogue: **RUNNING**
@@ -429,9 +429,9 @@ Thank you!
 - Luck be a Landlord
 - Luminous Slash: **RUNNING**
 - Lunar Lux
-- Mable and the Wood
 
 ### == M ==
+- Mable and the Wood
 - Magic Vigilante
 - Magical Broom Extreme: **RUNNING**
 - Magnibox
@@ -473,9 +473,9 @@ Thank you!
 - Mutant Tank Knights: **RUNNING**
 - Mystik Belle
 - Mythos: **RUNNING**
-- NAM
 
 ### == N ==
+- NAM
 - NAi NAi Nights-Nokia Edition: **RUNNING**
 - NOT VERY PRO WRESTLING: **RUNNING**
 - NPuzzle: **RUNNING**
@@ -502,9 +502,9 @@ Thank you!
 - Nova Pinball: **RUNNING**
 - Nuclear Throne Mobile: **RUNNING**
 - Null Drifter
-- OCDA
 
 ### == O ==
+- OCDA
 - OH MY GOD, look at this knight: **RUNNING**
 - Ocean's Heart
 - Oddworld: Abes Oddysee Exoddus: **RUNNING**
@@ -535,9 +535,9 @@ Thank you!
 - OutlawN: **RUNNING**
 - OverGun: **RUNNING**
 - Owlboy
-- PAUSED: **RUNNING**
 
 ### == P ==
+- PAUSED: **RUNNING**
 - Pachi el Marciano
 - Pacman: **RUNNING**
 - Panic Room
@@ -581,9 +581,10 @@ Thank you!
 - Putrid Shot Ultra
 - Puztrix Playdate: **RUNNING**
 - Pyk
-- Q-YO Blaster
+
 
 ### == Q ==
+- Q-YO Blaster
 - Quadrupleback: **RUNNING**
 - Quake 1: **RUNNING**
 - Quake 2
@@ -634,11 +635,11 @@ Thank you!
 - Roswyn & The Dragons: **RUNNING**
 - Rotational Shift
 - Russian Subway Dogs
-- SATAN LOVES CAKE
-- SDL Bomber
+
 
 ### == S ==
-- SDL Sopwith: **RUNNING**
+- SATAN LOVES CAKE
+- SDL Bomber- SDL Sopwith: **RUNNING**
 - SDLPoP
 - SDLZombies 
 - SNKRX
@@ -742,8 +743,7 @@ Thank you!
 - SuperTux: **RUNNING**
 - SuperTuxKart: **RUNNING**
 - SuperXYX
-- TMNT: Shredder's Revenge: **RUNNING**
-- TS Underswap
+
 
 ### == T ==
 - Table Tanks: **RUNNING**
@@ -786,6 +786,7 @@ Thank you!
 - TinySTG: **RUNNING**
 - Titan Tactics: **RUNNING**
 - Titanion: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Titanion.sh" file (from "./$BINARY -fullscreen" to "./$BINARY")
+- TMNT: Shredder's Revenge: **RUNNING**
 - To the Moon
 - Tomb Raider 1
 - Touhou: Cirno in Streets of Frog: **RUNNING**
@@ -800,6 +801,7 @@ Thank you!
 - Trigger Rally: **RUNNING**
 - Trogdor Reburninated: **RUNNING**
 - Trolley Delayma
+- TS Underswap
 - Tube64: **RUNNING**
 - Tumbledown Drive: **RUNNING**
 - TUMIKI Fighters: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Tumiki Fighters.sh" file (from ./$BINARY to ./$BINARY -res 800 600)
@@ -808,11 +810,11 @@ Thank you!
 - Tux Football: **RUNNING**
 - TuxPuck: **RUNNING**
 - Two Die
-- UDLR_Modify: **RUNNING**
-- UFO 50
 
 ### == U ==
 - Ubermosh Collection
+- UDLR_Modify: **RUNNING**
+- UFO 50
 - Ultima VI
 - Ultimate Stunts: **RUNNING**
 - Ultimate Tapan Kaikki: **RUNNING**
@@ -823,10 +825,10 @@ Thank you!
 - Unlikely
 - Upo
 - Ur-Quan Masters: **RUNNING**
-- VA-11 Hall-A: Cyberpunk Bartender Action
-- VCMI - Heroes of Might and Magic III
 
 ### == V ==
+- VA-11 Hall-A: Cyberpunk Bartender Action
+- VCMI - Heroes of Might and Magic III
 - VVVVV: **RUNNING**
 - VanillaRA: **RUNNING**
 - VanillaTD: **RUNNING**
@@ -841,10 +843,10 @@ Thank you!
 - Void Pyramid: **RUNNING**
 - Void Stranger
 - Vortexion: **RUNNING**
-- Waking Mars
-- Walthros: Renewal: **RUNNING**
 
 ### == W ==
+- Waking Mars
+- Walthros: Renewal: **RUNNING**
 - Waternet: **RUNNING**
 - Wetspot 2: **RUNNING**
 - Widelands: **RUNNING**
@@ -858,11 +860,12 @@ Thank you!
 - World War II GI
 - World of Goo
 - Worship Vector
-- Xenon Valkyrie
-- Xoo: Xeno Xafari: **RUNNING**
+
 
 ### == X ==
 - Xeno Fighters R: **RUNNING**
+- Xenon Valkyrie
+- Xoo: Xeno Xafari: **RUNNING**
 - Xye: **RUNNING**
 
 ### == Y ==
