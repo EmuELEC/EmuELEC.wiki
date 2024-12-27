@@ -237,6 +237,7 @@ Thank you!
 - Escape: **RUNNING**
 - Everpatch: **RUNNING**
 - Exhumed
+- Exile Squadron
 - Exult
 
 ### == F ==
@@ -860,6 +861,7 @@ Thank you!
 - World War II GI
 - World of Goo
 - Worship Vector
+- Wuppo
 
 
 ### == X ==
