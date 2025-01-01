@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (28.12.2024) available via Portmaster. 
+This is an overview of all the ports that are currently (01.01.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -441,6 +441,7 @@ Thank you!
 - Maldita Castilla: **RUNNING**
 - Manic Miner: **RUNNING**
 - Margot-Béatrice Adventure: **RUNNING**
+- Mari0 AE: **RUNNING**
 - Maskless: **RUNNING**
 - Max Downforce: **RUNNING**
 - Maximilien Adventure: **RUNNING**
