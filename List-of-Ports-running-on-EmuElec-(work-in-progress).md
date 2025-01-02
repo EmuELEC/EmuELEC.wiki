@@ -30,6 +30,7 @@ Thank you!
 - Alien Pogs From Outer Space
 - Alien Squatter
 - Alien vs Predator
+- Alruna and the Necro-Industrialists
 - Anarch
 - Angband: **RUNNING**
 - Annalynn
@@ -202,6 +203,7 @@ Thank you!
 - Digger: **RUNNING**
 - Dimension Tripper Neptune TOP NEP
 - Dinothawr: **RUNNING**
+- Disc Room
 - Diver Down: **RUNNING**
 - Dome Romantik: **RUNNING**
 - Don Ceferino Hazaña
