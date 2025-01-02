@@ -667,6 +667,7 @@ Thank you!
 - Shippy: **RUNNING**
 - Shipwreck
 - Shirobi: Metal Ninja: **RUNNING**
+- Shovel Knight Pocket Dungeon
 - Shovel Knight Treasure Trove: **RUNNING**
 - Shrubnaut
 - Siege of Osaka: **RUNNING**
