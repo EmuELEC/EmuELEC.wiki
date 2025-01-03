@@ -697,7 +697,8 @@ Thank you!
 - Sonic Time Twisted: **RUNNING**
 - Sonic Triple Trouble - 16-Bit: **RUNNING** when using original commit (https://github.com/JeodC/PortMaster-SonicTT16B/tree/0f481588bd7a968fcee28ac6df4a18a49bf998db)
 - SorR: **RUNNING**
-- Space Cadet Pinball
+- Space Cadet Pinball: **RUNNING** / for fullscreen mode, vhange the line "Fullscreen=0" in the file imgui_pb.ini (\ports\spacecadetpinball\conf\SpaceCadetPinball) to "Fullscreen=1" and it works.
+If you have no sound, make sure that all the .WAV-soundfiles are inside the root folder (\ports\spacecadetpinball) 
 - Space Gladiator
 - Space Moth DX
 - Spacewing War
