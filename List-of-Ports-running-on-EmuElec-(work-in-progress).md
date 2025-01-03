@@ -695,10 +695,9 @@ Thank you!
 - Sonic RB2 Kart: **RUNNING**
 - Sonic Robo Blast 2: **RUNNING**
 - Sonic Time Twisted: **RUNNING**
-- Sonic Triple Trouble - 16-Bit: **RUNNING** when using original commit 
+- Sonic Triple Trouble - 16-Bit: **RUNNING** when using original commit (https://github.com/JeodC/PortMaster-SonicTT16B/tree/0f481588bd7a968fcee28ac6df4a18a49bf998db)
 - SorR: **RUNNING**
 - Space Cadet Pinball
-  (https://github.com/JeodC/PortMaster-SonicTT16B/tree/0f481588bd7a968fcee28ac6df4a18a49bf998db)
 - Space Gladiator
 - Space Moth DX
 - Spacewing War
