@@ -141,6 +141,7 @@ Thank you!
 - Chroma: **RUNNING**
 - Chromavescence: **RUNNING**
 - Circa Infinity
+- cityglitch
 - Clannad
 - Clannad: Tomoyo After - It's A Wonderful Life
 - Clash Mastery: **RUNNING** / As the fullscreen-option inside the menu is not working and the game is only shown in a small part on the screen, you need to modify the entries "baseWindowWidth" and "baseWindowHeight" in the "conf.lua" file according to your resolution, for example: baseWindowWidth = 1920 and baseWindowHeight = 1080
@@ -217,6 +218,7 @@ Thank you!
 - DoomRL: **RUNNING**
 - Downwell
 - Dr. Bloodshot: **RUNNING**
+- dRally
 - Drilbert II Diggeredoo
 - Drink'n'Drive
 - Duke Nukem 3D - Alien World Order
@@ -363,6 +365,8 @@ Thank you!
 - Ichorous: **RUNNING**
 - Icy Tower
 - If On A Winter's Night, Four Travelers: **RUNNING**
+- iiChantra
+- iii: **RUNNING**
 - Image Striker: **RUNNING**
 - Inertia Blast: **RUNNING**
 - Infra Arcana: **RUNNING**
@@ -476,6 +480,7 @@ Thank you!
 - Moonlight Old
 - Mr Boom: **RUNNING**
 - Mr. Rescue
+- mReader: **RUNNING**
 - Multi Player Manic Miner: **RUNNING**
 - Multris: **RUNNING**
 - Murtop
@@ -503,6 +508,7 @@ Thank you!
 - Nidhogg
 - Nikwi Deluxe: **RUNNING**
 - NjAM
+- nKaruga: **RUNNING**
 - No Parachute
 - No Transmission
 - Non-Stop Space Probe
@@ -643,6 +649,7 @@ Thank you!
 - Roguelight
 - Roswyn & The Dragons: **RUNNING**
 - Rotational Shift
+- rRootage
 - Russian Subway Dogs
 
 
@@ -876,6 +883,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 ### == X ==
 - Xeno Fighters R: **RUNNING**
 - Xenon Valkyrie
+- xkcd Hoverboard: **RUNNING**
 - Xoo: Xeno Xafari: **RUNNING**
 - Xye: **RUNNING**
 
@@ -901,15 +909,3 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Ziggurat
 - ZGloom: **RUNNING**
 - Znax: **RUNNING**
-
-
-== Other ==
-- cityglitch
-- dRally
-- hyper JUMP
-- iiChantra
-- iii: **RUNNING**
-- mReader: **RUNNING**
-- nKaruga: **RUNNING**
-- rRootage
-- xkcd Hoverboard: **RUNNING**
