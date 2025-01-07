@@ -535,10 +535,9 @@ Thank you!
 - OpenXcom Extended
 - Operation S.T.E.E.L
 - Operius: **RUNNING**
-- Oquonie: **RUNNING** / for fullscreen mode, edit the entry in oquonie.sh: 
-- Osana's Revenge
-  $GPTOKEYB "uxnemu" -c "$GAMEDIR/oquonie.gptk" &
+- Oquonie: **RUNNING** / for fullscreen mode, edit the entry in oquonie.sh: $GPTOKEYB "uxnemu" -c "$GAMEDIR/oquonie.gptk" &
 ./uxnemu **-f** oquonie.rom
+- Osana's Revenge
 - Otto Matic: **RUNNING**
 - Out of Ammo: **RUNNING**
 - OutlawN: **RUNNING**
