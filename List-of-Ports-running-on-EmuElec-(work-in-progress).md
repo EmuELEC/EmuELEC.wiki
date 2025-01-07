@@ -272,6 +272,7 @@ Thank you!
 - Forgodden: **RUNNING**
 - Formula 1 Playdate: **RUNNING**
 - Fox Tower: **RUNNING**
+- Fran Bow
 - Franken: **RUNNING**
 - FreeCiv: **RUNNING**
 - FreeDink: "**RUNNING**"
