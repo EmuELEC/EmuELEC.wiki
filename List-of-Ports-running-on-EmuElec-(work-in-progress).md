@@ -236,7 +236,7 @@ Thank you!
 - Eity
 - Elec Dude
 - ElecHead
-- Elsewhere in the night: **RUNNING**
+- Elsewhere in the Night: **RUNNING**
 - Emoji Merge: **RUNNING**
 - Endless Dungeon
 - Enigma: **RUNNING**
