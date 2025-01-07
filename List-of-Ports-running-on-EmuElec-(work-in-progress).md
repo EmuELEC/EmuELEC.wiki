@@ -236,6 +236,7 @@ Thank you!
 - Eity
 - Elec Dude
 - ElecHead
+- Elsewhere in the night: **RUNNING**
 - Emoji Merge: **RUNNING**
 - Endless Dungeon
 - Enigma: **RUNNING**
@@ -645,6 +646,7 @@ Thank you!
 - Road Warriors 2: **RUNNING**
 - Rockbot
 - Rockdodger
+- Rockheads: **RUNNING**
 - Rocks N Diamonds: **RUNNING**
 - Roguelight
 - Roswyn & The Dragons: **RUNNING**
