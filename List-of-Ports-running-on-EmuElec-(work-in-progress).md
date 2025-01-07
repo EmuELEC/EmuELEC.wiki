@@ -401,16 +401,6 @@ Thank you!
 
 ### == L ==
 - LBreakoutHD: **RUNNING**
-- LISA: The Bashful
-- LISA: The Hopeful
-- LISA: The Joyful
-- LISA: The Painful
-- LISA: The Pointless
-- LISA: The Timeless
-- LISA: The Unbreakable
-- LISA: The Undone
-- LOVE 3
-- LOVE by Fred Wood
 - Lab Remnants
 - Labyrinth of Legendary Loot: **RUNNING**
 - Laser Kombat: **RUNNING**
@@ -421,11 +411,20 @@ Thank you!
 - LieroLibre
 - Lil Tanks
 - Lineoff: **RUNNING**
+- LISA: The Bashful
+- LISA: The Hopeful
+- LISA: The Joyful
+- LISA: The Painful
+- LISA: The Pointless
+- LISA: The Timeless
+- LISA: The Unbreakable
+- LISA: The Undone
 - Little Busters!
 - Little Frog Game
 - Little Runmo: **RUNNING**
 - LittleGPTracker: **RUNNING**
 - Livid Meadow: **RUNNING**
+- Liza & Laz
 - Locust USA: **RUNNING**
 - Lode
 - Lode Runner Online: **RUNNING**
@@ -433,6 +432,8 @@ Thank you!
 - Lose95: **RUNNING**
 - Lost Ethereal
 - Lost Ethereal: **RUNNING**
+- LOVE 3
+- LOVE by Fred Wood
 - Luck be a Landlord
 - Luminous Slash: **RUNNING**
 - Lunar Lux
