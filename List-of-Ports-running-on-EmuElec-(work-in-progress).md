@@ -13,8 +13,6 @@ Thank you!
 ### == A ==
 - A Key(s) Path: **RUNNING**
 - A7Xpg
-- AM2R
-- ASSAULT SHELL
 - Abe's Amazing Adventure: **RUNNING**
 - Abombniball: **RUNNING**
 - Absolute Reflex
@@ -31,6 +29,7 @@ Thank you!
 - Alien Squatter
 - Alien vs Predator
 - Alruna and the Necro-Industrialists
+- AM2R
 - Anarch
 - Angband: **RUNNING**
 - Annalynn
@@ -42,6 +41,7 @@ Thank you!
 - Arengius: **RUNNING**
 - Arkovs Tower: **RUNNING**
 - Armagetron Advanced
+- ASSAULT SHELL
 - Asylum
 - Augustus
 - Axe Cop: **RUNNING**
@@ -49,10 +49,7 @@ Thank you!
 
 
 ### == B ==
-- BIT.TRIP Presents... Runner2: Future Legend of Rhythm Alien
-- BLUE REVOLVER
-- BYTEPATH
-- BZFlag
+
 - Balatro
 - Banana Duck: **RUNNING**
 - Bananaguy 2: **RUNNING**
@@ -69,6 +66,7 @@ Thank you!
 - Binarystar Infinity
 - Biolab Disaster: **RUNNING**
 - Biomass: Growth: **RUNNING**
+- BIT.TRIP Presents... Runner2: Future Legend of Rhythm Alien
 - Bitsybox: **RUNNING**
 - Blackout: **RUNNING**
 - Blake Stone Aliens of Gold: **RUNNING**
@@ -84,9 +82,11 @@ Thank you!
 - Blockdude Playdate: **RUNNING**
 - Blood
 - Blossom Tales II
+- BLUE REVOLVER
 - Blues Brothers: **RUNNING**
 - Blues Brothers: Jukebox Adventure
 - Boneraiser Minions
+- Bones in the Boneyard
 - Boni+
 - Bootleg Box: **RUNNING**
 - Bos Wars: **RUNNING**
@@ -108,10 +108,10 @@ Thank you!
 - Burger Space: **RUNNING**
 - Burst: **RUNNING**
 - Bytepath: **RUNNING**
+- BZFlag
 
 ### == C ==
 - C-Dogs: **RUNNING**
-- CMDungeon: **RUNNING**
 - Cally's Trials
 - Candy Bag: **RUNNING**
 - Cannonball Standalone: **RUNNING**
@@ -150,6 +150,7 @@ Thank you!
 - Cliff Hanger: **RUNNING**
 - Climb
 - Clockwind: **RUNNING**
+- CMDungeon: **RUNNING**
 - Cognizance: **RUNNING**
 - ColorLines
 - Commander Genius: **RUNNING**
@@ -172,8 +173,6 @@ Thank you!
 
 ### == D ==
 - D-FENCER VS THE ORB
-- DEVOLVER Bootleg
-- DROID7
 - Daikatana
 - Dark Crypt
 - Dark Deity
@@ -202,6 +201,7 @@ Thank you!
 - Destructivator
 - Destructivator 2
 - DevilutionX
+- DEVOLVER Bootleg
 - Digger: **RUNNING**
 - Dimension Tripper Neptune TOP NEP
 - Dinothawr: **RUNNING**
@@ -221,6 +221,7 @@ Thank you!
 - dRally
 - Drilbert II Diggeredoo
 - Drink'n'Drive
+- DROID7
 - Duke Nukem 3D - Alien World Order
 - Duke Nukem 3D: **RUNNING**
 - Dungeon Crawl Stone Soup: **RUNNING**
@@ -230,7 +231,6 @@ Thank you!
 
 ### == E ==
 - E.Z
-- ESTIGMA: **RUNNING**
 - Echo Chamber: **RUNNING**
 - Edna - Out of Sight
 - Eity
@@ -242,10 +242,12 @@ Thank you!
 - Enigma: **RUNNING**
 - Entwined Time: **RUNNING**
 - Escape: **RUNNING**
+- ESTIGMA: **RUNNING**
 - Everpatch: **RUNNING**
 - Exhumed
 - Exile Squadron
 - Exult
+
 
 ### == F ==
 - F-Zero Pocket: **RUNNING**
@@ -253,7 +255,6 @@ Thank you!
 - F1 Spirit: **RUNNING**
 - F2bgl
 - FAITH: Demon Siege
-- FNAF NES STYLED: **RUNNING**
 - Fallen Leaf:
 - Falling Time: **RUNNING**
 - Fallout 1: **RUNNING**
@@ -271,6 +272,7 @@ Thank you!
 - Flare Engine: **RUNNING**
 - Flaskoman
 - Flywrench
+- FNAF NES STYLED: **RUNNING**
 - Forager
 - Forgodden: **RUNNING**
 - Formula 1 Playdate: **RUNNING**
@@ -292,8 +294,7 @@ Thank you!
 - Fungus Reaper
 
 ### == G ==
-- GNU Robbo: **RUNNING**
-- GUM GIRL Gameboy Edition: **RUNNING**
+
 - Galaxy Champions TV
 - Galaxy Forces 2: **RUNNING**
 - Garden Story
@@ -308,6 +309,7 @@ Thank you!
 - Globeba: **RUNNING**
 - Gloom Reducer
 - Gmu Music Player: **RUNNING**
+- GNU Robbo: **RUNNING**
 - Goblin Dungeoneer: **RUNNING**
 - Going Home Revisited: **RUNNING**
 - Gold Miner: **RUNNING**
@@ -322,13 +324,14 @@ Thank you!
 - Grimstorm
 - Guacamelee
 - Guage Of Rage: **RUNNING**
+- GUM GIRL Gameboy Edition: **RUNNING**
 - Gumchu Girl: **RUNNING**
 - Gumgem
 - Gunroar: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Gunroar.sh" file (from "./$BINARY" to "./$BINARY -window")
 - Guns and Guns: **RUNNING**
 
 ### == H ==
-- HELP! NO BRAKE: **RUNNING**
+
 - Hakopalace
 - Half-Life: **RUNNING**
 - Hallow's Eve
@@ -342,7 +345,8 @@ Thank you!
 - Heart of Darkness: **RUNNING**
 - Hebi Hebi: **RUNNING**
 - Heboris C7-EX: **RUNNING**
-- Heroes: 
+- HELP! NO BRAKE: **RUNNING**
+- Heroes
 - Hex-A-Hop: **RUNNING**
 - Hexen 2
 - Hijinx: **RUNNING**
@@ -362,8 +366,9 @@ Thank you!
 - Hyperfight: **RUNNING**
 
 ### == I ==
-- ICONOCLASTS: **RUNNING**
+
 - Ichorous: **RUNNING**
+- ICONOCLASTS: **RUNNING**
 - Icy Tower
 - If On A Winter's Night, Four Travelers: **RUNNING**
 - iiChantra
@@ -405,12 +410,13 @@ Thank you!
 - L'Abbaye des Morts: **RUNNING**
 
 ### == L ==
-- LBreakoutHD: **RUNNING**
+
 - Lab Remnants
 - Labyrinth of Legendary Loot: **RUNNING**
 - Laser Kombat: **RUNNING**
 - Last Mission
 - Lawn Buster for Hire
+- LBreakoutHD: **RUNNING**
 - Legbreaker
 - Librespot: **RUNNING**
 - LieroLibre
@@ -490,8 +496,8 @@ Thank you!
 - Mythos: **RUNNING**
 
 ### == N ==
-- NAM
 - NAi NAi Nights-Nokia Edition: **RUNNING**
+- NAM
 - NOT VERY PRO WRESTLING: **RUNNING**
 - NPuzzle: **RUNNING**
 - Nanobounce: **RUNNING**
@@ -521,10 +527,10 @@ Thank you!
 
 ### == O ==
 - OCDA
-- OH MY GOD, look at this knight: **RUNNING**
 - Ocean's Heart
 - Oddworld: Abes Oddysee Exoddus: **RUNNING**
 - Of Mice and Moggies
+- OH MY GOD, look at this knight: **RUNNING**
 - Omega Strike
 - Open Great Giana Sisters: **RUNNING**
 - Open Tyrian 2000: **RUNNING**
@@ -553,13 +559,14 @@ Thank you!
 - Oxytone: **RUNNING**
 
 ### == P ==
-- PAUSED: **RUNNING**
+
 - Pachi el Marciano
 - Pacman: **RUNNING**
 - Panic Room
 - Panzer Paladin
 - PARSEC47: **RUNNING**
 - Passage: **RUNNING**
+- PAUSED: **RUNNING**
 - Pekka Kana 2: **RUNNING**
 - Penguin Command
 - Pepper Pengui: **RUNNING**
@@ -606,26 +613,24 @@ Thank you!
 - Quake 2
 - Quake 3
 - Quakespasm
-- R&Watch-Dobtopus
+
 
 ### == R ==
-- RAWGL: **RUNNING**
-- REDO!
-- RITE
-- ROTA: **RUNNING**
-- RVGL: **RUNNING**
+- R&Watch-Dobtopus
 - RagingBlasters
 - Rakuen
 - Ramble Planet: **RUNNING**
 - Randungeon
 - Raptor: **RUNNING**
 - Raven's Hike
+- RAWGL: **RUNNING**
 - Rebound
 - Red Handsome Hood: **RUNNING**
 - Red Trees
 - Red Triangle Super Collection: **RUNNING**
 - Redneck Rampage 1
 - Redneck Rampage 2
+- REDO!
 - Relic Hunters
 - Reminiscence
 - Render96ex
@@ -639,6 +644,7 @@ Thank you!
 - Riptale
 - Rise of the Triad: The Hunt begins: **RUNNING**
 - Risk of Rain (2013)
+- RITE
 - Rlone: A Rogue Clone: **RUNNING**
 - Rlvm (deprecated)
 - Road Invaders: **RUNNING**
@@ -650,22 +656,24 @@ Thank you!
 - Rocks N Diamonds: **RUNNING**
 - Roguelight
 - Roswyn & The Dragons: **RUNNING**
+- ROTA: **RUNNING**
 - Rotational Shift
 - rRootage
 - Russian Subway Dogs
+- RVGL: **RUNNING**
 
 
 ### == S ==
-- SATAN LOVES CAKE
-- SDL Bomber- SDL Sopwith: **RUNNING**
-- SDLPoP
-- SDLZombies 
-- SNKRX
+
 - Santa's Surprise: **RUNNING**
+- SATAN LOVES CAKE
 - Satryn: **RUNNING**
 - Savant Ascent
 - Saving Princess
 - Scale the Skull Tower
+- SDL Bomber- SDL Sopwith: **RUNNING**
+- SDLPoP
+- SDLZombies 
 - Secret Tea Garden
 - Septuple: **RUNNING**
 - Serious Sam - The First Encounter
@@ -692,6 +700,7 @@ Thank you!
 - Snapwood Quest R: **RUNNING**
 - SneakR
 - Sneggpit: **RUNNING**
+- SNKRX
 - Snowyland
 - Sokobrawn: **RUNNING**
 - Somnokid: **RUNNING**
@@ -848,7 +857,6 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 ### == V ==
 - VA-11 Hall-A: Cyberpunk Bartender Action
 - VCMI - Heroes of Might and Magic III
-- VVVVV: **RUNNING**
 - VanillaRA: **RUNNING**
 - VanillaTD: **RUNNING**
 - Vdrift: **RUNNING**
@@ -862,6 +870,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Void Pyramid: **RUNNING**
 - Void Stranger
 - Vortexion: **RUNNING**
+- VVVVV: **RUNNING**
 
 ### == W ==
 - Waking Mars
@@ -908,6 +917,6 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Zelda Time to Triumph
 - ZeroRanger
 - Zeroptian Invasion
-- Ziggurat
 - ZGloom: **RUNNING**
+- Ziggurat
 - Znax: **RUNNING**
