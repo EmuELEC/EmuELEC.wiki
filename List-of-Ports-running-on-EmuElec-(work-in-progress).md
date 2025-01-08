@@ -163,6 +163,7 @@ Thank you!
 - Cro-Mag Rally: **RUNNING**
 - Cropsmare!
 - Crypt of Baconthulhu: **RUNNING** / After the first start, the game exits. Just start it again and it works
+- Cryptrio: **RUNNING**
 - Crysalis
 - Crystals of Amalgam: **RUNNING**
 - Curse of the Arrow: **RUNNING**
