@@ -610,7 +610,7 @@ Thank you!
 - Q-YO Blaster
 - Quadrupleback: **RUNNING**
 - Quake 1: **RUNNING**
-- Quake 2
+- Quake 2: **RUNNING**
 - Quake 3
 - Quakespasm
 
