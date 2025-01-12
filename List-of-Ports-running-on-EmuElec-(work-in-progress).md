@@ -682,7 +682,7 @@ Thank you!
 - Shadow Warrior: **RUNNING**
 - Shadow Wrangler
 - Sheepo
-- Ship of Harkinian
+- Ship of Harkinian: **RUNNING**
 - Shippy: **RUNNING**
 - Shipwreck
 - Shirobi: Metal Ninja: **RUNNING**
