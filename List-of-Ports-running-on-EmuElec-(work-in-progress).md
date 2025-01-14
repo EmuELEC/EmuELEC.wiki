@@ -732,6 +732,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Spectral Slash
 - Spell Sling
 - Spell Tower
+- Spellworm
 - Spelunky: **RUNNING**
 - Spinch: **RUNNING**
 - Splinter Zone
