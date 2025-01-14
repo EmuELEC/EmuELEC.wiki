@@ -815,6 +815,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Thermomorph: **RUNNING**
 - Thwack: **RUNNING**
 - Thy Sword
+- Ticoban: **RUNNING**
 - Tile World: **RUNNING**
 - Timespinner: **RUNNING**
 - Tiny Crate: **RUNNING**
