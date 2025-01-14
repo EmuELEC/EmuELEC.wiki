@@ -578,6 +578,7 @@ Thank you!
 - Pinball Disc Room: **RUNNING**
 - Pingo: **RUNNING**
 - Pingus
+- Pippu - Bauble Quest
 - Pixel Descent
 - Plague: **RUNNING**
 - Planet D4rk: **RUNNING**
@@ -597,6 +598,7 @@ Thank you!
 - Power Level
 - PowerPutt Legend: **RUNNING**
 - Prehistorik 2
+- Prisnhax
 - Prototype
 - Psebay: **RUNNING**
 - PuPaiPo Space Deluxe
