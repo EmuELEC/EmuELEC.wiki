@@ -583,6 +583,7 @@ Thank you!
 - Pinball Disc Room: **RUNNING**
 - Pingo: **RUNNING**
 - Pingus
+- Pinky: **RUNNING**
 - Pippu - Bauble Quest
 - Pixel Descent
 - Plague: **RUNNING**
@@ -811,6 +812,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Legend of Zelda: Zeldo's Challenge
 - The Legend of Zelda: Zeldo's Challenge 2
 - The Night Shift: **RUNNING**
+- The Rush: **RUNNING**
 - The Starlit Escape
 - The Sun and Moon
 - The Void Rains Upon Her Heart
