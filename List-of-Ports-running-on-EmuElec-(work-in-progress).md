@@ -410,6 +410,7 @@ Thank you!
 - Ken's Labyrinth: **RUNNING**
 - Kikai: **RUNNING**
 - King of Machines: **RUNNING**
+- Kleebuu Craves Fruit Salad: **RUNNING**
 - Klorets
 - Kobo Deluxe: **RUNNING**
 - Kuklomenos: **RUNNING**
