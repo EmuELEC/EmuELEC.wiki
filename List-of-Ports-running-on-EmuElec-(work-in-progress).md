@@ -318,6 +318,7 @@ Thank you!
 - Going Home Revisited: **RUNNING**
 - Gold Miner: **RUNNING**
 - Golden Hornet
+- Goopty Goo: **RUNNING**
 - Grafx2: **RUNNING**
 - Grand Theft Auto 3: **RUNNING**
 - Grand Theft Auto Vice City: **RUNNING**
