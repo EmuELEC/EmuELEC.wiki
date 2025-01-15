@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (14.01.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (15.01.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -185,6 +185,7 @@ Thank you!
 - Dead Ice Deluxe: **RUNNING**
 - Dead Knight
 - Deathchase 3D: **RUNNING**
+- Deathroids
 - Deep Rune: **RUNNING**
 - Deep Sleep: **RUNNING**
 - Defshot
