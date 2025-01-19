@@ -30,7 +30,7 @@ Thank you!
 - Alien Squatter
 - Alien vs Predator
 - Alruna and the Necro-Industrialists
-- AM2R
+- AM2R: **RUNNING**
 - Anarch
 - Angband: **RUNNING**
 - Annalynn
