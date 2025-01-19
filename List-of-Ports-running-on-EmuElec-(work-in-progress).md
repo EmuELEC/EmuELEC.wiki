@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (15.01.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (19.01.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -87,7 +87,7 @@ Thank you!
 - Blues Brothers: **RUNNING**
 - Blues Brothers: Jukebox Adventure
 - Boneraiser Minions
-- Bones in the Boneyard
+- Bones in the Boneyard: **RUNNING**
 - Boni+
 - Bootleg Box: **RUNNING**
 - Bos Wars: **RUNNING**
@@ -442,7 +442,7 @@ Thank you!
 - Little Runmo: **RUNNING**
 - LittleGPTracker: **RUNNING**
 - Livid Meadow: **RUNNING**
-- Liza & Laz
+- Liza & Laz: **RUNNING**
 - Locust USA: **RUNNING**
 - Lode
 - Lode Runner Online: **RUNNING**
@@ -691,7 +691,7 @@ Thank you!
 - Serious Sam - The Second Encounter
 - Seven Kingdoms - Ancient Adversaries: **RUNNING**
 - Shadow Warrior: **RUNNING**
-- Shadow Wrangler
+- Shadow Wrangler: **RUNNING**
 - Sheepo
 - Ship of Harkinian: **RUNNING**
 - Shippy: **RUNNING**
@@ -864,7 +864,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Undergrave: **RUNNING**
 - Undertale Yellow
 - Undertale: **RUNNING**
-- Ungrateful Birds: No Good Deed
+- Ungrateful Birds: No Good Deed: **RUNNING**
 - Unlikely
 - Upo
 - Ur-Quan Masters: **RUNNING**
