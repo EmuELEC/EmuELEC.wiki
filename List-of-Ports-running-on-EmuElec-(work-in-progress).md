@@ -109,7 +109,7 @@ Thank you!
 - Burger Space: **RUNNING**
 - Burst: **RUNNING**
 - Bytepath: **RUNNING**
-- BZFlag
+- BZFlag: **RUNNING**
 
 ### == C ==
 - C-Dogs: **RUNNING**
