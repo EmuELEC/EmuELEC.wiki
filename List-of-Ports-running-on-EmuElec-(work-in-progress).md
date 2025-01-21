@@ -225,6 +225,7 @@ Thank you!
 - Drilbert II Diggeredoo
 - Drink'n'Drive
 - DROID7
+- Ducklings Maze: **RUNNING**
 - Duke Nukem 3D - Alien World Order
 - Duke Nukem 3D: **RUNNING**
 - Dumpy & Bumpy
@@ -360,6 +361,7 @@ Thank you!
 - Holonomy: **RUNNING**
 - Holotz Castle
 - Honey Guardian
+- Hop Owl: **RUNNING**
 - Hotline Sanzu
 - Hovertank 3D
 - Humming Out
@@ -382,6 +384,7 @@ Thank you!
 - iii: **RUNNING**
 - Image Striker: **RUNNING**
 - Inertia Blast: **RUNNING**
+- Infested: **RUNNING**
 - Infra Arcana: **RUNNING**
 - Insert Three Coins: **RUNNING**
 - Invaders
