@@ -35,15 +35,15 @@ Thank you!
 - Angband: **RUNNING**
 - Annalynn
 - Anodyne
-- Apoc Runner
+- Apoc Runner: **RUNNING**
 - Apotris: **RUNNING**
 - Apricots: **RUNNING**
 - AREA2048
 - Arengius: **RUNNING**
 - Arkovs Tower: **RUNNING**
-- Armagetron Advanced
+- Armagetron Advanced: **RUNNING**
 - ASSAULT SHELL
-- Asylum
+- Asylum: **RUNNING**
 - Augustus
 - Axe Cop: **RUNNING**
 - Axiom Verge: **RUNNING**
