@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (28.01.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (25.01.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -219,6 +219,7 @@ Thank you!
 - Doom II RPG: **RUNNING** / If you experience a black screen with sound, modify the second last entry in the Doom II RPG.sh file to "./$BINARY -f", then start the game and change the video resolutions in Options to "fullscreen"
 - Doom RPG
 - DoomRL: **RUNNING**
+- Doukutsu-rs: **RUNNING** / If you experience only a black screen with sound, exit the game with emuelec's hotkey-exit combonation and start the game again right after, the picture should now be shown on the screen
 - Downwell
 - Dr. Bloodshot: **RUNNING**
 - dRally
@@ -455,6 +456,7 @@ Thank you!
 - Lose95: **RUNNING**
 - Lost Ethereal
 - Lost Ethereal: **RUNNING**
+- LOST INSIDE Act 1: **RUNNING**
 - LOVE 3
 - LOVE by Fred Wood
 - Luck be a Landlord
@@ -483,6 +485,7 @@ Thank you!
 - MEZZER: **RUNNING**
 - Mighty Mike
 - Mimi's Delivery Dash
+- Mindustry: **RUNNING**
 - MineSector: **RUNNING**
 - Minetest
 - MiniDoom II
@@ -624,6 +627,7 @@ Thank you!
 
 
 ### == Q ==
+- Q2Pro: **RUNNING**
 - Q-YO Blaster
 - Quadrupleback: **RUNNING**
 - Quake 1: **RUNNING**
@@ -886,6 +890,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Vikings of Midgard: **RUNNING**
 - Viral Reload
 - VitaSnake
+- VNDS Novel Reader: **RUNNING**
 - Vodovod
 - Void Breach
 - Void Pyramid: **RUNNING**
