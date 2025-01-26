@@ -27,7 +27,7 @@ Thank you!
 - Aleph-One Marathon Infinity
 - Alien Blaster
 - Alien Pogs From Outer Space
-- Alien Squatter
+- Alien Squatter: **RUNNING**
 - Alien vs Predator
 - Alruna and the Necro-Industrialists
 - AM2R: **RUNNING**
@@ -241,7 +241,7 @@ Thank you!
 - Echo Chamber: **RUNNING**
 - Edna - Out of Sight
 - Eity
-- Elec Dude
+- Elec Dude: **RUNNING**
 - ElecHead
 - Elsewhere in the Night: **RUNNING**
 - Emoji Merge: **RUNNING**
