@@ -587,6 +587,7 @@ Thank you!
 - Pekka Kana 2: **RUNNING**
 - Penguin Command
 - Pepper Pengui: **RUNNING**
+- Perfect Dark
 - Phantasy Star RL: **RUNNING**
 - Pigeon Ascent: **RUNNING**
 - Pinball Disc Room: **RUNNING**
