@@ -15,7 +15,7 @@ On next reboot, you just have to power on your controller, preferably a few seco
 
 ## Manual Bluetooth pairing (notes by binhex)
 
-1. SSH to EmuELEC host (use putty if using Windows), default credentials for EmuELEC is root/emuelec
+1. SSH to EmuELEC host (use putty if using Windows), default credentials for EmuELEC is root/emuelec (https://github.com/EmuELEC/EmuELEC/wiki/How-to-SSH-into-EmuELEC)
 2. Issue command 'bluetoothctl' this will change your command prompt to '[bluetooth]#' to denote you are in bluetoothctl mode.
 3. Issue the following commands in this prompt:-
 ```
