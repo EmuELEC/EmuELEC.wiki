@@ -155,6 +155,7 @@ Thank you!
 - Clockwind: **RUNNING**
 - CMDungeon: **RUNNING**
 - Cognizance: **RUNNING**
+- Coin Crypt
 - ColorLines
 - Commander Genius: **RUNNING**
 - Community: Journey to the Center of Hawkthorne: **RUNNING**
