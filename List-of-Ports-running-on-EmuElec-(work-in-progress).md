@@ -485,6 +485,7 @@ Thank you!
 - Megaball: **RUNNING**
 - Megaman Rock N Roll: **RUNNING**
 - Megaman X8 16-bit
+- Mercenary Kings
 - Meritous: **RUNNING**
 - Metal Slug FB Fanthology
 - Metanet Hunter G4
