@@ -20,7 +20,7 @@ Thank you!
 - Absolute Reflex
 - Abu Simbel Profanation Deluxe
 - Abuse: **RUNNING**
-- Aeroglider: **RUNNING**
+- Aerofoil: **RUNNING**
 - Afternoon Stalker: **RUNNING**
 - Air
 - Alchemy Quest: **RUNNING**
