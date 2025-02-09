@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (06.02.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (09.02.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -820,6 +820,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Temple of Kashteki
 - Tempus locus: **RUNNING**
 - Terminus: **RUNNING**
+- The Aspect: **RUNNING**
 - The Curruption Within
 - The Curse Of Issyos
 - The Happyhills Homicide: **RUNNING**
