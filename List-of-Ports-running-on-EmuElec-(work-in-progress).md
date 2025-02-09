@@ -47,6 +47,7 @@ Thank you!
 - Armagetron Advanced: **RUNNING**
 - ASSAULT SHELL
 - Asylum: **RUNNING**
+- Atomic Automaton: **RUNNING**
 - Augustus
 - Axe Cop: **RUNNING**
 - Axiom Verge: **RUNNING**
