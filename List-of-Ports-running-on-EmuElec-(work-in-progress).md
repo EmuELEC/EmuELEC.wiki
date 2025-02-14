@@ -239,6 +239,7 @@ Thank you!
 - Duke Nukem 3D - Alien World Order
 - Duke Nukem 3D: **RUNNING**
 - Dumpy & Bumpy
+- Dune Legacy
 - Dungeon Crawl Stone Soup: **RUNNING**
 - Dungeon Souls
 - DungeonRush: **RUNNING**
@@ -381,6 +382,7 @@ Thank you!
 - Hurrican: **RUNNING**
 - Hydra Castle Labyrinth: **RUNNING**
 - Hyper Jump: **RUNNING**
+- Hyper Light Drifter
 - Hyper Princess Pitch: **RUNNING**
 - Hyperfight: **RUNNING**
 
