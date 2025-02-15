@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (14.02.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (15.02.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -545,6 +545,7 @@ Thank you!
 - Neverputt: **RUNNING**
 - Next Door: **RUNNING** / You have to manually create a "gamedata" folder and then copy NextDoor_v1.00.exe in it
 - Nidhogg
+- Night Of El Chupacabra: **RUNNING**
 - Nikwi Deluxe: **RUNNING**
 - NjAM
 - nKaruga: **RUNNING**
@@ -796,6 +797,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Dungeon Muncher
 - Super Gaelic Dodgeball
 - Super Glitter Rush
+- Super Hexagon: **RUNNING**
 - Super Hydorah: **RUNNING**
 - Super Mario War: **RUNNING**
 - Super Mario World (and All Stars)
