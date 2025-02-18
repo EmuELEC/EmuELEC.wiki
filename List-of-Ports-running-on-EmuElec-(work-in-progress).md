@@ -99,6 +99,7 @@ Thank you!
 - Bot Vice
 - Botbreak: **RUNNING**
 - Bowling Cross: **RUNNING**
+- BOX: Space Station
 - Brave Dogs Road
 - Breaker
 - Brittle Blade: **RUNNING**
@@ -173,6 +174,7 @@ Thank you!
 - Crypt of Baconthulhu: **RUNNING** / After the first start, the game exits. Just start it again and it works
 - Cryptrio: **RUNNING**
 - Crysalis
+- Crystal Breaker
 - Crystals of Amalgam: **RUNNING**
 - Curse of the Arrow: **RUNNING**
 - Curseball: **RUNNING**
@@ -281,10 +283,10 @@ Thank you!
 - Fight or Perish: **RUNNING**
 - Final Quest: **RUNNING**
 - Finding Paradise
-- Fire Arrow (Remastered)
+- Fire Arrow Plus
 - Fire and Fondness 2: **RUNNING**
 - Fish Fillets NG
-- Fistbump; **RUNNING**
+- Fist Bump: **RUNNING**
 - Flare Engine: **RUNNING**
 - Flaskoman
 - Flinthook
@@ -316,6 +318,7 @@ Thank you!
 - Galaxy Forces 2: **RUNNING**
 - Garden Story
 - Gato Roboto
+- Gauge Of Rage
 - Gaurodan: **RUNNING**
 - GemRB
 - Geometry Crash
@@ -461,7 +464,7 @@ Thank you!
 - Little Runmo: **RUNNING**
 - LittleGPTracker: **RUNNING**
 - Livid Meadow: **RUNNING**
-- Liza & Laz: **RUNNING**
+- Liz & Laz: **RUNNING**
 - Locust USA: **RUNNING**
 - Lode
 - Lode Runner Online: **RUNNING**
@@ -474,6 +477,7 @@ Thank you!
 - LOVE 3
 - LOVE by Fred Wood
 - Luck be a Landlord
+- Lugaru HD: **RUNNING**
 - Luminous Slash: **RUNNING**
 - Lunar Lux
 
@@ -482,6 +486,7 @@ Thank you!
 - Magic Vigilante
 - Magical Broom Extreme: **RUNNING**
 - Magnibox
+- Mago
 - Maldita Castilla: **RUNNING**
 - Manic Miner: **RUNNING**
 - Margot-Béatrice Adventure: **RUNNING**
@@ -710,7 +715,8 @@ Thank you!
 - Savant Ascent
 - Saving Princess
 - Scale the Skull Tower
-- SDL Bomber- SDL Sopwith: **RUNNING**
+- SDL Bomber
+- SDL Sopwith: **RUNNING**
 - SDLPoP
 - SDLZombies 
 - Secret Tea Garden
@@ -722,6 +728,7 @@ Thank you!
 - Shadow Wrangler: **RUNNING**
 - Sheepo
 - Ship of Harkinian: **RUNNING**
+- Ship of Harkinian 2
 - Shippy: **RUNNING**
 - Shipwreck
 - Shirobi: Metal Ninja: **RUNNING**
@@ -759,7 +766,7 @@ Thank you!
 - SorR: **RUNNING**
 - Space Cadet Pinball: **RUNNING** / for fullscreen mode, change the line "Fullscreen=0" in the file imgui_pb.ini (\ports\spacecadetpinball\conf\SpaceCadetPinball) to "Fullscreen=1" and it works.
 If you have no sound, make sure that all the .WAV-soundfiles are inside the root folder (\ports\spacecadetpinball) 
-- Space Gladiator
+- Space Gladiators
 - Space Moth DX
 - Spacewing War
 - Spearmint Mountain
@@ -814,6 +821,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - SuperTux: **RUNNING**
 - SuperTuxKart: **RUNNING**
 - SuperXYX
+- Swapwood Quest R: **RUNNING**
 
 
 ### == T ==
@@ -829,7 +837,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Tempus locus: **RUNNING**
 - Terminus: **RUNNING**
 - The Aspect: **RUNNING**
-- The Curruption Within
+- The Curruption within
 - The Curse Of Issyos
 - The founders of [redacted]: **RUNNING**
 - The Happyhills Homicide: **RUNNING**
@@ -934,6 +942,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Wizard Orb
 - Wizardchase: **RUNNING**
 - Wizznic
+- Wolfenstein 3D
 - Wordle SDL: **RUNNING**
 - Words With Freds: **RUNNING**
 - World War II GI
