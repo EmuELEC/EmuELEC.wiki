@@ -602,7 +602,7 @@ Thank you!
 
 - Pachi el Marciano
 - Pacman: **RUNNING**
-- Painted Heart
+- Painted Heart: **RUNNING**
 - Panic Room
 - Panzer Paladin
 - PARSEC47: **RUNNING**
