@@ -318,7 +318,7 @@ Thank you!
 
 - Galaxy Champions TV
 - Galaxy Forces 2: **RUNNING**
-- Garden Story
+- Garden Story: **RUNNING**
 - Gato Roboto
 - Gauge Of Rage
 - Gaurodan: **RUNNING**
