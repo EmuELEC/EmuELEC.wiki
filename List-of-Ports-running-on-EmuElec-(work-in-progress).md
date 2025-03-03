@@ -347,6 +347,7 @@ Thank you!
 - Gravity Blocks: **RUNNING**
 - Gravity Circuit: **RUNNING**
 - Gravity Defied: **RUNNING**
+- Grelox: **RUNNING**
 - Griel's Quest for the Sangraal: **RUNNING**
 - Grimstorm
 - Guacamelee
