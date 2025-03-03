@@ -367,6 +367,7 @@ Thank you!
 - Hallowe'en: **RUNNING**
 - Hallowed Candy: **RUNNING**
 - Halloween Forever
+- Hammerwatch
 - Hatchwell
 - Haunted Lands Burial Grounds: **RUNNING**
 - Hawk Island: **RUNNING**
