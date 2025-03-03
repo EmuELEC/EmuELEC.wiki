@@ -235,6 +235,7 @@ Thank you!
 - Doukutsu-rs: **RUNNING** / If you experience only a black screen with sound, exit the game with emuelec's hotkey-exit combonation and start the game again right after, the picture should now be shown on the screen
 - Downwell
 - Dr. Bloodshot: **RUNNING**
+- Dracula's Tower: **RUNNING**
 - dRally
 - Drilbert II Diggeredoo
 - Drink'n'Drive
