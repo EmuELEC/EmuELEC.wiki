@@ -242,6 +242,7 @@ Thank you!
 - DROID7
 - Ducklings Maze: **RUNNING**
 - Dudelings: Arcade Sportsball
+- Dueling Dragons: **RUNNING**
 - Duke Nukem 3D - Alien World Order
 - Duke Nukem 3D: **RUNNING**
 - Dumpy & Bumpy
