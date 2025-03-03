@@ -485,6 +485,7 @@ Thank you!
 - Lost Potato
 - LOVE 3
 - LOVE by Fred Wood
+- LUCID: **RUNNING**
 - Luck be a Landlord
 - Lugaru HD: **RUNNING**
 - Luminous Slash: **RUNNING**
