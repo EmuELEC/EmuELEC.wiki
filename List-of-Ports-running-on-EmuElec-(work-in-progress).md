@@ -968,6 +968,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Xeno Fighters R: **RUNNING**
 - Xenon Valkyrie
 - xkcd Hoverboard: **RUNNING**
+- Xmoto: **RUNNING**
 - Xoo: Xeno Xafari: **RUNNING**
 - Xye: **RUNNING**
 
