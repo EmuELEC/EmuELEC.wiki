@@ -894,6 +894,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - TowerBag: **RUNNING**
 - TowerFall Ascension
 - Toziuha Night: Dracula's Revenge
+- Triangle Run: **RUNNING**
 - Tricky Keys 2: **RUNNING**
 - Tricky Keys: **RUNNING**
 - Trigger Rally: **RUNNING**
