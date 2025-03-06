@@ -263,6 +263,7 @@ Thank you!
 - Emoji Merge: **RUNNING**
 - Endless Dungeon
 - Enigma: **RUNNING**
+- EntroPipes: **RUNNING**
 - Entwined Time: **RUNNING**
 - Erebos 
 - Escape: **RUNNING**
@@ -762,6 +763,7 @@ Thank you!
 - Sneggpit: **RUNNING**
 - SNKRX
 - Snowyland
+- Sokobos
 - Sokobrawn: **RUNNING**
 - Somnokid: **RUNNING**
 - Sonic 1 SMS Remake: **RUNNING**
