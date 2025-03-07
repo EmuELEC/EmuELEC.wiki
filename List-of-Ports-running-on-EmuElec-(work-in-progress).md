@@ -509,7 +509,7 @@ Thank you!
 - Megaball: **RUNNING**
 - Megaman Rock N Roll: **RUNNING**
 - Megaman X8 16-bit
-- Megazeux: **RUNNING**
+- Megazeux: **RUNNING** // If the game runs only in a small window on your screen, change the entry "fullscreen_windowed = 1" in the "config.txt" file (inside the folder ports/megazeux) into "fullscreen = 1"
 - Mercenary Kings
 - Meritous: **RUNNING**
 - Metal Slug FB Fanthology
