@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (05.03.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (07.03.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -509,6 +509,7 @@ Thank you!
 - Megaball: **RUNNING**
 - Megaman Rock N Roll: **RUNNING**
 - Megaman X8 16-bit
+- Megazeux: **RUNNING**
 - Mercenary Kings
 - Meritous: **RUNNING**
 - Metal Slug FB Fanthology
@@ -752,6 +753,7 @@ Thank you!
 - Siege of Osaka: **RUNNING**
 - Signus - The Artefact Wars: **RUNNING**
 - Simple Sokoban: **RUNNING**
+- Simutrans: **RUNNING**
 - Skeleton Boomerang
 - SkiFree
 - SkiJump3: **RUNNING**
