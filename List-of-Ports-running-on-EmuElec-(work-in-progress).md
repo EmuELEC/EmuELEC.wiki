@@ -910,6 +910,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Tricky Keys 2: **RUNNING**
 - Tricky Keys: **RUNNING**
 - Trigger Rally: **RUNNING**
+- Triple Trouble: **RUNNING**
 - Trogdor Reburninated: **RUNNING**
 - Trolley Delayma
 - TS Underswap
