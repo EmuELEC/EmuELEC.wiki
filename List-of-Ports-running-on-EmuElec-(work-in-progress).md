@@ -115,6 +115,7 @@ Thank you!
 - Bunny's Flowers
 - Burger Space: **RUNNING**
 - Burst: **RUNNING**
+- Butterfly Soup: **RUNNING**
 - Bytepath: **RUNNING**
 - BZFlag: **RUNNING**
 
