@@ -246,7 +246,8 @@ Thank you!
 - Dudelings: Arcade Sportsball
 - Dueling Dragons: **RUNNING**
 - Duke Nukem 3D - Alien World Order
-- Duke Nukem 3D: **RUNNING**
+- Duke Nukem 3D: **RUNNING*
+- Dumbass Smartass: **RUNNING**
 - Dumpy & Bumpy
 - Dune Legacy
 - Dungeon Crawl Stone Soup: **RUNNING**
