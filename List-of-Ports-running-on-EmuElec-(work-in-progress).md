@@ -120,6 +120,7 @@ Thank you!
 
 ### == C ==
 - C-Dogs: **RUNNING**
+- Caiden's Quest: **RUNNING**
 - Call to Power II 
 - Cally's Trials
 - Candy Bag: **RUNNING**
@@ -172,6 +173,7 @@ Thank you!
 - Cosmosmash: **RUNNING**
 - Cro-Mag Rally: **RUNNING**
 - Cropsmare!
+- CrushBorgs
 - Crypt of Baconthulhu: **RUNNING** / After the first start, the game exits. Just start it again and it works
 - Cryptrio: **RUNNING**
 - Crysalis
