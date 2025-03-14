@@ -312,6 +312,7 @@ Thank you!
 - Fran Bow
 - Franken: **RUNNING**
 - FreeCiv: **RUNNING**
+- FreeCol
 - FreeDink: "**RUNNING**"
 - FreeSerf
 - FreeSiege
