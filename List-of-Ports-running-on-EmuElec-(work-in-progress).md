@@ -358,6 +358,7 @@ Thank you!
 - Grelox: **RUNNING**
 - Griel's Quest for the Sangraal: **RUNNING**
 - Grimstorm
+- Grizzland
 - Guacamelee
 - Guage Of Rage: **RUNNING**
 - GUM GIRL Gameboy Edition: **RUNNING**
