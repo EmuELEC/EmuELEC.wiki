@@ -597,6 +597,7 @@ Thank you!
 - Open Tyrian 2000: **RUNNING**
 - OpenBlok: **RUNNING**
 - OpenClaw
+- OpenEnroth
 - OpenFodder: **RUNNING**
 - OpenJazz: 
 - OpenMRac: **RUNNING**
