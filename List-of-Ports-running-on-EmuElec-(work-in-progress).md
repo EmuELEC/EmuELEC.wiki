@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (16.03.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (17.03.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -36,6 +36,7 @@ Thank you!
 - Anarch
 - Angband: **RUNNING**
 - Annalynn
+- annulus: **RUNNING** / The installation instructions on the PortMaster-webpage are wrong, you have to copy the data.win file into the /annulus/assets-folder
 - Anodyne
 - Antonball Classic: **RUNNING**
 - Apoc Runner: **RUNNING**
