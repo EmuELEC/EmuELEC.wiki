@@ -349,7 +349,7 @@ Thank you!
 - Goblin Dungeoneer: **RUNNING**
 - Going Home Revisited: **RUNNING**
 - Gold Miner: **RUNNING**
-- Golden Hornet
+- Golden Hornet: **RUNNING**
 - Goopty Goo: **RUNNING**
 - Grafx2: **RUNNING**
 - Grand Theft Auto 3: **RUNNING**
