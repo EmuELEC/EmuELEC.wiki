@@ -492,7 +492,6 @@ Thank you!
 - Lode Runner Online: **RUNNING**
 - Loop Cat: **RUNNING**
 - Lose95: **RUNNING**
-- Lost Ethereal
 - Lost Ethereal: **RUNNING**
 - LOST INSIDE Act 1: **RUNNING**
 - Lost Potato
