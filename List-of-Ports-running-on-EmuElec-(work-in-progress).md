@@ -540,8 +540,8 @@ Thank you!
 - Mire: **RUNNING**
 - Mirror Magic: **RUNNING**
 - Miss Driller: **RUNNING**
-- Missile Dancer:
-- Mobility
+- Missile Dancer: **RUNNING**
+- Mobility: **RUNNING**  
 - Mojotron - Robot Wars: **RUNNING**
 - Monolith / Star of Providence
 - Moonlight New: **RUNNING**
@@ -581,8 +581,8 @@ Thank you!
 - NjAM
 - nKaruga: **RUNNING**
 - No Parachute
-- No Transmission
-- Non-Stop Space Probe
+- No Transmission: **RUNNING**
+- Non-Stop Space Probe: **RUNNING**
 - Nonny: **RUNNING**
 - Not Enough Time: **RUNNING**
 - Nothing: **RUNNING**
@@ -591,7 +591,7 @@ Thank you!
 - Null Drifter
 
 ### == O ==
-- OCDA
+- OCDA: **RUNNING**
 - Ocean's Heart
 - Oddworld: Abes Oddysee Exoddus: **RUNNING**
 - Of Mice and Moggies
@@ -632,7 +632,7 @@ Thank you!
 - Pachi el Marciano
 - Pacman: **RUNNING**
 - Painted Heart: **RUNNING**
-- Panic Room
+- Panic Room: **RUNNING**
 - Panzer Paladin
 - PARSEC47: **RUNNING**
 - Passage: **RUNNING**
@@ -665,7 +665,7 @@ Thank you!
 - Pokéwilds: **RUNNING**
 - Post Void
 - Powder: **RUNNING**
-- Power Level
+- Power Level: **RUNNING**
 - PowerPutt Legend: **RUNNING**
 - Prehistorik 2
 - Prisnhax
@@ -679,7 +679,7 @@ Thank you!
 - Push! **RUNNING**
 - Putrid Shot Ultra
 - Puztrix Playdate: **RUNNING**
-- Pyk
+- Pyk: **RUNNING** / If the game does not starta and exits back to EmuElec, just start the game again 
 
 
 ### == Q ==
@@ -693,7 +693,7 @@ Thank you!
 
 
 ### == R ==
-- R&Watch-Dobtopus
+- R&Watch-Dobtopus: **RUNNING**
 - RagingBlasters
 - Rakuen
 - Ramble Planet: **RUNNING**
@@ -701,7 +701,7 @@ Thank you!
 - Raptor: **RUNNING**
 - Raven's Hike
 - RAWGL: **RUNNING**
-- Rebound
+- Rebound: **RUNNING** / Use "Rebound - Fishing Update 2.2.5 (Bugfix 5).zip" file
 - Red Handsome Hood: **RUNNING**
 - Red Trees
 - Red Triangle Super Collection: **RUNNING**
@@ -725,17 +725,16 @@ Thank you!
 - Rlone: A Rogue Clone: **RUNNING**
 - Rlvm (deprecated)
 - Road Invaders: **RUNNING**
-- Road Warriors 2
 - Road Warriors 2: **RUNNING**
 - Rockbot
 - Rockdodger
 - Rockheads: **RUNNING**
 - Rocks N Diamonds: **RUNNING**
-- Roguelight
+- Roguelight: **RUNNING**
 - Rogue Sentry
 - Roswyn & The Dragons: **RUNNING**
 - ROTA: **RUNNING**
-- Rotational Shift
+- Rotational Shift: **RUNNING**
 - rRootage
 - Russian Subway Dogs
 - RVGL: **RUNNING**
@@ -745,16 +744,16 @@ Thank you!
 - Salvagette: **RUNNING**
 - Samurai Brohers: **RUNNING**
 - Santa's Surprise: **RUNNING**
-- SATAN LOVES CAKE
+- SATAN LOVES CAKE: **RUNNING**
 - Satryn: **RUNNING**
 - Savant Ascent
-- Saving Princess
-- Scale the Skull Tower
+- Saving Princess: **RUNNING**
+- Scale the Skull Tower: **RUNNING**
 - SDL Bomber
 - SDL Sopwith: **RUNNING**
 - SDLPoP
 - SDLZombies 
-- Secret Tea Garden
+- Secret Tea Garden: **RUNNING**
 - Septuple: **RUNNING**
 - Serious Sam - The First Encounter
 - Serious Sam - The Second Encounter
@@ -769,7 +768,7 @@ Thank you!
 - Shirobi: Metal Ninja: **RUNNING**
 - Shovel Knight Pocket Dungeon
 - Shovel Knight Treasure Trove: **RUNNING**
-- Shrubnaut
+- Shrubnaut: **RUNNING**
 - Siege of Osaka: **RUNNING**
 - Signus - The Artefact Wars: **RUNNING**
 - Simple Sokoban: **RUNNING**
@@ -781,7 +780,7 @@ Thank you!
 - SnOut: **RUNNING**
 - Snaklipse: **RUNNING**
 - Snapwood Quest R: **RUNNING**
-- SneakR
+- SneakR: **RUNNING**
 - Sneggpit: **RUNNING**
 - SNKRX
 - Snowyland
@@ -806,10 +805,10 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Space Gladiators
 - Space Moth DX
 - Spacewing War
-- Spearmint Mountain
-- Spectral Slash
-- Spell Sling
-- Spell Tower
+- Spearmint Mountain: **RUNNING**
+- Spectral Slash: **RUNNING**
+- Spell Sling: **RUNNING**
+- Spell Tower: **RUNNING** / Could take a while to load on the first start, be patient on the black screen
 - Spellworm
 - Spelunky: **RUNNING**
 - Spinch: **RUNNING**
@@ -819,12 +818,12 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Squeek the Meek: **RUNNING**
 - Star Wars Jedi Knight - Jedi Academy
 - Star Wars Jedi Knight II - Jedi Outcast
-- Star vs. the Game
+- Star vs. the Game: **RUNNING**
 - StarBoy
 - Starcatcher: **RUNNING**
 - Stardew Valley
 - Stargrove Scramble: **RUNNING**
-- Static
+- Static: **RUNNING**
 - Steel Assault
 - Still Yet Another Sokoban: **RUNNING**
 - Stop The Egg Eggspress: **RUNNING**
@@ -839,7 +838,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Cakeboy: **RUNNING**
 - Super Crate Box: **RUNNING**
 - Super Dungeon Muncher
-- Super Gaelic Dodgeball
+- Super Gaelic Dodgeball: **RUNNING**
 - Super Glitter Rush
 - Super Hexagon: **RUNNING**
 - Super Hydorah: **RUNNING**
@@ -850,11 +849,11 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Methane Brothers: **RUNNING**
 - Super Metroid (Redux Included)
 - Super Raft Boat Classic
-- Super Robot Ninja Girl
+- Super Robot Ninja Girl: **RUNNING**
 - Super Skelemania
 - Super Star Path
 - Super Transball 2
-- SuperDrome Bugs
+- SuperDrome Bugs: **RUNNING**
 - SuperTux: **RUNNING**
 - SuperTuxKart: **RUNNING**
 - SuperXYX
@@ -892,7 +891,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Legend of Zelda: Zeldo's Challenge 2
 - The Night Shift: **RUNNING**
 - The Rush: **RUNNING**
-- The Starlit Escape
+- The Starlit Escape: **RUNNING**
 - The Sun and Moon
 - The Void Rains Upon Her Heart
 - The Wind: **RUNNING**
@@ -913,7 +912,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - To the Moon
 - Tomb Raider 1
 - Touhou: Cirno in Streets of Frog: **RUNNING**
-- Towards The Pantheon: Escaping Eternity
+- Towards The Pantheon: Escaping Eternity: **RUNNING**
 - Tower Babe: **RUNNING**
 - Tower Fortress
 - TowerBag: **RUNNING**
@@ -925,7 +924,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Trigger Rally: **RUNNING**
 - Triple Trouble: **RUNNING**
 - Trogdor Reburninated: **RUNNING**
-- Trolley Delayma
+- Trolley Delayma: **RUNNING**
 - TS Underswap
 - Tube64: **RUNNING**
 - Tumbledown Drive: **RUNNING**
@@ -947,7 +946,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Undertale Yellow
 - Undertale: **RUNNING**
 - Ungrateful Birds: No Good Deed: **RUNNING**
-- Unlikely
+- Unlikely: **RUNNING**
 - Upo
 - Ur-Quan Masters: **RUNNING**
 
@@ -978,7 +977,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Widelands: **RUNNING**
 - Will you snail 
 - Wipeout: **RUNNING**
-- Wizard Orb
+- Wizard Orb: **RUNNING**
 - Wizardchase: **RUNNING**
 - Wizznic
 - Wolfenstein 3D
@@ -1002,7 +1001,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Yar's Revenge: **RUNNING**
 - Yarntown
 - Yatka: **RUNNING**
-- Y E L L O W - J A C K E T
+- Y E L L O W - J A C K E T: **RUNNING**
 - Yolk Heroes: A Long Tamago
 - You Died But a Necromancer Revived You
 - You Have 10 Seconds (2023)
@@ -1018,5 +1017,5 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - ZeroRanger
 - Zeroptian Invasion
 - ZGloom: **RUNNING**
-- Ziggurat
+- Ziggurat: **RUNNING**
 - Znax: **RUNNING**
