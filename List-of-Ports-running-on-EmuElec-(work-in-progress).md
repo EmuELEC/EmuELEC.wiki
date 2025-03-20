@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (18.03.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (20.03.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -17,7 +17,7 @@ Thank you!
 - A7Xpg
 - Abe's Amazing Adventure: **RUNNING**
 - Abombniball: **RUNNING**
-- Absolute Reflex
+- Absolute Reflex: **RUNNING**
 - Abu Simbel Profanation Deluxe
 - Abuse: **RUNNING**
 - Aerofoil: **RUNNING**
@@ -79,7 +79,7 @@ Thank you!
 - Blackout: **RUNNING**
 - Blake Stone Aliens of Gold: **RUNNING**
 - Blake Stone Planet Strike: **RUNNING**
-- Blastius
+- Blastius: **RUNNING**
 - Bleed
 - Bleed 2
 - Blob Wars: Metal Blob Solid
@@ -95,15 +95,15 @@ Thank you!
 - Blues Brothers: Jukebox Adventure
 - Boneraiser Minions
 - Bones in the Boneyard: **RUNNING**
-- Boni+
+- Boni+: **RUNNING**
 - Bootleg Box: **RUNNING**
 - Bos Wars: **RUNNING**
 - Bot Vice
 - Botbreak: **RUNNING**
 - Bowling Cross: **RUNNING**
 - BOX: Space Station
-- Brave Dogs Road
-- Breaker
+- Brave Dog's Road: **RUNNING**
+- Breaker: **RUNNING**
 - Brittle Blade: **RUNNING**
 - Brogue: **RUNNING**
 - Broken Pipes: **RUNNING**
@@ -140,7 +140,7 @@ Thank you!
 - Catacomb 3D
 - Catacomb II
 - Cats on Mars: **RUNNING**
-- Cave Buster
+- Cave Buster: **RUNNING**
 - Cave Crawler: **RUNNING**
 - Cave Express: **RUNNING**
 - Cave Packer: **RUNNING**
@@ -161,7 +161,7 @@ Thank you!
 - ClassiCube
 - Cleaving Caliber: **RUNNING**
 - Cliff Hanger: **RUNNING**
-- Climb
+- Climb: **RUNNING**
 - Clockwind: **RUNNING**
 - CMDungeon: **RUNNING**
 - Cognizance: **RUNNING**
@@ -189,7 +189,7 @@ Thank you!
 
 
 ### == D ==
-- D-FENCER VS THE ORB
+- D-FENCER VS THE ORB: **RUNNING**
 - Daikatana
 - Dark Crypt
 - Dark Deity
@@ -197,17 +197,17 @@ Thank you!
 - Dark Sheep
 - Dave Dave Dave: **RUNNING**
 - Dave Gnukem
-- Daydreamer
+- Daydreamer: **RUNNING**
 - Dead Ice Deluxe: **RUNNING**
 - Dead Knight
 - Deathchase 3D: **RUNNING**
 - Deathroids
 - Deep Rune: **RUNNING**
 - Deep Sleep: **RUNNING**
-- Defshot
+- Defshot: **RUNNING**
 - Deltarune: **RUNNING**
 - Demolition Dome: **RUNNING**
-- Demon Keep
+- Demon Keep: **RUNNING**
 - Demon Slayer
 - Demon of Sakura Pass
 - Demonizer
@@ -238,13 +238,13 @@ Thank you!
 - Doom Engines
 - Doom RPG
 - DoomRL: **RUNNING**
-- Doukutsu-rs: **RUNNING** / If you experience only a black screen with sound, exit the game with emuelec's hotkey-exit combonation and start the game again right after, the picture should now be shown on the screen
+- Doukutsu-rs: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combonation and start the game again right after, the picture should now be shown on the screen
 - Downwell
 - Dr. Bloodshot: **RUNNING**
 - Dracula's Tower: **RUNNING**
 - dRally
-- Drilbert II Diggeredoo
-- Drink'n'Drive
+- Drilbert II Diggeredoo: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combonation and start the game again right after, the picture should now be shown on the screen
+- Drink'n'Drive: **RUNNING**
 - DROID7
 - Ducklings Maze: **RUNNING**
 - Dudelings: Arcade Sportsball
@@ -262,17 +262,17 @@ Thank you!
 ### == E ==
 - E.Z
 - Echo Chamber: **RUNNING**
-- Edna - Out of Sight
+- Edna - Out of Sight: **RUNNING**
 - Eity
 - Elec Dude: **RUNNING**
 - ElecHead
 - Elsewhere in the Night: **RUNNING**
 - Emoji Merge: **RUNNING**
-- Endless Dungeon
+- Endless Dungeon: **RUNNING**
 - Enigma: **RUNNING**
 - EntroPipes: **RUNNING**
 - Entwined Time: **RUNNING**
-- Erebos 
+- Erebos: **RUNNING** 
 - Escape: **RUNNING**
 - ESTIGMA: **RUNNING**
 - Everpatch: **RUNNING**
@@ -286,7 +286,7 @@ Thank you!
 - F1 Race: **RUNNING**
 - F1 Spirit: **RUNNING**
 - F2bgl
-- FAITH: Demon Siege
+- FAITH: Demon Siege: **RUNNING**
 - Fallen Leaf:
 - Falling Time: **RUNNING**
 - Fallout 1: **RUNNING**
@@ -374,7 +374,7 @@ Thank you!
 ### == H ==
 
 - Hack Grid
-- Hakopalace
+- Hakopalace: **RUNNING**
 - Half-Life: **RUNNING**
 - Hallow's Eve
 - Hallowe'en: **RUNNING**
@@ -397,7 +397,7 @@ Thank you!
 - Hocoslamfy: **RUNNING**
 - Holonomy: **RUNNING**
 - Holotz Castle
-- Honey Guardian
+- Honey Guardian: **RUNNING**
 - Hop Owl: **RUNNING**
 - Hotline Sanzu
 - Hovertank 3D
@@ -439,7 +439,7 @@ Thank you!
 - Jet Lancer
 - Jet Set Willy: **RUNNING**
 - Joken Blast: **RUNNING** 
-- JUGGLRX
+- JUGGLRX: **RUNNING**
 - Jump Off The Bridge
 - Jump n Bump: **RUNNING**
 - Jump on Head
@@ -447,20 +447,20 @@ Thank you!
 
 ### == K ==
 - Kaiju Big Battel: Fighto Fantasy: **RUNNING**
-- Kaima
+- Kaima: **RUNNING**
 - Kanon
 - Kemono Rogue: **RUNNING**
 - Ken's Labyrinth: **RUNNING**
 - Kikai: **RUNNING**
 - King of Machines: **RUNNING**
 - Kleebuu Craves Fruit Salad: **RUNNING**
-- Klorets
+- Klorets: **RUNNING**
 - Kobo Deluxe: **RUNNING**
 - Kuklomenos: **RUNNING**
-- L'Abbaye des Morts: **RUNNING**
 
 ### == L ==
 
+- L'Abbaye des Morts: **RUNNING**
 - Lab Remnants
 - Labyrinth of Legendary Loot: **RUNNING**
 - Laser Kombat: **RUNNING**
@@ -468,7 +468,7 @@ Thank you!
 - Lawn Buster for Hire
 - LBreakoutHD: **RUNNING**
 - Leap Year
-- Legbreaker
+- Legbreaker: **RUNNING**
 - Librespot: **RUNNING**
 - LieroLibre
 - Lil Tanks
@@ -482,13 +482,13 @@ Thank you!
 - LISA: The Unbreakable
 - LISA: The Undone
 - Little Busters!
-- Little Frog Game
+- Little Frog Game: **RUNNING**
 - Little Runmo: **RUNNING**
 - LittleGPTracker: **RUNNING**
 - Livid Meadow: **RUNNING**
 - Liz & Laz: **RUNNING**
 - Locust USA: **RUNNING**
-- Lode
+- Lode: **RUNNING**
 - Lode Runner Online: **RUNNING**
 - Loop Cat: **RUNNING**
 - Lose95: **RUNNING**
@@ -505,7 +505,7 @@ Thank you!
 
 ### == M ==
 - Mable and the Wood
-- Magic Vigilante
+- Magic Vigilante: **RUNNING**
 - Magical Broom Extreme: **RUNNING**
 - Magnibox
 - Mago
@@ -529,8 +529,8 @@ Thank you!
 - MEZZER: **RUNNING**
 - Micro Platformer: **RUNNING**
 - Mighty Mike
-- Milk inside a bag of Milk inside a bag of Milk ...
-- Mimi's Delivery Dash
+- Milk inside a bag of Milk inside a bag of Milk: **RUNNING**
+- Mimi's Delivery Dash: **RUNNING**
 - Mindustry: **RUNNING**
 - MineSector: **RUNNING**
 - Minetest
@@ -540,7 +540,7 @@ Thank you!
 - Mire: **RUNNING**
 - Mirror Magic: **RUNNING**
 - Miss Driller: **RUNNING**
-- Missile Dancer
+- Missile Dancer:
 - Mobility
 - Mojotron - Robot Wars: **RUNNING**
 - Monolith / Star of Providence
