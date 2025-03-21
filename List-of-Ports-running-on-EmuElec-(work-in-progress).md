@@ -703,7 +703,7 @@ Thank you!
 - RAWGL: **RUNNING**
 - Rebound: **RUNNING** / Use "Rebound - Fishing Update 2.2.5 (Bugfix 5).zip" file
 - Red Handsome Hood: **RUNNING**
-- Red Trees
+- Red Trees: **RUNNING**
 - Red Triangle Super Collection: **RUNNING**
 - Redneck Rampage 1
 - Redneck Rampage 2
