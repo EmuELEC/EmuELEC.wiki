@@ -878,7 +878,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The founders of [redacted]: **RUNNING**
 - The Happyhills Homicide: **RUNNING**
 - The Hordes: **RUNNING**
-- The Legend Of Lumina
+- The Legend Of Lumina: **RUNNING** / If the game does not start, rename the "The-Legend-of-Lumina-linux.pck" file in the /gamedata into "patched-The-Legend-of-Lumina-linux.pck"
 - The Legend of Sword and Fairy
 - The Legend of Zelda: Dungeons of Infinity: **RUNNING**
 - The Legend of Zelda: Mercuris Chess
