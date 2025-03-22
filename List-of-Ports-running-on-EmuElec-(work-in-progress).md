@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (20.03.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (22.03.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -89,6 +89,7 @@ Thank you!
 - BlockOut II
 - Blockdude Playdate: **RUNNING**
 - Blood
+- Blood X Thirsty: **RUNNING**
 - Blossom Tales II
 - BLUE REVOLVER
 - Blues Brothers: **RUNNING**
