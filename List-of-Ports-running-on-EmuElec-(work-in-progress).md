@@ -130,6 +130,7 @@ Thank you!
 - Candy Bag: **RUNNING**
 - Cannonball Standalone: **RUNNING**
 - Cannonball: **RUNNING**
+- Canto I: **RUNNING**
 - Cards with Personalities
 - Carmageddon
 - Carries' Order Up
