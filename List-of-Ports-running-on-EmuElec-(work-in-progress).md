@@ -395,6 +395,7 @@ Thank you!
 - Heroes
 - Hex-A-Hop: **RUNNING**
 - Hexen 2
+- Hikoban: **RUNNING**
 - Hijinx: **RUNNING**
 - Hocoslamfy: **RUNNING**
 - Holonomy: **RUNNING**
@@ -658,6 +659,7 @@ Thank you!
 - Planet Waves
 - Planetarian
 - Plaque Attack Remake
+- Please, Don't Touch Anything: **RUNNING**
 - Plumbers Don't Wear Ties
 - Plunder Islands
 - Pocket Crystal League: **RUNNING**
@@ -942,6 +944,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 ### == U ==
 - Ubermosh Collection
 - UDLR_Modify: **RUNNING**
+- Udongein X: **RUNNING**
 - UFO 50
 - Ultima VI
 - Ultimate Stunts: **RUNNING**
