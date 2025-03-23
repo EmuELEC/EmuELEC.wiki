@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (22.03.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (23.03.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -463,6 +463,7 @@ Thank you!
 ### == L ==
 
 - L'Abbaye des Morts: **RUNNING**
+- La-Mulana
 - Lab Remnants
 - Labyrinth of Legendary Loot: **RUNNING**
 - Laser Kombat: **RUNNING**
@@ -692,6 +693,7 @@ Thank you!
 - Quake 2: **RUNNING**
 - Quake 3
 - Quakespasm
+- Quester
 
 
 ### == R ==
