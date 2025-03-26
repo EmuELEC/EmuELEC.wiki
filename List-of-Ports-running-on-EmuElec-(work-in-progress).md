@@ -206,6 +206,7 @@ Thank you!
 - Daydreamer: **RUNNING**
 - Dead Ice Deluxe: **RUNNING**
 - Dead Knight
+- Death Road to Canada 
 - Deathchase 3D: **RUNNING**
 - Deathroids
 - Deep Rune: **RUNNING**
