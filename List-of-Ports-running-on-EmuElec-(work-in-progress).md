@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (23.03.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (26.03.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -112,6 +112,7 @@ Thank you!
 - Brogue: **RUNNING**
 - Broken Pipes: **RUNNING**
 - Brotato
+- Brother Brother: **RUNNING**
 - Bugdom
 - Bugscraper: **RUNNING**
 - Bumpers & Broadswords Maximum: **RUNNING**
@@ -475,6 +476,7 @@ Thank you!
 - Lawn Buster for Hire
 - LBreakoutHD: **RUNNING**
 - Leap Year
+- Left Among Dead In Space: **RUNNING**
 - Legbreaker: **RUNNING**
 - Librespot: **RUNNING**
 - LieroLibre
