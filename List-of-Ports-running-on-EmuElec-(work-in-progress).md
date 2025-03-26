@@ -379,6 +379,7 @@ Thank you!
 - Gunroar: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Gunroar.sh" file (from "./$BINARY" to "./$BINARY -window")
 - GUNGUNGUN
 - Guns and Guns: **RUNNING**
+- Gyro Boss DX
 
 ### == H ==
 
