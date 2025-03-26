@@ -189,6 +189,7 @@ Thank you!
 - Crystal Breaker
 - Crystals of Amalgam: **RUNNING**
 - Curse of the Arrow: **RUNNING**
+- Cursed Gem: **RUNNING**
 - Curseball: **RUNNING**
 - Cybarian
 - Cyber Seraph
