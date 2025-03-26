@@ -305,8 +305,9 @@ Thank you!
 - Fight or Perish: **RUNNING**
 - Final Quest: **RUNNING**
 - Finding Paradise
-- Fire Arrow Plus
 - Fire and Fondness 2: **RUNNING**
+- Fire Arrow Plus
+- Fire Boy: **RUNNING**
 - FIREWORK
 - Fish Fillets NG
 - Fist Bump: **RUNNING**
