@@ -598,6 +598,7 @@ Thank you!
 - nKaruga: **RUNNING**
 - No Parachute
 - No Transmission: **RUNNING**
+- Noiz2sa
 - Non-Stop Space Probe: **RUNNING**
 - Nonny: **RUNNING**
 - Not Enough Time: **RUNNING**
@@ -778,6 +779,7 @@ Thank you!
 - Seven Kingdoms - Ancient Adversaries: **RUNNING**
 - Shadow Warrior: **RUNNING**
 - Shadow Wrangler: **RUNNING**
+- Shattered Pixel Dungeon: **RUNNING**
 - Sheepo
 - Ship of Harkinian: **RUNNING**
 - Ship of Harkinian 2
@@ -915,6 +917,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Wind: **RUNNING**
 - TheXTech
 - Thermomorph: **RUNNING**
+- Thunder Punch: **RUNNING**
 - Thwack: **RUNNING**
 - Thy Sword
 - Ticoban: **RUNNING**
