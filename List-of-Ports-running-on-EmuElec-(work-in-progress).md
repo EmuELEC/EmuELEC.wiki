@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (27.03.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (28.03.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -237,6 +237,7 @@ Thank you!
 - Dinothawr: **RUNNING**
 - Disc Room
 - Diver Down: **RUNNING**
+- Dokimon: Quest 
 - Dome Romantik: **RUNNING**
 - Do NOT Take This Cat Home: **RUNNING**
 - Don Ceferino Hazaña
@@ -302,6 +303,7 @@ Thank you!
 - Fallout 2: **RUNNING**
 - Farmner: **RUNNING**
 - Feather Park: **RUNNING**
+- Fell: **RUNNING**
 - Fheroes 2: **RUNNING**
 - Fight or Perish: **RUNNING**
 - Final Quest: **RUNNING**
@@ -616,6 +618,7 @@ Thank you!
 - OH MY GOD, look at this knight: **RUNNING**
 - Omega Strike
 - Once upon a Möbius strip: **RUNNING**
+- one night, hot springs: **RUNNING**
 - Open Great Giana Sisters: **RUNNING**
 - Open Tyrian 2000: **RUNNING**
 - OpenBlok: **RUNNING**
