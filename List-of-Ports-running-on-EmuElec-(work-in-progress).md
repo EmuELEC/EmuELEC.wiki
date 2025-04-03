@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (29.03.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (03.04.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -83,6 +83,7 @@ Thank you!
 - Blackout: **RUNNING**
 - Blake Stone Aliens of Gold: **RUNNING**
 - Blake Stone Planet Strike: **RUNNING**
+- Blarglike: **RUNNING**
 - Blastius: **RUNNING**
 - Bleed
 - Bleed 2
@@ -458,6 +459,8 @@ Thank you!
 - Jump n Bump: **RUNNING**
 - Jump on Head
 - Just Another Pong: **RUNNING**
+- Just Kiss Him Already
+
 
 ### == K ==
 - Kaiju Big Battel: Fighto Fantasy: **RUNNING**
