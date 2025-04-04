@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (03.04.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (04.04.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device, running Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -643,6 +643,7 @@ Thank you!
 - Operius: **RUNNING**
 - Oquonie: **RUNNING** / for fullscreen mode, edit the entry in oquonie.sh: $GPTOKEYB "uxnemu" -c "$GAMEDIR/oquonie.gptk" &
 ./uxnemu **-f** oquonie.rom
+- Orthodon: **RUNNING**
 - Osana's Revenge
 - Otto Matic: **RUNNING**
 - Out of Ammo: **RUNNING**
