@@ -459,7 +459,7 @@ Thank you!
 - Jump n Bump: **RUNNING**
 - Jump on Head
 - Just Another Pong: **RUNNING**
-- Just Kiss Him Already
+- Just Kiss Him Already: **RUNNING**
 
 
 ### == K ==
