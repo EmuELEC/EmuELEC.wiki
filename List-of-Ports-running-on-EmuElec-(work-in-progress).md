@@ -68,7 +68,7 @@ Thank you!
 - Battalion: **RUNNING**
 - Beard Blade
 - Beat of The PixelHeat
-- Beatblock 
+- Beatblock: **RUNNING**
 - Beat2x: **RUNNING**
 - Beemis: The Curse of God: **RUNNING**
 - Belle Boomerang
