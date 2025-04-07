@@ -850,6 +850,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Star Wars Jedi Knight - Jedi Academy
 - Star Wars Jedi Knight II - Jedi Outcast
 - Star vs. the Game: **RUNNING**
+- Starbound 
 - StarBoy
 - Starcatcher: **RUNNING**
 - Stardew Valley
