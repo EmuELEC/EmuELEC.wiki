@@ -454,6 +454,7 @@ Thank you!
 - Jet Lancer
 - Jet Set Willy: **RUNNING**
 - Joken Blast: **RUNNING** 
+- Jubilee
 - JUGGLRX: **RUNNING**
 - Jump Off The Bridge
 - Jump n Bump: **RUNNING**
