@@ -253,12 +253,12 @@ Thank you!
 - Doom Engines
 - Doom RPG
 - DoomRL: **RUNNING**
-- Doukutsu-rs: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combonation and start the game again right after, the picture should now be shown on the screen
+- Doukutsu-rs: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
 - Downwell
 - Dr. Bloodshot: **RUNNING**
 - Dracula's Tower: **RUNNING**
 - dRally
-- Drilbert II Diggeredoo: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combonation and start the game again right after, the picture should now be shown on the screen
+- Drilbert II Diggeredoo: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
 - Drink'n'Drive: **RUNNING**
 - DROID7
 - Ducklings Maze: **RUNNING**
@@ -710,7 +710,7 @@ Thank you!
 - Push! **RUNNING**
 - Putrid Shot Ultra
 - Puztrix Playdate: **RUNNING**
-- Pyk: **RUNNING** / If the game does not starta and exits back to EmuElec, just start the game again 
+- Pyk: **RUNNING** / If the game does not start and exits back to EmuElec, just start the game again 
 
 
 ### == Q ==
