@@ -752,6 +752,7 @@ Thank you!
 - Reverse Bros: **RUNNING**
 - Ri-li: **RUNNING**
 - Rick Dangerous: **RUNNING**
+- Riddled Corpses
 - Rigel Engine: **RUNNING**
 - Riptale
 - Rise of the Triad: The Hunt begins: **RUNNING**
