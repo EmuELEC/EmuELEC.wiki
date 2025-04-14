@@ -304,6 +304,7 @@ Thank you!
 - F1 Spirit: **RUNNING**
 - F2bgl
 - FAITH: Demon Siege: **RUNNING**
+- FAITH: The Unholy Trinity
 - Fallen Leaf:
 - Falling Time: **RUNNING**
 - Fallout 1: **RUNNING**
