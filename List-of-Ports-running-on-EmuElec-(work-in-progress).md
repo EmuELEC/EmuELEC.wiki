@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (09.04.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (20.04.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -17,6 +17,7 @@ Thank you!
 - A Key(s) Path: **RUNNING**
 - A Meta Data Game: **RUNNING**
 - A Pond Beyond: **RUNNING**
+- A Tower in the Forest: **RUNNING**
 - A7Xpg
 - Abe's Amazing Adventure: **RUNNING**
 - Abombniball: **RUNNING**
@@ -30,6 +31,7 @@ Thank you!
 - Aleph-One Marathon 1
 - Aleph-One Marathon 2
 - Aleph-One Marathon Infinity
+- Alice In Clicheland
 - Alien Blaster
 - Alien Pogs From Outer Space
 - Alien Squatter: **RUNNING**
@@ -152,6 +154,7 @@ Thank you!
 - Cats on Mars: **RUNNING**
 - Cave Buster: **RUNNING**
 - Cave Crawler: **RUNNING**
+- Cave Crawler 2: ** RUNNING**
 - Cave Express: **RUNNING**
 - Cave Packer: **RUNNING**
 - Cave Story (Evo): **RUNNING**
@@ -187,6 +190,7 @@ Thank you!
 - Cosmosmash: **RUNNING**
 - Crashlands
 - Cro-Mag Rally: **RUNNING**
+- Crop and Claw: **RUNNING**
 - Cropsmare!
 - CrushBorgs
 - Crypt of Baconthulhu: **RUNNING** / After the first start, the game exits. Just start it again and it works
@@ -671,6 +675,7 @@ Thank you!
 - Panzer Paladin
 - PARSEC47: **RUNNING**
 - Passage: **RUNNING**
+- Path of Achra
 - PAUSED: **RUNNING**
 - Pekka Kana 2: **RUNNING**
 - Penguin Command
@@ -815,6 +820,7 @@ Thank you!
 - Skeleton Boomerang
 - SkiFree
 - SkiJump3: **RUNNING**
+- Slime 3k Demake: **RUNNING**
 - Smoothie Galaxy: **RUNNING**
 - SnOut: **RUNNING**
 - Snaklipse: **RUNNING**
