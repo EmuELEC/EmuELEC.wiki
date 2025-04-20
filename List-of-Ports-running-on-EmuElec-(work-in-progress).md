@@ -675,7 +675,7 @@ Thank you!
 - Panzer Paladin
 - PARSEC47: **RUNNING**
 - Passage: **RUNNING**
-- Path of Achra
+- Path of Achra: **RUNNING**
 - PAUSED: **RUNNING**
 - Pekka Kana 2: **RUNNING**
 - Penguin Command
