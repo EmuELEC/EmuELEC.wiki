@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (20.04.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (21.04.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -253,7 +253,8 @@ Thank you!
 - Dinothawr: **RUNNING**
 - Disc Room
 - Diver Down: **RUNNING**
-
+- Dodd Goes to the Museum: **RUNNING**
+- Dodgin Diamonds 2D
 - Dokimon: Quest 
 - Dome Romantik: **RUNNING**
 - Do NOT Take This Cat Home: **RUNNING**
@@ -274,6 +275,7 @@ Thank you!
 - Drilbert II Diggeredoo: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
 - Drink'n'Drive: **RUNNING**
 - DROID7
+- Duck Dodge: **RUNNING**
 - Ducklings Maze: **RUNNING**
 - Dudelings: Arcade Sportsball
 - Dueling Dragons: **RUNNING**
@@ -432,6 +434,7 @@ Thank you!
 - Holonomy: **RUNNING**
 - Holotz Castle
 - Honey Guardian: **RUNNING**
+- Hoopervania: *RUNNING**
 - Hop Owl: **RUNNING**
 - Hotline Sanzu
 - Hovertank 3D
@@ -479,6 +482,7 @@ Thank you!
 - Jump n Bump: **RUNNING**
 - Jump on Head
 - Just Another Pong: **RUNNING**
+- Just Kiss her Already
 - Just Kiss Him Already: **RUNNING**
 
 
@@ -694,6 +698,7 @@ Thank you!
 - Pingo: **RUNNING**
 - Pingus
 - Pinky: **RUNNING**
+- Pip Flip Paradise: *RUNNING**
 - Pippu - Bauble Quest
 - Pixel Descent
 - Plague: **RUNNING**
@@ -824,6 +829,7 @@ Thank you!
 - Siege of Osaka: **RUNNING**
 - Signus - The Artefact Wars: **RUNNING**
 - Simple Sokoban: **RUNNING**
+- Simulation Theory: *RUNNING**
 - Simutrans: **RUNNING**
 - Skeleton Boomerang
 - SkiFree
@@ -839,6 +845,7 @@ Thank you!
 - Snowyland
 - Sokobos
 - Sokobrawn: **RUNNING**
+- SOKOPLAN: *RUNNING**
 - Somnokid: **RUNNING**
 - Sonic 1 SMS Remake: **RUNNING**
 - Sonic 1: **RUNNING**
@@ -888,6 +895,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Sulka: **RUNNING**
 - Sunset Shaped: **RUNNING**
 - Sunset Witch Classic
+- SuperHaxagon: *RUNNING**
 - Super Amazing Wagon Adventure
 - Super Cakeboy: **RUNNING**
 - Super Crate Box: **RUNNING**
