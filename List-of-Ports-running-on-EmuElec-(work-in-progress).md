@@ -36,6 +36,7 @@ Thank you!
 - Alien Pogs From Outer Space
 - Alien Squatter: **RUNNING**
 - Alien vs Predator
+- Alphaman
 - Alruna and the Necro-Industrialists
 - AM2R: **RUNNING**
 - Anarch
@@ -52,6 +53,7 @@ Thank you!
 - Arengius: **RUNNING**
 - Arkovs Tower: **RUNNING**
 - Armagetron Advanced: **RUNNING**
+- Arx
 - ASSAULT SHELL
 - Asylum: **RUNNING**
 - Atomic Automaton: **RUNNING**
@@ -112,6 +114,7 @@ Thank you!
 - Botbreak: **RUNNING**
 - Bowling Cross: **RUNNING**
 - BOX: Space Station
+- Braid
 - Brave Dog's Road: **RUNNING**
 - Breaker: **RUNNING**
 - Brittle Blade: **RUNNING**
@@ -238,9 +241,11 @@ Thank you!
 - Descent: **RUNNING**
 - Destructivator
 - Destructivator 2
+- Detective Case and Clown Bot in: Murder in the Hotel Lisbon
 - DevilutionX
 - DEVOLVER Bootleg
 - Diceheck: **RUNNING** 
+- Dicey Dungeons
 - Digger: **RUNNING**
 - DigitalTamers Reborn: **RUNNING**
 - Dimension Tripper Neptune TOP NEP
