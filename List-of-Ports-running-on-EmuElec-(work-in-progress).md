@@ -140,6 +140,7 @@ Thank you!
 - Cairn: **RUNNING**
 - Call to Power II 
 - Cally's Trials
+- Candle Prick: **RUNNING**
 - Candy Bag: **RUNNING**
 - Cannonball Standalone: **RUNNING**
 - Cannonball: **RUNNING**
@@ -252,6 +253,7 @@ Thank you!
 - Dinothawr: **RUNNING**
 - Disc Room
 - Diver Down: **RUNNING**
+
 - Dokimon: Quest 
 - Dome Romantik: **RUNNING**
 - Do NOT Take This Cat Home: **RUNNING**
@@ -750,6 +752,7 @@ Thank you!
 - RAWGL: **RUNNING**
 - Rebound: **RUNNING** / Use "Rebound - Fishing Update 2.2.5 (Bugfix 5).zip" file
 - Red Handsome Hood: **RUNNING**
+- Red Ronin
 - Red Trees: **RUNNING**
 - Red Triangle Super Collection: **RUNNING**
 - Redneck Rampage 1
