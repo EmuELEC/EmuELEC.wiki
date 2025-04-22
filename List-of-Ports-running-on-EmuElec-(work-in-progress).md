@@ -482,7 +482,7 @@ Thank you!
 - Jump n Bump: **RUNNING**
 - Jump on Head
 - Just Another Pong: **RUNNING**
-- Just Kiss her Already
+- Just Kiss her Already: **RUNNING**
 - Just Kiss Him Already: **RUNNING**
 
 
@@ -701,6 +701,7 @@ Thank you!
 - Pip Flip Paradise: *RUNNING**
 - Pippu - Bauble Quest
 - Pixel Descent
+- Pixel Skater Dude: **RUNNING**
 - Plague: **RUNNING**
 - Planet D4rk: **RUNNING**
 - Planet Merge: **RUNNING**
@@ -914,6 +915,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Robot Ninja Girl: **RUNNING**
 - Super Skelemania
 - Super Star Path
+- Super Star Punk: **RUNNING**
 - Super Transball 2
 - SuperDrome Bugs: **RUNNING**
 - SuperTux: **RUNNING**
