@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (21.04.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (24.04.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -340,6 +340,7 @@ Thank you!
 - Flinthook
 - Flywrench
 - FNAF NES STYLED: **RUNNING**
+- FoolHut Pack
 - Forager
 - Forgodden: **RUNNING**
 - Formula 1 Playdate: **RUNNING**
@@ -416,6 +417,7 @@ Thank you!
 - Hallowed Candy: **RUNNING**
 - Halloween Forever
 - Hammerwatch
+- Haque
 - Hatchwell
 - Haunted Lands Burial Grounds: **RUNNING**
 - Hawk Island: **RUNNING**
@@ -497,6 +499,7 @@ Thank you!
 - Kleebuu Craves Fruit Salad: **RUNNING**
 - Klorets: **RUNNING**
 - Kobo Deluxe: **RUNNING**
+- Kobold Kastilla: **RUNNING**
 - Kuklomenos: **RUNNING**
 
 ### == L ==
@@ -886,6 +889,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Stardew Valley
 - Stargrove Scramble: **RUNNING**
 - Static: **RUNNING**
+- Steamworld Dig
 - Steel Assault
 - Still Yet Another Sokoban: **RUNNING**
 - Stop The Egg Eggspress: **RUNNING**
