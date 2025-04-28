@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (24.04.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (28.04.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -140,6 +140,7 @@ Thank you!
 - Cairn: **RUNNING**
 - Call to Power II 
 - Cally's Trials
+- Canabalt-hf: **RUNNING**
 - Candle Prick: **RUNNING**
 - Candy Bag: **RUNNING**
 - Cannonball Standalone: **RUNNING**
@@ -287,6 +288,7 @@ Thank you!
 - Dungeon Crawl Stone Soup: **RUNNING**
 - Dungeon Souls
 - DungeonRush: **RUNNING**
+- Dust - an Elysian Tail: **RUNNING**
 - Dynamate Playdate: **RUNNING**
 
 ### == E ==
@@ -381,6 +383,7 @@ Thank you!
 - Gmu Music Player: **RUNNING**
 - GNU Robbo: **RUNNING**
 - Goblin Dungeoneer: **RUNNING**
+- Godstone 
 - Going Home Revisited: **RUNNING**
 - Gold Miner: **RUNNING**
 - Golden Hornet: **RUNNING**
@@ -726,6 +729,7 @@ Thank you!
 - PowerPutt Legend: **RUNNING**
 - Prehistorik 2
 - Prisnhax
+- Professor Lucifer: **RUNNING**
 - Project: Starfighter: **RUNNING** 
 - Prototype
 - Psebay: **RUNNING**
@@ -849,6 +853,7 @@ Thank you!
 - Snowyland
 - Sokobos
 - Sokobrawn: **RUNNING**
+- SokoFrog
 - SOKOPLAN: *RUNNING**
 - Somnokid: **RUNNING**
 - Sonic 1 SMS Remake: **RUNNING**
@@ -943,6 +948,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Aspect: **RUNNING**
 - The Curruption within
 - The Curse Of Issyos
+- The Flayed Man: **RUNNING**
 - The founders of [redacted]: **RUNNING**
 - The Happyhills Homicide: **RUNNING**
 - The Hordes: **RUNNING**
@@ -1062,6 +1068,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 ### == X ==
 - Xeno Fighters R: **RUNNING**
 - Xenon Valkyrie
+- Xess: **RUNNING**
 - xkcd Hoverboard: **RUNNING**
 - Xmoto: **RUNNING**
 - Xoo: Xeno Xafari: **RUNNING**
