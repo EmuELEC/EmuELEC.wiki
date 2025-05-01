@@ -273,6 +273,7 @@ Thank you!
 - Dr. Bloodshot: **RUNNING**
 - Dracula's Tower: **RUNNING**
 - dRally
+- Drift Survivor
 - Drilbert II Diggeredoo: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
 - Drink'n'Drive: **RUNNING**
 - DROID7
