@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (28.04.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (03.05.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -58,6 +58,7 @@ Thank you!
 - Asylum: **RUNNING**
 - Atomic Automaton: **RUNNING**
 - Augustus
+- Aurascope Demo: **RUNNING**
 - Axe Cop: **RUNNING**
 - Axiom Verge: **RUNNING**
 
