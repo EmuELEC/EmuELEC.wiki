@@ -898,6 +898,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Stargrove Scramble: **RUNNING**
 - Static: **RUNNING**
 - Steamworld Dig
+- Steamworld Heist
 - Steel Assault
 - Still Yet Another Sokoban: **RUNNING**
 - Stop The Egg Eggspress: **RUNNING**
