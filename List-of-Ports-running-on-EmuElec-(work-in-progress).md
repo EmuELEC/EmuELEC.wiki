@@ -601,6 +601,7 @@ Thank you!
 - Moonleap
 - Moonlight New: **RUNNING**
 - Moonlight Old
+- MoonStriker: **RUNNING**
 - Monster Battlegrounds: **RUNNING**
 - Mr Boom: **RUNNING**
 - Mr. Platformer: **RUNNING**
@@ -899,6 +900,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Stargrove Scramble: **RUNNING**
 - Static: **RUNNING**
 - Steamworld Dig
+- Steamworld Dig 2
 - Steamworld Heist
 - Steel Assault
 - Still Yet Another Sokoban: **RUNNING**
