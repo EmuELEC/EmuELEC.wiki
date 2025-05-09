@@ -890,6 +890,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Splinter Zone
 - Spooky Ghosts Dot Com
 - Spookynakki: **RUNNING**
+- SpringHell
 - Squeek the Meek: **RUNNING**
 - Star Wars Jedi Knight - Jedi Academy
 - Star Wars Jedi Knight II - Jedi Outcast
