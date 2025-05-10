@@ -703,7 +703,7 @@ Thank you!
 - Pekka Kana 2: **RUNNING**
 - Penguin Command
 - Pepper Pengui: **RUNNING**
-- Perfect Dark
+- Perfect Dark: **RUNNING**
 - Phantasy Star RL: **RUNNING**
 - Pigeon Ascent: **RUNNING**
 - Pinball Disc Room: **RUNNING**
@@ -834,7 +834,7 @@ Thank you!
 - Shattered Pixel Dungeon: **RUNNING**
 - Sheepo
 - Ship of Harkinian: **RUNNING**
-- Ship of Harkinian 2
+- Ship of Harkinian 2: **RUNNING**
 - Shippy: **RUNNING**
 - Shipwreck
 - Shirobi: Metal Ninja: **RUNNING**
