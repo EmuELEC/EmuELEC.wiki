@@ -729,6 +729,7 @@ Thank you!
 - Pocket Crystal League: **RUNNING**
 - Pocket Tactics: **RUNNING**
 - Pocket Wonder Sport: **RUNNING**
+- PokeMMO: **RUNNING**
 - Pokemon Reborn
 - Pokemon Rejuvenation
 - Pokéwilds: **RUNNING**
@@ -976,6 +977,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Legend of Zelda: Zeldo's Challenge
 - The Legend of Zelda: Zeldo's Challenge 2
 - The Night Shift: **RUNNING**
+- The Red Strings Club
 - The Rush: **RUNNING**
 - The Starlit Escape: **RUNNING**
 - The Sun and Moon
