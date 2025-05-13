@@ -715,7 +715,7 @@ Thank you!
 - Pippu - Bauble Quest
 - Pixel Descent
 - Pixel Skater Dude: **RUNNING**
-- Pizza Tower
+- Pizza Tower: **RUNNING**
 - Plague: **RUNNING**
 - Planet D4rk: **RUNNING**
 - Planet Merge: **RUNNING**
