@@ -914,6 +914,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Strange Adventures in Infinite Space: **RUNNING**
 - Streets of Claus: **RUNNING**
 - Strikey Sisters
+- Submachine: Legacy
 - SuDokuL: **RUNNING**
 - Sulka: **RUNNING**
 - Sunset Shaped: **RUNNING**
