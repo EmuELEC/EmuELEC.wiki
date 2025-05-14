@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (12.05.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (14.05.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -591,6 +591,7 @@ Thank you!
 - Minetest
 - MiniDoom II
 - MiniDoom: "**RUNNING**"
+- Mini Monsters Gravity Consensus: **RUNNING**
 - Minit: **RUNNING**
 - Mire: **RUNNING**
 - Mirror Magic: **RUNNING**
@@ -832,6 +833,7 @@ Thank you!
 - Serious Sam - The First Encounter
 - Serious Sam - The Second Encounter
 - Seven Kingdoms - Ancient Adversaries: **RUNNING**
+- Shackle: **RUNNING**
 - Shadow Warrior: **RUNNING**
 - Shadow Wrangler: **RUNNING**
 - Shattered Pixel Dungeon: **RUNNING**
@@ -969,6 +971,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Legend Of Lumina: **RUNNING** / If the game does not start, rename the "The-Legend-of-Lumina-linux.pck" file in the /gamedata into "patched-The-Legend-of-Lumina-linux.pck"
 - The Legend of Sword and Fairy
 - The Legend of Zelda: Dungeons of Infinity: **RUNNING**
+- The Legend of Zelda: Fragments of Power: **RUNNING**
 - The Legend of Zelda: Mercuris Chess
 - The Legend of Zelda: Mercuris' Chest (DEMO)
 - The Legend of Zelda: Mystery of Solarus DX
@@ -1084,6 +1087,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Xeno Fighters R: **RUNNING**
 - Xenon Valkyrie
 - Xess: **RUNNING**
+- XGA: **RUNNING**
 - xkcd Hoverboard: **RUNNING**
 - Xmoto: **RUNNING**
 - Xoo: Xeno Xafari: **RUNNING**
@@ -1111,3 +1115,4 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - ZGloom: **RUNNING**
 - Ziggurat: **RUNNING**
 - Znax: **RUNNING**
+- ZZT: **RUNNING**
