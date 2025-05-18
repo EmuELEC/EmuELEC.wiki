@@ -788,6 +788,7 @@ Thank you!
 - Residentvania: **RUNNING**
 - Retro Time: **RUNNING**
 - Return to Castle Wolfenstein: **RUNNING**
+- Revenge of the Titans 
 - Reverse Bros: **RUNNING**
 - Ri-li: **RUNNING**
 - Rick Dangerous: **RUNNING**
