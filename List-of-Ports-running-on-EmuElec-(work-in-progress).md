@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (14.05.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (19.05.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -163,6 +163,7 @@ Thank you!
 - Cave Crawler 2: ** RUNNING**
 - Cave Express: **RUNNING**
 - Cave Packer: **RUNNING**
+- Cave Legend Of The Forge: **RUNNING**
 - Cave Story (Evo): **RUNNING**
 - Cave Story lr: **RUNNING**
 - Celeste Classic: **RUNNING**
