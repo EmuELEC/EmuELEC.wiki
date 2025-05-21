@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (19.05.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (21.05.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -649,6 +649,7 @@ Thank you!
 - Not Enough Time: **RUNNING**
 - Nothing: **RUNNING**
 - Nova Pinball: **RUNNING**
+- Nubby's Number Factory: **RUNNING**
 - Nuclear Throne Mobile: **RUNNING**
 - Null Drifter
 
@@ -659,6 +660,7 @@ Thank you!
 - Of Mice and Moggies
 - OH MY GOD, look at this knight: **RUNNING**
 - Omega Strike
+- Omelettes: **RUNNING**
 - Once upon a Möbius strip: **RUNNING**
 - one night, hot springs: **RUNNING**
 - Open Great Giana Sisters: **RUNNING**
@@ -707,6 +709,7 @@ Thank you!
 - Penguin Command
 - Pepper Pengui: **RUNNING**
 - Perfect Dark: **RUNNING**
+- Permanence: **RUNNING**
 - Phantasy Star RL: **RUNNING**
 - Pigeon Ascent: **RUNNING**
 - Pinball Disc Room: **RUNNING**
@@ -838,6 +841,7 @@ Thank you!
 - Shackle: **RUNNING**
 - Shadow Warrior: **RUNNING**
 - Shadow Wrangler: **RUNNING**
+- Shards of God: **RUNNING**
 - Shattered Pixel Dungeon: **RUNNING**
 - Sheepo
 - Ship of Harkinian: **RUNNING**
