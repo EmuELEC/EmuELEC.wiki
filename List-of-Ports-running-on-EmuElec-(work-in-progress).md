@@ -966,6 +966,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Aspect: **RUNNING**
 - The Curruption within
 - The Curse Of Issyos
+- The Final Boss
 - The Flayed Man: **RUNNING**
 - The founders of [redacted]: **RUNNING**
 - The Happyhills Homicide: **RUNNING**
