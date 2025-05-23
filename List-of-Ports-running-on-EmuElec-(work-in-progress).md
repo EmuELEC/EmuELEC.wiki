@@ -170,6 +170,7 @@ Thank you!
 - Celeste Classic: **RUNNING**
 - Charge Kid: **RUNNING**
 - Chasm: **RUNNING**
+- Chasmal
 - Chess is Stupid: **RUNNING**
 - Chip n Dale Rescue Rangers: Remastered: **RUNNING**
 - Chroma: **RUNNING**
@@ -1046,6 +1047,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Ultimate Tapan Kaikki: **RUNNING**
 - Undergrave: **RUNNING**
 - Undertale Yellow
+- Undertale Red & Yellow
 - Undertale: **RUNNING**
 - Ungrateful Birds: No Good Deed: **RUNNING**
 - Unlikely: **RUNNING**
