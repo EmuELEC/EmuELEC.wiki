@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (21.05.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (24.05.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -170,7 +170,7 @@ Thank you!
 - Celeste Classic: **RUNNING**
 - Charge Kid: **RUNNING**
 - Chasm: **RUNNING**
-- Chasmal
+- Chasmal: **RUNNING**
 - Chess is Stupid: **RUNNING**
 - Chip n Dale Rescue Rangers: Remastered: **RUNNING**
 - Chroma: **RUNNING**
@@ -201,6 +201,7 @@ Thank you!
 - Cro-Mag Rally: **RUNNING**
 - Crop and Claw: **RUNNING**
 - Cropsmare!
+- Crunky's Fun Rager: **RUNNING**
 - CrushBorgs
 - Crypt of Baconthulhu: **RUNNING** / After the first start, the game exits. Just start it again and it works
 - Cryptrio: **RUNNING**
@@ -317,6 +318,7 @@ Thank you!
 - Exhumed
 - Exile Squadron
 - Exult
+- Eye Contact: **RUNNING**
 
 
 ### == F ==
@@ -351,6 +353,7 @@ Thank you!
 - FoolHut Pack
 - Forager
 - Forgodden: **RUNNING**
+- Formless Star: **RUNNING**
 - Formula 1 Playdate: **RUNNING**
 - Fox Tower: **RUNNING**
 - Fran Bow
@@ -562,6 +565,7 @@ Thank you!
 
 ### == M ==
 - Mable and the Wood
+- Madhouse: **RUNNING**
 - Magic Vigilante: **RUNNING**
 - Magical Broom Extreme: **RUNNING**
 - Magnibox
@@ -972,6 +976,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Aspect: **RUNNING**
 - The Curruption within
 - The Curse Of Issyos
+- The Dead Prince: **RUNNING**
 - The Final Boss
 - The Flayed Man: **RUNNING**
 - The founders of [redacted]: **RUNNING**
@@ -1057,6 +1062,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 ### == V ==
 - VA-11 Hall-A: Cyberpunk Bartender Action
 - VCMI - Heroes of Might and Magic III
+- Vampire Garden: **RUNNING**
 - VanillaRA: **RUNNING**
 - VanillaTD: **RUNNING**
 - Vdrift: **RUNNING**
