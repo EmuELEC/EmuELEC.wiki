@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (24.05.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (29.05.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -485,6 +485,7 @@ Thank you!
 - Isles of Sea and Sky
 - It Came from the Forest: **RUNNING**
 - ITTA
+- Izel's Observatory: **RUNNING**
 
 ### == J ==
 - Jazz2 Resurrection: **RUNNING**
@@ -514,6 +515,7 @@ Thank you!
 - Klorets: **RUNNING**
 - Kobo Deluxe: **RUNNING**
 - Kobold Kastilla: **RUNNING**
+- KOReader: **RUNNING**
 - Kuklomenos: **RUNNING**
 
 ### == L ==
@@ -575,6 +577,7 @@ Thank you!
 - Margot-Béatrice Adventure: **RUNNING**
 - Mari0 AE: **RUNNING**
 - Maskless: **RUNNING**
+- Matchstick Elegy: **RUNNING**
 - Max Downforce: **RUNNING**
 - Maximilien Adventure: **RUNNING**
 - Me and My Shadow: **RUNNING**
@@ -582,6 +585,7 @@ Thank you!
 - Medal of Honor: Allied Assault
 - Megaball: **RUNNING**
 - Megaman Rock N Roll: **RUNNING**
+- MEGA MAN Sunrise: **RUNNING**
 - Megaman X8 16-bit
 - Megazeux: **RUNNING** // If the game runs only in a small window on your screen, change the entry "fullscreen_windowed = 1" in the "config.txt" file (inside the folder ports/megazeux) into "fullscreen = 1"
 - Mercenary Kings
@@ -595,6 +599,7 @@ Thank you!
 - Mimi's Delivery Dash: **RUNNING**
 - Mindustry: **RUNNING**
 - MineSector: **RUNNING**
+- Minecraft - Java Edition
 - Minetest
 - MiniDoom II
 - MiniDoom: "**RUNNING**"
@@ -619,6 +624,7 @@ Thank you!
 - Multi Player Manic Miner: **RUNNING**
 - Multris: **RUNNING**
 - Murtop
+- Music Player Daemon: **RUNNING**
 - Must have been the wind: **RUNNING**
 - Mutant Tank Knights: **RUNNING**
 - Mystik Belle
@@ -696,6 +702,7 @@ Thank you!
 - Out of Ammo: **RUNNING**
 - OutlawN: **RUNNING**
 - OverGun: **RUNNING**
+- Overwrite: **RUNNING**
 - Owlboy
 - Oxytone: **RUNNING**
 
@@ -748,6 +755,7 @@ Thank you!
 - Powder: **RUNNING**
 - Power Level: **RUNNING**
 - PowerPutt Legend: **RUNNING**
+- Predetermined: **RUNNING**
 - Prehistorik 2
 - Prisnhax
 - Professor Lucifer: **RUNNING**
@@ -924,6 +932,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Steamworld Heist
 - Steel Assault
 - Still Yet Another Sokoban: **RUNNING**
+- Stingy Seating: **RUNNING**
 - Stop The Egg Eggspress: **RUNNING**
 - Strange Adventures in Infinite Space: **RUNNING**
 - Streets of Claus: **RUNNING**
@@ -1009,6 +1018,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Ticoban: **RUNNING**
 - Tile World: **RUNNING**
 - Timespinner: **RUNNING**
+- TINAMP: **RUNNING**
 - Tiny Crate: **RUNNING**
 - Tiny Town Defense: **RUNNING**
 - TinySTG: **RUNNING**
