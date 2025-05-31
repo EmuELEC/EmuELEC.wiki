@@ -176,6 +176,7 @@ Thank you!
 - Chroma: **RUNNING**
 - Chromavescence: **RUNNING**
 - Circa Infinity
+- Circle Breaker Madness
 - cityglitch
 - Clannad
 - Clannad: Tomoyo After - It's A Wonderful Life
