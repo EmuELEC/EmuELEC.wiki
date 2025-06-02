@@ -958,6 +958,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Mega Zero
 - Super Methane Brothers: **RUNNING**
 - Super Metroid (Redux Included)
+- Super Mutant Alien Assault
 - Super Raft Boat Classic
 - Super Robot Ninja Girl: **RUNNING**
 - Super Skelemania
