@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (29.05.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (03.06.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -485,6 +485,7 @@ Thank you!
 - Iron Ferret: **RUNNING**
 - Isles of Sea and Sky
 - It Came from the Forest: **RUNNING**
+- It's Lonely Out in Space: **RUNNING**
 - ITTA
 - Izel's Observatory: **RUNNING**
 
@@ -502,6 +503,7 @@ Thank you!
 - Just Another Pong: **RUNNING**
 - Just Kiss her Already: **RUNNING**
 - Just Kiss Him Already: **RUNNING**
+- Juurru: **RUNNING**
 
 
 ### == K ==
