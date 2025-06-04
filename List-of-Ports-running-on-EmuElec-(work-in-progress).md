@@ -39,6 +39,7 @@ Thank you!
 - Alphaman
 - Alruna and the Necro-Industrialists
 - AM2R: **RUNNING**
+- Ambidextro 
 - Anarch
 - Angband: **RUNNING**
 - Annalynn
