@@ -39,6 +39,8 @@ Also note that if you are purchasing a device to run EmuELEC we recommend **not*
 
 # Examples of devices that are not supported:
 * Super Console X (all versions)
+* Gamestick (all versions)
+* Kinhank
 * Retrostation (all versions)
 * Powkiddy (all versions)
 * Anbernic (all versions)
