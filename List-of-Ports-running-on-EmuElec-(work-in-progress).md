@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (06.06.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (10.06.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -107,6 +107,7 @@ Thank you!
 - BLUE REVOLVER
 - Blues Brothers: **RUNNING**
 - Blues Brothers: Jukebox Adventure
+- Bombastic: **RUNNING**
 - Boneraiser Minions
 - Bones in the Boneyard: **RUNNING**
 - Boni+: **RUNNING**
@@ -451,6 +452,7 @@ Thank you!
 - Hikoban: **RUNNING**
 - Hijinx: **RUNNING**
 - Hocoslamfy: **RUNNING**
+- Hojiya: **RUNNING**
 - Holonomy: **RUNNING**
 - Holotz Castle
 - Honey Guardian: **RUNNING**
@@ -611,6 +613,9 @@ Thank you!
 - Minetest
 - MiniDoom II
 - MiniDoom: "**RUNNING**"
+- MiniMario: **RUNNING**
+- MiniMetroid: **RUNNING**
+- MiniZelda: **RUNNING**
 - Mini Monsters Gravity Consensus: **RUNNING**
 - Minit: **RUNNING**
 - Mire: **RUNNING**
@@ -860,6 +865,7 @@ Thank you!
 - Serious Sam - The First Encounter
 - Serious Sam - The Second Encounter
 - Seven Kingdoms - Ancient Adversaries: **RUNNING**
+- Shack-o'-Lantern: **RUNNING**
 - Shackle: **RUNNING**
 - Shadow Warrior: **RUNNING**
 - Shadow Wrangler: **RUNNING**
@@ -991,6 +997,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Techmaniac: **RUNNING**
 - Temple of Kashteki
 - Tempus locus: **RUNNING**
+- Tenjutsu
 - Terminus: **RUNNING**
 - The Aspect: **RUNNING**
 - The Curruption within
@@ -1075,6 +1082,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Undertale Red & Yellow
 - Undertale: **RUNNING**
 - Ungrateful Birds: No Good Deed: **RUNNING**
+- Unfathomable!: **RUNNING**
 - Unlikely: **RUNNING**
 - Upo
 - Ur-Quan Masters: **RUNNING**
