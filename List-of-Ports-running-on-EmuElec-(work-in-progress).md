@@ -783,6 +783,7 @@ Thank you!
 - Putrid Shot Ultra
 - Puztrix Playdate: **RUNNING**
 - Pyk: **RUNNING** / If the game does not start and exits back to EmuElec, just start the game again 
+- Pyxeljack: **RUNNING**
 
 
 ### == Q ==
