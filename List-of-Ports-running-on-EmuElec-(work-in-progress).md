@@ -574,6 +574,7 @@ Thank you!
 
 ### == M ==
 - Mable and the Wood
+- Maddening Euphoria
 - Madhouse: **RUNNING**
 - Magic Vigilante: **RUNNING**
 - Magical Broom Extreme: **RUNNING**
