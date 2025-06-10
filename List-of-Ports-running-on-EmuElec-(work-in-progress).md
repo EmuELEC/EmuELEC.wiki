@@ -446,6 +446,7 @@ Thank you!
 - Heboris C7-EX: **RUNNING**
 - hellFIRE: **RUNNING**
 - HELP! NO BRAKE: **RUNNING**
+- Her Name Was Fire
 - Heroes
 - Hex-A-Hop: **RUNNING**
 - Hexen 2
