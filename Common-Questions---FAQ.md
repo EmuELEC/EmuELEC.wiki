@@ -30,7 +30,7 @@ For example:
 ```
 hdmimode='1080p60hz'
 ```
-- **(EmuELEC versions v4.4 and above)** On the SD in the root of the EmuELEC partition edit the file named `config.ini` and set vout. For example: `vout=1080p60hz`. Make sure to remove the # at the start of the line.
+- **(EmuELEC versions v4.4 and above)** On the SD in the root of the EmuELEC partition edit the file named `config.ini` and set vout. For example: `vout='1080p60hz'`. Make sure to remove the # at the start of the line.
 Like this:
 ```
 vout='1080p60hz'
