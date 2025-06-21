@@ -60,6 +60,10 @@ A: Some SD cards are really fast to boot and the system does not have enough tim
 ## How to play background music?
 A: Background music: .mp3 or .ogg files should go into /storage/roms/BGM after than enable the "Frontend Music" on the sound settings in the main menu.
 
+## How to SSH into my device?
+The device needs to be connected to your router with your computer that you want to remote in with, see more here:
+[How to SSH into Emuelec](https://github.com/EmuELEC/EmuELEC/wiki/How-to-SSH-into-EmuELEC)
+
 ## What is the SSH Password? 
 A: SSH user is `root`  and the  SSH password is `emuelec`. You can also use software like Winscp to send ROMS to your device.
 
