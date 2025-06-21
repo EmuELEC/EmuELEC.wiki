@@ -25,7 +25,12 @@ A: You can easily change the resolution from the EmuELEC menu in Emulationstatio
 But if you don't (for example, you don't have a screen supporting 1080p), you will have to do the following:
 - First, make sure the filesystem correctly resized. If you don't know, just reflash the OS onto the SD card and leave it running for about 30 minutes, it should have finished by then even on the slowest of SD cards.
 - Then, turn the device off and connect the SD card to your computer.
-- (OLD VERSIONS) On the SD in the root of the EmuELEC partition edit the file named `config.ini` and set hdmimode. For example: `hdmimode=720p60hz`. Make sure to remove the # at the start of the line.
+- (OLD EmuELEC VERSIONS 4.3 and below) On the SD in the root of the EmuELEC partition edit the file named `config.ini` and set hdmimode. For example: `hdmimode='720p60hz'`. Make sure to remove the # at the start of the line.
+For example:
+```
+hdmimode='1080p60hz'
+```
+
 - On the SD in the root of the EmuELEC partition edit the file named `config.ini` and set vout. For example: `vout=1080p60hz`. Make sure to remove the # at the start of the line.
 Like this:
 ```
