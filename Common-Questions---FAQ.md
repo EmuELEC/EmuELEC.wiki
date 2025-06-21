@@ -19,7 +19,7 @@ The most likely one is missing or incorrect BIOS files. When trying to start a g
 
 If you do not have any warning about MISSING or UNTESTED files when starting the game, something else may be going on. Most of the time, there will be logs available. Go to `Scripts / Setup` and choose `08 - send logs`. This will upload the logs and give you an URL that you can post on Discord. Without logs, we often won't be able to help.
 
-## How to change resolution, I get black screen or my TV is not working with your image?
+## How to change resolution, I get black screen/green screen or my TV is not working with your image?
 A: You can easily change the resolution from the EmuELEC menu in Emulationstation if you at least can see something.
 
 But if you don't (for example, you don't have a screen supporting 1080p), you will have to do the following:
