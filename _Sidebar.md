@@ -51,7 +51,7 @@
 # Other
 * [Wiimote Lightgun Guide](Wiimote-Lightgun-Guide)
 * [HotKeys Odroid Go / GameForce](https://github.com/EmuELEC/EmuELEC/wiki/HotKeys-for-Odroid-Go-Advance,-Odroid-Go-Super-and-GameForce-Chi)
-* [FAQ](Common-Questions)  
+* [FAQ](https://github.com/EmuELEC/EmuELEC/wiki/Common-Questions---FAQ)  
 * [Freely downloadable games](Freely-downloadable-games)
 * [Libretro General Questions?](General-Emulation-Questions)  
 * [How to enable/use custom Bezels and Splash screens](Bezels-&-Splash-screens)
