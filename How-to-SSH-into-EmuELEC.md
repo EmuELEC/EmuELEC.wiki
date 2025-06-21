@@ -10,8 +10,7 @@ Write down your IP Address.
 
 Go to you computer that will access your device
 
-Download a SSH Client. For windows I recommend the easiest which is Putty. https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
-
+**LINUX:**
 For linux use the following syntax:
 ```
 ssh root@X.X.X.X
@@ -19,6 +18,9 @@ ssh root@X.X.X.X
 X.X.X.X is the local IP address of the device.
 
 Follow the instructions on how to SSH Here:
+
+**WINDOWS:**
+Download a SSH Client. For windows I recommend the easiest which is Putty. https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
 Step 1 of 5
 Start by opening PuTTy.
