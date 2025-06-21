@@ -23,8 +23,8 @@ If you do not have any warning about MISSING or UNTESTED files when starting the
 A: You can easily change the resolution from the EmuELEC menu in Emulationstation if you at least can see something.
 
 But if you don't (for example, you don't have a screen supporting 1080p), you will have to do the following:
-- First, make sure the filesystem correctly resized. If you don't know, just reflash the OS onto the SD card and leave it running for about 30 minutes, it should have finished by then even on the slowest of SD cards.
-- Then, turn the device off and connect the SD card to your computer.
+- **(IF YOU HAVENT INSTALLED EMUELEC)** First, make sure the filesystem correctly resized. If you don't know, just reflash the OS onto the SD card and leave it running for about 30 minutes, it should have finished by then even on the slowest of SD cards.
+- Turn the device off and connect the SD card to your computer.
 - **(OLD EmuELEC VERSIONS 4.3 and below)** On the SD in the root of the EmuELEC partition edit the file named `config.ini` and set hdmimode. For example: `hdmimode='1080p60hz'`. Make sure to remove the # at the start of the line.
 For example:
 ```
