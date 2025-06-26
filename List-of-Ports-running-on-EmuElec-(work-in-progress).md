@@ -79,6 +79,7 @@ Thank you!
 - Beat2x: **RUNNING**
 - Beemis: The Curse of God: **RUNNING**
 - Belle Boomerang
+- Ben Was Assimilated: **RUNNING**
 - Benbo Quest: **RUNNING**
 - Bermuda Syndrome: **RUNNING**
 - Beyond a Total Loss
@@ -154,6 +155,7 @@ Thank you!
 - Canto I: **RUNNING**
 - Cards with Personalities
 - Carmageddon
+- Carni-Forest: **RUNNING**
 - Carries' Order Up
 - Castlevania 2 Simon's Quest Revamped: **RUNNING**
 - Cat Tactics: **RUNNING**
@@ -930,6 +932,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Space Gladiators
 - Space Moth DX
 - Spacewing War
+- SpaghettiKart: **RUNNING**
 - Spearmint Mountain: **RUNNING**
 - Spectral Slash: **RUNNING**
 - Spell Sling: **RUNNING**
@@ -1010,6 +1013,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Tenjutsu
 - Terminus: **RUNNING**
 - The Aspect: **RUNNING**
+- The Brainvore: **RUNNING**
 - The Curruption within
 - The Curse Of Issyos
 - The Dead Prince: **RUNNING**
