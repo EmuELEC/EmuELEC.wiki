@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (16.06.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (26.06.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -143,6 +143,8 @@ Thank you!
 - Caiden's Quest: **RUNNING**
 - Cairn: **RUNNING**
 - Call to Power II 
+- Cally's Caves 3
+- Cally's Caves 4
 - Cally's Trials
 - Canabalt-hf: **RUNNING**
 - Candle Prick: **RUNNING**
@@ -174,6 +176,7 @@ Thank you!
 - Chasm: **RUNNING**
 - Chasmal: **RUNNING**
 - Chess is Stupid: **RUNNING**
+- Chicory: A Colorful Tale
 - Chip n Dale Rescue Rangers: Remastered: **RUNNING**
 - Chroma: **RUNNING**
 - Chromavescence: **RUNNING**
@@ -394,6 +397,7 @@ Thank you!
 - Gigalomania: **RUNNING**
 - Gish: **RUNNING** - If you experience only a black screen with sound, open the file "config.txt" in "\ROMS\ports\freegish\conf\.freegish" and change the line "fullscreen=0" to "fullscreen=1"
 - Globeba: **RUNNING**
+- Gloom
 - Gloom Reducer
 - Gmu Music Player: **RUNNING**
 - GNU Robbo: **RUNNING**
@@ -678,6 +682,7 @@ Thank you!
 - Nothing: **RUNNING**
 - Nova Pinball: **RUNNING**
 - Nubby's Number Factory: **RUNNING**
+- Nuclear Throne
 - Nuclear Throne Mobile: **RUNNING**
 - Null Drifter
 
@@ -1031,6 +1036,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Starlit Escape: **RUNNING**
 - The Sun and Moon
 - The Void Rains Upon Her Heart
+- The Walking Vegetables
 - The Wind: **RUNNING**
 - TheXTech
 - Thermomorph: **RUNNING**
