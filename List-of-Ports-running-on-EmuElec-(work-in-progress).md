@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (26.06.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (30.06.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -954,7 +954,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Stardew Valley
 - Stargrove Scramble: **RUNNING**
 - Static: **RUNNING**
-- Steamworld Dig
+- Steamworld Dig: **RUNNING**
 - Steamworld Dig 2
 - Steamworld Heist
 - Steel Assault
