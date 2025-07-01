@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (30.06.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (01.07.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -209,6 +209,7 @@ Thank you!
 - Cro-Mag Rally: **RUNNING**
 - Crop and Claw: **RUNNING**
 - Cropsmare!
+- Crossbow Cavern: **RUNNING**
 - Crunky's Fun Rager: **RUNNING**
 - CrushBorgs
 - Crypt of Baconthulhu: **RUNNING** / After the first start, the game exits. Just start it again and it works
@@ -518,6 +519,7 @@ Thank you!
 - Just Kiss her Already: **RUNNING**
 - Just Kiss Him Already: **RUNNING**
 - Juurru: **RUNNING**
+- JVGS
 
 
 ### == K ==
@@ -571,6 +573,7 @@ Thank you!
 - Lode: **RUNNING**
 - Lode Runner Online: **RUNNING**
 - Loop Cat: **RUNNING**
+- Loop Hero
 - Lose95: **RUNNING**
 - Lost Ethereal: **RUNNING**
 - LOST INSIDE Act 1: **RUNNING**
@@ -582,6 +585,7 @@ Thank you!
 - Lugaru HD: **RUNNING**
 - Luminous Slash: **RUNNING**
 - Lunar Lux
+- LXD Red Honey: **RUNNING**
 
 ### == M ==
 - Mable and the Wood
@@ -604,6 +608,7 @@ Thank you!
 - Medal of Honor: Allied Assault
 - Megaball: **RUNNING**
 - Megaman Rock N Roll: **RUNNING**
+- MEGA MAN Witter's Domination: **RUNNING**
 - MEGA MAN Sunrise: **RUNNING**
 - Megaman X8 16-bit
 - Megazeux: **RUNNING** // If the game runs only in a small window on your screen, change the entry "fullscreen_windowed = 1" in the "config.txt" file (inside the folder ports/megazeux) into "fullscreen = 1"
@@ -676,6 +681,7 @@ Thank you!
 - NjAM
 - nKaruga: **RUNNING**
 - No Parachute
+- NO-SKIN: **RUNNING**
 - No Transmission: **RUNNING**
 - Noiz2sa
 - Non-Stop Space Probe: **RUNNING**
@@ -694,6 +700,7 @@ Thank you!
 - Oddworld: Abes Oddysee Exoddus: **RUNNING**
 - Of Mice and Moggies
 - OH MY GOD, look at this knight: **RUNNING**
+- OmegaBot
 - Omega Strike
 - Omelettes: **RUNNING**
 - Once upon a Möbius strip: **RUNNING**
@@ -1013,6 +1020,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Tenjutsu
 - Terminus: **RUNNING**
 - The Aspect: **RUNNING**
+- The Binding Of Isaac: Rebirth
 - The Brainvore: **RUNNING**
 - The Curruption within
 - The Curse Of Issyos
@@ -1020,6 +1028,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Final Boss
 - The Flayed Man: **RUNNING**
 - The founders of [redacted]: **RUNNING**
+- The Friends of Ringo Ishikawa
 - The Happyhills Homicide: **RUNNING**
 - The Hordes: **RUNNING**
 - The Legend Of Lumina: **RUNNING** / If the game does not start, rename the "The-Legend-of-Lumina-linux.pck" file in the /gamedata into "patched-The-Legend-of-Lumina-linux.pck"
