@@ -237,6 +237,7 @@ Thank you!
 - Daydreamer: **RUNNING**
 - Dead Ice Deluxe: **RUNNING**
 - Dead Knight
+- Death Ray Manta
 - Death Road to Canada 
 - Deathchase 3D: **RUNNING**
 - Deathroids
@@ -435,6 +436,8 @@ Thank you!
 
 ### == H ==
 
+- Habroxia
+- Habroxia 2
 - Hack Grid
 - Hakopalace: **RUNNING**
 - Half-Life: **RUNNING**
