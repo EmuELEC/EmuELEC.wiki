@@ -1036,6 +1036,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Friends of Ringo Ishikawa
 - The Happyhills Homicide: **RUNNING**
 - The Hordes: **RUNNING**
+- The Last Space Fighter: **RUNNING**
 - The Legend Of Lumina: **RUNNING** / If the game does not start, rename the "The-Legend-of-Lumina-linux.pck" file in the /gamedata into "patched-The-Legend-of-Lumina-linux.pck"
 - The Legend of Sword and Fairy
 - The Legend of Zelda: Dungeons of Infinity: **RUNNING**
