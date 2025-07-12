@@ -260,7 +260,7 @@ Thank you!
 - Descent: **RUNNING**
 - Destructivator
 - Destructivator 2
-- Detective Case and Clown Bot in: Murder in the Hotel Lisbon: **RUNNING** / For steam version use [case_bot_murder_steam.zip](https://github.com/user-attachments/files/21120262/case_bot_murder_steam.zip)
+- Detective Case and Clown Bot in: Murder in the Hotel Lisbon: **RUNNING** / For steam version use this .zip: https://baratasoftware.itch.io/port-for-linux-console-of-case-bot-lisbon
 - DevilutionX
 - DEVOLVER Bootleg
 - Diceheck: **RUNNING** 
