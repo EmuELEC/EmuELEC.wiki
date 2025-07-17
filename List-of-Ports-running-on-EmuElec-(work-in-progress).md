@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (10.07.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (17.07.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -39,6 +39,7 @@ Thank you!
 - Alien vs Predator
 - Alphaman
 - Alruna and the Necro-Industrialists
+- Always Surrender
 - AM2R: **RUNNING**
 - Ambidextro 
 - Anarch
@@ -958,6 +959,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Spooky Ghosts Dot Com
 - Spookynakki: **RUNNING**
 - SpringHell
+- -SPROUT-
 - Squeek the Meek: **RUNNING**
 - Star Wars Jedi Knight - Jedi Academy
 - Star Wars Jedi Knight II - Jedi Outcast
@@ -1169,6 +1171,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - xkcd Hoverboard: **RUNNING**
 - Xmoto: **RUNNING**
 - Xoo: Xeno Xafari: **RUNNING**
+- XRoar
 - Xye: **RUNNING**
 
 ### == Y ==
