@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (17.07.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (24.07.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -80,6 +80,7 @@ Thank you!
 - Beatblock: **RUNNING**
 - Beat2x: **RUNNING**
 - Beemis: The Curse of God: **RUNNING**
+- Bella Wants Blood
 - Belle Boomerang
 - Ben Was Assimilated: **RUNNING**
 - Benbo Quest: **RUNNING**
@@ -291,6 +292,7 @@ Thank you!
 - Downwell
 - Dr. Bloodshot: **RUNNING**
 - Dracula's Tower: **RUNNING**
+- Dragon vs Hunters
 - dRally
 - Drift Survivor
 - Drilbert II Diggeredoo: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
@@ -414,6 +416,7 @@ Thank you!
 - Going Home Revisited: **RUNNING**
 - Gold Miner: **RUNNING**
 - Golden Hornet: **RUNNING**
+- Golden Warden
 - Goliath Depot
 - Goopty Goo: **RUNNING**
 - Grafx2: **RUNNING**
@@ -668,6 +671,7 @@ Thank you!
 ### == N ==
 - NAi NAi Nights-Nokia Edition: **RUNNING**
 - NAM
+- Nazi Zombies
 - NOT VERY PRO WRESTLING: **RUNNING**
 - NPuzzle: **RUNNING**
 - Nanobounce: **RUNNING**
@@ -736,6 +740,7 @@ Thank you!
 ./uxnemu **-f** oquonie.rom
 - Orthodon: **RUNNING**
 - Osana's Revenge
+- Osmos: **RUNNING**
 - Otto Matic: **RUNNING**
 - Out of Ammo: **RUNNING**
 - OutlawN: **RUNNING**
@@ -919,6 +924,7 @@ Thank you!
 - Smoothie Galaxy: **RUNNING**
 - SnOut: **RUNNING**
 - Snaklipse: **RUNNING**
+- Snapdragon: **RUNNING**
 - Snapwood Quest R: **RUNNING**
 - SneakR: **RUNNING**
 - Sneggpit: **RUNNING**
@@ -1149,6 +1155,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Wetspot 2: **RUNNING**
 - Widelands: **RUNNING**
 - Will you snail 
+- Windmills
 - Wipeout: **RUNNING**
 - WizardWizard: **RUNNING**
 - Wizard Orb: **RUNNING**
@@ -1171,7 +1178,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - xkcd Hoverboard: **RUNNING**
 - Xmoto: **RUNNING**
 - Xoo: Xeno Xafari: **RUNNING**
-- XRoar
+- XRoar: **RUNNING**
 - Xye: **RUNNING**
 
 ### == Y ==
