@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (04.08.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (11.08.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -658,7 +658,7 @@ Thank you!
 - Moonlight Old
 - MoonStriker: **RUNNING**
 - Monster Battlegrounds: **RUNNING**
-- Morrowind 
+- Morrowind: **RUNNING** / If you experience a black screen with audio, then use the following .sh file 
 - Mr Boom: **RUNNING**
 - Mr. Platformer: **RUNNING**
 - Mr. Rescue
