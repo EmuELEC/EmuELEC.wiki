@@ -658,7 +658,7 @@ Thank you!
 - Moonlight Old
 - MoonStriker: **RUNNING**
 - Monster Battlegrounds: **RUNNING**
-- Morrowind: **RUNNING** / If you experience a black screen with audio, then use the following .sh file: https://drive.proton.me/urls/QDHTG4TSH8#xF38p9hQyRBP
+- Morrowind: **RUNNING** / exiting via the game menu does not work (right now), exit the game by pressing START and SELECT. If you experience a black screen with audio, then use the following .sh file: https://drive.proton.me/urls/QDHTG4TSH8#xF38p9hQyRBP
 - Mr Boom: **RUNNING**
 - Mr. Platformer: **RUNNING**
 - Mr. Rescue
