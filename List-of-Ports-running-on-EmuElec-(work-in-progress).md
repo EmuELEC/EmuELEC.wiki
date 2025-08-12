@@ -977,7 +977,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Starbound 
 - StarBoy
 - Starcatcher: **RUNNING**
-- Stardew Valley
+- Stardew Valley: **RUNNING**
 - Stargrove Scramble: **RUNNING**
 - Static: **RUNNING**
 - Steamworld Dig: **RUNNING**
