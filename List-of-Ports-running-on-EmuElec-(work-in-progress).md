@@ -249,6 +249,7 @@ Thank you!
 - Deep Rune: **RUNNING**
 - Deep Sleep: **RUNNING**
 - Defshot: **RUNNING**
+- Deirdre: **RUNNING**
 - Deltarune: **RUNNING**
 - Demolition Dome: **RUNNING**
 - Demon Keep: **RUNNING**
@@ -742,6 +743,7 @@ Thank you!
 - Operius: **RUNNING**
 - Oquonie: **RUNNING** / for fullscreen mode, edit the entry in oquonie.sh: $GPTOKEYB "uxnemu" -c "$GAMEDIR/oquonie.gptk" &
 ./uxnemu **-f** oquonie.rom
+- orbo: **RUNNING**
 - Orthodon: **RUNNING**
 - Osana's Revenge
 - Osmos: **RUNNING**
@@ -951,6 +953,7 @@ Thank you!
 - Sonic Robo Blast 2: **RUNNING**
 - Sonic Time Twisted: **RUNNING**
 - Sonic Triple Trouble - 16-Bit: **RUNNING** when using original commit (https://github.com/JeodC/PortMaster-SonicTT16B/tree/0f481588bd7a968fcee28ac6df4a18a49bf998db)
+- Sophstar
 - SorR: **RUNNING**
 - Space Cadet Pinball: **RUNNING** / for fullscreen mode, change the line "Fullscreen=0" in the file imgui_pb.ini (\ports\spacecadetpinball\conf\SpaceCadetPinball) to "Fullscreen=1" and it works.
 If you have no sound, make sure that all the .WAV-soundfiles are inside the root folder (\ports\spacecadetpinball) 
@@ -1109,6 +1112,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - TUMIKI Fighters: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Tumiki Fighters.sh" file (from ./$BINARY to ./$BINARY -res 800 600)
 - Tunics!
 - TurboTableTennis: **RUNNING**
+- Tutoretta's Easy Quest: **RUNNING**
 - Tux Football: **RUNNING**
 - TuxPuck: **RUNNING**
 - Two Die
