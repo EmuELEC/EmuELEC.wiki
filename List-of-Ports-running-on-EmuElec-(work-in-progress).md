@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (14.08.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (21.08.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -344,6 +344,7 @@ Thank you!
 - F1 Race: **RUNNING**
 - F1 Spirit: **RUNNING**
 - F2bgl
+- Fables of Talumos
 - FAITH: Demon Siege: **RUNNING**
 - FAITH: The Unholy Trinity
 - Fallen Leaf:
@@ -351,6 +352,7 @@ Thank you!
 - Fallout 1: **RUNNING**
 - Fallout 2: **RUNNING**
 - False Skies
+- Fares
 - Farmner: **RUNNING**
 - Feather Park: **RUNNING**
 - Fell: **RUNNING**
@@ -393,6 +395,7 @@ Thank you!
 - Frogfall: **RUNNING**
 - Frogger 2: **RUNNING**
 - Frozen Bubble: **RUNNING**
+- Full Moon Rush
 - Fungus Reaper
 
 ### == G ==
@@ -569,6 +572,7 @@ Thank you!
 - Librespot: **RUNNING**
 - LieroLibre
 - Lil Tanks
+- Line Game: **RUNNING**
 - Lineoff: **RUNNING**
 - LISA: The Bashful
 - LISA: The Hopeful
@@ -808,6 +812,7 @@ Thank you!
 - Predetermined: **RUNNING**
 - Prehistorik 2
 - Prisnhax
+- Probo Rush
 - Professor Lucifer: **RUNNING**
 - Project: Starfighter: **RUNNING** 
 - Prototype
@@ -820,6 +825,7 @@ Thank you!
 - Putrid Shot Ultra
 - Puztrix Playdate: **RUNNING**
 - Pyk: **RUNNING** / If the game does not start and exits back to EmuElec, just start the game again 
+- PyroMind
 - Pyxeljack: **RUNNING**
 
 
@@ -1026,6 +1032,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - SuperTuxKart: **RUNNING**
 - SuperXYX
 - Swapwood Quest R: **RUNNING**
+- Switchfin: **RUNNING**
 
 
 ### == T ==
