@@ -406,7 +406,7 @@ Thank you!
 - Gato Roboto
 - Gauge Of Rage
 - Gaurodan: **RUNNING**
-- GemRB
+- GemRB: **RUNNING**
 - Geometry Crash
 - Geometry Strike: **RUNNING**
 - Ghostris: **RUNNING**
@@ -464,7 +464,7 @@ Thank you!
 - Hatchwell
 - Haunted Lands Burial Grounds: **RUNNING**
 - Hawk Island: **RUNNING**
-- Heart Of The Alien Redux
+- Heart Of The Alien Redux: **RUNNING**
 - Heart of Darkness: **RUNNING**
 - Hebi Hebi: **RUNNING**
 - Heboris C7-EX: **RUNNING**
@@ -486,7 +486,7 @@ Thank you!
 - Hop Owl: **RUNNING**
 - Hotline Sanzu
 - Hovertank 3D
-- Humming Out
+- Humming Out: **RUNNING**
 - Hunt for the Shadow Rider: **RUNNING**
 - Hunters: **RUNNING**
 - Hurrican: **RUNNING**
@@ -504,8 +504,8 @@ Thank you!
 - Icy Tower
 - If On A Winter's Night, Four Travelers: **RUNNING**
 - I Gacha Head: **RUNNING**
-- iiChantra
-- iii: **RUNNING**
+- iiChantra: **RUNNING** / If you experience only a black screen with audio, change the entry "fullscreen = 0;" in default.lua into "fullscreen = 1;"
+- iii: **RUNNING** 
 - Image Striker: **RUNNING**
 - Inertia Blast: **RUNNING**
 - Infested: **RUNNING**
