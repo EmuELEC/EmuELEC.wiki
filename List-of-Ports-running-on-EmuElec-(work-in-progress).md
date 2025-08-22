@@ -286,7 +286,7 @@ Thank you!
 - Donkey Kong Redux: **RUNNING**
 - Donut Dodo: **RUNNING**
 - Doom 2D: *RUNNING**
-- Doom 3
+- Doom 3: **RUNNING**
 - Doom II RPG: **RUNNING** / If you experience a black screen with sound, modify the second last entry in the Doom II RPG.sh file to "./$BINARY -f", then start the game and change the video resolutions in Options to "fullscreen"
 - Doom Engines
 - Doom RPG
@@ -311,7 +311,7 @@ Thank you!
 - Dumpy & Bumpy
 - Dune Legacy
 - Dungeon Crawl Stone Soup: **RUNNING**
-- Dungeon Souls
+- Dungeon Souls: **RUNNING**
 - DungeonRush: **RUNNING**
 - Dust - an Elysian Tail: **RUNNING**
 - Dynamate Playdate: **RUNNING**
@@ -335,7 +335,7 @@ Thank you!
 - Everpatch: **RUNNING**
 - Exhumed
 - Exile Squadron
-- Exult
+- Exult: **RUNNING**
 - Eye Contact: **RUNNING**
 
 
@@ -343,11 +343,11 @@ Thank you!
 - F-Zero Pocket: **RUNNING**
 - F1 Race: **RUNNING**
 - F1 Spirit: **RUNNING**
-- F2bgl
+- F2bgl: **RUNNING** / If you experience a black screen with audio, change the entry "SCREEN_MODE" in DELPHINE.INI from 0 to 1
 - Fables of Talumos
 - FAITH: Demon Siege: **RUNNING**
 - FAITH: The Unholy Trinity
-- Fallen Leaf:
+- Fallen Leaf
 - Falling Time: **RUNNING**
 - Fallout 1: **RUNNING**
 - Fallout 2: **RUNNING**
