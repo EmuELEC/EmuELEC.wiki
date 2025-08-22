@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (21.08.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (22.08.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -37,7 +37,7 @@ Thank you!
 - Alien Death Mob
 - Alien Pogs From Outer Space
 - Alien Squatter: **RUNNING**
-- Alien vs Predator
+- Alien vs Predator: **RUNNING**
 - Alphaman
 - Alruna and the Necro-Industrialists
 - Always Surrender
@@ -47,7 +47,7 @@ Thank you!
 - Angband: **RUNNING**
 - Annalynn
 - annulus: **RUNNING** / The installation instructions on the PortMaster-webpage are wrong, you have to copy the data.win file into the /annulus/assets-folder
-- Anodyne
+- Anodyne: **RUNNING**
 - Antonball Classic: **RUNNING**
 - Apoc Runner: **RUNNING**
 - Apotris: **RUNNING**
@@ -61,7 +61,7 @@ Thank you!
 - ASSAULT SHELL
 - Asylum: **RUNNING**
 - Atomic Automaton: **RUNNING**
-- Augustus
+- Augustus: **RUNNING**
 - Aurascope Demo: **RUNNING**
 - Axe Cop: **RUNNING**
 - Axiom Verge: **RUNNING**
@@ -98,8 +98,8 @@ Thank you!
 - Blake Stone Planet Strike: **RUNNING**
 - Blarglike: **RUNNING**
 - Blastius: **RUNNING**
-- Bleed
-- Bleed 2
+- Bleed: **RUNNING**
+- Bleed 2: **RUNNING**
 - Blob Wars: Metal Blob Solid
 - Blobby Volley 2: **RUNNING**
 - Bloboats
@@ -107,7 +107,7 @@ Thank you!
 - Blockamok Remix: **RUNNING**
 - BlockOut II
 - Blockdude Playdate: **RUNNING**
-- Blood
+- Blood: **RUNNING**
 - Blood X Thirsty: **RUNNING**
 - Blossom Tales II
 - BLUE REVOLVER
@@ -159,7 +159,7 @@ Thank you!
 - Cannonball: **RUNNING**
 - Canto I: **RUNNING**
 - Cards with Personalities
-- Carmageddon
+- Carmageddon: **RUNNING**
 - Carni-Forest: **RUNNING**
 - Carries' Order Up
 - Castlevania 2 Simon's Quest Revamped: **RUNNING**
@@ -225,7 +225,7 @@ Thank you!
 - Curse of the Arrow: **RUNNING**
 - Cursed Gem: **RUNNING**
 - Curseball: **RUNNING**
-- Cybarian
+- Cybarian: **RUNNING**
 - Cyber Seraph
 
 
@@ -296,7 +296,7 @@ Thank you!
 - Dr. Bloodshot: **RUNNING**
 - Dracula's Tower: **RUNNING**
 - Dragon vs Hunters
-- dRally
+- dRally: **RUNNING**
 - Drift Survivor
 - Drilbert II Diggeredoo: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
 - Drink'n'Drive: **RUNNING**
@@ -729,7 +729,7 @@ Thank you!
 - Open Great Giana Sisters: **RUNNING**
 - Open Tyrian 2000: **RUNNING**
 - OpenBlok: **RUNNING**
-- OpenClaw
+- OpenClaw: **RUNNING**
 - OpenEnroth
 - OpenFodder: **RUNNING**
 - Open Hexagon: **RUNNING**
