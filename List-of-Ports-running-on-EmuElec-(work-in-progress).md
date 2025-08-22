@@ -29,9 +29,9 @@ Thank you!
 - Afternoon Stalker: **RUNNING**
 - Air
 - Alchemy Quest: **RUNNING**
-- Aleph-One Marathon 1
-- Aleph-One Marathon 2
-- Aleph-One Marathon Infinity
+- Aleph-One Marathon 1: **RUNNING**  / For all three Marathon games: If the picture is to small, check the "\alephone-marathon\conf\.alephone" folder for the configuration file called "Marathon Preferences" and change the entry: scmode_fullscreen="false" to scmode_fullscreen="true" and then (if needed), also de-select windowed mode in the game preferences under video options
+- Aleph-One Marathon 2: **RUNNING**
+- Aleph-One Marathon Infinity: **RUNNING**
 - Alice In Clicheland
 - Alien Blaster
 - Alien Death Mob
@@ -598,9 +598,9 @@ Thank you!
 - LOST INSIDE Act 1: **RUNNING**
 - Lost Potato
 - LOVE 3
-- LOVE by Fred Wood
+- LOVE by Fred Wood: **RUNNING**
 - LUCID: **RUNNING**
-- Luck be a Landlord
+- Luck be a Landlord: **RUNNING**
 - Lugaru HD: **RUNNING**
 - Luminous Slash: **RUNNING**
 - Lunar Lux
