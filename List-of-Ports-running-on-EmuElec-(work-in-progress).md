@@ -717,7 +717,7 @@ Thank you!
 
 ### == O ==
 - OCDA: **RUNNING**
-- Ocean's Heart
+- Ocean's Heart: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus
 - Oddworld: Abes Oddysee: **RUNNING**
 - Oddworld: Abes Exoddus: **RUNNING**
 - Of Mice and Moggies
@@ -750,7 +750,7 @@ Thank you!
 ./uxnemu **-f** oquonie.rom
 - orbo: **RUNNING**
 - Orthodon: **RUNNING**
-- Osana's Revenge
+- Osana's Revenge: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus
 - Osmos: **RUNNING**
 - Otto Matic: **RUNNING**
 - Out of Ammo: **RUNNING**
@@ -1145,7 +1145,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Ur-Quan Masters: **RUNNING**
 
 ### == V ==
-- VA-11 Hall-A: Cyberpunk Bartender Action
+- VA-11 Hall-A: Cyberpunk Bartender Action: **RUNNING**
 - VCMI - Heroes of Might and Magic III
 - Vampire Garden: **RUNNING**
 - VanillaRA: **RUNNING**
@@ -1183,7 +1183,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Words With Freds: **RUNNING**
 - World War II GI
 - World of Goo
-- Worship Vector
+- Worship Vector: **RUNNING**
 - Wuppo
 
 
@@ -1201,7 +1201,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 
 ### == Y ==
 - Yar's Revenge: **RUNNING**
-- Yarntown
+- Yarntown: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus 
 - Yatka: **RUNNING**
 - Y E L L O W - J A C K E T: **RUNNING**
 - Yolk Heroes: A Long Tamago
