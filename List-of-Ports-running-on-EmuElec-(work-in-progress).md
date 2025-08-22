@@ -112,7 +112,7 @@ Thank you!
 - Blossom Tales II
 - BLUE REVOLVER
 - Blues Brothers: **RUNNING**
-- Blues Brothers: Jukebox Adventure
+- Blues Brothers: Jukebox Adventure: **RUNNING**
 - Bombastic: **RUNNING**
 - Boneraiser Minions
 - Bones in the Boneyard: **RUNNING**
@@ -690,7 +690,7 @@ Thank you!
 - Nebulus: **RUNNING**
 - Need For Speed II SE: **RUNNING**
 - Neo-Gensokyo: **RUNNING**
-- Neon City Riders
+- Neon City Riders: **RUNNING**
 - Ner
 - NetSurf Web Browser: **RUNNING**
 - Neverball: **RUNNING**
@@ -718,7 +718,8 @@ Thank you!
 ### == O ==
 - OCDA: **RUNNING**
 - Ocean's Heart
-- Oddworld: Abes Oddysee Exoddus: **RUNNING**
+- Oddworld: Abes Oddysee: **RUNNING**
+- Oddworld: Abes Exoddus: **RUNNING**
 - Of Mice and Moggies
 - OH MY GOD, look at this knight: **RUNNING**
 - OmegaBot
@@ -737,7 +738,7 @@ Thank you!
 - OpenMRac: **RUNNING**
 - OpenNotrium: **RUNNING** / If the screen stays black on the first start, use button exit combo to get back to EmuElec, then start game again.
 - OpenOMF: **RUNNING**
-- OpenRCT2
+- OpenRCT2: **RUNNING**
 - OpenSupaplex: **RUNNING**
 - OpenSyobon
 - OpenTTD: **RUNNING**
@@ -756,7 +757,7 @@ Thank you!
 - OutlawN: **RUNNING**
 - OverGun: **RUNNING**
 - Overwrite: **RUNNING**
-- Owlboy
+- Owlboy: **RUNNING**
 - Oxytone: **RUNNING**
 
 ### == P ==
@@ -765,7 +766,7 @@ Thank you!
 - Pacman: **RUNNING**
 - Painted Heart: **RUNNING**
 - Panic Room: **RUNNING**
-- Panzer Paladin
+- Panzer Paladin: **RUNNING**
 - Papers, Please
 - PARSEC47: **RUNNING**
 - Passage: **RUNNING**
@@ -810,7 +811,7 @@ Thank you!
 - Power Level: **RUNNING**
 - PowerPutt Legend: **RUNNING**
 - Predetermined: **RUNNING**
-- Prehistorik 2
+- Prehistorik 2: **RUNNING**
 - Prisnhax
 - Probo Rush
 - Professor Lucifer: **RUNNING**
@@ -819,8 +820,8 @@ Thank you!
 - Psebay: **RUNNING**
 - PuPaiPo Space Deluxe
 - Pullywog: **RUNNING**
-- Pulstario
-- Pure Metal: Feature 1
+- Pulstario: **RUNNING**
+- Pure Metal: Feature 1: **RUNNING**
 - Push! **RUNNING**
 - Putrid Shot Ultra
 - Puztrix Playdate: **RUNNING**
@@ -843,7 +844,7 @@ Thank you!
 ### == R ==
 - R&Watch-Dobtopus: **RUNNING**
 - RagingBlasters
-- Rakuen
+- Rakuen: **RUNNING**
 - Ramble Planet: **RUNNING**
 - Randungeon
 - Raptor: **RUNNING**
@@ -857,7 +858,7 @@ Thank you!
 - Redneck Rampage 1
 - Redneck Rampage 2
 - REDO!
-- Relic Hunters
+- Relic Hunters Zero: **RUNNING**
 - Reminiscence
 - Render96ex
 - Residentvania: **RUNNING**
@@ -887,7 +888,7 @@ Thank you!
 - ROTA: **RUNNING**
 - Rotational Shift: **RUNNING**
 - rRootage
-- Russian Subway Dogs
+- Russian Subway Dogs: **RUNNING**
 - RVGL: **RUNNING**
 
 
@@ -919,7 +920,7 @@ Thank you!
 - Ship of Harkinian: **RUNNING**
 - Ship of Harkinian 2: **RUNNING**
 - Shippy: **RUNNING**
-- Shipwreck
+- Shipwreck: **RUNNING**
 - Shirobi: Metal Ninja: **RUNNING**
 - Shovel Knight Pocket Dungeon
 - Shovel Knight Treasure Trove: **RUNNING**
@@ -992,7 +993,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Steamworld Dig: **RUNNING**
 - Steamworld Dig 2
 - Steamworld Heist
-- Steel Assault
+- Steel Assault: **RUNNING**
 - Step by step: **RUNNING**
 - Still Yet Another Sokoban: **RUNNING**
 - Stingy Seating: **RUNNING**
@@ -1015,22 +1016,22 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Hexagon: **RUNNING**
 - Super Hydorah: **RUNNING**
 - Super Mario War: **RUNNING**
-- Super Mario World (and All Stars)
+- Super Mario World (and All Stars): **RUNNING**
 - Super Meat Boy
 - Super Mega Zero
 - Super Methane Brothers: **RUNNING**
-- Super Metroid (Redux Included)
+- Super Metroid (Redux Included): **RUNNING**
 - Super Mutant Alien Assault
 - Super Raft Boat Classic
 - Super Robot Ninja Girl: **RUNNING**
 - Super Skelemania
-- Super Star Path
+- Super Star Path: **RUNNING**
 - Super Star Punk: **RUNNING**
 - Super Transball 2
 - SuperDrome Bugs: **RUNNING**
 - SuperTux: **RUNNING**
 - SuperTuxKart: **RUNNING**
-- SuperXYX
+- SuperXYX: **RUNNING**
 - Swapwood Quest R: **RUNNING**
 - Switchfin: **RUNNING**
 
@@ -1052,7 +1053,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Binding Of Isaac: Rebirth
 - The Brainvore: **RUNNING**
 - The Curruption within
-- The Curse Of Issyos
+- The Curse Of Issyos: **RUNNING**
 - The Dead Prince: **RUNNING**
 - The Final Boss
 - The Flayed Man: **RUNNING**
@@ -1063,6 +1064,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Last Space Fighter: **RUNNING**
 - The Legend Of Lumina: **RUNNING** / If the game does not start, rename the "The-Legend-of-Lumina-linux.pck" file in the /gamedata into "patched-The-Legend-of-Lumina-linux.pck"
 - The Legend of Sword and Fairy
+- The Legend of Zelda: A link to the past: **RUNNING**
 - The Legend of Zelda: Dungeons of Infinity: **RUNNING**
 - The Legend of Zelda: Fragments of Power: **RUNNING**
 - The Legend of Zelda: Mercuris Chess
@@ -1117,7 +1119,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Tube64: **RUNNING**
 - Tumbledown Drive: **RUNNING**
 - TUMIKI Fighters: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Tumiki Fighters.sh" file (from ./$BINARY to ./$BINARY -res 800 600)
-- Tunics!
+- Tunics!: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus 
 - TurboTableTennis: **RUNNING**
 - Tutoretta's Easy Quest: **RUNNING**
 - Tux Football: **RUNNING**
@@ -1188,7 +1190,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 ### == X ==
 - Xanthiom Zero
 - Xeno Fighters R: **RUNNING**
-- Xenon Valkyrie
+- Xenon Valkyrie: **RUNNING**
 - Xess: **RUNNING**
 - XGA: **RUNNING**
 - xkcd Hoverboard: **RUNNING**
