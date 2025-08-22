@@ -29,7 +29,7 @@ Thank you!
 - Afternoon Stalker: **RUNNING**
 - Air
 - Alchemy Quest: **RUNNING**
-- Aleph-One Marathon 1: **RUNNING**  / For all three Marathon games: If the picture is to small, check the "\alephone-marathon\conf\.alephone" folder for the configuration file called "Marathon Preferences" and change the entry: scmode_fullscreen="false" to scmode_fullscreen="true" and then (if needed), also de-select windowed mode in the game preferences under video options
+- Aleph-One Marathon 1: **RUNNING**  / Instructions for all three Marathon games: If the picture is to small, check the "\alephone-marathon\conf\.alephone" folder for the configuration file called "Marathon Preferences" and change the entry: scmode_fullscreen="false" to scmode_fullscreen="true" and then (if needed), also de-select windowed mode in the game preferences under video options
 - Aleph-One Marathon 2: **RUNNING**
 - Aleph-One Marathon Infinity: **RUNNING**
 - Alice In Clicheland
@@ -100,7 +100,7 @@ Thank you!
 - Blastius: **RUNNING**
 - Bleed: **RUNNING**
 - Bleed 2: **RUNNING**
-- Blob Wars: Metal Blob Solid
+- Blob Wars: Metal Blob Solid: **RUNNING**
 - Blobby Volley 2: **RUNNING**
 - Bloboats
 - Block Attack: **RUNNING**
@@ -629,9 +629,9 @@ Thank you!
 - Megaman Rock N Roll: **RUNNING**
 - MEGA MAN Witter's Domination: **RUNNING**
 - MEGA MAN Sunrise: **RUNNING**
-- Megaman X8 16-bit
+- Megaman X8 16-bit: **RUNNING**
 - Megazeux: **RUNNING** // If the game runs only in a small window on your screen, change the entry "fullscreen_windowed = 1" in the "config.txt" file (inside the folder ports/megazeux) into "fullscreen = 1"
-- Mercenary Kings
+- Mercenary Kings: **RUNNING**
 - Meritous: **RUNNING**
 - Metal Slug FB Fanthology
 - Metanet Hunter G4
@@ -666,11 +666,11 @@ Thank you!
 - Morrowind: **RUNNING** / exiting via the game menu does not work (right now), exit the game by pressing START and SELECT. If you experience a black screen with audio, then use the following .sh file: https://drive.proton.me/urls/QDHTG4TSH8#xF38p9hQyRBP
 - Mr Boom: **RUNNING**
 - Mr. Platformer: **RUNNING**
-- Mr. Rescue
+- Mr. Rescue: **RUNNING**
 - mReader: **RUNNING**
 - Multi Player Manic Miner: **RUNNING**
 - Multris: **RUNNING**
-- Murtop
+- Murtop: **RUNNING**
 - Music Player Daemon: **RUNNING**
 - Must have been the wind: **RUNNING**
 - Mutant Tank Knights: **RUNNING**
