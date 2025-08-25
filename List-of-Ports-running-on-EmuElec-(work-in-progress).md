@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (22.08.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (25.08.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -85,6 +85,7 @@ Thank you!
 - Belle Boomerang
 - Ben Was Assimilated: **RUNNING**
 - Benbo Quest: **RUNNING**
+- Beowulf Classic: **RUNNING**
 - Bermuda Syndrome: **RUNNING**
 - Beyond a Total Loss
 - Billy Frontier: **RUNNING**
@@ -601,6 +602,7 @@ Thank you!
 - LOVE by Fred Wood: **RUNNING**
 - LUCID: **RUNNING**
 - Luck be a Landlord: **RUNNING**
+- LUFTRAUSERS
 - Lugaru HD: **RUNNING**
 - Luminous Slash: **RUNNING**
 - Lunar Lux
@@ -1049,6 +1051,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Tempus locus: **RUNNING**
 - Tenjutsu
 - Terminus: **RUNNING**
+- Terra Flame
 - The Aspect: **RUNNING**
 - The Binding Of Isaac: Rebirth
 - The Brainvore: **RUNNING**
