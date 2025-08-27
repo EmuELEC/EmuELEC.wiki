@@ -2,7 +2,9 @@
 
 In order to play games that have `.ipf` extension, you will need a dynamic library called `capsimg.so`. You can read about it and the PUAE emulator that supports `.ipf` files in the [official Libretro documentation](https://docs.libretro.com/library/puae).
 
-Even though there are compatible CAPSIMG libraries for Windows, macOS and Linux that can be found at http://www.softpres.org/download and https://fs-uae.net/download#plugins, they are built for `x86` and `x86_64` but no build for `aarch64` is available. Since EmuELEC is not designed for compiling libraries, the missing library has to be cross-compiled for `aarch64`.
+UPDATE: Get the aarch64 version from here: https://github.com/rsn8887/capsimg/releases
+
+But you can also cross-compile capsimg yourself. Since EmuELEC is not designed for compiling libraries, the missing library has to be cross-compiled for `aarch64`.
 
 ## Provisioning
 
