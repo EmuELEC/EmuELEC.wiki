@@ -1027,6 +1027,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Glitter Rush
 - Super Hexagon: **RUNNING**
 - Super Hydorah: **RUNNING**
+- Super Mario 64 Co-op DX 
 - Super Mario War: **RUNNING**
 - Super Mario World (and All Stars): **RUNNING**
 - Super Meat Boy
