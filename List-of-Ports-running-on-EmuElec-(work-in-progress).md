@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (31.08.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (08.09.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -26,6 +26,7 @@ Thank you!
 - Abu Simbel Profanation Deluxe
 - Abuse: **RUNNING**
 - Aerofoil: **RUNNING**
+- Aestheta
 - Afternoon Stalker: **RUNNING**
 - Air
 - Alchemy Quest: **RUNNING**
@@ -111,6 +112,7 @@ Thank you!
 - Blood: **RUNNING**
 - Blood X Thirsty: **RUNNING**
 - Blossom Tales II
+- BLOWFLY2:OVERLIMIT
 - BLUE REVOLVER
 - Blues Brothers: **RUNNING**
 - Blues Brothers: Jukebox Adventure: **RUNNING**
@@ -227,6 +229,7 @@ Thank you!
 - Curse of the Arrow: **RUNNING**
 - Cursed Gem: **RUNNING**
 - Curseball: **RUNNING**
+- Cute Fame: Halloween Bash: **RUNNING**
 - Cybarian: **RUNNING**
 - Cyber Seraph
 
@@ -268,6 +271,7 @@ Thank you!
 - Destructivator
 - Destructivator 2
 - Detective Case and Clown Bot in: Murder in the Hotel Lisbon: **RUNNING** / For steam version use this .zip: https://baratasoftware.itch.io/port-for-linux-console-of-case-bot-lisbon
+- Devil Spire
 - DevilutionX
 - DEVOLVER Bootleg
 - Diceheck: **RUNNING** 
@@ -373,6 +377,7 @@ Thank you!
 - Flinthook
 - Flip of Light
 - Flip of Dark: **RUNNING**
+- Flynn: Son of Crimson
 - Flywrench
 - FNAF NES STYLED: **RUNNING**
 - Fool's End: **RUNNING**
@@ -509,6 +514,7 @@ Thank you!
 - iiChantra: **RUNNING** / If you experience only a black screen with audio, change the entry "fullscreen = 0;" in default.lua into "fullscreen = 1;"
 - iii: **RUNNING** 
 - Image Striker: **RUNNING**
+- ImageStriker2: **RUNNING**
 - Inertia Blast: **RUNNING**
 - Infested: **RUNNING**
 - Infra Arcana: **RUNNING**
@@ -699,6 +705,7 @@ Thank you!
 - Neverball: **RUNNING**
 - Neverputt: **RUNNING**
 - Next Door: **RUNNING** / You have to manually create a "gamedata" folder and then copy NextDoor_v1.00.exe in it
+- NEZUMIDASH: **RUNNING**
 - Nidhogg
 - Night Of El Chupacabra: **RUNNING**
 - Nikwi Deluxe: **RUNNING**
@@ -783,6 +790,7 @@ Thank you!
 - Phantasy Star RL: **RUNNING**
 - Phasing Puller: **RUNNING**
 - Pigeon Ascent: **RUNNING**
+- Pinball Crush: **RUNNING**
 - Pinball Disc Room: **RUNNING**
 - Pingo: **RUNNING**
 - Pingus
@@ -1174,6 +1182,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Waking Mars
 - Walthros: Renewal: **RUNNING**
 - Waternet: **RUNNING**
+- Warzone 2100: **RUNNING**
 - Wetspot 2: **RUNNING**
 - Widelands: **RUNNING**
 - Will you snail 
