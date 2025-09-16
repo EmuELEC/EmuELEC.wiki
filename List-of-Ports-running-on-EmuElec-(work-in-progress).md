@@ -1214,6 +1214,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - World War II GI
 - World of Goo
 - Worship Vector: **RUNNING**
+- Wrestle Jump 2: **RUNNING**
 - Wuppo
 
 
