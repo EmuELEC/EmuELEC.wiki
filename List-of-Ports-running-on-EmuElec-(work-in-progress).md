@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (08.09.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (16.09.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -39,6 +39,7 @@ Thank you!
 - Alien Pogs From Outer Space
 - Alien Squatter: **RUNNING**
 - Alien vs Predator: **RUNNING**
+- AlllCALL: **RUNNING**
 - Alphaman
 - Alruna and the Necro-Industrialists
 - Always Surrender
@@ -117,6 +118,7 @@ Thank you!
 - Blues Brothers: **RUNNING**
 - Blues Brothers: Jukebox Adventure: **RUNNING**
 - Bombastic: **RUNNING**
+- BomberPibe: **RUNNING**
 - Boneraiser Minions
 - Bones in the Boneyard: **RUNNING**
 - Boni+: **RUNNING**
@@ -163,6 +165,7 @@ Thank you!
 - Canto I: **RUNNING**
 - Cards with Personalities
 - Carmageddon: **RUNNING**
+- Carpet Gallery: **RUNNING**
 - Carni-Forest: **RUNNING**
 - Carries' Order Up
 - Castlevania 2 Simon's Quest Revamped: **RUNNING**
@@ -173,6 +176,7 @@ Thank you!
 - Catacomb 3D
 - Catacomb II
 - Cats on Mars: **RUNNING**
+- Cattails - Become a Cat!
 - Cave Buster: **RUNNING**
 - Cave Crawler: **RUNNING**
 - Cave Crawler 2: ** RUNNING**
@@ -228,6 +232,7 @@ Thank you!
 - Crystals of Amalgam: **RUNNING**
 - Curse of the Arrow: **RUNNING**
 - Cursed Gem: **RUNNING**
+- Cursed Castilla (Maldita Castilla EX)
 - Curseball: **RUNNING**
 - Cute Fame: Halloween Bash: **RUNNING**
 - Cybarian: **RUNNING**
@@ -360,6 +365,7 @@ Thank you!
 - False Skies
 - Fares
 - Farmner: **RUNNING**
+- Fatebreak: **RUNNING**
 - Feather Park: **RUNNING**
 - Fell: **RUNNING**
 - Fheroes 2: **RUNNING**
@@ -383,6 +389,7 @@ Thank you!
 - Fool's End: **RUNNING**
 - FoolHut Pack
 - Forager
+- Foreign Frugglers
 - Forgodden: **RUNNING**
 - Formless Star: **RUNNING**
 - Formula 1 Playdate: **RUNNING**
@@ -488,6 +495,7 @@ Thank you!
 - Holey Hell
 - Holonomy: **RUNNING**
 - Holotz Castle
+- Holy Shit: **RUNNING**
 - Honey Guardian: **RUNNING**
 - Hoopervania: *RUNNING**
 - Hop Owl: **RUNNING**
@@ -520,6 +528,7 @@ Thank you!
 - Infra Arcana: **RUNNING**
 - Insert Three Coins: **RUNNING**
 - Interstate Drifter 1999: **RUNNING**
+- Into the Deep Web: **RUNNING**
 - Invaders
 - Ion Fury
 - Iron Ferret: **RUNNING**
@@ -617,6 +626,7 @@ Thank you!
 
 ### == M ==
 - Mable and the Wood
+- Maccha's World: **RUNNING**
 - Maddening Euphoria
 - Madhouse: **RUNNING**
 - Magic Vigilante: **RUNNING**
@@ -863,6 +873,7 @@ Thank you!
 - Raven's Hike
 - RAWGL: **RUNNING**
 - Rebound: **RUNNING** / Use "Rebound - Fishing Update 2.2.5 (Bugfix 5).zip" file
+- Recursive Run: **RUNNING**
 - Red Handsome Hood: **RUNNING**
 - Red Ronin
 - Red Trees: **RUNNING**
@@ -1094,6 +1105,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Rush: **RUNNING**
 - The Starlit Escape: **RUNNING**
 - The Sun and Moon
+- The Treehouse Man
 - The Void Rains Upon Her Heart
 - The Walking Vegetables
 - The Wind: **RUNNING**
@@ -1131,6 +1143,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Trolley Delayma: **RUNNING**
 - TS Underswap
 - Tube64: **RUNNING**
+- TUKIYONO: **RUNNING**
 - Tumbledown Drive: **RUNNING**
 - TUMIKI Fighters: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Tumiki Fighters.sh" file (from ./$BINARY to ./$BINARY -res 800 600)
 - Tunics!: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus 
@@ -1148,6 +1161,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Ultima VI
 - Ultimate Stunts: **RUNNING**
 - Ultimate Tapan Kaikki: **RUNNING**
+- Unciv: **RUNNING**
 - Undergrave: **RUNNING**
 - Undertale Yellow
 - Undertale Red & Yellow
@@ -1165,6 +1179,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - VanillaRA: **RUNNING**
 - VanillaTD: **RUNNING**
 - Vdrift: **RUNNING**
+- Verminian Trap: **RUNNING**
 - Vertical Drop Heroes HD
 - Victory Heat Rally
 - Vikings of Midgard: **RUNNING**
