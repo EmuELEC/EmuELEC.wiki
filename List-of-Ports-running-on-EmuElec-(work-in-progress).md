@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (16.09.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (18.09.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -168,6 +168,7 @@ Thank you!
 - Carpet Gallery: **RUNNING**
 - Carni-Forest: **RUNNING**
 - Carries' Order Up
+- Castlevania Tales of Night Moon: **RUNNING**
 - Castlevania 2 Simon's Quest Revamped: **RUNNING**
 - Cat Tactics: **RUNNING**
 - Cat Warrior
