@@ -906,6 +906,7 @@ Thank you!
 - Road Invaders: **RUNNING**
 - Road Warriors 2: **RUNNING**
 - Rockbot
+- Rockbox: **RUNNING**
 - Rockdodger
 - Rockheads: **RUNNING**
 - Rocks N Diamonds: **RUNNING**
@@ -971,6 +972,7 @@ Thank you!
 - SneakR: **RUNNING**
 - Sneggpit: **RUNNING**
 - SNKRX
+- Snowman Stack: **RUNNING**
 - Snowyland
 - Sokobos
 - Sokobrawn: **RUNNING**
@@ -1258,4 +1260,5 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - ZGloom: **RUNNING**
 - Ziggurat: **RUNNING**
 - Znax: **RUNNING**
+- Zniw Adventure: **RUNNING**
 - ZZT: **RUNNING**
