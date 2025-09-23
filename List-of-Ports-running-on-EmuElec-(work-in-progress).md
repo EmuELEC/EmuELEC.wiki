@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (18.09.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (23.09.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -62,6 +62,7 @@ Thank you!
 - Arx
 - ASSAULT SHELL
 - Asylum: **RUNNING**
+- Attack of the PETSCII Robots (OpenMSX): **RUNNING**
 - Atomic Automaton: **RUNNING**
 - Augustus: **RUNNING**
 - Aurascope Demo: **RUNNING**
@@ -101,6 +102,7 @@ Thank you!
 - Blake Stone Planet Strike: **RUNNING**
 - Blarglike: **RUNNING**
 - Blastius: **RUNNING**
+- Blazing Beaks
 - Bleed: **RUNNING**
 - Bleed 2: **RUNNING**
 - Blob Wars: Metal Blob Solid: **RUNNING**
@@ -709,6 +711,7 @@ Thank you!
 - Ne Touchez Pas 5
 - Nebulus: **RUNNING**
 - Need For Speed II SE: **RUNNING**
+- NEHONOBASA: **RUNNING**
 - Neo-Gensokyo: **RUNNING**
 - Neon City Riders: **RUNNING**
 - Ner
@@ -955,11 +958,13 @@ Thank you!
 - Simulation Theory: *RUNNING**
 - Simutrans: **RUNNING**
 - Skeleton Boomerang
+- Skeleton Punchers
 - SkiFree
 - SkiJump3: **RUNNING**
 - Slime 3k Demake: **RUNNING**
 - Smoothie Galaxy: **RUNNING**
 - SnOut: **RUNNING**
+- Snail World: **RUNNING**
 - Snaklipse: **RUNNING**
 - Snapdragon: **RUNNING**
 - Snapwood Quest R: **RUNNING**
