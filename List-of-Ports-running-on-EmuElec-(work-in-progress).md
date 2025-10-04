@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (24.09.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (04.10.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -524,6 +524,7 @@ Thank you!
 - I Gacha Head: **RUNNING**
 - iiChantra: **RUNNING** / If you experience only a black screen with audio, change the entry "fullscreen = 0;" in default.lua into "fullscreen = 1;"
 - iii: **RUNNING** 
+- Ikemen: **RUNNING**
 - Image Striker: **RUNNING**
 - ImageStriker2: **RUNNING**
 - Inertia Blast: **RUNNING**
@@ -742,6 +743,7 @@ Thank you!
 ### == O ==
 - OCDA: **RUNNING**
 - Ocean's Heart: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus
+- October Panic
 - Oddworld: Abes Oddysee: **RUNNING**
 - Oddworld: Abes Exoddus: **RUNNING**
 - Of Mice and Moggies
@@ -864,6 +866,7 @@ Thank you!
 - Quake 2: **RUNNING**
 - Quake 3
 - Quakespasm
+- Quarion
 - Quester
 
 
@@ -1086,6 +1089,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Aspect: **RUNNING**
 - The Binding Of Isaac: Rebirth
 - The Brainvore: **RUNNING**
+- The Cosmic Wheel Sisterhood: **RUNNING**
 - The Curruption within
 - The Curse Of Issyos: **RUNNING**
 - The Dead Prince: **RUNNING**
@@ -1128,6 +1132,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Timespinner: **RUNNING**
 - TINAMP: **RUNNING**
 - Tiny Crate: **RUNNING**
+- Tiny Rally: Turbo Tour: **RUNNING**
 - Tiny Town Defense: **RUNNING**
 - TinySTG: **RUNNING**
 - Tiny World Racing
@@ -1220,6 +1225,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Wolfenstein 3D
 - Wordle SDL: **RUNNING**
 - Words With Freds: **RUNNING**
+- WORDSCOOP! With Gelato the Otter
 - World War II GI
 - World of Goo
 - Worship Vector: **RUNNING**
