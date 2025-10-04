@@ -363,8 +363,8 @@ Thank you!
 - FAITH: The Unholy Trinity
 - Fallen Leaf
 - Falling Time: **RUNNING**
-- Fallout 1: **RUNNING**
-- Fallout 2: **RUNNING**
+- Fallout 1: **RUNNING** / Make sure that the original gamefiles are all lowercase
+- Fallout 2: **RUNNING** / Make sure that the original gamefiles are all lowercase
 - False Skies
 - Fares
 - Farmner: **RUNNING**
