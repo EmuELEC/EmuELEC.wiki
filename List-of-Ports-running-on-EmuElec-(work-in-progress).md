@@ -500,7 +500,7 @@ Thank you!
 - Holotz Castle
 - Holy Shit: **RUNNING**
 - Honey Guardian: **RUNNING**
-- Hoopervania: *RUNNING**
+- Hoopervania: **RUNNING**
 - Hop Owl: **RUNNING**
 - Hotline Sanzu
 - Hovertank 3D
