@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (04.10.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (07.10.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -279,6 +279,7 @@ Thank you!
 - Destructivator
 - Destructivator 2
 - Detective Case and Clown Bot in: Murder in the Hotel Lisbon: **RUNNING** / For steam version use this .zip: https://baratasoftware.itch.io/port-for-linux-console-of-case-bot-lisbon
+- Detective Case and Clown Bot in: The Express Killer
 - Devil Spire
 - DevilutionX
 - DEVOLVER Bootleg
@@ -391,6 +392,7 @@ Thank you!
 - FNAF NES STYLED: **RUNNING**
 - Fool's End: **RUNNING**
 - FoolHut Pack
+- For a Vast Future
 - Forager
 - Foreign Frugglers
 - Forgodden: **RUNNING**
@@ -614,6 +616,7 @@ Thank you!
 - Lode Runner Online: **RUNNING**
 - Loop Cat: **RUNNING**
 - Loop Hero
+- LOOSEPO
 - Lose95: **RUNNING**
 - Lost Ethereal: **RUNNING**
 - LOST INSIDE Act 1: **RUNNING**
@@ -806,6 +809,7 @@ Thank you!
 - Phantasy Star RL: **RUNNING**
 - Phasing Puller: **RUNNING**
 - Pigeon Ascent: **RUNNING**
+- Pillars of Dust
 - Pinball Crush: **RUNNING**
 - Pinball Disc Room: **RUNNING**
 - Pingo: **RUNNING**
@@ -868,7 +872,7 @@ Thank you!
 - Quakespasm
 - Quarion
 - Quester
-
+- Quest of Graal DX
 
 ### == R ==
 - R&Watch-Dobtopus: **RUNNING**
