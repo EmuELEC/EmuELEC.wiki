@@ -189,6 +189,7 @@ Thank you!
 - Cave Story (Evo): **RUNNING**
 - Cave Story lr: **RUNNING**
 - Celeste Classic: **RUNNING**
+- Chao Resort Island: **RUNNING**
 - Charge Kid: **RUNNING**
 - Chasm: **RUNNING**
 - Chasmal: **RUNNING**
@@ -222,6 +223,7 @@ Thank you!
 - Cosmo-Engine: **RUNNING**
 - Cosmosmash: **RUNNING**
 - Crashlands
+- Crazy Cook: **RUNNING**
 - Cro-Mag Rally: **RUNNING**
 - Crop and Claw: **RUNNING**
 - Cropsmare!
@@ -329,6 +331,7 @@ Thank you!
 - Dungeon Souls: **RUNNING**
 - DungeonRush: **RUNNING**
 - Dust - an Elysian Tail: **RUNNING**
+- DüM 2 Heck on Earf: **RUNNING**
 - Dynamate Playdate: **RUNNING**
 
 ### == E ==
@@ -457,6 +460,7 @@ Thank you!
 - Grizzland
 - Guacamelee
 - Guage Of Rage: **RUNNING**
+- Guardian Sphere: **RUNNING**
 - GUM GIRL Gameboy Edition: **RUNNING**
 - Gumchu Girl: **RUNNING**
 - Gumgem
@@ -767,6 +771,7 @@ Thank you!
 - OpenMRac: **RUNNING**
 - OpenNotrium: **RUNNING** / If the screen stays black on the first start, use button exit combo to get back to EmuElec, then start game again.
 - OpenOMF: **RUNNING**
+- OpenRA: **RUNNING**
 - OpenRCT2: **RUNNING**
 - OpenSupaplex: **RUNNING**
 - OpenSyobon
@@ -790,9 +795,11 @@ Thank you!
 - Oxytone: **RUNNING**
 
 ### == P ==
+
 - Pachycefalosaurus: **RUNNING**
 - Pachi el Marciano
 - Pacman: **RUNNING**
+- PacMan ROM: **RUNNING**
 - Painted Heart: **RUNNING**
 - Panic Room: **RUNNING**
 - Panzer Paladin: **RUNNING**
@@ -970,6 +977,7 @@ Thank you!
 - Skeleton Punchers
 - SkiFree
 - SkiJump3: **RUNNING**
+- Slash/Jump: **RUNNING**
 - Slime 3k Demake: **RUNNING**
 - Smoothie Galaxy: **RUNNING**
 - SnOut: **RUNNING**
