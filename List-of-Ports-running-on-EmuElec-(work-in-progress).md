@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (07.10.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (11.10.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -1269,7 +1269,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 ### == Z ==
 - Z-Warp
 - Zelda A Link to The Past
-- Zelda II: Enhanced
+- Zelda II: Enhanced: **RUNNING**
 - Zelda Navi's Quest
 - Zelda Oni Link Begins: **RUNNING**
 - Zelda Return Of The Hylian
