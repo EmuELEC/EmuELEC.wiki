@@ -25,6 +25,7 @@ Thank you!
 - Absolute Reflex: **RUNNING**
 - Abu Simbel Profanation Deluxe
 - Abuse: **RUNNING**
+- Adventure Rush: **RUNNING**
 - Aerofoil: **RUNNING**
 - Aestheta
 - Afternoon Stalker: **RUNNING**
@@ -534,6 +535,7 @@ Thank you!
 - Image Striker: **RUNNING**
 - ImageStriker2: **RUNNING**
 - Inertia Blast: **RUNNING**
+- Inferna: **RUNNING**
 - Infested: **RUNNING**
 - Infra Arcana: **RUNNING**
 - Insert Three Coins: **RUNNING**
@@ -892,6 +894,7 @@ Thank you!
 - RAWGL: **RUNNING**
 - Rebound: **RUNNING** / Use "Rebound - Fishing Update 2.2.5 (Bugfix 5).zip" file
 - Recursive Run: **RUNNING**
+- REDPULSE: **RUNNING**
 - Red Handsome Hood: **RUNNING**
 - Red Ronin
 - Red Trees: **RUNNING**
@@ -977,6 +980,7 @@ Thank you!
 - Skeleton Punchers
 - SkiFree
 - SkiJump3: **RUNNING**
+- Skull Pong: **RUNNING**
 - Slash/Jump: **RUNNING**
 - Slime 3k Demake: **RUNNING**
 - Smoothie Galaxy: **RUNNING**
@@ -1223,6 +1227,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 ### == W ==
 - Waking Mars
 - Walthros: Renewal: **RUNNING**
+- Watch Ducks Legacy: **RUNNING**
 - Waternet: **RUNNING**
 - Warzone 2100: **RUNNING**
 - Wetspot 2: **RUNNING**
