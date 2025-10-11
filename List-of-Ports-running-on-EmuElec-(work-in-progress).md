@@ -966,7 +966,7 @@ Thank you!
 - Shipwreck: **RUNNING**
 - Shirobi: Metal Ninja: **RUNNING**
 - Shovel Knight Pocket Dungeon
-- Shovel Knight Treasure Trove: **RUNNING**
+- Shovel Knight Treasure Trove: **RUNNING** / If you experience lag during gameplay, set NATIVE VIDEO to 800x600P60HZ inm extended game options
 - Shrubnaut: **RUNNING**
 - Siege of Osaka: **RUNNING**
 - Signus - The Artefact Wars: **RUNNING**
