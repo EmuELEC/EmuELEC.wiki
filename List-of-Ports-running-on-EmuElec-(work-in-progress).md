@@ -108,7 +108,7 @@ Thank you!
 - Bleed 2: **RUNNING**
 - Blob Wars: Metal Blob Solid: **RUNNING**
 - Blobby Volley 2: **RUNNING**
-- Bloboats
+- Bloboats: **RUNNING**
 - Block Attack: **RUNNING**
 - Blockamok Remix: **RUNNING**
 - BlockOut II
