@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (11.10.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (22.10.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -12,6 +12,7 @@ Thank you!
 
 ### == 0-9 ==
 - 2048: **RUNNING**
+- 6 Feet Under: **RUNNING**
 
 ### == A ==
 - A Key(s) Path: **RUNNING**
@@ -54,6 +55,7 @@ Thank you!
 - Antonball Classic: **RUNNING**
 - Apoc Runner: **RUNNING**
 - Apotris: **RUNNING**
+- Apple Rabble Dazzle
 - Apricots: **RUNNING**
 - Aquaria
 - AREA2048
@@ -351,6 +353,7 @@ Thank you!
 - Erebos: **RUNNING** 
 - Escape: **RUNNING**
 - ESTIGMA: **RUNNING**
+- Evening of the Dead: **RUNNING**
 - Everpatch: **RUNNING**
 - Exhumed
 - Exile Squadron
@@ -402,6 +405,7 @@ Thank you!
 - Forgodden: **RUNNING**
 - Formless Star: **RUNNING**
 - Formula 1 Playdate: **RUNNING**
+- Forsworn: **RUNNING**
 - Fox Tower: **RUNNING**
 - Fran Bow
 - Franken: **RUNNING**
@@ -435,6 +439,7 @@ Thank you!
 - Ghostris: **RUNNING**
 - Gigalomania: **RUNNING**
 - Gish: **RUNNING** - If you experience only a black screen with sound, open the file "config.txt" in "\ROMS\ports\freegish\conf\.freegish" and change the line "fullscreen=0" to "fullscreen=1"
+- Glass Moon: **RUNNING**
 - Globeba: **RUNNING**
 - Gloom
 - Gloom Reducer
@@ -481,6 +486,7 @@ Thank you!
 - Hallow's Eve
 - Hallowe'en: **RUNNING**
 - Hallowed Candy: **RUNNING**
+- Halloween 3D
 - Halloween Forever
 - Hammerwatch
 - Haque
@@ -496,6 +502,7 @@ Thank you!
 - HELP! NO BRAKE: **RUNNING**
 - Her Name Was Fire
 - Heroes
+- HEXA
 - Hex-A-Hop: **RUNNING**
 - Hexen 2
 - Hikoban: **RUNNING**
@@ -654,6 +661,7 @@ Thank you!
 - Matchstick Elegy: **RUNNING**
 - Max Downforce: **RUNNING**
 - Maximilien Adventure: **RUNNING**
+- Max Payne
 - Me and My Shadow: **RUNNING**
 - Meander Land: **RUNNING**
 - Medal of Honor: Allied Assault
@@ -730,6 +738,7 @@ Thank you!
 - Neverputt: **RUNNING**
 - Next Door: **RUNNING** / You have to manually create a "gamedata" folder and then copy NextDoor_v1.00.exe in it
 - NEZUMIDASH: **RUNNING**
+- NiceChess: **RUNNING**
 - Nidhogg
 - Night Of El Chupacabra: **RUNNING**
 - Nikwi Deluxe: **RUNNING**
@@ -789,6 +798,7 @@ Thank you!
 - Osana's Revenge: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus
 - Osmos: **RUNNING**
 - Otto Matic: **RUNNING**
+- Otto's Tennis game: **RUNNING**
 - Out of Ammo: **RUNNING**
 - OutlawN: **RUNNING**
 - OverGun: **RUNNING**
@@ -906,6 +916,7 @@ Thank you!
 - Reminiscence
 - Render96ex
 - Residentvania: **RUNNING**
+- Resistor: **RUNNING**
 - Retro Time: **RUNNING**
 - Return to Castle Wolfenstein: **RUNNING**
 - Revenge of the Titans 
@@ -1157,6 +1168,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - TMNT: Shredder's Revenge: **RUNNING**
 - To the Moon
 - Tomb Raider 1
+- Tomb Robo: **RUNNING**
 - Touhou: Cirno in Streets of Frog: **RUNNING**
 - Towards The Pantheon: Escaping Eternity: **RUNNING**
 - Tower Babe: **RUNNING**
