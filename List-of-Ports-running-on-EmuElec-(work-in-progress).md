@@ -486,7 +486,7 @@ Thank you!
 - Hallow's Eve
 - Hallowe'en: **RUNNING**
 - Hallowed Candy: **RUNNING**
-- Halloween 3D
+- Halloween 3D: **RUNNING** / 1. Copy the libbass.so from \libs.aarch64 into the root folder. 2. If you experience a black screen, edit the last line in the hconfig.cfg file (in the system directory) from fullscreen 0 0.000000 to fullscreen 1 0.000000
 - Halloween Forever
 - Hammerwatch
 - Haque
