@@ -464,7 +464,7 @@ Thank you!
 - Griel's Quest for the Sangraal: **RUNNING**
 - Grimstorm
 - Grizzland
-- Guacamelee
+- Guacamelee: **WILL BE RUNNING IN EMUELEC 4.8**
 - Guage Of Rage: **RUNNING**
 - Guardian Sphere: **RUNNING**
 - GUM GIRL Gameboy Edition: **RUNNING**
