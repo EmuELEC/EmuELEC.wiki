@@ -75,7 +75,7 @@ Thank you!
 
 ### == B ==
 
-- Balatro
+- Balatro: **RUNNING**
 - Banana Duck: **RUNNING**
 - Bananaguy 2: **RUNNING**
 - Bananaguy Classic: **RUNNING**
@@ -1199,7 +1199,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Ubermosh Collection
 - UDLR_Modify: **RUNNING**
 - Udongein X: **RUNNING**
-- UFO 50
+- UFO 50: **RUNNING**
 - Ultima VI
 - Ultimate Stunts: **RUNNING**
 - Ultimate Tapan Kaikki: **RUNNING**
