@@ -1205,7 +1205,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Ultimate Tapan Kaikki: **RUNNING**
 - Unciv: **RUNNING**
 - Undergrave: **RUNNING**
-- Undertale Yellow
+- Undertale Yellow: **RUNNING**
 - Undertale Red & Yellow
 - Undertale: **RUNNING**
 - Ungrateful Birds: No Good Deed: **RUNNING**
