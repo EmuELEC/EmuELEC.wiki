@@ -32,7 +32,7 @@ Thank you!
 - Afternoon Stalker: **RUNNING**
 - Air
 - Alchemy Quest: **RUNNING**
-- Aleph-One Marathon 1: **RUNNING**  / Instructions for all three Marathon games: If the picture is to small, check the "\alephone-marathon\conf\.alephone" folder for the configuration file called "Marathon Preferences" and change the entry: scmode_fullscreen="false" to scmode_fullscreen="true" and then (if needed), also de-select windowed mode in the game preferences under video options
+- Aleph-One Marathon 1: **RUNNING**  / Instructions for all three Marathon games: If the picture is too small, check the "\alephone-marathon\conf\.alephone" folder for the configuration file called "Marathon Preferences" and change the entry: scmode_fullscreen="false" to scmode_fullscreen="true" and then (if needed), also de-select windowed mode in the game preferences under video options
 - Aleph-One Marathon 2: **RUNNING**
 - Aleph-One Marathon Infinity: **RUNNING**
 - Alice In Clicheland
