@@ -1,6 +1,6 @@
 This is an overview of all the ports that are currently (22.10.2025) available via Portmaster. 
 
-The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8-TEST-04212024). Sometimes certain modifications have to be made in order to make the game run properly.
+The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
 If you have any problems with a specific port, you can post your issues on the official PortMaster discord (https://discord.gg/JxYBp9HTAY), but be aware that Emuelec is NOT officially supported, so ask nicely and you might be helped nonetheless.
 
@@ -464,7 +464,7 @@ Thank you!
 - Griel's Quest for the Sangraal: **RUNNING**
 - Grimstorm
 - Grizzland
-- Guacamelee: **WILL BE RUNNING IN EMUELEC 4.8**
+- Guacamelee: **RUNNING** 
 - Guage Of Rage: **RUNNING**
 - Guardian Sphere: **RUNNING**
 - GUM GIRL Gameboy Edition: **RUNNING**
