@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (22.10.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (04.11.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -433,6 +433,7 @@ Thank you!
 - Gato Roboto
 - Gauge Of Rage
 - Gaurodan: **RUNNING**
+- GB Rober
 - GemRB: **RUNNING**
 - Geometry Crash
 - Geometry Strike: **RUNNING**
@@ -914,6 +915,7 @@ Thank you!
 - REDO!
 - Relic Hunters Zero: **RUNNING**
 - Reminiscence
+- Remote Planets
 - Render96ex
 - Residentvania: **RUNNING**
 - Resistor: **RUNNING**
@@ -950,6 +952,7 @@ Thank you!
 
 
 ### == S ==
+- SAD GOD
 - Salvagette: **RUNNING**
 - Samurai Brohers: **RUNNING**
 - Santa's Surprise: **RUNNING**
@@ -974,6 +977,7 @@ Thank you!
 - Shards of God: **RUNNING**
 - Shattered Pixel Dungeon: **RUNNING**
 - Sheepo
+- Shell Out Showdown
 - Ship of Harkinian: **RUNNING**
 - Ship of Harkinian 2: **RUNNING**
 - Shippy: **RUNNING**
@@ -1088,6 +1092,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Raft Boat Classic
 - Super Robot Ninja Girl: **RUNNING**
 - Super Skelemania
+- Super Spy Raccoon
 - Super Star Path: **RUNNING**
 - Super Star Punk: **RUNNING**
 - Super Transball 2
@@ -1097,6 +1102,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - SuperXYX: **RUNNING**
 - Swapwood Quest R: **RUNNING**
 - Switchfin: **RUNNING**
+- SwordBounce
 
 
 ### == T ==
@@ -1116,6 +1122,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Aspect: **RUNNING**
 - The Binding Of Isaac: Rebirth
 - The Brainvore: **RUNNING**
+- The Caribbean Sail
 - The Cosmic Wheel Sisterhood: **RUNNING**
 - The Curruption within
 - The Curse Of Issyos: **RUNNING**
