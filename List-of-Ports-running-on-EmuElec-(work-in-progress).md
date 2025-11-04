@@ -392,6 +392,7 @@ Thank you!
 - Flare Engine: **RUNNING**
 - Flaskoman
 - Flinthook
+- Flip Clock: **RUNNING**
 - Flip of Light
 - Flip of Dark: **RUNNING**
 - Flynn: Son of Crimson
@@ -454,6 +455,7 @@ Thank you!
 - Golden Warden
 - Goliath Depot
 - Goopty Goo: **RUNNING**
+- Gotcha Gun: **RUNNING**
 - Grafx2: **RUNNING**
 - Grand Theft Auto 3: **RUNNING**
 - Grand Theft Auto Vice City: **RUNNING**
@@ -527,6 +529,7 @@ Thank you!
 - Hylics
 - Hyper Jump: **RUNNING**
 - Hyper Light Drifter
+- Hyper Overlap 2: Turbo Edition: **RUNNING**
 - Hyper Princess Pitch: **RUNNING**
 - Hyperfight: **RUNNING**
 
@@ -802,6 +805,7 @@ Thank you!
 - Otto's Tennis game: **RUNNING**
 - Out of Ammo: **RUNNING**
 - OutlawN: **RUNNING**
+- Overbowed
 - OverGun: **RUNNING**
 - Overwrite: **RUNNING**
 - Owlboy: **RUNNING**
@@ -839,6 +843,7 @@ Thank you!
 - Pippu - Bauble Quest
 - Pixel Descent
 - Pixel Skater Dude: **RUNNING**
+- Pixel Wheels: **RUNNING**
 - Pizza Tower: **RUNNING**
 - Plague: **RUNNING**
 - Planet D4rk: **RUNNING**
@@ -955,6 +960,7 @@ Thank you!
 - SAD GOD
 - Salvagette: **RUNNING**
 - Samurai Brohers: **RUNNING**
+- Sandtrix: **RUNNING**
 - Santa's Surprise: **RUNNING**
 - SATAN LOVES CAKE: **RUNNING**
 - Satryn: **RUNNING**
@@ -1150,6 +1156,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Night Shift: **RUNNING**
 - The Red Strings Club
 - The Rush: **RUNNING**
+- The Sphinx of Time: **RUNNING**
 - The Starlit Escape: **RUNNING**
 - The Sun and Moon
 - The Treehouse Man
@@ -1225,6 +1232,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - VA-11 Hall-A: Cyberpunk Bartender Action: **RUNNING**
 - VCMI - Heroes of Might and Magic III
 - Vampire Garden: **RUNNING**
+- Vampire's Best Friend: **RUNNING**
 - VanillaRA: **RUNNING**
 - VanillaTD: **RUNNING**
 - Vdrift: **RUNNING**
@@ -1280,6 +1288,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Xoo: Xeno Xafari: **RUNNING**
 - XRoar: **RUNNING**
 - Xye: **RUNNING**
+- X-YZE: **RUNNING**
 
 ### == Y ==
 - Yar's Revenge: **RUNNING**
