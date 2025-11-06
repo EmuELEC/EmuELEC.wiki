@@ -49,7 +49,8 @@
 * [Portmaster games list for Emuelec](https://github.com/EmuELEC/EmuELEC/wiki/List-of-Ports-running-on-EmuElec-(work-in-progress))
 
 # Other
-* [Wiimote Lightgun Guide](Wiimote-Lightgun-Guide)
+* [Wiimote Lightgun Guide for Dolphin Bar](Wiimote-Lightgun-Guide)
+* [Wiimote Lightgun Guide for normal IR sensorbars](Wiimote-Lightgun-with-normal-IR-sensorbar)
 * [HotKeys Odroid Go / GameForce](https://github.com/EmuELEC/EmuELEC/wiki/HotKeys-for-Odroid-Go-Advance,-Odroid-Go-Super-and-GameForce-Chi)
 * [FAQ](https://github.com/EmuELEC/EmuELEC/wiki/Common-Questions---FAQ)  
 * [Freely downloadable games](Freely-downloadable-games)
