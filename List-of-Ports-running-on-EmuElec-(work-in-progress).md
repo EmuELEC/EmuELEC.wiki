@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (04.11.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (09.11.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -11,6 +11,7 @@ Thank you!
 
 
 ### == 0-9 ==
+- 100 Lil Jumps: **RUNNING**
 - 2048: **RUNNING**
 - 6 Feet Under: **RUNNING**
 
@@ -108,6 +109,7 @@ Thank you!
 - Blazing Beaks
 - Bleed: **RUNNING**
 - Bleed 2: **RUNNING**
+- Bleu Bayou: **RUNNING**
 - Blob Wars: Metal Blob Solid: **RUNNING**
 - Blobby Volley 2: **RUNNING**
 - Bloboats: **RUNNING**
@@ -663,6 +665,7 @@ Thank you!
 - Mari0 AE: **RUNNING**
 - Maskless: **RUNNING**
 - Matchstick Elegy: **RUNNING**
+- Maou's Crucible
 - Max Downforce: **RUNNING**
 - Maximilien Adventure: **RUNNING**
 - Max Payne
@@ -801,6 +804,7 @@ Thank you!
 - Orthodon: **RUNNING**
 - Osana's Revenge: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus
 - Osmos: **RUNNING**
+- Ot
 - Otto Matic: **RUNNING**
 - Otto's Tennis game: **RUNNING**
 - Out of Ammo: **RUNNING**
@@ -1109,6 +1113,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Swapwood Quest R: **RUNNING**
 - Switchfin: **RUNNING**
 - SwordBounce
+- Sword of Jade: **RUNNING**
 
 
 ### == T ==
