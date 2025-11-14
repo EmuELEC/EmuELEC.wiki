@@ -6,13 +6,13 @@ Here are the necessary steps:
 
 2. Go directly to EMUELEC SETTINGS --> GAMEPAD CONFIG --> CONNECT WIIMOTE(S)
 
-3. Put your Wiimote in pairing mode and press OK, the system will scan for the Wiimote. HOLD the buttons. If the LEDs stop blinking while scanning, hold them again until the wiimote is found. This can take multiple tries, be patient. In the end, a window will pop up: Wiimote successfully connected. Press okay. Do not configure the WIIMOTE inside the controller configuration inside ES.
+3. Put your Wiimote in pairing mode and press OK, the system will scan for the Wiimote. HOLD the buttons. If the LEDs stop blinking while scanning, hold them again until the wiimote is found. This can take multiple tries, be patient. In the end, a window will pop up: Wiimote successfully connected. Press okay. Do not configure the Wiimote with the controller configuration inside ES.
 
 4. Assign P2'S CONTROLLER in "CONTROLLER AND BLUETOOTH SETTINGS" to NINTENDO WII REMOTE
 
 5. Power on your sensor bar (must be situated on top on your TV) or light the candle
 
-6. Go to EMUELEC SETTINGS --> GAMEPAD CONFIG --> ACTIVATE WIIMOTE WITH IR SENSORBAR. 
+6. Go to EMUELEC SETTINGS --> GAMEPAD CONFIG --> ACTIVATE WIIMOTE WITH IR SENSORBAR. If it is activated, it will create a background process that is creates a virtual mouse called "Wiimote IR"
 
 ### Using the wiimote as a lightgun in retroarch (Example: BATTLE CLASH for SNES)
 
