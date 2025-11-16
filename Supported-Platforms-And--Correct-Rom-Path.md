@@ -49,7 +49,6 @@ MegaDuck|megaduck|sameduck|megaduck|.7z .bin .zip
 Milton Bradley Vectrex|vectrex|vecx|vectrex|.7z .bin .gam .vec .zip
 MSX|msx|bluemsx (default), fmsx|msx|.7z .cas .dsk .m3u .mx1 .mx2 .rom .zip
 MSX2|msx|bluemsx (default), fmsx|msx2|.7z .cas .dsk .m3u .mx1 .mx2 .rom .zip
-Near's Super Nintendo MSU1|snes|snes9x (default), mednafen_supafaust, mesen-s|snesmsu1|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
 NEC PC-9800|pc98|np2kai (default), nekop2|pc98|.2hd .88d .98d .d88 .d98 .dup .fdd .fdi .hdd .hdi .hdm .hdn .nhd .tfd .thd .xdf .zip
 NEC PC-Engine|pcengine|mednafen_pce_fast (default), mednafen_supergrafx|pcengine|.7z .bin .pce .zip
 NEC PC-Engine CD|pcenginecd|mednafen_pce_fast (default), mednafen_supergrafx|pcenginecd|.7z .bin .ccd .chd .cue .img .iso .pce .zip
@@ -69,7 +68,6 @@ Nintendo Game Boy Color|gbc|gambatte (default), gearboy, mesen-s***, mgba, sameb
 Nintendo GameCube|gc|dolphin|gamecube|.ciso .gcm .gcz .iso .rvz .wbfs
 Nintendo Super Famicom|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010, mednafen_supafaust|sfc|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
 Nintendo Super Nintendo|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010, mednafen_supafaust|snes|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
-Nintendo Super Nintendo Hacks|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010, mednafen_supafaust|snesh|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
 Nintendo Virtual Boy|virtualboy|mednafen_vb|virtualboy|.7z .vb .zip
 Nintendo Wii|wii|dolphin|wii|.ciso .gcm .gcz .iso .rvz .wad .wbfs
 OpenBOR|openbor|OPENBOR (default), OpenBORff|openbor|.pak
@@ -133,8 +131,8 @@ To install PortMaster Scroll to the Setup Scripts, select "Install PortMaster" a
 Capcom PlaySystem 1|arcade|fbneo (default), AdvanceMame, mame2003_plus, mame2010, fbalpha2012, FbneoSA|cps1|.7z .zip
 Capcom PlaySystem 2|arcade|fbneo (default), AdvanceMame, mame2003_plus, mame2010, fbalpha2012, FbneoSA|cps2|.7z .zip
 Capcom PlaySystem 3|arcade|fbneo (default), AdvanceMame, mame2003_plus, mame2010, fbalpha2012, FbneoSA|cps3|.7z .zip
-Near's Super Nintendo MSU1|snes|snes9x|snesmsu1|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
-Nintendo Entertainment System Hacks|nes|nestopia (default), fceumm, fceumm_mod, mesen|nesh|.7z .nes .nesm .unf .unif .zip
+Near's Super Nintendo MSU1|snes|snes9x (default), mednafen_supafaust, mesen-s|snesmsu1|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
+Nintendo Super Nintendo Hacks|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010, mednafen_supafaust|snesh|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
 Nintendo Game Boy Advance hacks|gba|mgba (default), gpsp, vbam, vba_next|gbah|.7z .gba .zip
 Nintendo Game Boy Color Hacks|gbc|gambatte (default), gearboy, mesen-s***, mgba, sameboy, tgbdual, vbam, vba_next|gbch|.7z .gb .gbc .zip
 Nintendo Game Boy Hacks|gb|gambatte (default), gearboy, mesen-s***, mgba, sameboy, tgbdual, vbam, vba_next|gbh|.7z .gb .zip
