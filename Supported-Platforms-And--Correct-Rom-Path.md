@@ -85,7 +85,7 @@ Sega 32X|sega32x|picodrive|sega32x|.32x .32X .7z .bin .md .smd .zip
 Sega CD|segacd|genesis_plus_gx (default), picodrive|segacd|.7z .chd .cue .m3u .iso .zip
 Sega Dreamcast|dreamcast|flycast (default), flycastsa, flycast_32b|dreamcast|.7z .chd .cdi .gdi .m3u .zip
 Sega Game Gear|gamegear|gearsystem (default), genesis_plus_gx, picodrive|gamegear|.7z .bin .gg .zip
-Sega Genesis|genesis|genesis_plus_gx (default), genesis_plus_gx_wide, picodrive|genesis|.68k .7z .bin .gen .md .sg .sgd .smd .zip
+Sega Genesis|genesis|genesis_plus_gx (default), genesis_plus_gx_wide, genesis_plus_gx_cart_special, picodrive|genesis|.68k .7z .bin .gen .md .sg .sgd .smd .zip
 Sega Master System|mastersystem|gearsystem (default), genesis_plus_gx, picodrive|mastersystem|.7z .bin .sms .zip
 Sega Mega Drive|megadrive|genesis_plus_gx (default), genesis_plus_gx_wide, picodrive|megadrive|.68k .7z .bin .gen .md .sg .sgd .smd .zip
 Sega Naomi|naomi|flycast (default), flycastsa, flycast_32b|naomi|.7z .bin .dat .lst .zip
