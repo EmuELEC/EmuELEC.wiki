@@ -1,4 +1,4 @@
-# This list is up to date as of the latest release (v4.7),  if you have any questions please use Discord to ask for help.
+# This list is up to date as of the latest release (v4.8),  if you have any questions please use Discord to ask for help.
 
 
 Note that because of lack of time, not all of these platforms have been thoroughly tested, help is always appreciated if you want to test them and report back!
@@ -11,6 +11,7 @@ You will also find the correct extensions, almost all cores support .zip and .7z
 |--|-|-|--|---|
 Amstrad CPC|amstradcpc|cap32|amstradcpc|.7z .cdt .dsk .m3u .sna .tap .voc .zip
 Amstrad GX4000|amstradgx4000|cap32|amstradgx4000|.cdt .cpr .dsk .m3u .sna .tap .voc .zip
+Apple 2|apple2|mame|apple|.cmd
 Arcade|arcade|mame2003_plus (default), AdvanceMame, mame2010, mame2016, fbalpha2012, fbneo, FbneoSA|arcade|.7z .cmd .zip
 Arcade MAME|arcade|mame2003_plus (default), AdvanceMame, mame2010, mame2016, fbalpha2012, fbneo, FbneoSA|mame|.7z .cmd .zip
 Atari 2600|atari2600|Stella (default), STELLASA|atari2600|.7z .a26 .bin .zip 
@@ -23,6 +24,7 @@ Atari ST|atarist|hatari (default), HATARISA|atarist|.7z .dim .ipf .m3u .msa .st 
 Atomiswave|atomiswave|flycast (default), flycastsa, flycast_32b|atomiswave|.7z .bin .dat .lst .zip
 Bandai Wonderswan|wonderswan|mednafen_wswan|wonderswan|.7z .ws .zip
 Bandai Wonderswan Color|wonderswancolor|mednafen_wswan|wonderswancolor|.7z .wsc .zip
+BK Electronika|bk|bk|bk|.bin .zip
 ColecoVision|colecovision|bluemsx (default), gearcoleco|coleco|.7z .bin .col .rom .zip
 Commodore 128|c128|vice_x128|c128|.7z .crt .d64 .g64 .m3u .prg .t64 .x64 .zip
 Commodore 64|c64|vice_x64 (default), vice_x64sc|c64|.7z .crt .d64 .m3u .prg .t64 .tap .zip
@@ -37,6 +39,7 @@ EasyRPG|easyrpg|easyrpg|easyrpg|.ldb
 Final Burn Neo|arcade|fbneo (default), fbalpha2012, FbneoSA, mame2003_plus|fbneo|.7z .zip
 Fujitsu FM-Towns|fmtmarty|multiemu***|fmtownsux|.cmd
 Gamemaker Loader|gmloader|gmloader|gmloader|.apk .zip
+ikemen|ikemen|ikemen|ikemen|.exe .ikemen .pc
 Java Games|freej2me|freej2me|freej2me|.jar
 Karaoke|karaoke|pocketcdg|karaoke|.cdg
 Magnavox Odyssey 2|odyssey2|o2em|odyssey|.7z .bin .zip
@@ -74,6 +77,7 @@ Phillips CDI|cdi|same_cdi|cdi|.chd .iso
 PICO-8 fantasy console|pico8|Pico-8 (default), fake08|pico-8|.p8 .png
 Pokemon Mini|pokemini|pokemini|pokemini|.7z .min .zip
 PolyGame Master|pgm2|multiemu***|pgm2|.zip
+Satellaview|snes|snes9x (default), mesen-s|satellaview|.st .fig .bs .smc .sfc .zip .7z
 ScummVM|pc|SCUMMVMSA (default), scummvm|scummvm|.scummvm
 Sega 32X|sega32x|picodrive|sega32x|.32x .32X .7z .bin .md .smd .zip
 Sega CD|segacd|genesis_plus_gx (default), picodrive|segacd|.7z .chd .cue .m3u .iso .zip
@@ -98,6 +102,7 @@ Solarus|solarus|solarus|solarus|.solarus
 Sony Playstation|psx|pcsx_rearmed_32b (default), duckstation, pcsx_rearmed, swanstation|psx|.7z .bin .cbn .ccd .chd .cue .img .m3u .mdf .pbp .toc .zip
 Sony Playstation Portable|psp|PPSSPPSDL* (default). Ppsspp|psp|.cso .iso .pbp
 Sony Playstation Portable Minis|psp|PPSSPPSDL* (default). Ppsspp|pspminis|.cso .iso .pbp
+SuFami Turbo|snes|snes9x (default), mesen-s|sufami|.st .fig .bs .smc .sfc .zip .7z
 Supervision|supervision|potator|supervision|.7z .bin .sv .zip
 TIC-80|tic-80|tic80|tic-80|.tic
 uzebox|uzebox|uzem|uzebox|.hex .uze
