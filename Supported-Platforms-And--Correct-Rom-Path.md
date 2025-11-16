@@ -75,7 +75,7 @@ Nintendo Wii|wii|dolphin|wii|.ciso .gcm .gcz .iso .rvz .wad .wbfs
 OpenBOR|openbor|OPENBOR (default), OpenBORff|openbor|.pak
 Panasonic 3DO|3do|opera|3do|.7z .bin .chd .cue .iso .zip
 Philips VideoPac|videopac|o2em|videopac|.bin .zip
-Phillips CDI|cdi|same_cdi|cdi|.chd .iso
+Phillips CDI|cdi|same_cdi|cdi|.chd .iso .cue
 PICO-8 fantasy console|pico8|Pico-8 (default), fake08|pico-8|.p8 .png
 Pokemon Mini|pokemini|pokemini|pokemini|.7z .min .zip
 PolyGame Master|pgm2|mame|pgm2|.zip
@@ -153,6 +153,8 @@ Some platforms need bios files, these should go in /storage/roms/bios
 **WHAT DOESN'T RUN (maybe never will, but hopeful?)**
 * PS2
 * PS3
+* PS4
+* PS5
 * 3DS
 * XBOX (any)
 * ANYTHING NEWER
