@@ -38,22 +38,23 @@ DOS x86|pc|dosbox_pure (default), DOSBOXSDL2, dosbox_svn|pc|.bat .com .exe .sh .
 EasyRPG|easyrpg|easyrpg|easyrpg|.ldb
 Final Burn Neo|arcade|fbneo (default), fbalpha2012, FbneoSA, mame2003_plus|fbneo|.7z .zip
 Fujitsu FM-Towns|fmtmarty|multiemu***|fmtownsux|.cmd
-Gamemaker Loader|gmloader|gmloader|gmloader|.apk .zip
+Gamemaker Loader|gmloader|gmloader|ports/gmloader|.apk .zip
 ikemen|ikemen|ikemen|ikemen|.exe .ikemen .pc
 Java Games|freej2me|freej2me|freej2me|.jar
 Karaoke|karaoke|pocketcdg|karaoke|.cdg
-Magnavox Odyssey 2|odyssey2|o2em|odyssey|.7z .bin .zip
+Magnavox Odyssey 2|odyssey2|o2em|odyssey2|.7z .bin .zip
 Mattel Intellivision|intellivision|freeintv (default), jzintv|intellivision|.7z .bin .int .rom .zip
 Media Player|mplayer|ffplay, mpv|mplayer|.avi .m3u .mkv .mp4 .mov .mpg .sh .twi .wmv .ytb .mp3 .wav .ogg .flac .pls .ogv .3g2 .3gp .flv .ogv .ac3  .webm .aiff .wma .opus .dts .hevc .rm .swf
 MegaDuck|megaduck|sameduck|megaduck|.7z .bin .zip
 Milton Bradley Vectrex|vectrex|vecx|vectrex|.7z .bin .gam .vec .zip
 MSX|msx|bluemsx (default), fmsx|msx|.7z .cas .dsk .m3u .mx1 .mx2 .rom .zip
 MSX2|msx|bluemsx (default), fmsx|msx2|.7z .cas .dsk .m3u .mx1 .mx2 .rom .zip
+Near's Super Nintendo MSU1|snes|snes9x (default), mednafen_supafaust, mesen-s|snesmsu1|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
 NEC PC-9800|pc98|np2kai (default), nekop2|pc98|.2hd .88d .98d .d88 .d98 .dup .fdd .fdi .hdd .hdi .hdm .hdn .nhd .tfd .thd .xdf .zip
 NEC PC-Engine|pcengine|mednafen_pce_fast (default), mednafen_supergrafx|pcengine|.7z .bin .pce .zip
 NEC PC-Engine CD|pcenginecd|mednafen_pce_fast (default), mednafen_supergrafx|pcenginecd|.7z .bin .ccd .chd .cue .img .iso .pce .zip
 NEC PC-FX|pcfx|mednafen_pcfx|pcfx|.ccd .chd .cue .toc .zip
-NEC Super Grafx|supergrafx|mednafen_supergrafx (default), mednafen_pce_fast|sgfx|.7z .ccd .chd .cue .pce .sgx .zip
+NEC Super Grafx|supergrafx|mednafen_supergrafx (default), mednafen_pce_fast|supergrafx|.7z .ccd .chd .cue .pce .sgx .zip
 NEC TurboGrafx 16|pcengine|mednafen_pce_fast (default), mednafen_supergrafx|tg16|.7z .bin .pce .zip
 NEC TurboGrafx 16-CD|pcenginecd|mednafen_pce_fast (default), mednafen_supergrafx|tg16cd|.7z .bin .ccd .chd .cue .img .iso .pce .zip
 Nintendo 64|n64|mupen64plus_next (default), glide64mk2, mupen64plus_32b, mupen64plus_next_alt, parallel_n64_32b, rice|n64|.7z .n64 .v64 .z64 .zip
@@ -66,8 +67,9 @@ Nintendo Game Boy|gb|gambatte (default), gearboy, mesen-s***, mgba, sameboy, tgb
 Nintendo Game Boy Advance|gba|mgba (default), gpsp, vbam, vba_next|gba|.7z .gba .zip
 Nintendo Game Boy Color|gbc|gambatte (default), gearboy, mesen-s***, mgba, sameboy, tgbdual, vbam, vba_next|gbc|.7z .gb .gbc .zip
 Nintendo GameCube|gc|dolphin|gamecube|.ciso .gcm .gcz .iso .rvz .wbfs
-Nintendo Super Famicom|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010|sfc|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
-Nintendo Super Nintendo|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010|snes|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
+Nintendo Super Famicom|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010, mednafen_supafaust|sfc|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
+Nintendo Super Nintendo|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010, mednafen_supafaust|snes|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
+Nintendo Super Nintendo Hacks|snes|snes9x (default), mesen-s***, snes9x2002, snes9x2005_plus, snes9x2010, mednafen_supafaust|snesh|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
 Nintendo Virtual Boy|virtualboy|mednafen_vb|virtualboy|.7z .vb .zip
 Nintendo Wii|wii|dolphin|wii|.ciso .gcm .gcz .iso .rvz .wad .wbfs
 OpenBOR|openbor|OPENBOR (default), OpenBORff|openbor|.pak
