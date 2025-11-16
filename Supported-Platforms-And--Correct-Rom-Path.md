@@ -12,14 +12,14 @@ You will also find the correct extensions, almost all cores support .zip and .7z
 Amstrad CPC|amstradcpc|cap32|amstradcpc|.7z .cdt .dsk .m3u .sna .tap .voc .zip
 Amstrad GX4000|amstradgx4000|cap32|amstradgx4000|.cdt .cpr .dsk .m3u .sna .tap .voc .zip
 Apple 2|apple2|mame|apple|.cmd
-Arcade|arcade|mame2003_plus (default), AdvanceMame, mame2010, mame2016, fbalpha2012, fbneo, FbneoSA|arcade|.7z .cmd .zip
-Arcade MAME|arcade|mame2003_plus (default), AdvanceMame, mame2010, mame2016, fbalpha2012, fbneo, FbneoSA|mame|.7z .cmd .zip
-Atari 2600|atari2600|Stella (default), STELLASA|atari2600|.7z .a26 .bin .zip 
+Arcade|arcade|mame2003_plus (default), AdvanceMame, mame2010, fbalpha2012, fbneo, FbneoSA|arcade|.7z .cmd .zip
+Arcade MAME|arcade|mame2003_plus (default), AdvanceMame, mame2010, fbalpha2012, fbneo, FbneoSA|mame|.7z .cmd .zip
+Atari 2600|atari2600|STELLASA (default), Stella|atari2600|.7z .a26 .bin .zip 
 Atari 5200|atari5200|a5200 (default), atari800|atari5200|.7z .a52 .atr .atx .bin .cas .cdm .rom .xex .xfd .zip
 Atari 7800|atari7800|prosystem|atari7800|.7z .a78 .bin .zip
 Atari 800|atari800|atari800|atari800|.7z .a52 .atr .atx .bin .cas .cdm .rom .xex .xfd .zip
 Atari Jaguar|atarijaguar|virtualjaguar***|atarijaguar|.j64 .jag .zip
-Atari Lynx|atarilynx|handy (default), mednafen_lynx|atarilynx|.7z .lnx .zip
+Atari Lynx|atarilynx|handy (default), mednafen_lynx, gearlynx|atarilynx|.7z .lnx .zip
 Atari ST|atarist|hatari (default), HATARISA|atarist|.7z .dim .ipf .m3u .msa .st .stx .zip
 Atomiswave|atomiswave|flycast (default), flycastsa, flycast_32b|atomiswave|.7z .bin .dat .lst .zip
 Bandai Wonderswan|wonderswan|mednafen_wswan|wonderswan|.7z .ws .zip
@@ -28,8 +28,8 @@ BK Electronika|bk|bk|bk|.bin .zip
 ColecoVision|colecovision|bluemsx (default), gearcoleco|coleco|.7z .bin .col .rom .zip
 Commodore 128|c128|vice_x128|c128|.7z .crt .d64 .g64 .m3u .prg .t64 .x64 .zip
 Commodore 64|c64|vice_x64 (default), vice_x64sc|c64|.7z .crt .d64 .m3u .prg .t64 .tap .zip
-Commodore Amiga|amiga|AMIBERRY* (default), puae, uae4arm_32b|amiga|.adf .adz .dms .hdf .ipf .lha .m3u .uae .zip
-Commodore Amiga CD 32|amigacd32|AMIBERRY* (default), puae, uae4arm_32b|amigacd32|.cue .hdf .iso .lha .zip
+Commodore Amiga|amiga|puae (default), AMIBERRY, AMIBERRY-LITE, puae2021, uae4arm_32b|amiga|.adf .adz .dms .hdf .ipf .lha .m3u .uae .zip
+Commodore Amiga CD 32|amigacd32|puae (default), AMIBERRY, AMIBERRY-LITE, puae2021, uae4arm_32b|amigacd32|.cue .hdf .iso .lha .zip
 Commodore Plus4|c16|vice_xplus4|c16|.d64 .g64 .t64 .x64 .zip
 Commodore Vic 20|vic20|vice_xvic|vic20|.d64 .g64 .t64 .x64 .zip
 Daphne|daphne|HYPSEUS (default), daphne|daphne|.daphne
@@ -37,7 +37,7 @@ Doom|pc|chocolate-doom (default), lzdoom, prboom|ports/doom|.doom .iwad .pwad .w
 DOS x86|pc|dosbox_pure (default), DOSBOXSDL2, dosbox_svn|pc|.bat .com .exe .sh .zip .dosz
 EasyRPG|easyrpg|easyrpg|easyrpg|.ldb
 Final Burn Neo|arcade|fbneo (default), fbalpha2012, FbneoSA, mame2003_plus|fbneo|.7z .zip
-Fujitsu FM-Towns|fmtmarty|multiemu***|fmtownsux|.cmd
+Fujitsu FM-Towns|fmtmarty|mame|fmtownsux|.cmd
 Gamemaker Loader|gmloader|gmloader|ports/gmloader|.apk .zip
 ikemen|ikemen|ikemen|ikemen|.exe .ikemen .pc
 Java Games|freej2me|freej2me|freej2me|.jar
@@ -78,7 +78,7 @@ Philips VideoPac|videopac|o2em|videopac|.bin .zip
 Phillips CDI|cdi|same_cdi|cdi|.chd .iso
 PICO-8 fantasy console|pico8|Pico-8 (default), fake08|pico-8|.p8 .png
 Pokemon Mini|pokemini|pokemini|pokemini|.7z .min .zip
-PolyGame Master|pgm2|multiemu***|pgm2|.zip
+PolyGame Master|pgm2|mame|pgm2|.zip
 Satellaview|snes|snes9x (default), mesen-s|satellaview|.st .fig .bs .smc .sfc .zip .7z
 ScummVM|pc|SCUMMVMSA (default), scummvm|scummvm|.scummvm
 Sega 32X|sega32x|picodrive|sega32x|.32x .32X .7z .bin .md .smd .zip
@@ -89,7 +89,7 @@ Sega Genesis|genesis|genesis_plus_gx (default), genesis_plus_gx_wide, picodrive|
 Sega Master System|mastersystem|gearsystem (default), genesis_plus_gx, picodrive|mastersystem|.7z .bin .sms .zip
 Sega Mega Drive|megadrive|genesis_plus_gx (default), genesis_plus_gx_wide, picodrive|megadrive|.68k .7z .bin .gen .md .sg .sgd .smd .zip
 Sega Naomi|naomi|flycast (default), flycastsa, flycast_32b|naomi|.7z .bin .dat .lst .zip
-Sega Saturn**|saturn|yabasanshiroSA (default), yabasanshiro|saturn|.bin .chd .cue .iso .mds .zip
+Sega Saturn**|saturn|yabasanshiroSA1_5 (default), yabasanshiroSA, yabasanshiro, mednafen_saturn|saturn|.bin .chd .cue .iso .mds .zip
 Sega SC-3000|sc-3000|bluemsx|sc-3000|.7z .bin .sg .zip
 Sega SG-1000|sg-1000|gearsystem (default), genesis_plus_gx, picodrive|sg-1000|.7z .bin .sg .zip
 Sharp X1|x1|x1|x1|.2d .2hd .7z .88d .cmd .d88 .dup .dx1 .hdm .tap .tfd .xdf .zip
@@ -167,9 +167,9 @@ VVVVVV|VVVVVV|ports/VVVVVV|Info
 
 | Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
 |--|-|-|--|---|
-Capcom PlaySystem 1|arcade|fbneo (default), AdvanceMame, mame2003_plus, mame2010, mame2016, fbalpha2012, FbneoSA|cps1|.7z .zip
-Capcom PlaySystem 2|arcade|fbneo (default), AdvanceMame, mame2003_plus, mame2010, mame2016, fbalpha2012, FbneoSA|cps2|.7z .zip
-Capcom PlaySystem 3|arcade|fbneo (default), AdvanceMame, mame2003_plus, mame2010, mame2016, fbalpha2012, FbneoSA|cps3|.7z .zip
+Capcom PlaySystem 1|arcade|fbneo (default), AdvanceMame, mame2003_plus, mame2010, fbalpha2012, FbneoSA|cps1|.7z .zip
+Capcom PlaySystem 2|arcade|fbneo (default), AdvanceMame, mame2003_plus, mame2010, fbalpha2012, FbneoSA|cps2|.7z .zip
+Capcom PlaySystem 3|arcade|fbneo (default), AdvanceMame, mame2003_plus, mame2010, fbalpha2012, FbneoSA|cps3|.7z .zip
 Near's Super Nintendo MSU1|snes|snes9x|snesmsu1|.7z .bs .bsx .dx2 .fig .gd3 .gd7 .sfc .smc .st .swc .zip
 Nintendo Entertainment System Hacks|nes|nestopia (default), fceumm, fceumm_mod, mesen|nesh|.7z .nes .nesm .unf .unif .zip
 Nintendo Game Boy Advance hacks|gba|mgba (default), gpsp, vbam, vba_next|gbah|.7z .gba .zip
