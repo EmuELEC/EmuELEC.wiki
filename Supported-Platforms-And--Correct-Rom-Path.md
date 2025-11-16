@@ -112,54 +112,15 @@ Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
 
 
 
-## PORTS (WIP)
+## PORTS 
 
-| Full Name |  Core/Emu  | ROM Path  |  Setup Info | 
-|--|-|--|---|
-2048|2048|N/A|Ready to play
-Abuse|abuse|N/A|Ready to play
-Bermuda Syndrome|bermuda|ports/bermuda|Info
-Blake Stone|bstone|ports/bstone/aog|Info
-Blake Stone Planet Strike|bstone|ports/bstone/ps|Info
-Bomberman (Mr. Boom)|mrboom|N/A|Ready to play
-C-Dogs (Cdogs-sdl)|cdogs-sdl|ports/cdogs-sdl|Can be downloaded – 1.5.0 (35MB)
-Cave Story|nxengine|ports/CaveStory|Info
-Celeste|mono|ports/celeste|Info
-Celeste Classic|ccleste|N/A|Ready to play
-Commander Keen|commander-genius|ports/cgenius|Info
-Diablo|devilutionx|ports/diablo|Info
-Diablo Hellfire|devilutionx|ports/diablo|Info
-Dinothawr|dinothawr|ports/dinothawr|Info
-Doom|prboom|ports/doom|Info
-Doom 2|prboom|ports/doom2|Info
-Duke Nukem 2 (RigelEngine)|rigelengine|ports/rigelengine|Info
-Duke Nukem 3D|eduke|ports/eduke|Info
-Fallout|falloutce1|ports/falloutce1|Info
-Fallout 2|falloutce2|ports/falloutce2|Info
-Flashback|reminiscence|ports/reminiscence|Info
-Half-Life|xash3d|ports/half-life|Info
-Heart of Darkness|hodesdl|ports/hode|Info
-Heroes of Might and Magic II|fheroes2|ports/fheroes2|Demo can be downloaded (20 MB)-Info
-Hydra Castle Labyrinth|hydracastlelabyrinth|N/A|Ready to play
-Jazz Jackrabbit (OpenJazz)|OpenJazz****|ports/openjazz|Info
-Out Run (Cannonball)|cannonball|ports/cannonball|Info
-Portmaster|PortMaster-GUI|ports/|Can be downloaded
-Prince of Persia|sdlpop|N/A|Ready to play
-Quake|tyrquake|ports/quake/id1|Info
-Rick Dangerous|xrick|ports/xrick|Info
-Shovel Knight|box64/gl4es|ports/shovelknight|Info
-Sonic 1|sonic2013|ports/sonic1|Info
-Sonic 2|sonic2013|ports/sonic2|Info
-Sonic CD|soniccd|ports/soniccd|Info
-Sonic Mania|sonicmania|ports/sonicmania|Info
-Streets of Rage Remake (Sorr)|sorr|ports/sorr|Info
-Supermariowar|supermariowar|ports/smw/data|Can be downloaded – 2.0 (35MB)
-SuperTux|supertux|ports/supertux|Can be downloaded – 0.6.3 (200 MB)
-SuperTuxKart|supertuxkart|ports/supertuxkart|Can be downloaded – 1.4 (250 MB)
-TMNTSR|mono|ports/tmntsr|Info
-Turrican (Hurrican)|hurrican|ports/hurrican/data|Can be downloaded (95MB)
-Tyrian (OpenTyrian)|opentyrian|ports/opentyrian|Info
-VVVVVV|VVVVVV|ports/VVVVVV|Info
+All the preinstalled ports have been removed with EmuELEC 4.8.
+Ports were taking a lof of space on the system partition and added a lot to the main build time, with PortMaster now fully mature and working extremly well, we decide to use it instead, all the ports we had preinstalled are available in PortMaster.
+
+However one thing keep in mind is that all ports from PortMaster are intended for handheld devices, so EmuELEC on SBC's is not officially supported, worstcase_scenario has tested a lot of games running on a s905x2 SBC
+and installed directly from PortMaster: https://github.com/EmuELEC/EmuELEC/wiki/List-of-Ports-running-on-EmuElec-(work-in-progress)
+Just remember to follow their instructions. https://portmaster.games/ as some games require special steps.
+To install PortMaster Scroll to the Setup Scripts, select "Install PortMaster" and follow the instructions, after restarting ES, you should now see "Launch Portmaster" in the Ports section.
 
 
 ## COLLECTIONS
