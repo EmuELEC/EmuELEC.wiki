@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (09.11.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (18.11.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -20,6 +20,7 @@ Thank you!
 - A Meta Data Game: **RUNNING**
 - A Pond Beyond: **RUNNING**
 - A Story About Birds
+- A Thanksgiving Game
 - A Tower in the Forest: **RUNNING**
 - A7Xpg
 - Abe's Amazing Adventure: **RUNNING**
@@ -56,15 +57,18 @@ Thank you!
 - Antonball Classic: **RUNNING**
 - Apoc Runner: **RUNNING**
 - Apotris: **RUNNING**
-- Apple Rabble Dazzle
+- Apple Rabble Dazzle: 
+- April Dabble Dazzle **RUNNING** / If it is not there, you need to create an "assets" directory in /storage/roms/ports/aprildabbledazzle and copy the gamefiles into it. 
 - Apricots: **RUNNING**
 - Aquaria
 - AREA2048
 - Arengius: **RUNNING**
 - Arkovs Tower: **RUNNING**
 - Armagetron Advanced: **RUNNING**
+- Armor Stride
 - Arx
 - ASSAULT SHELL
+- Astronautilus
 - Asylum: **RUNNING**
 - Attack of the PETSCII Robots (OpenMSX): **RUNNING**
 - Atomic Automaton: **RUNNING**
@@ -80,6 +84,7 @@ Thank you!
 - Banana Duck: **RUNNING**
 - Bananaguy 2: **RUNNING**
 - Bananaguy Classic: **RUNNING**
+- Bar Hop: **RUNNING**
 - Barbarian: **RUNNING**
 - Battalion: **RUNNING**
 - Battle for Wesnoth: **RUNNING**
@@ -136,6 +141,7 @@ Thank you!
 - Bouncing Hero
 - Bowling Cross: **RUNNING**
 - BOX: Space Station
+- Brad Has A Pain: **RUNNING**
 - Braid: **RUNNING**
 - Brave Dog's Road: **RUNNING**
 - Breaker: **RUNNING**
@@ -152,6 +158,7 @@ Thank you!
 - Bunny's Flowers
 - Burger Space: **RUNNING**
 - Burst: **RUNNING**
+- Bushido Panda: **RUNNING**
 - Butterfly Soup: **RUNNING**
 - Bytepath: **RUNNING**
 - BZFlag: **RUNNING**
@@ -258,8 +265,9 @@ Thank you!
 - Dark Moon: **RUNNING**
 - Dark Sheep
 - Dave Dave Dave: **RUNNING**
-- Dave Gnukem
+- Dave Gnuke
 - Daydreamer: **RUNNING**
+- DAY OF DRIFT
 - Dead Ice Deluxe: **RUNNING**
 - Dead Knight
 - Death Ray Manta
@@ -464,6 +472,7 @@ Thank you!
 - Gravity Blocks: **RUNNING**
 - Gravity Circuit: **RUNNING**
 - Gravity Defied: **RUNNING**
+- Gravity Storm - First Mission: **RUNNING**
 - Graze Counter GM
 - Grelox: **RUNNING**
 - Griel's Quest for the Sangraal: **RUNNING**
@@ -669,6 +678,7 @@ Thank you!
 - Max Downforce: **RUNNING**
 - Maximilien Adventure: **RUNNING**
 - Max Payne
+- Mayhem Mail
 - Me and My Shadow: **RUNNING**
 - Meander Land: **RUNNING**
 - Medal of Honor: Allied Assault
@@ -798,6 +808,7 @@ Thank you!
 - OpenXcom Extended
 - Operation S.T.E.E.L
 - Operius: **RUNNING**
+- Operius DX: **RUNNING**
 - Oquonie: **RUNNING** / for fullscreen mode, edit the entry in oquonie.sh: $GPTOKEYB "uxnemu" -c "$GAMEDIR/oquonie.gptk" &
 ./uxnemu **-f** oquonie.rom
 - orbo: **RUNNING**
@@ -830,6 +841,7 @@ Thank you!
 - Path of Achra: **RUNNING**
 - PAUSED: **RUNNING**
 - Pekka Kana 2: **RUNNING**
+- Pengu Never Left
 - Penguin Command
 - Pepper Pengui: **RUNNING**
 - Perfect Dark: **RUNNING**
@@ -929,6 +941,7 @@ Thank you!
 - Residentvania: **RUNNING**
 - Resistor: **RUNNING**
 - Retro Time: **RUNNING**
+- Return
 - Return to Castle Wolfenstein: **RUNNING**
 - Revenge of the Titans 
 - Reverse Bros: **RUNNING**
@@ -1083,6 +1096,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Sunset Shaped: **RUNNING**
 - Sunset Witch Classic
 - SuperHaxagon: *RUNNING**
+- Super HelmKnight
 - Super Amazing Wagon Adventure
 - Super Cakeboy: **RUNNING**
 - Super Crate Box: **RUNNING**
@@ -1124,6 +1138,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Tamatool
 - Tamiku
 - Tantibus: **RUNNING**
+- Task Force Kampas
 - Techmaniac: **RUNNING**
 - Temple of Kashteki
 - Tempus locus: **RUNNING**
@@ -1138,6 +1153,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Curruption within
 - The Curse Of Issyos: **RUNNING**
 - The Dead Prince: **RUNNING**
+- The Death of Santa: **RUNNING**
 - The Final Boss
 - The Flayed Man: **RUNNING**
 - The founders of [redacted]: **RUNNING**
@@ -1235,6 +1251,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 
 ### == V ==
 - VA-11 Hall-A: Cyberpunk Bartender Action: **RUNNING**
+- Vacuous Sugar Quest: **RUNNING**
 - VCMI - Heroes of Might and Magic III
 - Vampire Garden: **RUNNING**
 - Vampire's Best Friend: **RUNNING**
