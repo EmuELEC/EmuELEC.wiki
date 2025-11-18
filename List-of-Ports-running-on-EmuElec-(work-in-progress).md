@@ -1,6 +1,6 @@
 This is an overview of all the ports that are currently (18.11.2025) available via Portmaster. 
 
-The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuElec (tested on an Amlogic s905x2 device with Emuelec v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
+The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device with Emuelec v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
 If you have any problems with a specific port, you can post your issues on the official PortMaster discord (https://discord.gg/JxYBp9HTAY), but be aware that Emuelec is NOT officially supported and all the ports are made for handhelds, so ask nicely and you might be helped nonetheless.
 
@@ -247,6 +247,7 @@ Thank you!
 - Crysalis
 - Crystal Breaker
 - Crystals of Amalgam: **RUNNING**
+- Cubosphere: **RUNNING**
 - Curse of the Arrow: **RUNNING**
 - Cursed Gem: **RUNNING**
 - Cursed Castilla (Maldita Castilla EX)
