@@ -1,6 +1,11 @@
 **This guide is to explain how to setup using Wiimotes (or Wii Remotes) for use with your Emuelec device.**
 **_Note: This was tested and working on a T95-Max/S905x3 so your results may vary if using a different device._**
 
+UPDATE:
+
+Here is a video that shows how to configure the wiimote with the dolphin bar on Emuelec 4.8: 
+https://youtu.be/KD_T41SBaCY
+
 ## **Setup**
 You will need the following devices to set up your lightgun:
 * Mayflash W010 Wireless Sensor Dolphinbar: https://www.amazon.com/Mayflash-W010-Wireless-Sensor-DolphinBar/dp/B00HZWEB74
@@ -10,6 +15,7 @@ _Note: Nunchuk attachment not necessary. You will need an additional Dolphinbar 
 * Optional: USB-Powered Hub is recommended especially if using controllers or multiple Dolphinbars
 * Optional: Keyboard, specifically for MAME games _Note: I used a USB keyboard but I believe a Bluetooth one is supported as well._
 * Optional: Wii gun cases for your Wiimotes for added flavor: https://www.amazon.com/s?k=wii+gun+controller&i=electronics&ref=nb_sb_noss_2 
+
 
 ## **Dolphinbar and Wiimote Configuration (Syncing)**
 1. Connect your Dolphinbar to a USB port on your device. Position the bar either at the top or bottom of your TV/monitor and set the TOP or BOTTOM switch at the back of the Dophinbar to the corresponding position it is in (I personally had success with BOTTOM with a 42" TV).
