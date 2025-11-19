@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (18.11.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (19.11.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device with Emuelec v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -102,6 +102,7 @@ Thank you!
 - Beyond a Total Loss
 - Billy Frontier: **RUNNING**
 - Binarystar Infinity
+- Binky's Trash Service
 - Biolab Disaster: **RUNNING**
 - Biomass: Growth: **RUNNING**
 - BIT.TRIP Presents... Runner2: Future Legend of Rhythm Alien
