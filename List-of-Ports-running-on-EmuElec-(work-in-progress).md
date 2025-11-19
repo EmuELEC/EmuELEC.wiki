@@ -76,6 +76,7 @@ Thank you!
 - Aurascope Demo: **RUNNING**
 - Axe Cop: **RUNNING**
 - Axiom Verge: **RUNNING**
+- Azimuth: **RUNNING**
 
 
 ### == B ==
@@ -991,6 +992,7 @@ Thank you!
 - SDLPoP
 - SDLZombies 
 - Secret Tea Garden: **RUNNING**
+- Self: **RUNNING**
 - Septuple: **RUNNING**
 - Serious Sam - The First Encounter
 - Serious Sam - The Second Encounter
@@ -1182,6 +1184,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Sphinx of Time: **RUNNING**
 - The Starlit Escape: **RUNNING**
 - The Sun and Moon
+- The Sword Witch's Apprentice: **RUNNING**
 - The Treehouse Man
 - The Void Rains Upon Her Heart
 - The Walking Vegetables
