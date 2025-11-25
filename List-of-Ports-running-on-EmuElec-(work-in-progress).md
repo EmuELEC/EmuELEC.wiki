@@ -49,6 +49,7 @@ Thank you!
 - Always Surrender
 - AM2R: **RUNNING**
 - Ambidextro 
+- Amoebax: **RUNNING** / You need to use the libmodplug.so.1 file from another port and copy it into the \libs.aarch64 folder (librespot is confirmed running)
 - Anarch
 - Angband: **RUNNING**
 - Annalynn
@@ -693,9 +694,11 @@ Thank you!
 - Megazeux: **RUNNING** // If the game runs only in a small window on your screen, change the entry "fullscreen_windowed = 1" in the "config.txt" file (inside the folder ports/megazeux) into "fullscreen = 1"
 - Mercenary Kings: **RUNNING**
 - Meritous: **RUNNING**
+- Merp in Merpworld: **RUNNING**
 - Metal Slug FB Fanthology
 - Metanet Hunter G4
 - MEZZER: **RUNNING**
+- MiceAmaze: **RUNNING**
 - Micro Platformer: **RUNNING**
 - Mighty Mike
 - Milk inside a bag of Milk inside a bag of Milk: **RUNNING**
@@ -786,6 +789,7 @@ Thank you!
 - Oddworld: Abes Exoddus: **RUNNING**
 - Of Mice and Moggies
 - OH MY GOD, look at this knight: **RUNNING**
+- OilWar: **RUNNING** / You need to copy the libmodplug.so.1 file from another port into the lib folder (librespot can be used)
 - OmegaBot
 - Omega Strike
 - Omelettes: **RUNNING**
@@ -1138,6 +1142,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Table Tanks: **RUNNING**
 - Tails Adventure Remake: **RUNNING**
 - Tailspin: **RUNNING**
+- Tales From The Other Side: **RUNNING**
 - Tamashii
 - Tamatool
 - Tamiku
@@ -1251,6 +1256,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Ungrateful Birds: No Good Deed: **RUNNING**
 - Unfathomable!: **RUNNING**
 - Unlikely: **RUNNING**
+- Upaon: A Snake's Journey
 - Upo
 - Ur-Quan Masters: **RUNNING**
 
