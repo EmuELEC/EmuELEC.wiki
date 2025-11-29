@@ -49,7 +49,7 @@ Thank you!
 - Always Surrender
 - AM2R: **RUNNING**
 - Ambidextro 
-- Amoebax: **RUNNING** / You need to use the libmodplug.so.1 file from another port and copy it into the \libs.aarch64 folder (librespot is confirmed running)
+- Amoebax: **RUNNING** / You need to use the libmodplug.so.1 file from another port and copy it into the \libs.aarch64 folder (librespot is confirmed running, get it from here: https://github.com/PortsMaster/PortMaster-New/blob/main/ports/librespot/librespot/libs/libmodplug.so.1)
 - Anarch
 - Angband: **RUNNING**
 - Annalynn
@@ -789,7 +789,7 @@ Thank you!
 - Oddworld: Abes Exoddus: **RUNNING**
 - Of Mice and Moggies
 - OH MY GOD, look at this knight: **RUNNING**
-- OilWar: **RUNNING** / You need to copy the libmodplug.so.1 file from another port into the lib folder (librespot can be used)
+- OilWar: **RUNNING** / You need to copy the libmodplug.so.1 file from another port into the lib folder (librespot can be used, get it from here: https://github.com/PortsMaster/PortMaster-New/blob/main/ports/librespot/librespot/libs/libmodplug.so.1)
 - OmegaBot
 - Omega Strike
 - Omelettes: **RUNNING**
