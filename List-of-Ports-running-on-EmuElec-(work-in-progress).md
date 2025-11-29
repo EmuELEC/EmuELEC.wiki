@@ -1299,7 +1299,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Wizard Orb: **RUNNING**
 - Wizardchase: **RUNNING**
 - Wizznic
-- Wolfenstein 3D
+- Wolfenstein 3D: **RUNNING** / You need to copy https://github.com/PortsMaster/PortMaster-New/blob/main/ports/librespot/librespot/libs/libmodplug.so.1 into the /storage/roms/ports/wolf3d/libs folder
 - Wordle SDL: **RUNNING**
 - Words With Freds: **RUNNING**
 - WORDSCOOP! With Gelato the Otter
