@@ -322,7 +322,7 @@ Thank you!
 - Doom 2D: *RUNNING**
 - Doom 3: **RUNNING**
 - Doom II RPG: **RUNNING** / If you experience a black screen with sound, modify the second last entry in the Doom II RPG.sh file to "./$BINARY -f", then start the game and change the video resolutions in Options to "fullscreen"
-- Doom Engines
+- Doom Engines: **RUNNING** / Download https://github.com/PortsMaster/PortMaster-New/blob/main/ports/librespot/librespot/libs/libmodplug.so.1 and put the libmodplug.so.1 file into /storage/roms/ports/doomengines/libs/lovelibs
 - Doom RPG
 - DoomRL: **RUNNING**
 - Doukutsu-rs: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
