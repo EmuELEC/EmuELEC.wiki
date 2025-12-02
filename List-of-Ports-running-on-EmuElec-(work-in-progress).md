@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (25.11.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (02.12.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device with Emuelec v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -1121,6 +1121,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Methane Brothers: **RUNNING**
 - Super Metroid (Redux Included): **RUNNING**
 - Super Mutant Alien Assault
+- Super Pentagon: **RUNNING**
 - Super Raft Boat Classic
 - Super Robot Ninja Girl: **RUNNING**
 - Super Skelemania
@@ -1256,6 +1257,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Ungrateful Birds: No Good Deed: **RUNNING**
 - Unfathomable!: **RUNNING**
 - Unlikely: **RUNNING**
+- Unwin: **RUNNING**
 - Upaon: A Snake's Journey
 - Upo
 - Ur-Quan Masters: **RUNNING**
