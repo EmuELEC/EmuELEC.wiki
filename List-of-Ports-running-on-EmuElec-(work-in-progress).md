@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (02.12.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (03.12.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device with Emuelec v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -334,6 +334,7 @@ Thank you!
 - Drift Survivor
 - Drilbert II Diggeredoo: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
 - Drink'n'Drive: **RUNNING**
+- Driven Out
 - DROID7
 - Duck Dodge: **RUNNING**
 - Ducklings Maze: **RUNNING**
@@ -1009,6 +1010,7 @@ Thank you!
 - Shattered Pixel Dungeon: **RUNNING**
 - Sheepo
 - Shell Out Showdown
+- Shin Fangame Tensei: **RUNNING**
 - Ship of Harkinian: **RUNNING**
 - Ship of Harkinian 2: **RUNNING**
 - Shippy: **RUNNING**
