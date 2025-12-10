@@ -9,7 +9,7 @@ Before you start, keep in mind this is a big project, so a lot of disk space is 
 21G	sources/
 63G	build.EmuELEC-Amlogic-ng.aarch64-4.2/
 ```
-So around 84GB is needed just for the sources and one project folder EmuELEC has 4 projects, so divide 63GB times 4 and that is you need to build all the projects. But remember this is not counting everything else that might be needed in your computer. 
+So around 84GB is needed just for the sources and one project folder EmuELEC has 4 projects, so multiply 63GB times 4 and that is you need to build all the projects. But remember this is not counting everything else that might be needed in your computer. 
 
 But for just the `toolchain` the space needed is about 25GB per project counting sources and the build folder
 
