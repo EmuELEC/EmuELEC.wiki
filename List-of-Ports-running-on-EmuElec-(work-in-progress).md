@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (03.12.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (12.12.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device with Emuelec v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -1019,6 +1019,7 @@ Thank you!
 - Shovel Knight Pocket Dungeon
 - Shovel Knight Treasure Trove: **RUNNING** / If you experience lag during gameplay, set NATIVE VIDEO to 800x600P60HZ inm extended game options
 - Shrubnaut: **RUNNING**
+- Side Scape: **RUNNING**
 - Siege of Osaka: **RUNNING**
 - Signus - The Artefact Wars: **RUNNING**
 - Simple Sokoban: **RUNNING**
@@ -1281,6 +1282,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - VitaSnake
 - VNDS Novel Reader: **RUNNING**
 - Vodovod
+- Voidbeat: **RUNNING**
 - Void Breach
 - Void Pyramid: **RUNNING**
 - Void Stranger
