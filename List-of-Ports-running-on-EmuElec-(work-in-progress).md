@@ -30,7 +30,7 @@ Thank you!
 - Abuse: **RUNNING**
 - Adventure Rush: **RUNNING**
 - Aerofoil: **RUNNING**
-- Aestheta
+- Aestheta: **RUNNING**
 - Afternoon Stalker: **RUNNING**
 - Air
 - Alchemy Quest: **RUNNING**
