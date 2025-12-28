@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (12.12.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (28.12.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device with Emuelec v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -69,6 +69,7 @@ Thank you!
 - Armor Stride
 - Arx
 - ASSAULT SHELL
+- asteroludi: **RUNNING**
 - Astronautilus
 - Asylum: **RUNNING**
 - Attack of the PETSCII Robots (OpenMSX): **RUNNING**
@@ -766,6 +767,7 @@ Thank you!
 - NiceChess: **RUNNING**
 - Nidhogg
 - Night Of El Chupacabra: **RUNNING**
+- Nightmare Frames: **RUNNING**
 - Nikwi Deluxe: **RUNNING**
 - NjAM
 - nKaruga: **RUNNING**
