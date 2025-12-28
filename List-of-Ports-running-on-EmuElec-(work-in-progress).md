@@ -738,6 +738,7 @@ Thank you!
 - Music Player Daemon: **RUNNING**
 - Must have been the wind: **RUNNING**
 - Mutant Tank Knights: **RUNNING**
+- My Big Sister
 - Mystik Belle
 - Mythos: **RUNNING**
 
@@ -1252,6 +1253,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Ultima VI
 - Ultimate Stunts: **RUNNING**
 - Ultimate Tapan Kaikki: **RUNNING**
+- ULTRA CORE DIVE
 - Unciv: **RUNNING**
 - Undergrave: **RUNNING**
 - Undertale Yellow: **RUNNING**
@@ -1293,6 +1295,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 ### == W ==
 - Waking Mars
 - Walthros: Renewal: **RUNNING**
+- Wargus
 - Watch Ducks Legacy: **RUNNING**
 - Waternet: **RUNNING**
 - Warzone 2100: **RUNNING**
