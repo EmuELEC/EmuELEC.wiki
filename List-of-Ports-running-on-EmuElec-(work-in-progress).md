@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (28.12.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (29.12.2025) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device with Emuelec v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -492,6 +492,7 @@ Thank you!
 - Gumgem
 - Gunroar: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Gunroar.sh" file (from "./$BINARY" to "./$BINARY -window")
 - GUNGUNGUN
+- GUN GODZ: **RUNNING**
 - Guns and Guns: **RUNNING**
 - Guns of Fury
 - Gyro Boss DX
@@ -961,6 +962,7 @@ Thank you!
 - Riddled Corpses
 - Rigel Engine: **RUNNING**
 - Riptale
+- Rise of the Penguins GB: **RUNNING**
 - Rise of the Triad: The Hunt begins: **RUNNING**
 - Risk of Rain (2013)
 - RITE
@@ -1009,6 +1011,7 @@ Thank you!
 - Shackle: **RUNNING**
 - Shadow Warrior: **RUNNING**
 - Shadow Wrangler: **RUNNING**
+- Shamogu: **RUNNING**
 - Shards of God: **RUNNING**
 - Shattered Pixel Dungeon: **RUNNING**
 - Sheepo
@@ -1176,6 +1179,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Friends of Ringo Ishikawa
 - The Happyhills Homicide: **RUNNING**
 - The Hordes: **RUNNING**
+- The Last Game: **RUNNING**
 - The Last Space Fighter: **RUNNING**
 - The Legend Of Lumina: **RUNNING** / If the game does not start, rename the "The-Legend-of-Lumina-linux.pck" file in the /gamedata into "patched-The-Legend-of-Lumina-linux.pck"
 - The Legend of Sword and Fairy
