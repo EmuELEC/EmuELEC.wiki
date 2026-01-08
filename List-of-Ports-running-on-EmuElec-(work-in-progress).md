@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (29.12.2025) available via Portmaster. 
+This is an overview of all the ports that are currently (08.01.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -331,6 +331,7 @@ Thank you!
 - Dr. Bloodshot: **RUNNING**
 - Dracula's Tower: **RUNNING**
 - Dragon vs Hunters
+- Dragon Dragon Fire Fire: **RUNNING**
 - dRally: **RUNNING**
 - Drift Survivor
 - Drilbert II Diggeredoo: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
@@ -512,6 +513,7 @@ Thank you!
 - Hammerwatch
 - Haque
 - Hargrave: **RUNNING**
+- Harmonist: **RUNNING**
 - Hatchwell
 - Haunted Lands Burial Grounds: **RUNNING**
 - Hawk Island: **RUNNING**
@@ -677,6 +679,7 @@ Thank you!
 - Mago
 - Maldita Castilla: **RUNNING**
 - Manic Miner: **RUNNING**
+- Marco's Treasure Quest: **RUNNING** / you need to rename the .sh file in order to run the game: from Marco's Treasure Quest.sh to MarcoTreasureQuest.sh)
 - Margot-Béatrice Adventure: **RUNNING**
 - Mari0 AE: **RUNNING**
 - Maskless: **RUNNING**
