@@ -1031,6 +1031,7 @@ Thank you!
 - Simple Sokoban: **RUNNING**
 - Simulation Theory: *RUNNING**
 - Simutrans: **RUNNING**
+- Skautfold: Shrouded in Sanity
 - Skeleton Boomerang
 - Skeleton Punchers
 - SkiFree
@@ -1236,6 +1237,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Tricky Keys 2: **RUNNING**
 - Tricky Keys: **RUNNING**
 - Trigger Rally: **RUNNING**
+- Triple Swap Tower
 - Triple Trouble: **RUNNING**
 - Trogdor Reburninated: **RUNNING**
 - Trolley Delayma: **RUNNING**
