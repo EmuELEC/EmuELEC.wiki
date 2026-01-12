@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (08.01.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (12.01.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -457,7 +457,7 @@ Thank you!
 - GemRB: **RUNNING**
 - Geometry Crash
 - Geometry Strike: **RUNNING**
-- Ghost Trap
+- Ghost Trap: **RUNNING**
 - Ghostris: **RUNNING**
 - Gigalomania: **RUNNING**
 - Gish: **RUNNING** - If you experience only a black screen with sound, open the file "config.txt" in "\ROMS\ports\freegish\conf\.freegish" and change the line "fullscreen=0" to "fullscreen=1"
