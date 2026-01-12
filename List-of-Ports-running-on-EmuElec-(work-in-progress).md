@@ -14,6 +14,7 @@ Thank you!
 - 100 Lil Jumps: **RUNNING**
 - 2048: **RUNNING**
 - 6 Feet Under: **RUNNING**
+- 8-BIT BUCCANEER: **RUNNING** 
 
 ### == A ==
 - A Key(s) Path: **RUNNING**
@@ -108,6 +109,7 @@ Thank you!
 - Binky's Trash Service
 - Biolab Disaster: **RUNNING**
 - Biomass: Growth: **RUNNING**
+- Biplanes Revival: **RUNNING**
 - BIT.TRIP Presents... Runner2: Future Legend of Rhythm Alien
 - Bitsybox: **RUNNING**
 - Blackout: **RUNNING**
@@ -455,6 +457,7 @@ Thank you!
 - GemRB: **RUNNING**
 - Geometry Crash
 - Geometry Strike: **RUNNING**
+- Ghost Trap
 - Ghostris: **RUNNING**
 - Gigalomania: **RUNNING**
 - Gish: **RUNNING** - If you experience only a black screen with sound, open the file "config.txt" in "\ROMS\ports\freegish\conf\.freegish" and change the line "fullscreen=0" to "fullscreen=1"
@@ -1332,6 +1335,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 
 ### == X ==
 - Xanthiom Zero
+- Xargon 1-3: **RUNNING**
 - Xeno Fighters R: **RUNNING**
 - Xenon Valkyrie: **RUNNING**
 - Xess: **RUNNING**
@@ -1348,6 +1352,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Yarntown: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus 
 - Yatka: **RUNNING**
 - Y E L L O W - J A C K E T: **RUNNING**
+- YKnytt: **RUNNING**
 - Yolk Heroes: A Long Tamago
 - You Died But a Necromancer Revived You
 - You Have 10 Seconds (2023)
