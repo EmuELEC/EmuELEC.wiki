@@ -1204,6 +1204,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Night Shift: **RUNNING**
 - The Red Strings Club
 - The Rush: **RUNNING**
+- The Simpsons : Hit and Run: **RUNNING**
 - The Sphinx of Time: **RUNNING**
 - The Starlit Escape: **RUNNING**
 - The Sun and Moon
