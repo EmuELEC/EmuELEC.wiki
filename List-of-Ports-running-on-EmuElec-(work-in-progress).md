@@ -63,6 +63,7 @@ Thank you!
 - April Dabble Dazzle **RUNNING** / If it is not there, you need to create an "assets" directory in /storage/roms/ports/aprildabbledazzle and copy the gamefiles into it. 
 - Apricots: **RUNNING**
 - Aquaria
+- Arco
 - AREA2048
 - Arengius: **RUNNING**
 - Arkovs Tower: **RUNNING**
@@ -1339,6 +1340,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Xargon 1-3: **RUNNING**
 - Xeno Fighters R: **RUNNING**
 - Xenon Valkyrie: **RUNNING**
+- Xenosensory
 - Xess: **RUNNING**
 - XGA: **RUNNING**
 - xkcd Hoverboard: **RUNNING**
