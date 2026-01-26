@@ -1,6 +1,6 @@
-This is an overview of all the ports that are currently (12.01.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (26.01.2026) available via Portmaster. 
 
-The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
+The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
 If you have any problems with a specific port, you can post your issues on the official PortMaster discord (https://discord.gg/JxYBp9HTAY), but be aware that EmuELEC is NOT officially supported and all the ports are made for handhelds, so ask nicely and you might will be helped nonetheless.
 
@@ -395,6 +395,7 @@ Thank you!
 - Fallout 2: **RUNNING** / Make sure that the original gamefiles are all lowercase
 - False Skies
 - Fares
+- Farm Keeper: **RUNNING**
 - Farmner: **RUNNING**
 - Fatebreak: **RUNNING**
 - Feather Park: **RUNNING**
@@ -1005,6 +1006,7 @@ Thank you!
 - Savant Ascent
 - Saving Princess: **RUNNING**
 - Scale the Skull Tower: **RUNNING**
+- Scavenger: **RUNNING**
 - SDL Bomber
 - SDL Sopwith: **RUNNING**
 - SDLPoP
@@ -1058,6 +1060,7 @@ Thank you!
 - SNKRX
 - Snowman Stack: **RUNNING**
 - Snowyland
+- Songo #5: **RUNNING**
 - Sokobos
 - Sokobrawn: **RUNNING**
 - SokoFrog
@@ -1116,6 +1119,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Strange Adventures in Infinite Space: **RUNNING**
 - Streets of Claus: **RUNNING**
 - Strikey Sisters
+- Stunt Car Racers: **RUNNING**
 - Submachine: Legacy
 - SuDokuL: **RUNNING**
 - Sulka: **RUNNING**
@@ -1242,6 +1246,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - TowerBag: **RUNNING**
 - TowerFall Ascension
 - Toziuha Night: Dracula's Revenge
+- Toziuha Night - Order of the Alchemists: **RUNNING**
 - Triangle Run: **RUNNING**
 - Tricky Keys 2: **RUNNING**
 - Tricky Keys: **RUNNING**
