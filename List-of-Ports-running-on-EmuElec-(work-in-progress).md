@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (26.01.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (28.01.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -680,6 +680,7 @@ Thank you!
 - Maccha's World: **RUNNING**
 - Maddening Euphoria
 - Madhouse: **RUNNING**
+- Mage Recall: **RUNNING**
 - Magic Vigilante: **RUNNING**
 - Magical Broom Extreme: **RUNNING**
 - Magnibox
@@ -1363,6 +1364,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Yatka: **RUNNING**
 - Y E L L O W - J A C K E T: **RUNNING**
 - YKnytt: **RUNNING**
+- Yugioh 2: **RUNNING**
 - Yolk Heroes: A Long Tamago
 - You Died But a Necromancer Revived You
 - You Have 10 Seconds (2023)
