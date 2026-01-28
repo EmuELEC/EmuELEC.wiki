@@ -617,6 +617,7 @@ Thank you!
 - Kleebuu Craves Fruit Salad: **RUNNING**
 - Klorets: **RUNNING**
 - Kobo Deluxe: **RUNNING**
+- Koboo: The Tree Spirit
 - Kobold Kastilla: **RUNNING**
 - KOReader: **RUNNING**
 - Kuklomenos: **RUNNING**
