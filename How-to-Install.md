@@ -60,7 +60,7 @@ Please copy your game ROM files and media for ports such as Doom, Quake, XRick e
 
 While s912 still works on v3.9 and lower, no support will be given, it is highly recommended to NOT use EmuELEC on s912. 
 
-# Current listing of dtbs in the device_trees folder
+# Current listing of dtbs in the device_trees folder (EmuELEC 4.8)
 
 * g12a_s905x2_2g.dtb
 * g12a_s905x2_2g_1gbit.dtb
