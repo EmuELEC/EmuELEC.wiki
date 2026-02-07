@@ -963,6 +963,7 @@ Thank you!
 - Render96ex
 - Residentvania: **RUNNING**
 - Resistor: **RUNNING**
+- Retro Highway
 - Retro Time: **RUNNING**
 - Return
 - Return to Castle Wolfenstein: **RUNNING**
