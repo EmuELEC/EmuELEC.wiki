@@ -1113,7 +1113,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Starcatcher: **RUNNING**
 - Stardew Valley: **RUNNING**
 - Stargrove Scramble: **RUNNING**
-- Starship: **RUNNING**
+- Starship: **RUNNING** / In case that the game does not show up in the portslist after installing it via PortMaster, you will need to add it manually into the gamelist.xml file
 - Static: **RUNNING**
 - Steamworld Dig: **RUNNING**
 - Steamworld Dig 2
