@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (16.02.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (21.02.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -70,6 +70,7 @@ Thank you!
 - Armagetron Advanced: **RUNNING**
 - Armor Stride
 - Arx
+- Ascent DX: **RUNNING**
 - ASSAULT SHELL
 - asteroludi: **RUNNING**
 - Astronautilus
@@ -237,10 +238,12 @@ Thank you!
 - COMEBACK: **RUNNING**
 - Community: Journey to the Center of Hawkthorne: **RUNNING**
 - Cook, Serve, Delicious!
+- Corsairs
 - CorsixTH: **RUNNING**
 - Cosmic Cleaning Crew: **RUNNING**
 - Cosmo-Engine: **RUNNING**
 - Cosmosmash: **RUNNING**
+- Crash Bandicoot Psyched Out: **RUNNING**
 - Crashlands
 - Crazy Cook: **RUNNING**
 - Cro-Mag Rally: **RUNNING**
@@ -267,6 +270,7 @@ Thank you!
 ### == D ==
 - D-FENCER VS THE ORB: **RUNNING**
 - Daikatana
+- DarkPlaces
 - Dark Crypt
 - Dark Deity
 - Dark Deity II
@@ -497,6 +501,7 @@ Thank you!
 - GUM GIRL Gameboy Edition: **RUNNING**
 - Gumchu Girl: **RUNNING**
 - Gumgem
+- Gunpowder on The Teeth: Arcade
 - Gunroar: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Gunroar.sh" file (from "./$BINARY" to "./$BINARY -window")
 - GUNGUNGUN
 - GUN GODZ: **RUNNING**
@@ -1054,6 +1059,7 @@ Thank you!
 - SkiJump3: **RUNNING**
 - Skull Pong: **RUNNING**
 - Slash/Jump: **RUNNING**
+- Slime Crown
 - Slime 3k Demake: **RUNNING**
 - Smoothie Galaxy: **RUNNING**
 - SnOut: **RUNNING**
