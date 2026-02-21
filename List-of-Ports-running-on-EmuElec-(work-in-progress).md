@@ -1113,7 +1113,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Starcatcher: **RUNNING**
 - Stardew Valley: **RUNNING**
 - Stargrove Scramble: **RUNNING**
-- Starship
+- Starship: **RUNNING**
 - Static: **RUNNING**
 - Steamworld Dig: **RUNNING**
 - Steamworld Dig 2
