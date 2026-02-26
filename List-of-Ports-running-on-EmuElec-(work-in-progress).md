@@ -238,7 +238,7 @@ Thank you!
 - COMEBACK: **RUNNING**
 - Community: Journey to the Center of Hawkthorne: **RUNNING**
 - Cook, Serve, Delicious!
-- Corsairs
+- Corsairs: **RUNNING**
 - CorsixTH: **RUNNING**
 - Cosmic Cleaning Crew: **RUNNING**
 - Cosmo-Engine: **RUNNING**
