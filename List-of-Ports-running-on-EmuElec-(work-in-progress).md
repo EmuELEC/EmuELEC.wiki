@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (21.02.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (27.02.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -63,6 +63,7 @@ Thank you!
 - April Dabble Dazzle **RUNNING** / If it is not there, you need to create an "assets" directory in /storage/roms/ports/aprildabbledazzle and copy the gamefiles into it. 
 - Apricots: **RUNNING**
 - Aquaria
+- Arcade Spirits: **RUNNING**
 - Arco
 - AREA2048
 - Arengius: **RUNNING**
@@ -119,6 +120,7 @@ Thank you!
 - Blake Stone Planet Strike: **RUNNING**
 - Blarglike: **RUNNING**
 - Blastius: **RUNNING**
+- Blaze of Storm: **RUNNING**
 - Blazing Beaks
 - Bleed: **RUNNING**
 - Bleed 2: **RUNNING**
