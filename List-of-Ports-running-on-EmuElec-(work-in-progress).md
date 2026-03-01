@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (27.02.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (01.03.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -245,6 +245,7 @@ Thank you!
 - Cosmic Cleaning Crew: **RUNNING**
 - Cosmo-Engine: **RUNNING**
 - Cosmosmash: **RUNNING**
+- Counter-Strike 1.6
 - Crash Bandicoot Psyched Out: **RUNNING**
 - Crashlands
 - Crazy Cook: **RUNNING**
@@ -282,6 +283,7 @@ Thank you!
 - Dave Gnuke
 - Daydreamer: **RUNNING**
 - DAY OF DRIFT
+- Dead Cells
 - Dead Ice Deluxe: **RUNNING**
 - Dead Knight
 - Death Ray Manta
