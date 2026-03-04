@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (01.03.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (04.03.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -1168,6 +1168,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Star Path: **RUNNING**
 - Super Star Punk: **RUNNING**
 - Super Transball 2
+- SUPER ULTRA MUSTARD MAN: **RUNNING**
 - SuperDrome Bugs: **RUNNING**
 - SuperTux: **RUNNING**
 - SuperTuxKart: **RUNNING**
