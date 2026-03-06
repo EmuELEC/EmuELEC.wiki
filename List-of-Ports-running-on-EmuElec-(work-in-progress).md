@@ -957,6 +957,7 @@ Thank you!
 - Ramble Planet: **RUNNING**
 - Randungeon
 - Raptor: **RUNNING**
+- Ratcheteer DX
 - Raven's Hike
 - RAWGL: **RUNNING**
 - Rebound: **RUNNING** / Use "Rebound - Fishing Update 2.2.5 (Bugfix 5).zip" file
