@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (04.03.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (09.03.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -337,6 +337,7 @@ Thank you!
 - Doom II RPG: **RUNNING** / If you experience a black screen with sound, modify the second last entry in the Doom II RPG.sh file to "./$BINARY -f", then start the game and change the video resolutions in Options to "fullscreen"
 - Doom Engines: **RUNNING** / Download https://github.com/PortsMaster/PortMaster-New/blob/main/ports/librespot/librespot/libs/libmodplug.so.1 and put the libmodplug.so.1 file into /storage/roms/ports/doomengines/libs/lovelibs
 - Doom RPG
+- Doomies: Bloody Fur: **RUNNING**
 - DoomRL: **RUNNING**
 - Doukutsu-rs: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
 - Downwell
@@ -922,6 +923,7 @@ Thank you!
 - Prisnhax
 - Probo Rush
 - Professor Lucifer: **RUNNING**
+- Project S.H.M.O.O.P: **RUNNING**
 - Project: Starfighter: **RUNNING** 
 - Project Starship
 - Prototype
