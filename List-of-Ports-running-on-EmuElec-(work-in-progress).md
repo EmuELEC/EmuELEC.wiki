@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (09.03.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (17.03.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -77,6 +77,7 @@ Thank you!
 - Astronautilus
 - Asylum: **RUNNING**
 - Attack of the PETSCII Robots (OpenMSX): **RUNNING**
+- Attrition: **RUNNING**
 - Atomic Automaton: **RUNNING**
 - Augustus: **RUNNING**
 - Aurascope Demo: **RUNNING**
@@ -385,6 +386,7 @@ Thank you!
 - ESTIGMA: **RUNNING**
 - Evening of the Dead: **RUNNING**
 - Everpatch: **RUNNING**
+- Ex Vitro: **RUNNING**
 - Exhumed
 - Exile Squadron
 - Exult: **RUNNING**
@@ -1102,6 +1104,7 @@ Thank you!
 - Space Cadet Pinball: **RUNNING** / for fullscreen mode, change the line "Fullscreen=0" in the file imgui_pb.ini (\ports\spacecadetpinball\conf\SpaceCadetPinball) to "Fullscreen=1" and it works.
 If you have no sound, make sure that all the .WAV-soundfiles are inside the root folder (\ports\spacecadetpinball) 
 - Space Gladiators
+- Space Invaders Part 2: **RUNNING**
 - Space Moth DX
 - Spacewing War
 - SpaghettiKart: **RUNNING**
@@ -1261,6 +1264,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Tomb Raider 1
 - Tomb Robo: **RUNNING**
 - Touhou: Cirno in Streets of Frog: **RUNNING**
+- Touhou Meijinka ~ Song of Divine Tempest: **RUNNING**
 - Towards The Pantheon: Escaping Eternity: **RUNNING**
 - Tower Babe: **RUNNING**
 - Tower Fortress
