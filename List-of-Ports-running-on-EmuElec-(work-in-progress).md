@@ -386,7 +386,7 @@ Thank you!
 - ESTIGMA: **RUNNING**
 - Evening of the Dead: **RUNNING**
 - Everpatch: **RUNNING**
-- Ex Vitro: **RUNNING**
+- Ex Vitro: **RUNNING** // If you have controller problems, change the line "$GPTOKEYB2 "gmlnext.aarch64" -c "controls.ini" &" in /roms/ports_scripts/Ex Vitro.sh into "$GPTOKEYB "gmlnext.aarch64" -c "controls.ini" &" (just remove the Number 2 at the end of GPTKOKEYB2)
 - Exhumed
 - Exile Squadron
 - Exult: **RUNNING**
