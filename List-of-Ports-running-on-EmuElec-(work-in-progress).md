@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (17.03.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (22.03.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -361,6 +361,7 @@ Thank you!
 - Dumbass Smartass: **RUNNING**
 - Dumpy & Bumpy
 - Dune Legacy
+- Dungeon in a Bottle
 - Dungeon Crawl Stone Soup: **RUNNING**
 - Dungeon Souls: **RUNNING**
 - DungeonRush: **RUNNING**
@@ -529,6 +530,7 @@ Thank you!
 - Halloween 3D: **RUNNING** / 1. Copy the libbass.so from \libs.aarch64 into the root folder. 2. If you experience a black screen, edit the last line in the hconfig.cfg file (in the system directory) from fullscreen 0 0.000000 to fullscreen 1 0.000000
 - Halloween Forever
 - Hammerwatch
+- Haunted Lands: **RUNNING**
 - Haque
 - Hargrave: **RUNNING**
 - Harmonist: **RUNNING**
@@ -904,6 +906,7 @@ Thank you!
 - Planet Merge: **RUNNING**
 - Planet Waves
 - Planetarian
+- Plants vs Zombies Neighborhood Defense: **RUNNING**
 - Plaque Attack Remake
 - Please, Don't Touch Anything: **RUNNING**
 - Plug Away: **RUNNING**
