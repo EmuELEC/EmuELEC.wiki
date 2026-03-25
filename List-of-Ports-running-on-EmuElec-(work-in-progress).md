@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (22.03.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (25.03.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -94,6 +94,7 @@ Thank you!
 - Bananaguy Classic: **RUNNING**
 - Bar Hop: **RUNNING**
 - Barbarian: **RUNNING**
+- barrel roll: **RUNNING** // If there is no "assets" folder in the root folder after installation, you must manually create one and copy the needed files into it
 - Battalion: **RUNNING**
 - Battle for Wesnoth: **RUNNING**
 - Beard Blade
@@ -828,6 +829,7 @@ Thank you!
 - OmegaBot
 - Omega Strike
 - Omelettes: **RUNNING**
+- OmniSpeak: **RUNNING**
 - Once upon a Möbius strip: **RUNNING**
 - one night, hot springs: **RUNNING**
 - Open Great Giana Sisters: **RUNNING**
@@ -1311,6 +1313,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Undertale Yellow: **RUNNING**
 - Undertale Red & Yellow
 - Undertale: **RUNNING**
+- Undivine: **RUNNING**
 - Ungrateful Birds: No Good Deed: **RUNNING**
 - Unfathomable!: **RUNNING**
 - Unlikely: **RUNNING**
