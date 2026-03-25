@@ -797,6 +797,7 @@ Thank you!
 - Night Of El Chupacabra: **RUNNING**
 - Nightmare Frames: **RUNNING**
 - Nikwi Deluxe: **RUNNING**
+- Ninja Senki DX
 - NjAM
 - nKaruga: **RUNNING**
 - No Parachute
@@ -810,6 +811,7 @@ Thank you!
 - Nova Pinball: **RUNNING**
 - Nox-Decomp
 - Nubby's Number Factory: **RUNNING**
+- Nuclear Blaze
 - Nuclear Throne
 - Nuclear Throne Mobile: **RUNNING**
 - Null Drifter
