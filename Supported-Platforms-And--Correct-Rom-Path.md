@@ -110,10 +110,20 @@ Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
 
 ## New emulators/cores coming to 4.9 (and are already available on the newest commit on GitHub)
 
+| Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
+|--|-|-|--|---|
+Chip-8|chip8|jaxe|chip8|.ch8
 Commander X16|x16|x16|x16|.prg .bas .img .crt
 DICE|dice|dice|dice|.dmy .zip
+dragon32|dragon32|xroar,mame|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
+dragon64|dragon64|xroar,mame|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
+Fujitsu Micro 7|fm7|mame|.wav .t77 .mfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .can .cqi .dsk .zip .7z .cmd
 lowresnx|lowresnx|lowresnx|lowresnx|.nx .zip .7z
-Oric Atmos|oricatmos|oricatmos|oricatmos|.tap .dsk .cmd .zip
+Oric Atmos|oricatmos|oricutron,mame|oricatmos|.tap .dsk .cmd .zip
+Tandy MC-10|mc10|xroar,mame|.c10 .k7 .cmd .zip .7z
+TRS-80 CoCo|coco|xroar,mame|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
+TRS-80 CoCo 3|coco3|xroar,mame|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
+
 
 ## PORTS 
 
