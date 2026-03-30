@@ -26,6 +26,7 @@ Bandai Wonderswan|wonderswan|mednafen_wswan|wonderswan|.7z .ws .zip
 Bandai Wonderswan Color|wonderswancolor|mednafen_wswan|wonderswancolor|.7z .wsc .zip
 BK Electronika|bk|bk|bk|.bin .zip
 ColecoVision|colecovision|bluemsx (default), gearcoleco|coleco|.7z .bin .col .rom .zip
+Commander X16|x16|x16|x16|.prg .bas .img .crt
 Commodore 128|c128|vice_x128|c128|.7z .crt .d64 .g64 .m3u .prg .t64 .x64 .zip
 Commodore 64|c64|vice_x64 (default), vice_x64sc|c64|.7z .crt .d64 .m3u .prg .t64 .tap .zip
 Commodore Amiga|amiga|puae (default), AMIBERRY, AMIBERRY-LITE, puae2021, uae4arm_32b|amiga|.adf .adz .dms .hdf .ipf .lha .m3u .uae .zip
@@ -33,6 +34,7 @@ Commodore Amiga CD 32|amigacd32|puae (default), AMIBERRY, AMIBERRY-LITE, puae202
 Commodore Plus4|c16|vice_xplus4|c16|.d64 .g64 .t64 .x64 .zip
 Commodore Vic 20|vic20|vice_xvic|vic20|.d64 .g64 .t64 .x64 .zip
 Daphne|daphne|HYPSEUS (default), daphne|daphne|.daphne
+DICE|dice|dice|dice|.dmy .zip
 Doom|pc|chocolate-doom (default), lzdoom, prboom|ports/doom|.doom .iwad .pwad .wad
 DOS x86|pc|dosbox_pure (default), DOSBOXSDL2, dosbox_svn|pc|.bat .com .exe .sh .zip .dosz
 EasyRPG|easyrpg|easyrpg|easyrpg|.ldb .zip
@@ -72,6 +74,7 @@ Nintendo Super Nintendo|snes|snes9x (default), mesen-s***, snes9x2002, snes9x200
 Nintendo Virtual Boy|virtualboy|mednafen_vb|virtualboy|.7z .vb .zip
 Nintendo Wii|wii|dolphin|wii|.ciso .gcm .gcz .iso .rvz .wad .wbfs
 OpenBOR|openbor|OPENBOR (default), OpenBORff|openbor|.pak
+Oric Atmos|oricatmos|oricatmos|oricatmos|.tap .dsk .cmd .zip
 Panasonic 3DO|3do|opera|3do|.7z .bin .chd .cue .iso .zip
 Philips VideoPac|videopac|o2em|videopac|.bin .zip
 Phillips CDI|cdi|same_cdi|cdi|.chd .iso .cue
