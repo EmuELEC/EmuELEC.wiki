@@ -42,6 +42,7 @@ Gamemaker Loader|gmloader|gmloader|ports/gmloader|.apk .zip
 ikemen|ikemen|ikemen|ikemen|.exe .ikemen .pc
 Java Games|freej2me|freej2me|freej2me|.jar
 Karaoke|karaoke|pocketcdg|karaoke|.cdg
+lowresnx|lowresnx|lowresnx|lowresnx|.nx .zip .7z
 Magnavox Odyssey 2|odyssey2|o2em|odyssey2|.7z .bin .zip
 Mattel Intellivision|intellivision|freeintv (default), jzintv|intellivision|.7z .bin .int .rom .zip
 Media Player|mplayer|ffplay, mpv|mplayer|.avi .m3u .mkv .mp4 .mov .mpg .sh .twi .wmv .ytb .mp3 .wav .ogg .flac .pls .ogv .3g2 .3gp .flv .ogv .ac3  .webm .aiff .wma .opus .dts .hevc .rm .swf
