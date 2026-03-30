@@ -123,6 +123,7 @@ Oric Atmos|oricatmos|oricutron,mame|oricatmos|.tap .dsk .cmd .zip
 Tandy MC-10|mc10|xroar,mame|.c10 .k7 .cmd .zip .7z
 TRS-80 CoCo|coco|xroar,mame|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 TRS-80 CoCo 3|coco3|xroar,mame|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
+Z-machine|zmachine|mojozork|.dat .zip .z1 .z2 .z3 .z4 .z5 .z6 .z7 .z8
 
 
 ## PORTS 
