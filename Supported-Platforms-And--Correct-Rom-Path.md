@@ -108,19 +108,24 @@ TIC-80|tic-80|tic80|tic-80|.tic
 uzebox|uzebox|uzem|uzebox|.hex .uze
 Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
 
-## New emulators/cores coming to 4.9 (and are already available on the newest commit on GitHub)
+## New emulators/cores coming to 4.9 (already available on the newest commit on GitHub)
 
 | Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
 |--|-|-|--|---|
 Adventure Vision|revision|mame|advision|.bin .cmd .zip .7z
+APF-MP1000|apfm1000|mame|apfm1000|.bin .cmd .zip .7z
+Archimedes|archimedes|mame|archimedes|.cmd .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .ldd .cqm .cqi .dsk .ima .img .ufi .360 .if .adf .apd .jfd .asd .adm .adl .ssd .bbc .dsd .st .msa .chd .zip .7z
 CHIP-8|chip8|jaxe|chip8|.ch8
 Commander X16|x16|x16|x16|.prg .bas .img .crt
 DICE|dice|dice|dice|.dmy .zip
 Dragon 32|dragon32|xroar,mame|dragon32|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 Dragon 64|dragon64|xroar,mame|dragon64|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
+Electron|electron|mame|electron|.cmd .bin .zip .wav .csw .uef .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .ldd .cqm .cqi .dsk .ssd .bbc .img .dsd .adf .ads .adm .adl .rom .7z
 Fujitsu Micro 7|fm7|mame|fm7|.wav .t77 .mfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .can .cqi .dsk .zip .7z .cmd
+Game.com|gamecom|mame|gamecom|.bin .tgc .cmd .zip .7z
 Interton Video Computer 4000|vc4000|mame|vc4000|.bin .rom .pgm .tvc .cmd .zip .7z
 Lowres NX|lowresnx|lowresnx|lowresnx|.nx .zip .7z
+NEC PC-8800|pc88|quasi88|pc88|.d88 .u88 .m3u
 Oric Atmos|oricatmos|oricutron,mame|oricatmos|.tap .dsk .cmd .zip
 Othello Multivision|multivision|picodrive|multivision|.bin .sg .zip .7z
 Sega Pico|pico|genesis_plus_gx|pico|.bin .md. .zip .7z
