@@ -108,7 +108,7 @@ TIC-80|tic-80|tic80|tic-80|.tic
 uzebox|uzebox|uzem|uzebox|.hex .uze
 Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
 
-## New emulators/cores coming to 4.9 (already available on the newest commit on GitHub)
+## New systems/emulators/cores coming to 4.9 (already available on the newest commit on GitHub)
 
 | Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
 |--|-|-|--|---|
@@ -116,8 +116,11 @@ Adventure Vision|revision|mame|advision|.bin .cmd .zip .7z
 APF-MP1000|apfm1000|mame|apfm1000|.bin .cmd .zip .7z
 Arcadia 2001|arcadia|mame|arcadia|.cmd .zip .7z
 Archimedes|archimedes|mame|archimedes|.cmd .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .ldd .cqm .cqi .dsk .ima .img .ufi .360 .if .adf .apd .jfd .asd .adm .adl .ssd .bbc .dsd .st .msa .chd .zip .7z
+Arduboy|arduboy|arduous|arduboy|.hex .zip .7z
+Atari Jaguar CD|atarijaguarcd|bigpemu, virtualjaguar|atarijaguarcd|.j64 .jag .cdi .cue .cof .rom. .abs .bigpimg .zip
 Bally Astrocase|astrocde|mame|astrocde|.bin .zip .7z
 BBC Micro|bbc|mame, b2|bbc|.mfi .dfi .hfe .mfm .imd .d77 .d88 .ldd .cqm .cqi .dsk .ima .ufi .360 .ipf .ssd .bbc .dsd .adf .ads .adm .adl .fsd .wav .tap .bin .zip .7z
+Channel F|channelf|freechaf|channelf|.bin .zip .rom .chf
 CHIP-8|chip8|jaxe|chip8|.ch8
 Commander X16|x16|x16|x16|.prg .bas .img .crt
 CreatiVision|crvision|mame, jollycv|crvision|.bin .rom .cmd .zip .7z
@@ -135,6 +138,7 @@ NEC PC-8800|pc88|quasi88|pc88|.d88 .u88 .m3u
 Oric Atmos|oricatmos|oricutron,mame|oricatmos|.tap .dsk .cmd .zip
 Othello Multivision|multivision|picodrive|multivision|.bin .sg .zip .7z
 Philips P2000T|m2000|m2000|p2000t|.cas
+SAM Coupé|samcoupe|simcoupe|samcoupe|.dsk .cpm .sad .mgt .sdf .td0 .sbt .zip
 Sega Pico|pico|genesis_plus_gx|pico|.bin .md. .zip .7z
 Socrates|socrates|mame|socrates|.bin .cmd .zip .7z
 Super Cassette Vision|scv|emuscv|scv|.bin .0
@@ -146,6 +150,7 @@ TRS-80 CoCo|coco|xroar,mame|coco|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 TRS-80 CoCo 3|coco3|xroar,mame|coco3|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 V.Smile|vsmile|mame|vsmile|.u1 .u3 .bin .cmd .zip .7z
 Vircon32|vircon32|vircon32|vircon32|.v32 .zip
+Wasm-4|wasm4|wasm4|wasm4|.wasm
 Z-machine|zmachine|mojozork|zmachine|.dat .zip .z1 .z2 .z3 .z4 .z5 .z6 .z7 .z8
 
 ... to be continued...
