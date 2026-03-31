@@ -132,7 +132,7 @@ Fujitsu Micro 7|fm7|mame|fm7|.wav .t77 .mfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .
 Game.com|gamecom|mame|gamecom|.bin .tgc .cmd .zip .7z
 Game Master|gmaster|mame|gmaster|.bin .cmd .zip .7z
 Interton Video Computer 4000|vc4000|mame|vc4000|.bin .rom .pgm .tvc .cmd .zip .7z
-Lowres NX|lowresnx|lowresnx|lowresnx|.nx .zip .7z
+LowresNX|lowresnx|lowresnx|lowresnx|.nx .zip .7z
 Macintosh|macintosh|mame, minivmac|macintosh|.dsk .zip .7z .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .cqm .cqi .dsk .ima .img .ufi .ipf.dc42 .woz .2mg .360 .chd .cue .toc .nrg .gdi .iso .cdr .hd .hdv .2mg .hdi
 NEC PC-8800|pc88|quasi88|pc88|.d88 .u88 .m3u
 Oric Atmos|oricatmos|oricutron,mame|oricatmos|.tap .dsk .cmd .zip
