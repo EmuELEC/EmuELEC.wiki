@@ -117,6 +117,7 @@ APF-MP1000|apfm1000|mame|apfm1000|.bin .cmd .zip .7z
 Arcadia 2001|arcadia|mame|arcadia|.cmd .zip .7z
 Archimedes|archimedes|mame|archimedes|.cmd .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .ldd .cqm .cqi .dsk .ima .img .ufi .360 .if .adf .apd .jfd .asd .adm .adl .ssd .bbc .dsd .st .msa .chd .zip .7z
 Bally Astrocase|astrocde|mame|astrocde|.bin .zip .7z
+BBC Micro|bbc|mame, b2|bbc|.mfi .dfi .hfe .mfm .imd .d77 .d88 .ldd .cqm .cqi .dsk .ima .ufi .360 .ipf .ssd .bbc .dsd .adf .ads .adm .adl .fsd .wav .tap .bin .zip .7z
 CHIP-8|chip8|jaxe|chip8|.ch8
 Commander X16|x16|x16|x16|.prg .bas .img .crt
 CreatiVision|crvision|mame, jollycv|crvision|.bin .rom .cmd .zip .7z
@@ -133,6 +134,7 @@ Macintosh|macintosh|mame, minivmac|macintosh|.dsk .zip .7z .mfi .dfi .hfe .mfm .
 NEC PC-8800|pc88|quasi88|pc88|.d88 .u88 .m3u
 Oric Atmos|oricatmos|oricutron,mame|oricatmos|.tap .dsk .cmd .zip
 Othello Multivision|multivision|picodrive|multivision|.bin .sg .zip .7z
+Philips P2000T|m2000|m2000|p2000t|.cas
 Sega Pico|pico|genesis_plus_gx|pico|.bin .md. .zip .7z
 Socrates|socrates|mame|socrates|.bin .cmd .zip .7z
 Super Cassette Vision|scv|emuscv|scv|.bin .0
