@@ -116,6 +116,7 @@ Adventure Vision|revision|mame|advision|.bin .cmd .zip .7z
 APF-MP1000|apfm1000|mame|apfm1000|.bin .cmd .zip .7z
 Arcadia 2001|arcadia|mame|arcadia|.cmd .zip .7z
 Archimedes|archimedes|mame|archimedes|.cmd .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .ldd .cqm .cqi .dsk .ima .img .ufi .360 .if .adf .apd .jfd .asd .adm .adl .ssd .bbc .dsd .st .msa .chd .zip .7z
+Bally Astrocase|astrocde|mame|astrocde|.bin .zip .7z
 CHIP-8|chip8|jaxe|chip8|.ch8
 Commander X16|x16|x16|x16|.prg .bas .img .crt
 CreatiVision|crvision|mame, jollycv|crvision|.bin .rom .cmd .zip .7z
@@ -128,17 +129,21 @@ Game.com|gamecom|mame|gamecom|.bin .tgc .cmd .zip .7z
 Game Master|gmaster|mame|gmaster|.bin .cmd .zip .7z
 Interton Video Computer 4000|vc4000|mame|vc4000|.bin .rom .pgm .tvc .cmd .zip .7z
 Lowres NX|lowresnx|lowresnx|lowresnx|.nx .zip .7z
+Macintosh|macintosh|mame, minivmac|macintosh|.dsk .zip .7z .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .cqm .cqi .dsk .ima .img .ufi .ipf.dc42 .woz .2mg .360 .chd .cue .toc .nrg .gdi .iso .cdr .hd .hdv .2mg .hdi
 NEC PC-8800|pc88|quasi88|pc88|.d88 .u88 .m3u
 Oric Atmos|oricatmos|oricutron,mame|oricatmos|.tap .dsk .cmd .zip
 Othello Multivision|multivision|picodrive|multivision|.bin .sg .zip .7z
 Sega Pico|pico|genesis_plus_gx|pico|.bin .md. .zip .7z
 Socrates|socrates|mame|socrates|.bin .cmd .zip .7z
+Super Cassette Vision|scv|emuscv|scv|.bin .0
 Tandy MC-10|mc10|xroar,mame|mc10|.c10 .k7 .cmd .zip .7z
 Texas Instruments TI-99/4A|ti99|mame,ti99sim|ti99|.rpk .wav .ctg. .cmd .zip .7z
+Thomson MO/TO|thomson|Theodore|thomson|.fd .sap .k7 .m7 .m5 .rom .zip	
 Tomy Tutor|tutor|mame|tutor|.bin .wav .zip .7z .cmd
 TRS-80 CoCo|coco|xroar,mame|coco|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 TRS-80 CoCo 3|coco3|xroar,mame|coco3|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 V.Smile|vsmile|mame|vsmile|.u1 .u3 .bin .cmd .zip .7z
+Vircon32|vircon32|vircon32|vircon32|.v32 .zip
 Z-machine|zmachine|mojozork|zmachine|.dat .zip .z1 .z2 .z3 .z4 .z5 .z6 .z7 .z8
 
 ... to be continued...
