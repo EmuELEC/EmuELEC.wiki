@@ -112,15 +112,19 @@ Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
 
 | Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
 |--|-|-|--|---|
-Chip-8|chip8|jaxe|chip8|.ch8
+CHIP-8|chip8|jaxe|chip8|.ch8
 Commander X16|x16|x16|x16|.prg .bas .img .crt
 DICE|dice|dice|dice|.dmy .zip
-dragon32|dragon32|xroar,mame|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
-dragon64|dragon64|xroar,mame|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
+Dragon 32|dragon32|xroar,mame|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
+Dragon 64|dragon64|xroar,mame|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 Fujitsu Micro 7|fm7|mame|.wav .t77 .mfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .can .cqi .dsk .zip .7z .cmd
-lowresnx|lowresnx|lowresnx|lowresnx|.nx .zip .7z
+Lowres NX|lowresnx|lowresnx|lowresnx|.nx .zip .7z
 Oric Atmos|oricatmos|oricutron,mame|oricatmos|.tap .dsk .cmd .zip
+Othello Multivision|multivision|picodrive|.bin .sg .zip .7z
+Sega Pico|pico|genesis_plus_gx|pico|.bin .md. .zip .7z
 Tandy MC-10|mc10|xroar,mame|.c10 .k7 .cmd .zip .7z
+Texas Instruments TI-99/4A|ti99|mame,ti99sim|.rpk .wav .ctg. .cmd .zip .7z
+Tomy Tutor|tutor|mame|.bin .wav .zip .7z .cmd
 TRS-80 CoCo|coco|xroar,mame|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 TRS-80 CoCo 3|coco3|xroar,mame|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 Z-machine|zmachine|mojozork|.dat .zip .z1 .z2 .z3 .z4 .z5 .z6 .z7 .z8
