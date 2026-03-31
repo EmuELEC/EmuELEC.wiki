@@ -112,7 +112,7 @@ Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
 
 | Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
 |--|-|-|--|---|
-Adventure Vision|revision|mame|advision|.bin .cmd .zip .7z
+Adventure Vision|aevision|mame|advision|.bin .cmd .zip .7z
 APF-MP1000|apfm1000|mame|apfm1000|.bin .cmd .zip .7z
 Arcadia 2001|arcadia|mame|arcadia|.cmd .zip .7z
 Archimedes|archimedes|mame|archimedes|.cmd .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .ldd .cqm .cqi .dsk .ima .img .ufi .360 .if .adf .apd .jfd .asd .adm .adl .ssd .bbc .dsd .st .msa .chd .zip .7z
