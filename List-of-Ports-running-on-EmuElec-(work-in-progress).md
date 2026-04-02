@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (25.03.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (02.04.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -286,6 +286,7 @@ Thank you!
 - Daydreamer: **RUNNING**
 - DAY OF DRIFT
 - Dead Cells
+- Dead End City
 - Dead Ice Deluxe: **RUNNING**
 - Dead Knight
 - Death Ray Manta
@@ -387,6 +388,7 @@ Thank you!
 - Escape: **RUNNING**
 - ESTIGMA: **RUNNING**
 - Evening of the Dead: **RUNNING**
+- Evoland Legendary Edition
 - Everpatch: **RUNNING**
 - Ex Vitro: **RUNNING** // If you have controller problems, change the line "$GPTOKEYB2 "gmlnext.aarch64" -c "controls.ini" &" in /roms/ports_scripts/Ex Vitro.sh into "$GPTOKEYB "gmlnext.aarch64" -c "controls.ini" &" (just remove the Number 2 at the end of GPTKOKEYB2)
 - Exhumed
