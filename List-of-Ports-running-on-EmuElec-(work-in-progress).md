@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (02.04.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (06.04.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -1357,6 +1357,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Waternet: **RUNNING**
 - Warzone 2100: **RUNNING**
 - Wetspot 2: **RUNNING**
+- Which Sausage, Mate: **RUNNING**
 - Widelands: **RUNNING**
 - Will you snail 
 - Windmills
