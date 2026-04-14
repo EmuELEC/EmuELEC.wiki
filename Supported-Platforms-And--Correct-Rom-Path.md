@@ -135,6 +135,7 @@ Interton Video Computer 4000|vc4000|mame|vc4000|.bin .rom .pgm .tvc .cmd .zip .7
 LowresNX|lowresnx|lowresnx|lowresnx|.nx .zip .7z
 Macintosh|macintosh|mame, minivmac|macintosh|.dsk .zip .7z .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .cqm .cqi .dsk .ima .img .ufi .ipf.dc42 .woz .2mg .360 .chd .cue .toc .nrg .gdi .iso .cdr .hd .hdv .2mg .hdi
 NEC PC-8800|pc88|quasi88|pc88|.d88 .u88 .m3u
+Nokia N-Gage|ngage|eka2l1|ngage|.ngage .symbian .zip .sis
 Oric Atmos|oricatmos|oricutron,mame|oricatmos|.tap .dsk .cmd .zip
 Othello Multivision|multivision|picodrive|multivision|.bin .sg .zip .7z
 Philips P2000T|m2000|m2000|p2000t|.cas
