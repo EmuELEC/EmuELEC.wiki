@@ -987,6 +987,7 @@ Thank you!
 - Reminiscence
 - Remote Planets
 - Render96ex
+- REPOSE
 - Residentvania: **RUNNING**
 - Resistor: **RUNNING**
 - Retro Highway
