@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (19.04.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (22.04.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -136,6 +136,7 @@ Thank you!
 - Blockdude Playdate: **RUNNING**
 - Blood: **RUNNING**
 - Blood X Thirsty: **RUNNING**
+- Bloons TD X: **RUNNING**
 - Blossom Tales II
 - BLOWFLY2:OVERLIMIT
 - BLUE REVOLVER
@@ -258,6 +259,7 @@ Thank you!
 - Crunky's Fun Rager: **RUNNING**
 - CrushBorgs
 - Crypt of Baconthulhu: **RUNNING** / After the first start, the game exits. Just start it again and it works
+- Crypt of the NecroDancer
 - Cryptrio: **RUNNING**
 - Crysalis
 - Crystal Breaker
@@ -457,6 +459,7 @@ Thank you!
 - Freegemas: **RUNNING**
 - Freesynd
 - Friday Night Funkin: **RUNNING**
+- Frog Force: **RUNNING**
 - Frogfall: **RUNNING**
 - Frogger 2: **RUNNING**
 - Frozen Bubble: **RUNNING**
@@ -630,6 +633,7 @@ Thank you!
 - Kanon
 - Kemono Rogue: **RUNNING**
 - Ken's Labyrinth: **RUNNING**
+- Khimera: Destroy All Monster Girls: **RUNNING**
 - Kikai: **RUNNING**
 - King of Machines: **RUNNING**
 - Kleebuu Craves Fruit Salad: **RUNNING**
@@ -1064,6 +1068,7 @@ Thank you!
 - Shippy: **RUNNING**
 - Shipwreck: **RUNNING**
 - Shirobi: Metal Ninja: **RUNNING**
+- Shotgun King: The Final Checkmate
 - Shovel Knight Pocket Dungeon
 - Shovel Knight Treasure Trove: **RUNNING** / If you experience lag during gameplay, set NATIVE VIDEO to 800x600P60HZ inm extended game options
 - Shrubnaut: **RUNNING**
@@ -1132,6 +1137,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Spookynakki: **RUNNING**
 - SpringHell
 - -SPROUT-
+- SpruceChat: **RUNNING**
 - Squeek the Meek: **RUNNING**
 - Star Wars Jedi Knight - Jedi Academy
 - Star Wars Jedi Knight II - Jedi Outcast
