@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (22.04.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (28.04.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -252,6 +252,7 @@ Thank you!
 - Crash Bandicoot Psyched Out: **RUNNING**
 - Crashlands
 - Crazy Cook: **RUNNING**
+- Critical Core 2: **RUNNING**
 - Cro-Mag Rally: **RUNNING**
 - Crop and Claw: **RUNNING**
 - Cropsmare!
@@ -596,6 +597,7 @@ Thank you!
 - Inferna: **RUNNING**
 - Infested: **RUNNING**
 - Infra Arcana: **RUNNING**
+- INK
 - Insert Three Coins: **RUNNING**
 - Interstate Drifter 1999: **RUNNING**
 - Into the Deep Web: **RUNNING**
@@ -1027,6 +1029,7 @@ Thank you!
 - rRootage
 - Run Maverick, Run: **RUNNING**
 - Russian Subway Dogs: **RUNNING**
+- Rusty Seas
 - RVGL: **RUNNING**
 
 
@@ -1327,6 +1330,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Undivine: **RUNNING**
 - Ungrateful Birds: No Good Deed: **RUNNING**
 - Unfathomable!: **RUNNING**
+- Unlevel: **RUNNING**
 - Unlikely: **RUNNING**
 - Unwin: **RUNNING**
 - Upaon: A Snake's Journey
