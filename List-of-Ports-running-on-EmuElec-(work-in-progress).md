@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (28.04.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (07.05.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -221,6 +221,7 @@ Thank you!
 - Chess is Stupid: **RUNNING**
 - Chicory: A Colorful Tale
 - Chip n Dale Rescue Rangers: Remastered: **RUNNING**
+- Chocolate Keen: **RUNNING**
 - Chroma: **RUNNING**
 - Chromavescence: **RUNNING**
 - Chromium BSU
@@ -249,6 +250,7 @@ Thank you!
 - Cosmo-Engine: **RUNNING**
 - Cosmosmash: **RUNNING**
 - Counter-Strike 1.6
+- Crabjuice: **RUNNING**
 - Crash Bandicoot Psyched Out: **RUNNING**
 - Crashlands
 - Crazy Cook: **RUNNING**
@@ -644,6 +646,7 @@ Thank you!
 - Koboo: The Tree Spirit
 - Kobold Kastilla: **RUNNING**
 - KOReader: **RUNNING**
+- Kudamono Merge: **RUNNING**
 - Kuklomenos: **RUNNING**
 
 ### == L ==
@@ -902,6 +905,7 @@ Thank you!
 - Phantasy Star RL: **RUNNING**
 - Phasing Puller: **RUNNING**
 - Pigeon Ascent: **RUNNING**
+- Pigments
 - Pillars of Dust
 - Pinball Crush: **RUNNING**
 - Pinball Disc Room: **RUNNING**
@@ -953,6 +957,7 @@ Thank you!
 - Push! **RUNNING**
 - Putrid Shot Ultra
 - Puztrix Playdate: **RUNNING**
+- Puzzle Script PM: **RUNNING** / You need to rename the wrapper script into "Puzzle Script PM.sh"
 - Pyk: **RUNNING** / If the game does not start and exits back to EmuElec, just start the game again 
 - PyroMind
 - Pyxeljack: **RUNNING**
@@ -1081,6 +1086,7 @@ Thank you!
 - Simple Sokoban: **RUNNING**
 - Simulation Theory: *RUNNING**
 - Simutrans: **RUNNING**
+- SINGOU BREAKA シンゴウブレイカ
 - Skautfold: Shrouded in Sanity
 - Skeleton Boomerang
 - Skeleton Punchers
@@ -1255,6 +1261,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Night Shift: **RUNNING**
 - The Red Strings Club
 - The Rush: **RUNNING**
+- The Saloon: **RUNNING**
 - The Simpsons : Hit and Run: **RUNNING**
 - The Sphinx of Time: **RUNNING**
 - The Starlit Escape: **RUNNING**
@@ -1378,6 +1385,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - WizardWizard: **RUNNING**
 - Wizard Orb: **RUNNING**
 - Wizardchase: **RUNNING**
+- Wizball: **RUNNING**
 - Wizznic
 - Wolfenstein 3D: **RUNNING** / You need to copy https://github.com/PortsMaster/PortMaster-New/blob/main/ports/librespot/librespot/libs/libmodplug.so.1 into the /storage/roms/ports/wolf3d/libs folder
 - Wordle SDL: **RUNNING**
