@@ -739,7 +739,7 @@ Thank you!
 - Meritous: **RUNNING**
 - Merp in Merpworld: **RUNNING**
 - Metal Slug FB Fanthology
-- Metanet Hunter G4
+- Metanet Hunter G4: **RUNNING**
 - MEZZER: **RUNNING**
 - MiceAmaze: **RUNNING**
 - Micro Platformer: **RUNNING**
