@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (07.05.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (14.05.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -660,6 +660,7 @@ Thank you!
 - Last Mission
 - Lawn Buster for Hire
 - LBreakoutHD: **RUNNING**
+- Lead Haul: **RUNNING**
 - Leap Year
 - Leap Year: March
 - Left Among Dead In Space: **RUNNING**
@@ -1343,6 +1344,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Unwin: **RUNNING**
 - Upaon: A Snake's Journey
 - Upo
+- U R 4 GUYS: **RUNNING**
 - Ur-Quan Masters: **RUNNING**
 
 ### == V ==
