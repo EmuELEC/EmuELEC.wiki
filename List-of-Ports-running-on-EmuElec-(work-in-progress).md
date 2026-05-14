@@ -57,6 +57,7 @@ Thank you!
 - annulus: **RUNNING** / The installation instructions on the PortMaster-webpage are wrong, you have to copy the data.win file into the /annulus/assets-folder
 - Anodyne: **RUNNING**
 - Antonball Classic: **RUNNING**
+- Antonball Deluxe
 - Apoc Runner: **RUNNING**
 - Apotris: **RUNNING**
 - Apple Rabble Dazzle: 
