@@ -119,6 +119,7 @@ Archimedes|archimedes|mame|archimedes|.cmd .mfi .dfi .hfe .mfm .td0 .imd .d77 .d
 Arduboy|arduboy|arduous|arduboy|.hex .zip .7z
 Atari Jaguar CD|atarijaguarcd|bigpemu, virtualjaguar|atarijaguarcd|.j64 .jag .cdi .cue .cof .rom. .abs .bigpimg .zip
 Bally Astrocade|astrocde|mame|astrocde|.bin .zip .7z
+BigInstinct|/|biginstinct|/|.bighard
 BBC Micro|bbc|mame, b2|bbc|.mfi .dfi .hfe .mfm .imd .d77 .d88 .ldd .cqm .cqi .dsk .ima .ufi .360 .ipf .ssd .bbc .dsd .adf .ads .adm .adl .fsd .wav .tap .bin .zip .7z
 Channel F|channelf|freechaf|channelf|.bin .zip .rom .chf
 CHIP-8|chip8|jaxe|chip8|.ch8
