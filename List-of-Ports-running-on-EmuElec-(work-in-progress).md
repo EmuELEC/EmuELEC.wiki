@@ -4,6 +4,8 @@ The idea is to provide a complete and up-to-date list of ports that are definite
 
 If you have any problems with a specific port, you can post your issues on the official PortMaster discord (https://discord.gg/JxYBp9HTAY), but be aware that EmuELEC is NOT officially supported and all the ports are made for handhelds, so ask nicely and you might will be helped nonetheless.
 
+There is also another alternative Port-Frontend called "Pharos" (https://jeodc.github.io/RHH-Ports/) that you also can install on EmuELEC and that provides other ports than are included in PortMaster. To use it, you need to copy the .zip file https://github.com/JeodC/RHH-Ports/releases/download/ports-latest/pharos.zip into the Portmaster-autoinstall folder (/storage/roms/ports/PortMaster/autoinstall) and then start PortMaster in order to install it.
+
 All EmuELEC-users are kindly asked to participate and add their experience and advice to this list as some games are commercial and not available for free and thus couldn't be tested.
 
 
