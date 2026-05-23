@@ -526,7 +526,7 @@ Thank you!
 - GUNGUNGUN
 - GUN GODZ: **RUNNING**
 - Guns and Guns: **RUNNING**
-- Guns of Fury
+- Guns of Fury: **RUNNING**
 - Gyro Boss DX
 
 ### == H ==
