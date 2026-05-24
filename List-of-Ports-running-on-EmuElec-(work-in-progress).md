@@ -1140,6 +1140,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - SpaghettiKart: **RUNNING**
 - Spearmint Mountain: **RUNNING**
 - Spectral Slash: **RUNNING**
+- Spectrum Forces
 - Spell Sling: **RUNNING**
 - Spell Tower: **RUNNING** / Could take a while to load on the first start, be patient on the black screen
 - Spellworm
@@ -1247,6 +1248,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Friends of Ringo Ishikawa
 - The Happyhills Homicide: **RUNNING**
 - The Hordes: **RUNNING**
+- The Impossible Game
 - The Last Game: **RUNNING**
 - The Last Space Fighter: **RUNNING**
 - The Legend Of Lumina: **RUNNING** / If the game does not start, rename the "The-Legend-of-Lumina-linux.pck" file in the /gamedata into "patched-The-Legend-of-Lumina-linux.pck"
