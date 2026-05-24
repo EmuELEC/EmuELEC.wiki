@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (14.05.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (24.05.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -717,6 +717,7 @@ Thank you!
 - Magical Broom Extreme: **RUNNING**
 - Magnibox
 - Mago
+- Make New Friends: **RUNNING**
 - Maldita Castilla: **RUNNING**
 - Manic Miner: **RUNNING**
 - Marco's Treasure Quest: **RUNNING** / you need to rename the .sh file in order to run the game: from Marco's Treasure Quest.sh to MarcoTreasureQuest.sh)
@@ -768,6 +769,7 @@ Thank you!
 - Mobility: **RUNNING**  
 - Mojotron - Robot Wars: **RUNNING**
 - Monolith / Star of Providence
+- Moon Child FE: **RUNNING**
 - Moonleap
 - Moonlight New: **RUNNING**
 - Moonlight Old
