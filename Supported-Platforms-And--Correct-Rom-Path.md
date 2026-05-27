@@ -139,7 +139,9 @@ NEC PC-8800|pc88|quasi88|pc88|.d88 .u88 .m3u
 Nokia N-Gage|ngage|eka2l1|ngage|.ngage .symbian .zip .sis
 Oric Atmos|oricatmos|oricutron,mame|oricatmos|.tap .dsk .cmd .zip
 Othello Multivision|multivision|picodrive|multivision|.bin .sg .zip .7z
+Palm OS|palmos|mu|palmos|.prc .pdb .img .zip .7z
 Philips P2000T|m2000|m2000|p2000t|.cas
+Puzzlescript|puzzlescript|puzzlescript|puzzlescript|.pz
 SAM Coupé|samcoupe|simcoupe|samcoupe|.dsk .cpm .sad .mgt .sdf .td0 .sbt .zip
 Sega Pico|pico|genesis_plus_gx|pico|.bin .md. .zip .7z
 Socrates|socrates|mame|socrates|.bin .cmd .zip .7z
