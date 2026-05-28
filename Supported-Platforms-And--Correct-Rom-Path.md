@@ -114,7 +114,7 @@ Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
 |--|-|-|--|---|
 Adventure Vision|advision|mame|advision|.bin .cmd .zip .7z
 APF-MP1000|apfm1000|mame|apfm1000|.bin .cmd .zip .7z
-Arcadia 2001|arcadia|mame|arcadia|.cmd .zip .7z
+Arcadia 2001|arcadia|mame, amicardia|arcadia|.cmd .zip .7z
 Archimedes|archimedes|mame|archimedes|.cmd .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .ldd .cqm .cqi .dsk .ima .img .ufi .360 .if .adf .apd .jfd .asd .adm .adl .ssd .bbc .dsd .st .msa .chd .zip .7z
 Arduboy|arduboy|arduous|arduboy|.hex .zip .7z
 Atari Jaguar CD|atarijaguarcd|bigpemu, virtualjaguar|atarijaguarcd|.j64 .jag .cdi .cue .cof .rom. .abs .bigpimg .zip
@@ -126,15 +126,18 @@ CHIP-8|chip8|jaxe|chip8|.ch8
 Commander X16|x16|x16|x16|.prg .bas .img .crt
 CreatiVision|crvision|mame, jollycv|crvision|.bin .rom .cmd .zip .7z
 DICE|dice|dice|dice|.dmy .zip
+DOS x86|pc|dosbox_pure (default), DOSBOXSDL2, dosbox_svn, virtualxt|pc|.bat .com .exe .sh .zip .dosz .img .iso .cue
 Dragon 32|dragon32|xroar,mame|dragon32|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 Dragon 64|dragon64|xroar,mame|dragon64|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 Electron|electron|mame|electron|.cmd .bin .zip .wav .csw .uef .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .ldd .cqm .cqi .dsk .ssd .bbc .img .dsd .adf .ads .adm .adl .rom .7z
+Elektor TV Games Computer|tvgc|amicardia|tvgc|.tvc .zip
 Fujitsu Micro 7|fm7|mame|fm7|.wav .t77 .mfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .can .cqi .dsk .zip .7z .cmd
 Game.com|gamecom|mame|gamecom|.bin .tgc .cmd .zip .7z
 Game Master|gmaster|mame|gmaster|.bin .cmd .zip .7z
-Interton Video Computer 4000|vc4000|mame|vc4000|.bin .rom .pgm .tvc .cmd .zip .7z
+Interton Video Computer 4000|vc4000|mame, amicardia|vc4000|.bin .rom .pgm .tvc .cmd .zip .7z
 LowresNX|lowresnx|lowresnx|lowresnx|.nx .zip .7z
 Macintosh|macintosh|mame, minivmac|macintosh|.dsk .zip .7z .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .cqm .cqi .dsk .ima .img .ufi .ipf.dc42 .woz .2mg .360 .chd .cue .toc .nrg .gdi .iso .cdr .hd .hdv .2mg .hdi
+Memotech MTX 512|mtx512|menu|mtx512|.cmd .zip .mtx
 NEC PC-8800|pc88|quasi88|pc88|.d88 .u88 .m3u
 Nokia N-Gage|ngage|eka2l1|ngage|.ngage .symbian .zip .sis
 Oric Atmos|oricatmos|oricutron,mame|oricatmos|.tap .dsk .cmd .zip
@@ -147,6 +150,7 @@ Sega Pico|pico|genesis_plus_gx|pico|.bin .md. .zip .7z
 Socrates|socrates|mame|socrates|.bin .cmd .zip .7z
 Super Cassette Vision|scv|emuscv|scv|.bin .0
 Tandy MC-10|mc10|xroar,mame|mc10|.c10 .k7 .cmd .zip .7z
+TEC Redshift|redshift|exa|redshift|.png
 Texas Instruments TI-99/4A|ti99|mame,ti99sim|ti99|.rpk .wav .ctg. .cmd .zip .7z
 Thomson MO/TO|thomson|Theodore|thomson|.fd .sap .k7 .m7 .m5 .rom .zip	
 Tomy Tutor|tutor|mame|tutor|.bin .wav .zip .7z .cmd
