@@ -168,6 +168,7 @@ Thank you!
 - Brother Brother: **RUNNING**
 - Bugdom
 - Bugscraper: **RUNNING**
+- Bullet Beat
 - Bumpers & Broadswords Maximum: **RUNNING**
 - Bumpers & Broadswords Tournament: **RUNNING**
 - Bumpers & Broadswords: **RUNNING**
