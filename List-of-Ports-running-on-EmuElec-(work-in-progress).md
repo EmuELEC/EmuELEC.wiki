@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (24.05.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (31.05.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -875,6 +875,7 @@ Thank you!
 - Oquonie: **RUNNING** / for fullscreen mode, edit the entry in oquonie.sh: $GPTOKEYB "uxnemu" -c "$GAMEDIR/oquonie.gptk" &
 ./uxnemu **-f** oquonie.rom
 - orbo: **RUNNING**
+- Orcish Skies: **RUNNING**
 - Orthodon: **RUNNING**
 - Osana's Revenge: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus
 - Osmos: **RUNNING**
@@ -958,6 +959,7 @@ Thank you!
 - Prototype
 - Psebay: **RUNNING**
 - PuPaiPo Space Deluxe
+- Pull Chain: **RUNNING**
 - Pullywog: **RUNNING**
 - Pulstario: **RUNNING**
 - Pure Metal: Feature 1: **RUNNING**
