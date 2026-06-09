@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (07.06.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (10.06.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -515,6 +515,7 @@ Thank you!
 - Grelox: **RUNNING**
 - Griel's Quest for the Sangraal: **RUNNING**
 - Grimstorm
+- Grim Dungeon
 - Grizzland
 - Guacamelee: **RUNNING** 
 - Guage Of Rage: **RUNNING**
@@ -1061,6 +1062,7 @@ Thank you!
 - Saving Princess: **RUNNING**
 - Scale the Skull Tower: **RUNNING**
 - Scavenger: **RUNNING**
+- Scavenger of Dunomini
 - SDL Bomber
 - SDL Sopwith: **RUNNING**
 - SDLPoP
@@ -1104,6 +1106,7 @@ Thank you!
 - SkiJump3: **RUNNING**
 - Skull Pong: **RUNNING**
 - Slash/Jump: **RUNNING**
+- Slay the Spire
 - Slime Crown
 - Slime 3k Demake: **RUNNING**
 - Smoothie Galaxy: **RUNNING**
@@ -1187,6 +1190,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Sunset Shaped: **RUNNING**
 - Sunset Witch Classic
 - SuperHaxagon: *RUNNING**
+- Super Galaxy Squadron EX Turbo
 - Super HelmKnight
 - Super Amazing Wagon Adventure
 - Super Cakeboy: **RUNNING**
@@ -1283,6 +1287,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Void Rains Upon Her Heart
 - The Walking Vegetables
 - The Wind: **RUNNING**
+- The Wratch's Den
 - TheXTech
 - Thermomorph: **RUNNING**
 - Thunder Punch: **RUNNING**
@@ -1445,6 +1450,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Zelda Oni Link Begins: **RUNNING**
 - Zelda Return Of The Hylian
 - Zelda Time to Triumph
+- Zenodeath
 - ZeroRanger
 - Zeroptian Invasion
 - ZGloom: **RUNNING**
