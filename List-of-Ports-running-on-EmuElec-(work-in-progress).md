@@ -63,8 +63,8 @@ Thank you!
 - Antonball Deluxe
 - Apoc Runner: **RUNNING**
 - Apotris: **RUNNING**
-- Apple Rabble Dazzle: 
-- April Dabble Dazzle **RUNNING** / If it is not there, you need to create an "assets" directory in /storage/roms/ports/aprildabbledazzle and copy the gamefiles into it. 
+- Apple Rabble Dazzle
+- April Dabble Dazzle: **RUNNING** / If it is not there, you need to create an "assets" directory in /storage/roms/ports/aprildabbledazzle and copy the gamefiles into it. 
 - Apricots: **RUNNING**
 - Aquaria
 - Arcade Spirits: **RUNNING**
