@@ -58,6 +58,7 @@ Thank you!
 - Annalynn
 - annulus: **RUNNING** / The installation instructions on the PortMaster-webpage are wrong, you have to copy the data.win file into the /annulus/assets-folder
 - Anodyne: **RUNNING**
+- Antecrypt
 - Antonball Classic: **RUNNING**
 - Antonball Deluxe
 - Apoc Runner: **RUNNING**
@@ -372,6 +373,7 @@ Thank you!
 - Dumbass Smartass: **RUNNING**
 - Dumpy & Bumpy
 - Dune Legacy
+- Dungeon Antiqua 2
 - Dungeon in a Bottle
 - Dungeon Crawl Stone Soup: **RUNNING**
 - Dungeon Souls: **RUNNING**
@@ -1162,6 +1164,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - -SPROUT-
 - SpruceChat: **RUNNING**
 - Squeek the Meek: **RUNNING**
+- Star Wars Jedi Knight: Dark Forces II
 - Star Wars Jedi Knight - Jedi Academy
 - Star Wars Jedi Knight II - Jedi Outcast
 - Star vs. the Game: **RUNNING**
@@ -1404,6 +1407,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Wizard Orb: **RUNNING**
 - Wizardchase: **RUNNING**
 - Wizball: **RUNNING**
+- Wizorb
 - Wizznic
 - Wolfenstein 3D: **RUNNING** / You need to copy https://github.com/PortsMaster/PortMaster-New/blob/main/ports/librespot/librespot/libs/libmodplug.so.1 into the /storage/roms/ports/wolf3d/libs folder
 - Wordle SDL: **RUNNING**
@@ -1451,6 +1455,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Zelda Return Of The Hylian
 - Zelda Time to Triumph
 - Zenodeath
+- Zenohell
 - ZeroRanger
 - Zeroptian Invasion
 - ZGloom: **RUNNING**
