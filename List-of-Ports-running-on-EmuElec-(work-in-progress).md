@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (10.06.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (23.06.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -15,6 +15,7 @@ Thank you!
 ### == 0-9 ==
 - 100 Lil Jumps: **RUNNING**
 - 2048: **RUNNING**
+- 2048 Plus: **RUNNING**
 - 6 Feet Under: **RUNNING**
 - 8-BIT BUCCANEER: **RUNNING** 
 
@@ -402,6 +403,7 @@ Thank you!
 - Evoland Legendary Edition
 - Everpatch: **RUNNING**
 - Ex Vitro: **RUNNING** // If you have controller problems, change the line "$GPTOKEYB2 "gmlnext.aarch64" -c "controls.ini" &" in /roms/ports_scripts/Ex Vitro.sh into "$GPTOKEYB "gmlnext.aarch64" -c "controls.ini" &" (just remove the Number 2 at the end of GPTKOKEYB2)
+- Exact Chinese Chess: **RUNNING**
 - Exhumed
 - Exile Squadron
 - Exult: **RUNNING**
@@ -1241,6 +1243,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Tantibus: **RUNNING**
 - Task Force Kampas
 - Techmaniac: **RUNNING**
+- Tecnoballz: **RUNNING**
 - Temple of Kashteki
 - Tempus locus: **RUNNING**
 - Tenjutsu
