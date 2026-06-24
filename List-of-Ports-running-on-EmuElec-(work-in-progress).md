@@ -758,6 +758,7 @@ Thank you!
 - Mighty Mike
 - Milk inside a bag of Milk inside a bag of Milk: **RUNNING**
 - Mimi's Delivery Dash: **RUNNING**
+- Mina the Hollower
 - Mindustry: **RUNNING**
 - MineSector: **RUNNING**
 - Minecraft - Java Edition
