@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (23.06.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (05.07.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -211,6 +211,7 @@ Thank you!
 - Catacomb II
 - Cats on Mars: **RUNNING**
 - Cattails - Become a Cat!
+- Caveblazers
 - Cave Buster: **RUNNING**
 - Cave Crawler: **RUNNING**
 - Cave Crawler 2: ** RUNNING**
@@ -486,6 +487,7 @@ Thank you!
 - Gauge Of Rage
 - Gaurodan: **RUNNING**
 - GB Rober
+- GeminiArms
 - GemRB: **RUNNING**
 - Geometry Crash
 - Geometry Strike: **RUNNING**
@@ -858,6 +860,7 @@ Thank you!
 - OmniSpeak: **RUNNING**
 - Once upon a Möbius strip: **RUNNING**
 - one night, hot springs: **RUNNING**
+- Open Chaos
 - Open Great Giana Sisters: **RUNNING**
 - Open Tyrian 2000: **RUNNING**
 - OpenBlok: **RUNNING**
