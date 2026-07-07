@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (05.07.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (07.07.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -396,6 +396,7 @@ Thank you!
 - Endless Dungeon: **RUNNING**
 - Enigma: **RUNNING**
 - EntroPipes: **RUNNING**
+- Environmental Station Alpha
 - Entwined Time: **RUNNING**
 - Erebos: **RUNNING** 
 - Escape: **RUNNING**
@@ -1170,6 +1171,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - -SPROUT-
 - SpruceChat: **RUNNING**
 - Squeek the Meek: **RUNNING**
+- Star Wars: Dark Forces
 - Star Wars Jedi Knight: Dark Forces II
 - Star Wars Jedi Knight - Jedi Academy
 - Star Wars Jedi Knight II - Jedi Outcast
