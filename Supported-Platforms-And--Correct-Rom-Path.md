@@ -134,6 +134,7 @@ Elektor TV Games Computer|tvgc|amicardia|tvgc|.tvc .zip
 Fujitsu Micro 7|fm7|mame|fm7|.wav .t77 .mfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .can .cqi .dsk .zip .7z .cmd
 Game.com|gamecom|mame|gamecom|.bin .tgc .cmd .zip .7z
 Game Master|gmaster|mame|gmaster|.bin .cmd .zip .7z
+GP 32|gp32|gp32emu|gp32|.smc .zip .fxe .fpk
 Interton Video Computer 4000|vc4000|mame, amicardia|vc4000|.bin .rom .pgm .tvc .cmd .zip .7z
 LowresNX|lowresnx|lowresnx|lowresnx|.nx .zip .7z
 Macintosh|macintosh|mame, minivmac|macintosh|.dsk .zip .7z .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .cqm .cqi .dsk .ima .img .ufi .ipf.dc42 .woz .2mg .360 .chd .cue .toc .nrg .gdi .iso .cdr .hd .hdv .2mg .hdi
@@ -151,6 +152,7 @@ Socrates|socrates|mame|socrates|.bin .cmd .zip .7z
 Super Cassette Vision|scv|emuscv|scv|.bin .0
 Tandy MC-10|mc10|xroar,mame|mc10|.c10 .k7 .cmd .zip .7z
 TEC Redshift|redshift|exa|redshift|.png
+Texas Instruments TI-83|ti83|numero|ti83|.8xp .8xk
 Texas Instruments TI-99/4A|ti99|mame,ti99sim|ti99|.rpk .wav .ctg. .cmd .zip .7z
 Thomson MO/TO|thomson|Theodore|thomson|.fd .sap .k7 .m7 .m5 .rom .zip	
 Tomy Tutor|tutor|mame|tutor|.bin .wav .zip .7z .cmd
