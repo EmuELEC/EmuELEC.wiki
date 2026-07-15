@@ -1208,6 +1208,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Galaxy Squadron EX Turbo
 - Super HelmKnight
 - Super Amazing Wagon Adventure
+- Super Blood Hockey
 - Super Cakeboy: **RUNNING**
 - Super Crate Box: **RUNNING**
 - Super Dungeon Muncher
