@@ -171,6 +171,7 @@ Thank you!
 - Bugdom
 - Bugscraper: **RUNNING**
 - Bullet Beat
+- Bully: Anniversary Edition
 - Bumpers & Broadswords Maximum: **RUNNING**
 - Bumpers & Broadswords Tournament: **RUNNING**
 - Bumpers & Broadswords: **RUNNING**
@@ -261,6 +262,7 @@ Thank you!
 - Crash Bandicoot Psyched Out: **RUNNING**
 - Crashlands
 - Crazy Cook: **RUNNING**
+- Crimsonland
 - Critical Core 2: **RUNNING**
 - Cro-Mag Rally: **RUNNING**
 - Crop and Claw: **RUNNING**
@@ -336,6 +338,7 @@ Thank you!
 - DigitalTamers Reborn: **RUNNING**
 - Dimension Tripper Neptune TOP NEP
 - Dinothawr: **RUNNING**
+- Disc Creatures
 - Disc Room
 - Diver Down: **RUNNING**
 - Dodd Goes to the Museum: **RUNNING**
@@ -658,6 +661,7 @@ Thank you!
 - Kobo Deluxe: **RUNNING**
 - Koboo: The Tree Spirit
 - Kobold Kastilla: **RUNNING**
+- Kor
 - KOReader: **RUNNING**
 - Kudamono Merge: **RUNNING**
 - Kuklomenos: **RUNNING**
@@ -1320,6 +1324,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - To the Moon
 - Tomb Raider 1
 - Tomb Robo: **RUNNING**
+- TOMOMI
 - Touhou: Cirno in Streets of Frog: **RUNNING**
 - Touhou Meijinka ~ Song of Divine Tempest: **RUNNING**
 - Towards The Pantheon: Escaping Eternity: **RUNNING**
