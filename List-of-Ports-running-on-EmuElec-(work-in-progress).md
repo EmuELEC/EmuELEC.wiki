@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (07.07.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (16.07.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -751,6 +751,8 @@ Thank you!
 - Megaball: **RUNNING**
 - Megaman Rock N Roll: **RUNNING**
 - MEGA MAN Witter's Domination: **RUNNING**
+- Mega Man Space: **RUNNING** / Until it is being fixed, you need to rename the "MEGA MAN SPACE.sh" file in /ports_scripts into "Mega Man Space.sh"
+- Mega Man Space 2: **RUNNING**
 - MEGA MAN Sunrise: **RUNNING**
 - Megaman X8 16-bit: **RUNNING**
 - Megazeux: **RUNNING** // If the game runs only in a small window on your screen, change the entry "fullscreen_windowed = 1" in the "config.txt" file (inside the folder ports/megazeux) into "fullscreen = 1"
@@ -1118,6 +1120,7 @@ Thank you!
 - SkiFree
 - SkiJump3: **RUNNING**
 - Skull Pong: **RUNNING**
+- Skullyard Pinball: **RUNNING**
 - Slash/Jump: **RUNNING**
 - Slay the Spire
 - Slime Crown
