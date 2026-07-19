@@ -567,6 +567,7 @@ Thank you!
 - Heboris C7-EX: **RUNNING**
 - Heirloom
 - hellFIRE: **RUNNING**
+- HellStar Squadron
 - HELP! NO BRAKE: **RUNNING**
 - Her Name Was Fire
 - Heroes
