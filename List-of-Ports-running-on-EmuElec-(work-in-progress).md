@@ -120,6 +120,7 @@ Thank you!
 - Biolab Disaster: **RUNNING**
 - Biomass: Growth: **RUNNING**
 - Biplanes Revival: **RUNNING**
+- BitRiot: **RUNNING**
 - BIT.TRIP Presents... Runner2: Future Legend of Rhythm Alien
 - Bitsybox: **RUNNING**
 - Blackout: **RUNNING**
@@ -266,6 +267,7 @@ Thank you!
 - Critical Core 2: **RUNNING**
 - Cro-Mag Rally: **RUNNING**
 - Crop and Claw: **RUNNING**
+- Crop and Claw 2: **RUNNING** / You need to rename the file "Crop and Claw 2.sh" in /ports_scripts into "cropandclaw2.sh"
 - Cropsmare!
 - Crossbow Cavern: **RUNNING**
 - Crunky's Fun Rager: **RUNNING**
