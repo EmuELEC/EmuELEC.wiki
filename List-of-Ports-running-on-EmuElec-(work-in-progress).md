@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (20.07.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (22.07.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -148,6 +148,7 @@ Thank you!
 - BLUE REVOLVER
 - Blues Brothers: **RUNNING**
 - Blues Brothers: Jukebox Adventure: **RUNNING**
+- Blupimania: **RUNNING**
 - Bombastic: **RUNNING**
 - BomberPibe: **RUNNING**
 - Boneraiser Minions
@@ -164,6 +165,7 @@ Thank you!
 - Braid: **RUNNING**
 - Brave Dog's Road: **RUNNING**
 - Breaker: **RUNNING**
+- BreakHack: **RUNNING**
 - Brittle Blade: **RUNNING**
 - Brogue: **RUNNING**
 - Broken Pipes: **RUNNING**
@@ -277,6 +279,7 @@ Thank you!
 - Cryptrio: **RUNNING**
 - Crysalis
 - Crystal Breaker
+- Crystalien Conflict Remake: **RUNNING**
 - Crystals of Amalgam: **RUNNING**
 - Cubosphere: **RUNNING**
 - Curse of the Arrow: **RUNNING**
@@ -297,6 +300,7 @@ Thank you!
 - Dark Deity II
 - Dark Moon: **RUNNING**
 - Dark Sheep
+- Das Erbe: **RUNNING**
 - Dave Dave Dave: **RUNNING**
 - Dave Gnuke
 - Daydreamer: **RUNNING**
