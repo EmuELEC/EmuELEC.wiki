@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (22.07.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (28.07.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -197,6 +197,7 @@ Thank you!
 - Canabalt-hf: **RUNNING**
 - Candle Prick: **RUNNING**
 - Candy Bag: **RUNNING**
+- Candy Crisis: **RUNNING**
 - Cannonball Standalone: **RUNNING**
 - Cannonball: **RUNNING**
 - Canto I: **RUNNING**
@@ -301,6 +302,7 @@ Thank you!
 - Dark Moon: **RUNNING**
 - Dark Sheep
 - Das Erbe: **RUNNING**
+- Das Erbe 2: **RUNNING** / If you want to play the game in fullscreen, add a_hk = enter and a_hk = add_alt into the "DasErbe2.gptk" file and then use hotkey + a to switch into fullscreen mode
 - Dave Dave Dave: **RUNNING**
 - Dave Gnuke
 - Daydreamer: **RUNNING**
