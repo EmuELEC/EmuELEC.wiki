@@ -1361,7 +1361,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - TUKIYONO: **RUNNING**
 - Tumbledown Drive: **RUNNING**
 - TUMIKI Fighters: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Tumiki Fighters.sh" file (from ./$BINARY to ./$BINARY -res 800 600)
-- Tunics!: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus 
+- Tunics!: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus and if the game only starts in a small screen, just use the Solarus emulator that is embedded in Emuelec and copy the "tunics-0.3+ci.solarus" into the /roms/solarus folder
 - TurboTableTennis: **RUNNING**
 - Tutoretta's Easy Quest: **RUNNING**
 - Tux Football: **RUNNING**
