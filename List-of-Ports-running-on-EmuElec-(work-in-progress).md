@@ -386,6 +386,7 @@ Thank you!
 - Dumbass Smartass: **RUNNING**
 - Dumpy & Bumpy
 - Dune Legacy
+- Dungeon Antiqua
 - Dungeon Antiqua 2
 - Dungeon in a Bottle
 - Dungeon Crawl Stone Soup: **RUNNING**
@@ -447,6 +448,7 @@ Thank you!
 - Fight or Perish: **RUNNING**
 - Final Quest: **RUNNING**
 - Finding Paradise
+- Fire & Brimstone
 - Fire and Fondness 2: **RUNNING**
 - Fire Arrow Plus
 - Fire Boy: **RUNNING**
@@ -959,6 +961,7 @@ Thank you!
 - Planet Waves
 - Planetarian
 - Plants vs Zombies Neighborhood Defense: **RUNNING**
+- Plants Vs Zombies Portable
 - Plaque Attack Remake
 - Please, Don't Touch Anything: **RUNNING**
 - Plug Away: **RUNNING**
@@ -1063,6 +1066,7 @@ Thank you!
 - Rockheads: **RUNNING**
 - Rocks N Diamonds: **RUNNING**
 - Roguelight: **RUNNING**
+- Rogue Legacy
 - Rogue Sentry
 - Roswyn & The Dragons: **RUNNING**
 - ROTA: **RUNNING**
