@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (28.07.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (05.08.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -538,6 +538,7 @@ Thank you!
 - Grimstorm
 - Grim Dungeon
 - Grizzland
+- Grow,Seed!Pinball: **RUNNING**
 - Guacamelee: **RUNNING** 
 - Guage Of Rage: **RUNNING**
 - Guardian Sphere: **RUNNING**
@@ -608,6 +609,7 @@ Thank you!
 - Hyper Light Drifter
 - Hyper Overlap 2: Turbo Edition: **RUNNING**
 - Hyper Princess Pitch: **RUNNING**
+- Hypercycles: **RUNNING**
 - Hyperfight: **RUNNING**
 
 ### == I ==
@@ -936,6 +938,7 @@ Thank you!
 - Pekka Kana 2: **RUNNING**
 - Pengu Never Left
 - Penguin Command
+- Pentasma: **RUNNING**
 - Pepper Pengui: **RUNNING**
 - Perfect Dark: **RUNNING**
 - Permanence: **RUNNING**
@@ -1068,6 +1071,7 @@ Thank you!
 - Roguelight: **RUNNING**
 - Rogue Legacy
 - Rogue Sentry
+- Rolling Bird: **RUNNING**
 - Roswyn & The Dragons: **RUNNING**
 - ROTA: **RUNNING**
 - Rotational Shift: **RUNNING**
@@ -1236,6 +1240,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Mario 64 Co-op DX 
 - Super Mario War: **RUNNING**
 - Super Mario World (and All Stars): **RUNNING**
+- SUPER Maze Robo: **RUNNING**
 - Super Meat Boy
 - Super Mega Zero
 - Super Methane Brothers: **RUNNING**
@@ -1442,6 +1447,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Wizorb
 - Wizznic
 - Wolfenstein 3D: **RUNNING** / You need to copy https://github.com/PortsMaster/PortMaster-New/blob/main/ports/librespot/librespot/libs/libmodplug.so.1 into the /storage/roms/ports/wolf3d/libs folder
+- Wolfenstein RPG: **RUNNING**
 - Wordle SDL: **RUNNING**
 - Words With Freds: **RUNNING**
 - WORDSCOOP! With Gelato the Otter
@@ -1492,6 +1498,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Zeroptian Invasion
 - ZGloom: **RUNNING**
 - Ziggurat: **RUNNING**
+- Zimlite: **RUNNING**
 - Znax: **RUNNING**
 - Zniw Adventure: **RUNNING**
 - ZZT: **RUNNING**
