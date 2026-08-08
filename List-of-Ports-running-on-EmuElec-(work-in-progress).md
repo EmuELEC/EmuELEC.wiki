@@ -1317,7 +1317,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Red Strings Club
 - The Rush: **RUNNING**
 - The Saloon: **RUNNING**
-- The Simpsons : Hit and Run: **RUNNING**
+- The Simpsons : Hit and Run: **RUNNING** / In order to be able to save your game, you need to put the "Save1" file from https://drive.google.com/drive/folders/1yENxTtJoKpb2Sj62be_gAczRplcr_J7o into the /storage/roms/ports/hitandrun/gamedata folder.
 - The Sphinx of Time: **RUNNING**
 - The Starlit Escape: **RUNNING**
 - The Sun and Moon
