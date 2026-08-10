@@ -399,6 +399,7 @@ Thank you!
 
 ### == E ==
 - E.Z
+- EAT GIRL
 - Echo Chamber: **RUNNING**
 - Edna - Out of Sight: **RUNNING**
 - Eity
@@ -698,6 +699,7 @@ Thank you!
 - Librespot: **RUNNING**
 - LieroLibre
 - Lil Tanks
+- Limbo
 - Line Game: **RUNNING**
 - Lineoff: **RUNNING**
 - Linovictus: Portable Edition: **RUNNING**
