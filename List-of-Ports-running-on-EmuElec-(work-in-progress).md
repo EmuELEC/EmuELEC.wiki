@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (05.08.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (12.08.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -477,6 +477,7 @@ Thank you!
 - Fox Tower: **RUNNING**
 - Fran Bow
 - Franken: **RUNNING**
+- Frantic Dimension: **RUNNING**
 - FreeCiv: **RUNNING**
 - FreeCol
 - FreeDink: "**RUNNING**"
@@ -1048,6 +1049,7 @@ Thank you!
 - Resistor: **RUNNING**
 - Retro Highway
 - Retro Time: **RUNNING**
+- retsend: **RUNNING**
 - Return
 - Return to Castle Wolfenstein: **RUNNING**
 - Revenge of the Titans 
