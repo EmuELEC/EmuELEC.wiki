@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (12.08.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (14.08.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -41,6 +41,8 @@ Thank you!
 - Aleph-One Marathon 1: **RUNNING**  / Instructions for all three Marathon games: If the picture is too small, check the "\alephone-marathon\conf\.alephone" folder for the configuration file called "Marathon Preferences" and change the entry: scmode_fullscreen="false" to scmode_fullscreen="true" and then (if needed), also de-select windowed mode in the game preferences under video options
 - Aleph-One Marathon 2: **RUNNING**
 - Aleph-One Marathon Infinity: **RUNNING**
+- Alex the Allegator 1
+- Alex the Allegator 2
 - Alice In Clicheland
 - Alien Blaster
 - Alien Death Mob
