@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (14.08.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (19.08.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -32,6 +32,7 @@ Thank you!
 - Absolute Reflex: **RUNNING**
 - Abu Simbel Profanation Deluxe
 - Abuse: **RUNNING**
+- Advanced Strategic Command: **RUNNING**
 - Adventure Rush: **RUNNING**
 - Aerofoil: **RUNNING**
 - Aestheta: **RUNNING**
@@ -43,6 +44,8 @@ Thank you!
 - Aleph-One Marathon Infinity: **RUNNING**
 - Alex the Allegator 1
 - Alex the Allegator 2
+- Alex the Allegator 4
+- Alex vs Bus: The Race: **RUNNING**
 - Alice In Clicheland
 - Alien Blaster
 - Alien Death Mob
@@ -56,6 +59,7 @@ Thank you!
 - AM2R: **RUNNING**
 - Ambidextro 
 - Amoebax: **RUNNING** / You need to use the libmodplug.so.1 file from another port and copy it into the \libs.aarch64 folder (librespot is confirmed running, get it from here: https://github.com/PortsMaster/PortMaster-New/blob/main/ports/librespot/librespot/libs/libmodplug.so.1)
+- Amphetamine: **RUNNING**
 - Anarch
 - Angband: **RUNNING**
 - Annalynn
@@ -292,6 +296,7 @@ Thank you!
 - Cute Fame: Halloween Bash: **RUNNING**
 - Cybarian: **RUNNING**
 - Cyber Seraph
+- cylindrix: **RUNNING**
 
 
 ### == D ==
@@ -788,6 +793,7 @@ Thank you!
 - Mimi's Delivery Dash: **RUNNING**
 - Mina the Hollower
 - Mindustry: **RUNNING**
+- Mines of Moria: **RUNNING**
 - MineSector: **RUNNING**
 - Minecraft - Java Edition
 - Minetest
