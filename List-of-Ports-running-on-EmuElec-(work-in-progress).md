@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (19.08.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (22.08.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -44,6 +44,7 @@ Thank you!
 - Aleph-One Marathon Infinity: **RUNNING**
 - Alex the Allegator 1
 - Alex the Allegator 2
+- Alex the Allegator 3: Radioactive Racers
 - Alex the Allegator 4
 - Alex vs Bus: The Race: **RUNNING**
 - Alice In Clicheland
@@ -695,6 +696,7 @@ Thank you!
 - La-Mulana
 - Lab Remnants
 - Labyrinth of Legendary Loot: **RUNNING**
+- Lasagna Boy Classic: **RUNNING**
 - Laser Kombat: **RUNNING**
 - Last Mission
 - Lawn Buster for Hire
