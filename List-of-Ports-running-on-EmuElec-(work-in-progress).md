@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (22.08.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (25.08.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -61,6 +61,7 @@ Thank you!
 - Ambidextro 
 - Amoebax: **RUNNING** / You need to use the libmodplug.so.1 file from another port and copy it into the \libs.aarch64 folder (librespot is confirmed running, get it from here: https://github.com/PortsMaster/PortMaster-New/blob/main/ports/librespot/librespot/libs/libmodplug.so.1)
 - Amphetamine: **RUNNING**
+- Amulets & Armor: **RUNNING**
 - Anarch
 - Angband: **RUNNING**
 - Annalynn
@@ -76,6 +77,7 @@ Thank you!
 - Apricots: **RUNNING**
 - Aquaria
 - Arcade Spirits: **RUNNING**
+- Arcanum Community Edition
 - Arco
 - AREA2048
 - Arengius: **RUNNING**
@@ -303,6 +305,7 @@ Thank you!
 ### == D ==
 - D-FENCER VS THE ORB: **RUNNING**
 - Daikatana
+- Damocles Gaze
 - DarkPlaces
 - Dark Crypt
 - Dark Deity
@@ -634,6 +637,7 @@ Thank you!
 - Ikemen: **RUNNING**
 - Image Striker: **RUNNING**
 - ImageStriker2: **RUNNING**
+- Impostor Factory
 - Inertia Blast: **RUNNING**
 - Inferna: **RUNNING**
 - Infested: **RUNNING**
@@ -699,6 +703,7 @@ Thank you!
 - Lasagna Boy Classic: **RUNNING**
 - Laser Kombat: **RUNNING**
 - Last Mission
+- Last Scenario: **RUNNING**
 - Lawn Buster for Hire
 - LBreakoutHD: **RUNNING**
 - Lead Haul: **RUNNING**
@@ -812,6 +817,7 @@ Thank you!
 - Missile Dancer: **RUNNING**
 - Mobility: **RUNNING**  
 - Mojotron - Robot Wars: **RUNNING**
+- Monk Tower: **RUNNING**
 - Monolith / Star of Providence
 - Moon Child FE: **RUNNING**
 - Moonleap
