@@ -643,6 +643,7 @@ Thank you!
 - Infested: **RUNNING**
 - Infra Arcana: **RUNNING**
 - INK
+- Insaniquarium Deluxe
 - Insert Three Coins: **RUNNING**
 - Interstate Drifter 1999: **RUNNING**
 - Into the Deep Web: **RUNNING**
