@@ -386,19 +386,15 @@ Thank you!
 - Dragon vs Hunters
 - Dragon Dragon Fire Fire: **RUNNING**
 - dRally: **RUNNING**
-- DreamChess: **RUNNING** / You need to replace the two export-lines in DreamChess.sh:
-export SDL_VIDEO_GL_DRIVER="$GAMEDIR/gl4es.${DEVICE_ARCH}/libGL.so.1"
-export SDL_VIDEO_EGL_DRIVER="$GAMEDIR/gl4es.${DEVICE_ARCH}/libEGL.so.1")
-
-with:
-
-export SDL_VIDEO_GL_DRIVER="$GAMEDIR/gl4es.${DEVICE_ARCH}/libGL.so.1"
+- DreamChess: **RUNNING** / You need to replace the two export-lines
+``export SDL_VIDEO_EGL_DRIVER="$GAMEDIR/gl4es.${DEVICE_ARCH}/libEGL.so.1"
+export SDL_VIDEO_GL_DRIVER="$GAMEDIR/gl4es.${DEVICE_ARCH}/libGL.so.1")`` in DreamChess.sh with this:
+``export SDL_VIDEO_GL_DRIVER="$GAMEDIR/gl4es.${DEVICE_ARCH}/libGL.so.1"
 export LD_LIBRARY_PATH="$GAMEDIR/gl4es.${DEVICE_ARCH}:$LD_LIBRARY_PATH"
 export LIBGL_FB=3
 export LIBGL_ES=2
 export LIBGL_GL=21
-export LIBGL_NOEGLERROR=1
-
+export LIBGL_NOEGLERROR=1``
 - Drift Survivor
 - Drilbert II Diggeredoo: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
 - Drink'n'Drive: **RUNNING**
