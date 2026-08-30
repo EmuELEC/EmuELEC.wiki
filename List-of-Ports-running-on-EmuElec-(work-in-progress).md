@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (25.08.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (30.08.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -64,6 +64,7 @@ Thank you!
 - Amulets & Armor: **RUNNING**
 - Anarch
 - Angband: **RUNNING**
+- Angry Drunken Dwarves
 - Annalynn
 - annulus: **RUNNING** / The installation instructions on the PortMaster-webpage are wrong, you have to copy the data.win file into the /annulus/assets-folder
 - Anodyne: **RUNNING**
@@ -101,6 +102,7 @@ Thank you!
 
 
 ### == B ==
+- Bab Be U: **RUNNING**
 - BAD END THEATER
 - Balatro: **RUNNING**
 - Banana Duck: **RUNNING**
@@ -182,6 +184,7 @@ Thank you!
 - Brother Brother: **RUNNING**
 - Bugdom
 - Bugscraper: **RUNNING**
+- Bullethell: **RUNNING**
 - Bullet Beat
 - Bully: Anniversary Edition
 - Bumpers & Broadswords Maximum: **RUNNING**
@@ -383,6 +386,16 @@ Thank you!
 - Dragon vs Hunters
 - Dragon Dragon Fire Fire: **RUNNING**
 - dRally: **RUNNING**
+- DreamChess: **RUNNING** / You need to replace the two export-lines in DreamChess.sh
+export SDL_VIDEO_GL_DRIVER="$GAMEDIR/gl4es.${DEVICE_ARCH}/libGL.so.1"
+export SDL_VIDEO_EGL_DRIVER="$GAMEDIR/gl4es.${DEVICE_ARCH}/libEGL.so.1") 
+with: 
+export SDL_VIDEO_GL_DRIVER="$GAMEDIR/gl4es.${DEVICE_ARCH}/libGL.so.1"
+export LD_LIBRARY_PATH="$GAMEDIR/gl4es.${DEVICE_ARCH}:$LD_LIBRARY_PATH"
+export LIBGL_FB=3
+export LIBGL_ES=2
+export LIBGL_GL=21
+export LIBGL_NOEGLERROR=1
 - Drift Survivor
 - Drilbert II Diggeredoo: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
 - Drink'n'Drive: **RUNNING**
@@ -464,6 +477,7 @@ Thank you!
 - Fire and Fondness 2: **RUNNING**
 - Fire Arrow Plus
 - Fire Boy: **RUNNING**
+- Fire Madness: **RUNNING**
 - FIREWORK
 - Fish Fillets NG
 - Fist Bump: **RUNNING**
@@ -1274,6 +1288,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Spy Raccoon
 - Super Star Path: **RUNNING**
 - Super Star Punk: **RUNNING**
+- Super Star Trek meets 25th Anniversary: **RUNNING**
 - Super Transball 2
 - SUPER ULTRA MUSTARD MAN: **RUNNING**
 - SuperDrome Bugs: **RUNNING**
