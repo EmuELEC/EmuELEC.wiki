@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (30.08.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (02.09.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -462,6 +462,7 @@ export LIBGL_NOEGLERROR=1``
 - Fallout 1: **RUNNING** / Make sure that the original gamefiles are all lowercase
 - Fallout 2: **RUNNING** / Make sure that the original gamefiles are all lowercase
 - False Skies
+- Fanwor: **RUNNING**
 - Fares
 - Farm Keeper: **RUNNING**
 - Farmner: **RUNNING**
@@ -524,6 +525,7 @@ export LIBGL_NOEGLERROR=1``
 - Galaxy Champions TV
 - Galaxy Forces 2: **RUNNING**
 - Garden Story: **RUNNING**
+- Gates of Skeldal
 - Gato Roboto
 - Gauge Of Rage
 - Gaurodan: **RUNNING**
@@ -538,6 +540,7 @@ export LIBGL_NOEGLERROR=1``
 - Gish: **RUNNING** - If you experience only a black screen with sound, open the file "config.txt" in "\ROMS\ports\freegish\conf\.freegish" and change the line "fullscreen=0" to "fullscreen=1"
 - Glass Moon: **RUNNING**
 - Globeba: **RUNNING**
+- Globulation 2: **RUNNING**
 - Gloom
 - Gloom Reducer
 - Gmu Music Player: **RUNNING**
@@ -919,6 +922,7 @@ export LIBGL_NOEGLERROR=1``
 - Open Tyrian 2000: **RUNNING**
 - OpenBlok: **RUNNING**
 - OpenClaw: **RUNNING**
+- OpenDefender: **RUNNING**
 - OpenEnroth
 - OpenFodder: **RUNNING**
 - Open Hexagon: **RUNNING**
@@ -1011,6 +1015,7 @@ export LIBGL_NOEGLERROR=1``
 - Pokemon Rejuvenation
 - Pokéwilds: **RUNNING**
 - Post Void
+- Postal
 - Powder: **RUNNING**
 - Power Level: **RUNNING**
 - PowerPutt Legend: **RUNNING**
@@ -1052,6 +1057,7 @@ export LIBGL_NOEGLERROR=1``
 
 ### == R ==
 - R&Watch-Dobtopus: **RUNNING**
+- Race Into Space: **RUNNING**
 - RagingBlasters
 - Rakuen: **RUNNING**
 - Ramble Planet: **RUNNING**
@@ -1467,6 +1473,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Walthros: Renewal: **RUNNING**
 - Wargus
 - Watch Ducks Legacy: **RUNNING**
+- Water Closet: **RUNNING**
 - Waternet: **RUNNING**
 - Warzone 2100: **RUNNING**
 - Wetspot 2: **RUNNING**
