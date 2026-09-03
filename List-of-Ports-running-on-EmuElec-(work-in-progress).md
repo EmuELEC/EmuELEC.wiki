@@ -538,6 +538,7 @@ export LIBGL_NOEGLERROR=1``
 - Ghostris: **RUNNING**
 - Gigalomania: **RUNNING**
 - Gish: **RUNNING** - If you experience only a black screen with sound, open the file "config.txt" in "\ROMS\ports\freegish\conf\.freegish" and change the line "fullscreen=0" to "fullscreen=1"
+- Gizmoduck: **RUNNING**
 - Glass Moon: **RUNNING**
 - Globeba: **RUNNING**
 - Globulation 2: **RUNNING**
@@ -552,6 +553,7 @@ export LIBGL_NOEGLERROR=1``
 - Golden Hornet: **RUNNING**
 - Golden Warden
 - Goliath Depot
+- GoogleDinoWithAGun: **RUNNING** / You may need to manually create the assets folder in /storage/roms/ports/googledinowithagun and then copy the gamefiles into it
 - Goopty Goo: **RUNNING**
 - Gotcha Gun: **RUNNING**
 - Grafx2: **RUNNING**
@@ -795,6 +797,7 @@ export LIBGL_NOEGLERROR=1``
 - Me and My Shadow: **RUNNING**
 - Meander Land: **RUNNING**
 - Medal of Honor: Allied Assault
+- Mega Man W: **RUNNING**
 - Mega Serval: **RUNNING**
 - Megaball: **RUNNING**
 - Megaman Rock N Roll: **RUNNING**
@@ -1462,6 +1465,13 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Vodovod
 - Voidbeat: **RUNNING**
 - Void Breach
+- Void Call: **RUNNING** / BEFORE you start the game, you need to modify the "Void Call.sh"-file in /storage/roms/ports_scripts and replace ``pm_message "Extracting embedded .love file ..."
+  unzip -o "voidcall.love/VoidCall_exe/voidcall.exe" -d voidcall.love`` with ``pm_message "Extracting embedded .love file ..."
+  EXE="voidcall.love/VoidCall_exe/voidcall.exe"
+  OFF=$(grep -abom1 $'PK\x03\x04' "$EXE" | cut -d: -f1)
+  tail -c +$((OFF+1)) "$EXE" > embedded.love
+  unzip -o embedded.love -d voidcall.love || { pm_message "Extraction failed!"; exit 1; }
+  rm embedded.love``
 - Void Pyramid: **RUNNING**
 - Void Stranger
 - Vortexion: **RUNNING**
