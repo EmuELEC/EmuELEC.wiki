@@ -1340,6 +1340,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The founders of [redacted]: **RUNNING**
 - The Friends of Ringo Ishikawa
 - The Happyhills Homicide: **RUNNING**
+- The Happyhills Homicide 2: Out For Blood
 - The Hordes: **RUNNING**
 - The Impossible Game
 - The Last Game: **RUNNING**
@@ -1365,6 +1366,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Sphinx of Time: **RUNNING**
 - The Starlit Escape: **RUNNING**
 - The Sun and Moon
+- The Swapper
 - The Sword Witch's Apprentice: **RUNNING**
 - The Treehouse Man
 - The Void Rains Upon Her Heart
@@ -1429,6 +1431,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Ultima VI
 - Ultimate Stunts: **RUNNING**
 - Ultimate Tapan Kaikki: **RUNNING**
+- Ultionus
 - ULTRA CORE DIVE
 - Unciv: **RUNNING**
 - Undergrave: **RUNNING**
