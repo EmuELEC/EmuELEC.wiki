@@ -1018,7 +1018,7 @@ export LIBGL_NOEGLERROR=1``
 - Pokemon Rejuvenation
 - Pokéwilds: **RUNNING**
 - Post Void
-- Postal
+- Postal: **RUNNING**
 - Powder: **RUNNING**
 - Power Level: **RUNNING**
 - PowerPutt Legend: **RUNNING**
