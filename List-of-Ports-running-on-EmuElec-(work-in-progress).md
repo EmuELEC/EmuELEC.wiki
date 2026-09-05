@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (02.09.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (05.09.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -237,6 +237,7 @@ Thank you!
 - Cave Legend Of The Forge: **RUNNING**
 - Cave Story (Evo): **RUNNING**
 - Cave Story lr: **RUNNING**
+- Celeste 64: **RUNNING**
 - Celeste Classic: **RUNNING**
 - Chao Resort Island: **RUNNING**
 - Charge Kid: **RUNNING**
@@ -417,6 +418,7 @@ export LIBGL_NOEGLERROR=1``
 - DungeonRush: **RUNNING**
 - Dusklight
 - Dust - an Elysian Tail: **RUNNING**
+- Dust Racing 2D: **RUNNING** / In the "Dust Racing 2D.sh" file change `qt6_runtime="qt6-eglfs-6.6.3-aarch64"` into `qt6_runtime="qt6-eglfs-6.6.3"` and the line `$ESUDO umount "$qt6file" || true` into `$ESUDO umount "$qt6dir" 2>/dev/null || true`
 - DüM 2 Heck on Earf: **RUNNING**
 - Dynamate Playdate: **RUNNING**
 
