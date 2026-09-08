@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (05.09.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (08.09.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -271,6 +271,7 @@ Thank you!
 - Cook, Serve, Delicious!
 - Corsairs: **RUNNING**
 - CorsixTH: **RUNNING**
+- Cortex Commandos: **RUNNING**
 - Cosmic Cleaning Crew: **RUNNING**
 - Cosmo-Engine: **RUNNING**
 - Cosmosmash: **RUNNING**
@@ -281,6 +282,7 @@ Thank you!
 - Crazy Cook: **RUNNING**
 - Crimsonland
 - Critical Core 2: **RUNNING**
+- Critical Mass (aka Critter): **RUNNING**
 - Cro-Mag Rally: **RUNNING**
 - Crop and Claw: **RUNNING**
 - Crop and Claw 2: **RUNNING** / You need to rename the file "Crop and Claw 2.sh" in /ports_scripts into "cropandclaw2.sh"
@@ -1031,6 +1033,7 @@ export LIBGL_NOEGLERROR=1``
 - Probo Rush
 - Professor Layton Curious Village HD
 - Professor Lucifer: **RUNNING**
+- Project Alexandria: **RUNNING**
 - Project S.H.M.O.O.P: **RUNNING**
 - Project: Starfighter: **RUNNING** 
 - Project Starship
