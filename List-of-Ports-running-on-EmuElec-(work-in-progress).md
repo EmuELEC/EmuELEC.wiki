@@ -796,6 +796,7 @@ export LIBGL_NOEGLERROR=1``
 - Maximilien Adventure: **RUNNING**
 - Max Payne
 - Mayhem Mail
+- Maze Mice
 - Me and My Shadow: **RUNNING**
 - Meander Land: **RUNNING**
 - Medal of Honor: Allied Assault
@@ -1028,6 +1029,7 @@ export LIBGL_NOEGLERROR=1``
 - Prehistorik 2: **RUNNING**
 - Prisnhax
 - Probo Rush
+- Professor Layton Curious Village HD
 - Professor Lucifer: **RUNNING**
 - Project S.H.M.O.O.P: **RUNNING**
 - Project: Starfighter: **RUNNING** 
