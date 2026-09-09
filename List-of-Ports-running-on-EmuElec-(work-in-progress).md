@@ -1450,6 +1450,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Unfathomable!: **RUNNING**
 - Unlevel: **RUNNING**
 - Unlikely: **RUNNING**
+- Unreal Tournament '99
 - Unwin: **RUNNING**
 - Upaon: A Snake's Journey
 - Upo
