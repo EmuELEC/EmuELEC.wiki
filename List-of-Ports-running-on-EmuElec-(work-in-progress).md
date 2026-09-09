@@ -418,6 +418,7 @@ export LIBGL_NOEGLERROR=1``
 - Dungeon Crawl Stone Soup: **RUNNING**
 - Dungeon Souls: **RUNNING**
 - DungeonRush: **RUNNING**
+- Dungeons & Degenerate Gamblers
 - Dusklight
 - Dust - an Elysian Tail: **RUNNING**
 - Dust Racing 2D: **RUNNING** / In the "Dust Racing 2D.sh" file change `qt6_runtime="qt6-eglfs-6.6.3-aarch64"` into `qt6_runtime="qt6-eglfs-6.6.3"` and the line `$ESUDO umount "$qt6file" || true` into `$ESUDO umount "$qt6dir" 2>/dev/null || true`
