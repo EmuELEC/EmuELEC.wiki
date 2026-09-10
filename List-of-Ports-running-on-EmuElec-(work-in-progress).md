@@ -768,6 +768,7 @@ export LIBGL_NOEGLERROR=1``
 - Lost Potato
 - LOVE 3
 - LOVE by Fred Wood: **RUNNING**
+- Luanti / Minetest - Mineclonia: **RUNNING**
 - LUCID: **RUNNING**
 - Luck be a Landlord: **RUNNING**
 - LUFTRAUSERS
@@ -829,7 +830,7 @@ export LIBGL_NOEGLERROR=1``
 - Mines of Moria: **RUNNING**
 - MineSector: **RUNNING**
 - Minecraft - Java Edition
-- Minetest
+- Minetest: **TUNNING**
 - MiniDoom II
 - MiniDoom: "**RUNNING**"
 - MiniMario: **RUNNING**
