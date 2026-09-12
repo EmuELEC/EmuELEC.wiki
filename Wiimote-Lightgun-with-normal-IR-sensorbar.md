@@ -6,7 +6,7 @@ Here are the necessary steps:
 
 2. Go directly to EMUELEC SETTINGS --> GAMEPAD CONFIG --> CONNECT WIIMOTE(S)
 
-3. Put your Wiimote in pairing mode and press OK, the system will scan for the Wiimote. HOLD the buttons. If the LEDs stop blinking while scanning, hold them again until the wiimote is found. This can take multiple tries, be patient. In the end, a window will pop up: Wiimote successfully connected. Press okay. Do not configure the Wiimote with the controller configuration inside ES.
+3. Put your Wiimote in pairing mode and press OK, the system will scan for the Wiimote. The best way is to press the red pairing button under the batteries on the back of the Wiimote. You can also press and HOLD the 1+2 buttons. If the LEDs stop blinking while scanning, hold them again until the wiimote is found. This can take multiple tries, be patient. In the end, a window will pop up: Wiimote successfully connected. Press okay. Do not configure the Wiimote with the controller configuration inside ES.
 
 4. Assign P2'S CONTROLLER in "CONTROLLER AND BLUETOOTH SETTINGS" to NINTENDO WII REMOTE
 
