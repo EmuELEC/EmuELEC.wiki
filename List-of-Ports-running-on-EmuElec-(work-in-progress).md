@@ -853,6 +853,7 @@ export LIBGL_NOEGLERROR=1``
 - MoonStriker: **RUNNING**
 - Monster Battlegrounds: **RUNNING**
 - Morrowind: **RUNNING** / exiting via the game menu does not work (right now), exit the game by pressing START and SELECT. If you experience a black screen with audio, then use the following .sh file: https://drive.proton.me/urls/QDHTG4TSH8#xF38p9hQyRBP
+- MotionRec
 - Mr Boom: **RUNNING**
 - Mr. Platformer: **RUNNING**
 - Mr. Rescue: **RUNNING**
@@ -991,6 +992,7 @@ export LIBGL_NOEGLERROR=1``
 - Permanence: **RUNNING**
 - Phantasy Star RL: **RUNNING**
 - Phasing Puller: **RUNNING**
+- Picayune Dreams
 - Pigeon Ascent: **RUNNING**
 - Pigments
 - Pillars of Dust
