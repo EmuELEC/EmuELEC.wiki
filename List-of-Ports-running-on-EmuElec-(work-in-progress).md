@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (08.09.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (18.09.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -144,6 +144,7 @@ Thank you!
 - Bleed: **RUNNING**
 - Bleed 2: **RUNNING**
 - Bleu Bayou: **RUNNING**
+- Blip 'n Blup: **RUNNING**
 - Blob Wars: Metal Blob Solid: **RUNNING**
 - Blobby Volley 2: **RUNNING**
 - Bloboats: **RUNNING**
@@ -269,6 +270,7 @@ Thank you!
 - COMEBACK: **RUNNING**
 - Community: Journey to the Center of Hawkthorne: **RUNNING**
 - Cook, Serve, Delicious!
+- Copter: **RUNNING**
 - Corsairs: **RUNNING**
 - CorsixTH: **RUNNING**
 - Cortex Commandos: **RUNNING**
@@ -334,6 +336,7 @@ Thank you!
 - Deathroids
 - Deep Rune: **RUNNING**
 - Deep Sleep: **RUNNING**
+- Defblade: **RUNNING**
 - Defendguin: **RUNNING** / if the game is exiting after showing a configuration screen and "libogg.so.0" is missing in \libs.aarch64, get it from https://github.com/PortsMaster/PortMaster-New/blob/main/ports/braid/braid/launcher/libs/libogg.so.0 (for example) and copy it into the folder
 - Defshot: **RUNNING**
 - Deirdre: **RUNNING**
