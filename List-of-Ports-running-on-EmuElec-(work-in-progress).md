@@ -1338,6 +1338,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Temple of Kashteki
 - Tempus locus: **RUNNING**
 - Tenjutsu
+- TEOCIDA
 - Terminus: **RUNNING**
 - Terra Flame
 - The Aspect: **RUNNING**
