@@ -799,7 +799,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Manic Miner: **RUNNING**
 - Marco's Treasure Quest: **RUNNING** / you need to rename the .sh file in order to run the game: from Marco's Treasure Quest.sh to MarcoTreasureQuest.sh)
 - Margot-Béatrice Adventure: **RUNNING**
-- Marryampic2
+- Marryampic2: **RUNNING** / If the game crashes on the first start, you need to replace the line `$ESUDO touch "$CONFDIR/.marryampic2_prefs"` with `[ -s "$CONFDIR/.marryampic2_prefs" ] || printf '0\n1\n5\n1\n1\nPlayer#1\n?\n?\n?\n' > "$CONFDIR/.marryampic2_prefs"` in "Marryampic2.sh" inside /storage/roms/ports_scripts
 - Mari0 AE: **RUNNING**
 - Maskless: **RUNNING**
 - Matchstick Elegy: **RUNNING**
