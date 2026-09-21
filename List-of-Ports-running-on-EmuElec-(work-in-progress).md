@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (18.09.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (21.09.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -447,6 +447,10 @@ export LIBGL_NOEGLERROR=1``
 - Escape: **RUNNING**
 - ESTIGMA: **RUNNING**
 - Evening of the Dead: **RUNNING**
+- Evil Egg: **RUNNING** / You need to replace `pushd "$OUTDIR" > /dev/null
+if "$PATCH_TOOL" -p1 < "$PATCH_FILE";` with `pushd "$OUTDIR" > /dev/null
+find . -type f \( -name '*.lua' -o -name '*.frag' \) -exec sed -i 's/\r$//' {} +
+if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evilegg/tools/patchscript
 - Evoland Legendary Edition
 - Everpatch: **RUNNING**
 - Ex Vitro: **RUNNING** // If you have controller problems, change the line "$GPTOKEYB2 "gmlnext.aarch64" -c "controls.ini" &" in /roms/ports_scripts/Ex Vitro.sh into "$GPTOKEYB "gmlnext.aarch64" -c "controls.ini" &" (just remove the Number 2 at the end of GPTKOKEYB2)
@@ -795,6 +799,7 @@ export LIBGL_NOEGLERROR=1``
 - Manic Miner: **RUNNING**
 - Marco's Treasure Quest: **RUNNING** / you need to rename the .sh file in order to run the game: from Marco's Treasure Quest.sh to MarcoTreasureQuest.sh)
 - Margot-Béatrice Adventure: **RUNNING**
+- Marryampic2
 - Mari0 AE: **RUNNING**
 - Maskless: **RUNNING**
 - Matchstick Elegy: **RUNNING**
@@ -1435,6 +1440,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - TurboTableTennis: **RUNNING**
 - Tutoretta's Easy Quest: **RUNNING**
 - Tux Football: **RUNNING**
+- Tuxedo T. Penguin: A Quest for Herring: **RUNNING**
 - TuxPuck: **RUNNING**
 - Two Die
 
