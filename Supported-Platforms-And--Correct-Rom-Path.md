@@ -113,6 +113,7 @@ Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
 | Full Name | Platform  |  Core/Emu  | ROM Path  |  Extension | 
 |--|-|-|--|---|
 Adventure Vision|advision|mame|advision|.bin .cmd .zip .7z
+Apple iPhone|iphone|touchhle|iphone|.ipa .app
 APF-MP1000|apfm1000|mame|apfm1000|.bin .cmd .zip .7z
 Arcadia 2001|arcadia|mame, amicardia|arcadia|.cmd .zip .7z
 Archimedes|archimedes|mame|archimedes|.cmd .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .ldd .cqm .cqi .dsk .ima .img .ufi .360 .if .adf .apd .jfd .asd .adm .adl .ssd .bbc .dsd .st .msa .chd .zip .7z
@@ -121,6 +122,7 @@ Atari Jaguar CD|atarijaguarcd|bigpemu, virtualjaguar|atarijaguarcd|.j64 .jag .cd
 Bally Astrocade|astrocde|mame|astrocde|.bin .zip .7z
 BigInstinct|/|biginstinct|/|.bighard
 BBC Micro|bbc|mame, b2|bbc|.mfi .dfi .hfe .mfm .imd .d77 .d88 .ldd .cqm .cqi .dsk .ima .ufi .360 .ipf .ssd .bbc .dsd .adf .ads .adm .adl .fsd .wav .tap .bin .zip .7z
+Cassette Vision|cassettevision|pd777|.bin .zip
 Channel F|channelf|freechaf|channelf|.bin .zip .rom .chf
 CHIP-8|chip8|jaxe|chip8|.ch8
 Commander X16|x16|x16|x16|.prg .bas .img .crt
