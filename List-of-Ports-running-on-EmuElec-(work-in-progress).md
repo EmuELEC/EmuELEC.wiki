@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (21.09.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (24.09.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -575,6 +575,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Gravity Circuit: **RUNNING**
 - Gravity Defied: **RUNNING**
 - Gravity Storm - First Mission: **RUNNING**
+- Gravwell: **RUNNING**
 - Graze Counter GM
 - Grelox: **RUNNING**
 - Griel's Quest for the Sangraal: **RUNNING**
@@ -629,6 +630,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - HEXA
 - Hex-A-Hop: **RUNNING**
 - Hexen 2
+- heXon: **RUNNING**
 - Hikoban: **RUNNING**
 - Hijinx: **RUNNING**
 - Hocoslamfy: **RUNNING**
@@ -1361,6 +1363,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Friends of Ringo Ishikawa
 - The Happyhills Homicide: **RUNNING**
 - The Happyhills Homicide 2: Out For Blood
+- The Hermetic Tower: **RUNNING**
 - The Hordes: **RUNNING**
 - The Impossible Game
 - The Last Game: **RUNNING**
