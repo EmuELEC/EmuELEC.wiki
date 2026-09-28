@@ -798,6 +798,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Magnibox
 - Mago
 - Make New Friends: **RUNNING**
+- Make The Burger
 - Maldita Castilla: **RUNNING**
 - Manic Miner: **RUNNING**
 - Marco's Treasure Quest: **RUNNING** / you need to rename the .sh file in order to run the game: from Marco's Treasure Quest.sh to MarcoTreasureQuest.sh)
