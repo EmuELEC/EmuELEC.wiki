@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (24.09.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (28.09.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -242,6 +242,7 @@ Thank you!
 - Celeste Classic: **RUNNING**
 - Chao Resort Island: **RUNNING**
 - Charge Kid: **RUNNING**
+- Charlie Murder
 - Chasm: **RUNNING**
 - Chasmal: **RUNNING**
 - Chess is Stupid: **RUNNING**
