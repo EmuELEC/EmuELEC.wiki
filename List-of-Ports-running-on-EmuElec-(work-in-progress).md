@@ -1279,6 +1279,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Steamworld Heist
 - Steel Assault: **RUNNING**
 - Step by step: **RUNNING**
+- Sternenfuchs
 - Still Yet Another Sokoban: **RUNNING**
 - Stingy Seating: **RUNNING**
 - Stop The Egg Eggspress: **RUNNING**
