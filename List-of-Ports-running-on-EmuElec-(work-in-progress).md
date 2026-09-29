@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (28.09.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (29.09.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -370,6 +370,7 @@ Thank you!
 - Disc Creatures
 - Disc Room
 - Diver Down: **RUNNING**
+- DMOMD - Decent Magician Of the Moldy Dungeon: **RUNNING**
 - Dodd Goes to the Museum: **RUNNING**
 - Dodgin Diamonds 2D
 - Dokimon: Quest 
@@ -831,6 +832,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Merp in Merpworld: **RUNNING**
 - Metal Slug FB Fanthology
 - Metanet Hunter G4: **RUNNING**
+- Metroid Prime Origins: **RUNNING**
 - MEZZER: **RUNNING**
 - MiceAmaze: **RUNNING**
 - Micro Platformer: **RUNNING**
@@ -1041,6 +1043,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Post Void
 - Postal: **RUNNING**
 - Powder: **RUNNING**
+- Powermanga: **RUNNING**
 - Power Level: **RUNNING**
 - PowerPutt Legend: **RUNNING**
 - Predetermined: **RUNNING**
@@ -1080,11 +1083,13 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Quarion
 - Quester
 - Quest of Graal DX
+- Queue It!: **RUNNING**
 
 ### == R ==
 - R&Watch-Dobtopus: **RUNNING**
 - Race Into Space: **RUNNING**
 - RagingBlasters
+- Railroad Rampage: **RUNNING**
 - Rakuen: **RUNNING**
 - Ramble Planet: **RUNNING**
 - Randungeon
@@ -1279,7 +1284,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Steamworld Heist
 - Steel Assault: **RUNNING**
 - Step by step: **RUNNING**
-- Sternenfuchs
+- Sternenfuchs: **RUNNING**
 - Still Yet Another Sokoban: **RUNNING**
 - Stingy Seating: **RUNNING**
 - Stop The Egg Eggspress: **RUNNING**
