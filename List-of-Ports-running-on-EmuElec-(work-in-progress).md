@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (30.09.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (02.10.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -161,6 +161,7 @@ Thank you!
 - Blues Brothers: **RUNNING**
 - Blues Brothers: Jukebox Adventure: **RUNNING**
 - Blupimania: **RUNNING**
+- Bolzplatz 2006 (Slam Soccer 2006): **RUNNING**
 - Bombastic: **RUNNING**
 - BomberPibe: **RUNNING**
 - Boneraiser Minions
@@ -369,6 +370,7 @@ Thank you!
 - Dinothawr: **RUNNING**
 - Disc Creatures
 - Disc Room
+- DiverCity: **RUNNING**
 - Diver Down: **RUNNING**
 - DMOMD - Decent Magician Of the Moldy Dungeon: **RUNNING**
 - Dodd Goes to the Museum: **RUNNING**
@@ -495,6 +497,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - FIREWORK
 - Fish Fillets NG
 - Fist Bump: **RUNNING**
+- Five Nights at Freddy's
 - Flare Engine: **RUNNING**
 - Flaskoman
 - Flinthook
@@ -732,6 +735,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 ### == L ==
 
 - L'Abbaye des Morts: **RUNNING**
+- LGeneral: **RUNNING** / If you get a black screen on first start, exit via ES kill hotkey and start the port again
 - La-Mulana
 - Lab Remnants
 - Labyrinth of Legendary Loot: **RUNNING**
@@ -1433,6 +1437,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Tower Fortress
 - TowerBag: **RUNNING**
 - TowerFall Ascension
+- TowerJumper: **RUNNING**
 - Toziuha Night: Dracula's Revenge
 - Toziuha Night - Order of the Alchemists: **RUNNING**
 - Triangle Run: **RUNNING**
