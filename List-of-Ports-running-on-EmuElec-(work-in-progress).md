@@ -1350,7 +1350,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Table Tanks: **RUNNING**
 - Tails Adventure Remake: **RUNNING**
 - Tailspin: **RUNNING**
-- Taisei Project
+- Taisei Project: **RUNNING**
 - Tales From The Other Side: **RUNNING**
 - Tamashii
 - Tamatool
