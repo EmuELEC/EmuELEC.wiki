@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (02.10.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (04.10.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -1350,6 +1350,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Table Tanks: **RUNNING**
 - Tails Adventure Remake: **RUNNING**
 - Tailspin: **RUNNING**
+- Taisei Project
 - Tales From The Other Side: **RUNNING**
 - Tamashii
 - Tamatool
@@ -1384,6 +1385,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Impossible Game
 - The Last Game: **RUNNING**
 - The Last Space Fighter: **RUNNING**
+- The Last Summer: Prologue: **RUNNING**
 - The Legend Of Lumina: **RUNNING** / If the game does not start, rename the "The-Legend-of-Lumina-linux.pck" file in the /gamedata into "patched-The-Legend-of-Lumina-linux.pck"
 - The Legend of Sword and Fairy
 - The Legend of Zelda: A link to the past: **RUNNING**
@@ -1598,4 +1600,5 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Zimlite: **RUNNING**
 - Znax: **RUNNING**
 - Zniw Adventure: **RUNNING**
+- ZQuest Classic: **RUNNING**
 - ZZT: **RUNNING**
