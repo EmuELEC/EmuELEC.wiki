@@ -270,6 +270,7 @@ Thank you!
 - ColorLines
 - Commander Genius: **RUNNING**
 - COMEBACK: **RUNNING**
+- CometStriker DX
 - Community: Journey to the Center of Hawkthorne: **RUNNING**
 - Cook, Serve, Delicious!
 - Copter: **RUNNING**
@@ -647,6 +648,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Honey Guardian: **RUNNING**
 - Hoopervania: **RUNNING**
 - Hop Owl: **RUNNING**
+- Hostile Lands
 - Hotline Sanzu
 - Hovertank 3D
 - Humming Out: **RUNNING**
@@ -1118,6 +1120,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Render96ex
 - REPOSE
 - Residentvania: **RUNNING**
+- Residual
 - Resistor: **RUNNING**
 - Retro Highway
 - Retro Time: **RUNNING**
