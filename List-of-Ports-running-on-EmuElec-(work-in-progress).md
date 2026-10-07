@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (04.10.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (07.10.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -250,6 +250,7 @@ Thank you!
 - Chicory: A Colorful Tale
 - Chip n Dale Rescue Rangers: Remastered: **RUNNING**
 - Chocolate Keen: **RUNNING**
+- Choky Suppression!: **RUNNING**
 - Chroma: **RUNNING**
 - Chromavescence: **RUNNING**
 - Chromium BSU
@@ -368,6 +369,7 @@ Thank you!
 - Digger: **RUNNING**
 - DigitalTamers Reborn: **RUNNING**
 - Dimension Tripper Neptune TOP NEP
+- Dino Love2D: **RUNNING**
 - Dinothawr: **RUNNING**
 - Disc Creatures
 - Disc Room
