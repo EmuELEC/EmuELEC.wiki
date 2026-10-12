@@ -135,6 +135,8 @@ Thank you!
 - BIT.TRIP Presents... Runner2: Future Legend of Rhythm Alien
 - Bitsybox: **RUNNING**
 - Blackout: **RUNNING**
+- BLACK SOULS
+- BLACK SOULS II
 - Blake Stone Aliens of Gold: **RUNNING**
 - Blake Stone Planet Strike: **RUNNING**
 - Blarglike: **RUNNING**
@@ -481,6 +483,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Fallout 1: **RUNNING** / Make sure that the original gamefiles are all lowercase
 - Fallout 2: **RUNNING** / Make sure that the original gamefiles are all lowercase
 - False Skies
+- Fancy Pants Adventures: Classic Pack
 - Fanwor: **RUNNING**
 - Fares
 - Farm Keeper: **RUNNING**
@@ -501,6 +504,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Fish Fillets NG
 - Fist Bump: **RUNNING**
 - Five Nights at Freddy's
+- Five Nights at Freddy's 2
 - Flare Engine: **RUNNING**
 - Flaskoman
 - Flinthook
@@ -695,6 +699,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - It Came from the Forest: **RUNNING**
 - It's Lonely Out in Space: **RUNNING**
 - ITTA
+- Ittle Dew
 - Izel's Observatory: **RUNNING**
 
 ### == J ==
