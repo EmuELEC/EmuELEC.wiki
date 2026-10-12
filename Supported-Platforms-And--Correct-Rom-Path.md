@@ -114,6 +114,7 @@ Wolfenstein 3D|pc|ecwolf|ports/ecwolf/games|.ecwolf .n3d .sd2 .sd3 .sod .wl6
 |--|-|-|--|---|
 Adventure Vision|advision|mame|advision|.bin .cmd .zip .7z
 Apple iPhone|iphone|touchhle|iphone|.ipa .app
+Apple 2|apple2|applewin|apple|.2mg .apl .bin .do .dsk .gz .hdv .m3u .nib .po .woz .zip
 APF-MP1000|apfm1000|mame|apfm1000|.bin .cmd .zip .7z
 Arcadia 2001|arcadia|mame, amicardia|arcadia|.cmd .zip .7z
 Archimedes|archimedes|mame|archimedes|.cmd .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .ldd .cqm .cqi .dsk .ima .img .ufi .360 .if .adf .apd .jfd .asd .adm .adl .ssd .bbc .dsd .st .msa .chd .zip .7z
@@ -132,7 +133,9 @@ DOS x86|pc|dosbox_pure (default), DOSBOXSDL2, dosbox_svn, virtualxt|pc|.bat .com
 Dragon 32|dragon32|xroar,mame|dragon32|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 Dragon 64|dragon64|xroar,mame|dragon64|.cas .wav .k7 .vdk .jvc .dsk .cmd .zip .7z
 Electron|electron|mame|electron|.cmd .bin .zip .wav .csw .uef .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .ldd .cqm .cqi .dsk .ssd .bbc .img .dsd .adf .ads .adm .adl .rom .7z
+Dreamm Emulator|dreamm|dreamm|dreamm|.dreamm
 Elektor TV Games Computer|tvgc|amicardia|tvgc|.tvc .zip
+Flash|flash|ruffle|flash|.swf
 Fujitsu Micro 7|fm7|mame|fm7|.wav .t77 .mfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .can .cqi .dsk .zip .7z .cmd
 Game.com|gamecom|mame|gamecom|.bin .tgc .cmd .zip .7z
 Game Master|gmaster|mame|gmaster|.bin .cmd .zip .7z
@@ -142,6 +145,7 @@ LowresNX|lowresnx|lowresnx|lowresnx|.nx .zip .7z
 Macintosh|macintosh|mame, minivmac|macintosh|.dsk .zip .7z .mfi .dfi .hfe .mfm .td0 .imd .d77 .d88 .1dd .cqm .cqi .dsk .ima .img .ufi .ipf.dc42 .woz .2mg .360 .chd .cue .toc .nrg .gdi .iso .cdr .hd .hdv .2mg .hdi
 Memotech MTX 512|mtx512|menu|mtx512|.cmd .zip .mtx
 NEC PC-8800|pc88|quasi88|pc88|.d88 .u88 .m3u
+Nintendo 3DS|n3ds|azahar|3ds|.3ds .3dsx .app .axf .cci .cxi .elf .z3dsx .zcci .zcxi
 Nokia N-Gage|ngage|eka2l1|ngage|.ngage .symbian .zip .sis
 Oric Atmos|oricatmos|oricutron,mame|oricatmos|.tap .dsk .cmd .zip
 Othello Multivision|multivision|picodrive|multivision|.bin .sg .zip .7z
