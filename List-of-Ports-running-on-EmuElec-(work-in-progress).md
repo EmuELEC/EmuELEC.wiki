@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (07.10.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (12.10.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -527,6 +527,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Fran Bow
 - Franken: **RUNNING**
 - Frantic Dimension: **RUNNING**
+- Freaks 2.x: **RUNNING**
 - FreeCiv: **RUNNING**
 - FreeCol
 - FreeDink: "**RUNNING**"
@@ -958,6 +959,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - one night, hot springs: **RUNNING**
 - Open Chaos
 - Open Great Giana Sisters: **RUNNING**
+- Open Surge: **RUNNING**
 - Open Tyrian 2000: **RUNNING**
 - OpenBlok: **RUNNING**
 - OpenClaw: **RUNNING**
@@ -1444,6 +1446,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - TOMOMI
 - Touhou: Cirno in Streets of Frog: **RUNNING**
 - Touhou Meijinka ~ Song of Divine Tempest: **RUNNING**
+- Touhou Meishuugeki ~ Cursed Sweeper and Bewildering Parallel: **RUNNING**
 - Towards The Pantheon: Escaping Eternity: **RUNNING**
 - Tower Babe: **RUNNING**
 - Tower Fortress
