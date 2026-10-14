@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (12.10.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (14.10.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -604,6 +604,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Gumgem
 - Gunpowder on The Teeth: Arcade
 - Gunroar: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Gunroar.sh" file (from "./$BINARY" to "./$BINARY -window")
+- Gunslugs
 - GUNGUNGUN
 - GUN GODZ: **RUNNING**
 - Guns and Guns: **RUNNING**
@@ -1131,6 +1132,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Residentvania: **RUNNING**
 - Residual
 - Resistor: **RUNNING**
+- Retro Bowl
 - Retro Highway
 - Retro Time: **RUNNING**
 - retsend: **RUNNING**
