@@ -429,7 +429,7 @@ export LIBGL_NOEGLERROR=1``
 - Dungeon Antiqua 2
 - Dungeon in a Bottle
 - Dungeon Crawl Stone Soup: **RUNNING**
-- Dungeon Deck
+- Dungeon Deck: **RUNNING**
 - Dungeon Souls: **RUNNING**
 - DungeonRush: **RUNNING**
 - Dungeons & Degenerate Gamblers
