@@ -447,6 +447,7 @@ export LIBGL_NOEGLERROR=1``
 - ElecHead
 - Elsewhere in the Night: **RUNNING**
 - Emoji Merge: **RUNNING**
+- Endacopia
 - Endless Dungeon: **RUNNING**
 - Enigma: **RUNNING**
 - EntroPipes: **RUNNING**
@@ -1317,6 +1318,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Sunset Shaped: **RUNNING**
 - Sunset Witch Classic
 - SuperHaxagon: *RUNNING**
+- Super Chicken Jumper
 - Super Galaxy Squadron EX Turbo
 - Super HelmKnight
 - Super Amazing Wagon Adventure
