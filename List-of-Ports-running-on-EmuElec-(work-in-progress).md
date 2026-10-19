@@ -897,6 +897,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Music Player Daemon: **RUNNING**
 - Must have been the wind: **RUNNING**
 - Mutant Tank Knights: **RUNNING**
+- Mute Crimson DX
 - My Big Sister
 - Mystik Belle
 - Mythos: **RUNNING**
