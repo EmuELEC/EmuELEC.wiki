@@ -1318,6 +1318,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Submachine: Legacy
 - SuDokuL: **RUNNING**
 - Sulka: **RUNNING**
+- SunDog: Frozen Legacy: **RUNNING**
 - Sunset Shaped: **RUNNING**
 - Sunset Witch Classic
 - SuperHaxagon: *RUNNING**
