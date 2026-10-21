@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (19.10.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (21.10.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -131,6 +131,7 @@ Thank you!
 - Biolab Disaster: **RUNNING**
 - Biomass: Growth: **RUNNING**
 - Biplanes Revival: **RUNNING**
+- BITFALL: **RUNNING**
 - BitRiot: **RUNNING**
 - BIT.TRIP Presents... Runner2: Future Legend of Rhythm Alien
 - Bitsybox: **RUNNING**
@@ -735,6 +736,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Kanon
 - Kemono Rogue: **RUNNING**
 - Ken's Labyrinth: **RUNNING**
+- Kerners: **RUNNING**
 - Khimera: Destroy All Monster Girls: **RUNNING**
 - Kikai: **RUNNING**
 - King of Machines: **RUNNING**
@@ -790,6 +792,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Locust USA: **RUNNING**
 - Lode: **RUNNING**
 - Lode Runner Online: **RUNNING**
+- Long Spear: **RUNNING**
 - Loop Cat: **RUNNING**
 - Loop Hero
 - LOOSEPO
@@ -1255,6 +1258,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Sokobrawn: **RUNNING**
 - SokoFrog
 - SOKOPLAN: *RUNNING**
+. Soma Spirits: **RUNNING**
 - Somnokid: **RUNNING**
 - Sonic 1 SMS Remake: **RUNNING**
 - Sonic 1: **RUNNING**
@@ -1422,6 +1426,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Red Strings Club
 - The Rush: **RUNNING**
 - The Saloon: **RUNNING**
+- The Secret Chronicles of Dr. M.: **RUNNING** / Change the line ``weston_prefix="env LD_PRELOAD=$weston_dir/lib_aarch64/libwayland-client.so.0:$weston_dir/lib_aarch64/libwayland-server.so.0:$weston_dir/lib_aarch64/graphics/crusty_gbm/libcrusty.so"`` in "The Secret Chronicles.sh" into ``weston_prefix="env LD_PRELOAD=$weston_dir/lib_aarch64/libwayland-client.so.0:$weston_dir/lib_aarch64/libwayland-server.so.0"``
 - The Simpsons : Hit and Run: **RUNNING** / In order to be able to save your game, you need to put the "Save1" file from https://drive.google.com/drive/folders/1yENxTtJoKpb2Sj62be_gAczRplcr_J7o into the /storage/roms/ports/hitandrun/gamedata folder.
 - The Sphinx of Time: **RUNNING**
 - The Starlit Escape: **RUNNING**
