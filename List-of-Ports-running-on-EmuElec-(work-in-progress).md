@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (21.10.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (22.10.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -124,6 +124,7 @@ Thank you!
 - Benbo Quest: **RUNNING**
 - Beowulf Classic: **RUNNING**
 - Bermuda Syndrome: **RUNNING**
+- Berusky: **RUNNING**
 - Beyond a Total Loss
 - Billy Frontier: **RUNNING**
 - Binarystar Infinity
@@ -584,6 +585,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Golden Hornet: **RUNNING**
 - Golden Warden
 - Goliath Depot
+- Gone Fishing: **RUNNING**
 - GoogleDinoWithAGun: **RUNNING** / You may need to manually create the assets folder in /storage/roms/ports/googledinowithagun and then copy the gamefiles into it
 - Goopty Goo: **RUNNING**
 - Gotcha Gun: **RUNNING**
@@ -773,6 +775,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Librespot: **RUNNING**
 - LieroLibre
 - Lil Tanks
+- LILT: **RUNNING**
 - Limbo
 - Line Game: **RUNNING**
 - Lineoff: **RUNNING**
@@ -1536,6 +1539,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - VanillaTD: **RUNNING**
 - Vdrift: **RUNNING**
 - Verminian Trap: **RUNNING**
+- VertSky
 - Vertical Drop Heroes HD
 - Victory Heat Rally
 - Vikings of Midgard: **RUNNING**
