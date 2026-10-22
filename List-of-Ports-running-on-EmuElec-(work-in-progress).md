@@ -510,6 +510,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Fist Bump: **RUNNING**
 - Five Nights at Freddy's
 - Five Nights at Freddy's 2
+- Five Nights at Freddy's 3
 - Flare Engine: **RUNNING**
 - Flaskoman
 - Flinthook
@@ -610,6 +611,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Gunpowder on The Teeth: Arcade
 - Gunroar: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Gunroar.sh" file (from "./$BINARY" to "./$BINARY -window")
 - Gunslugs
+- Gunslugs 2
 - GUNGUNGUN
 - GUN GODZ: **RUNNING**
 - Guns and Guns: **RUNNING**
@@ -798,6 +800,8 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - LOOSEPO
 - Lose95: **RUNNING**
 - Lost Ethereal: **RUNNING**
+- Lost Flame
+
 - LOST INSIDE Act 1: **RUNNING**
 - Lost Potato
 - LOVE 3
@@ -1027,6 +1031,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Pengu Never Left
 - Penguin Command
 - Pentasma: **RUNNING**
+- Penumbra: Overture
 - Pepper Pengui: **RUNNING**
 - Perfect Dark: **RUNNING**
 - Permanence: **RUNNING**
@@ -1094,6 +1099,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Puztrix Playdate: **RUNNING**
 - Puzzle Script PM: **RUNNING** / You need to rename the wrapper script into "Puzzle Script PM.sh"
 - Pyk: **RUNNING** / If the game does not start and exits back to EmuElec, just start the game again 
+- Pyro Fighters
 - PyroMind
 - Pyxeljack: **RUNNING**
 
@@ -1135,6 +1141,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - REDO!
 - Relic Hunters Zero: **RUNNING**
 - Reminiscence
+- Remnants of Naezith
 - Remote Planets
 - Render96ex
 - REPOSE
