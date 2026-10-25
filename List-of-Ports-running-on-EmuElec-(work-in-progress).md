@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (22.10.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (25.10.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -374,6 +374,7 @@ Thank you!
 - Dicey Dungeons
 - Digger: **RUNNING**
 - DigitalTamers Reborn: **RUNNING**
+- Dijeweled Remastered: **RUNNING**
 - Dimension Tripper Neptune TOP NEP
 - Dino Love2D: **RUNNING**
 - Dinothawr: **RUNNING**
@@ -749,6 +750,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Kobo Deluxe: **RUNNING**
 - Koboo: The Tree Spirit
 - Kobold Kastilla: **RUNNING**
+- Kondor: **RUNNING**
 - Kor
 - KOReader: **RUNNING**
 - Kudamono Merge: **RUNNING**
@@ -889,6 +891,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Missile Dancer: **RUNNING**
 - Mobility: **RUNNING**  
 - Mojotron - Robot Wars: **RUNNING**
+- MOMO: **RUNNING**
 - Monk Tower: **RUNNING**
 - Monolith / Star of Providence
 - Moon Child FE: **RUNNING**
