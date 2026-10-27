@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (25.10.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (27.10.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -580,6 +580,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Gmu Music Player: **RUNNING**
 - GNU Robbo: **RUNNING**
 - Goblin Dungeoneer: **RUNNING**
+- God of Thunder: **RUNNING**
 - Godstone 
 - Going Home Revisited: **RUNNING**
 - Gold Miner: **RUNNING**
