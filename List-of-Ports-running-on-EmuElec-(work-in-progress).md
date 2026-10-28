@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (27.10.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (28.10.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -94,6 +94,7 @@ Thank you!
 - Attack of the PETSCII Robots (OpenMSX): **RUNNING**
 - Attrition: **RUNNING**
 - Atomic Automaton: **RUNNING**
+- Audiofilus: **RUNNING** // You need to modify Audiofilus.sh and change the line ``./"$BINARY" "$@"`` to ``./"$BINARY"``
 - Augustus: **RUNNING**
 - Aurascope Demo: **RUNNING**
 - Axe Cop: **RUNNING**
@@ -105,6 +106,7 @@ Thank you!
 - Bab Be U: **RUNNING**
 - BAD END THEATER
 - Balatro: **RUNNING**
+- Balloon Challenge: **RUNNING**
 - Banana Duck: **RUNNING**
 - Bananaguy 2: **RUNNING**
 - Bananaguy Classic: **RUNNING**
@@ -807,11 +809,11 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Lose95: **RUNNING**
 - Lost Ethereal: **RUNNING**
 - Lost Flame
-
 - LOST INSIDE Act 1: **RUNNING**
 - Lost Potato
 - LOVE 3
 - LOVE by Fred Wood: **RUNNING**
+- LTris: **RUNNING**
 - Luanti / Minetest - Mineclonia: **RUNNING**
 - LUCID: **RUNNING**
 - Luck be a Landlord: **RUNNING**
@@ -1610,6 +1612,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Xmoto: **RUNNING**
 - Xoo: Xeno Xafari: **RUNNING**
 - XRoar: **RUNNING**
+- XSkat
 - Xye: **RUNNING**
 - X-YZE: **RUNNING**
 
