@@ -1612,7 +1612,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Xmoto: **RUNNING**
 - Xoo: Xeno Xafari: **RUNNING**
 - XRoar: **RUNNING**
-- XSkat
+- XSkat: **RUNNING** / If you experience a black screen, you need to add the line `export LIBGL_NOBANNER=1` in XSkat.sh (in /storage/roms/ports_scripts) directly above the line `$GPTOKEYB2 "$game_executable" -c "$GAMEDIR/xskat.ini" &`
 - Xye: **RUNNING**
 - X-YZE: **RUNNING**
 
