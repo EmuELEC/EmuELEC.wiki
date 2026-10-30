@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (28.10.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (30.10.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -32,6 +32,7 @@ Thank you!
 - Absolute Reflex: **RUNNING**
 - Abu Simbel Profanation Deluxe
 - Abuse: **RUNNING**
+- Adonthell - Waste's Edge: **RUNNING**
 - Advanced Strategic Command: **RUNNING**
 - Adventure Rush: **RUNNING**
 - Aerofoil: **RUNNING**
@@ -330,6 +331,7 @@ Thank you!
 - Dark Crypt
 - Dark Deity
 - Dark Deity II
+- Dark Ember: **RUNNING** / If you experience a black screen, you need to add the line `export LIBGL_NOBANNER=1` in Dark Ember.sh (in /storage/roms/ports_scripts) directly above the line `$GPTOKEYB2 "godot471" -x &`
 - Dark Moon: **RUNNING**
 - Dark Sheep
 - Das Erbe: **RUNNING**
@@ -515,12 +517,14 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Five Nights at Freddy's
 - Five Nights at Freddy's 2
 - Five Nights at Freddy's 3
+- Five Nights at Freddy's 4
 - Flare Engine: **RUNNING**
 - Flaskoman
 - Flinthook
 - Flip Clock: **RUNNING**
 - Flip of Light
 - Flip of Dark: **RUNNING**
+- Flora & Fang: Guardians of the vampire garden
 - Flynn: Son of Crimson
 - Flywrench
 - FNAF NES STYLED: **RUNNING**
@@ -852,6 +856,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Me and My Shadow: **RUNNING**
 - Meander Land: **RUNNING**
 - Medal of Honor: Allied Assault
+- Meg and the Trapper: **RUNNING**
 - Mega Man W: **RUNNING**
 - Mega Serval: **RUNNING**
 - Megaball: **RUNNING**
@@ -896,6 +901,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Mojotron - Robot Wars: **RUNNING**
 - MOMO: **RUNNING**
 - Monk Tower: **RUNNING**
+- Monochrome Worlds: **RUNNING**
 - Monolith / Star of Providence
 - Moon Child FE: **RUNNING**
 - Moonleap
@@ -1547,6 +1553,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Verminian Trap: **RUNNING**
 - VertSky
 - Vertical Drop Heroes HD
+- VesaBall: **RUNNING**
 - Victory Heat Rally
 - Vikings of Midgard: **RUNNING**
 - Viral Reload
@@ -1626,6 +1633,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Yolk Heroes: A Long Tamago
 - You Died But a Necromancer Revived You
 - You Have 10 Seconds (2023)
+- YTC: **RUNNING**
 
 ### == Z ==
 - Z-Warp
