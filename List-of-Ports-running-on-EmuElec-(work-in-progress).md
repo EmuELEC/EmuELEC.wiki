@@ -313,6 +313,7 @@ Thank you!
 - Crystals of Amalgam: **RUNNING**
 - cubes: **RUNNING**
 - Cubosphere: **RUNNING**
+- Cuphead
 - Curse of the Arrow: **RUNNING**
 - Cursed Gem: **RUNNING**
 - Cursed Castilla (Maldita Castilla EX)
