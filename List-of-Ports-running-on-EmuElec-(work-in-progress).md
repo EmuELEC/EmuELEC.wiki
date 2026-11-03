@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (30.10.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (03.11.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -676,6 +676,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Hop Owl: **RUNNING**
 - Hostile Lands
 - Hotline Sanzu
+- Hover!
 - Hovertank 3D
 - Humming Out: **RUNNING**
 - Hunt for the Shadow Rider: **RUNNING**
@@ -807,6 +808,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Locust USA: **RUNNING**
 - Lode: **RUNNING**
 - Lode Runner Online: **RUNNING**
+- Logical Journey of the Zoombinis
 - Long Spear: **RUNNING**
 - Loop Cat: **RUNNING**
 - Loop Hero
@@ -981,6 +983,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Of Mice and Moggies
 - OH MY GOD, look at this knight: **RUNNING**
 - OilWar: **RUNNING** / You need to copy the libmodplug.so.1 file from another port into the lib folder (librespot can be used, get it from here: https://github.com/PortsMaster/PortMaster-New/blob/main/ports/librespot/librespot/libs/libmodplug.so.1)
+- Olduvai
 - OmegaBot
 - Omega Strike
 - Omelettes: **RUNNING**
@@ -1376,6 +1379,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Raft Boat Classic
 - Super Robot Ninja Girl: **RUNNING**
 - Super Skelemania
+- Super Smash Bros. Melee (native)
 - Super Spy Raccoon
 - Super Star Path: **RUNNING**
 - Super Star Punk: **RUNNING**
