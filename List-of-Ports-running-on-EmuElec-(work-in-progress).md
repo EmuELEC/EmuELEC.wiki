@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (03.11.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (15.11.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -18,6 +18,7 @@ Thank you!
 - 2048 Plus: **RUNNING**
 - 6 Feet Under: **RUNNING**
 - 8-BIT BUCCANEER: **RUNNING** 
+- 80's OVERDRIVE
 
 ### == A ==
 - A Key(s) Path: **RUNNING**
@@ -168,6 +169,7 @@ Thank you!
 - Blues Brothers: **RUNNING**
 - Blues Brothers: Jukebox Adventure: **RUNNING**
 - Blupimania: **RUNNING**
+- Bobobot: **RUNNING**
 - Bolzplatz 2006 (Slam Soccer 2006): **RUNNING**
 - Bombastic: **RUNNING**
 - BomberPibe: **RUNNING**
@@ -222,6 +224,7 @@ Thank you!
 - Cannonball Standalone: **RUNNING**
 - Cannonball: **RUNNING**
 - Canto I: **RUNNING**
+- Capitan Sevilla - El Remake: **RUNNING**
 - Cards with Personalities
 - Carmageddon: **RUNNING**
 - Carpet Gallery: **RUNNING**
@@ -335,6 +338,7 @@ Thank you!
 - Dark Ember: **RUNNING** / If you experience a black screen, you need to add the line `export LIBGL_NOBANNER=1` in Dark Ember.sh (in /storage/roms/ports_scripts) directly above the line `$GPTOKEYB2 "godot471" -x &`
 - Dark Moon: **RUNNING**
 - Dark Sheep
+- Dark Spasm: **RUNNING**
 - Das Erbe: **RUNNING**
 - Das Erbe 2: **RUNNING** / If you want to play the game in fullscreen, add a_hk = enter and a_hk = add_alt into the "DasErbe2.gptk" file and then use hotkey + a to switch into fullscreen mode
 - Dave Dave Dave: **RUNNING**
@@ -535,6 +539,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Forager
 - Foreign Frugglers
 - Forgodden: **RUNNING**
+- FORM: **RUNNING**
 - Formless Star: **RUNNING**
 - Formula 1 Playdate: **RUNNING**
 - Forsworn: **RUNNING**
@@ -696,6 +701,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Ichorous: **RUNNING**
 - ICONOCLASTS: **RUNNING**
 - Icy Tower
+- IdleBreakout: **RUNNING**
 - If On A Winter's Night, Four Travelers: **RUNNING**
 - I Gacha Head: **RUNNING**
 - iiChantra: **RUNNING** / If you experience only a black screen with audio, change the entry "fullscreen = 0;" in default.lua into "fullscreen = 1;"
@@ -705,6 +711,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - ImageStriker2: **RUNNING**
 - Impostor Factory
 - In Your Face City Trains: **RUNNING**
+- In Stars and Time
 - Inertia Blast: **RUNNING**
 - Inferna: **RUNNING**
 - Infested: **RUNNING**
@@ -922,6 +929,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Multris: **RUNNING**
 - Murtop: **RUNNING**
 - Music Player Daemon: **RUNNING**
+- muSudoku: **RUNNING**
 - Must have been the wind: **RUNNING**
 - Mutant Tank Knights: **RUNNING**
 - Mute Crimson DX
@@ -1139,12 +1147,14 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 ### == R ==
 - R&Watch-Dobtopus: **RUNNING**
 - Race Into Space: **RUNNING**
+- Rafkill: **RUNNING**
 - RagingBlasters
 - Railroad Rampage: **RUNNING**
 - Rakuen: **RUNNING**
 - Ramble Planet: **RUNNING**
 - Randungeon
 - Raptor: **RUNNING**
+- Raptor Sprint: **RUNNING**
 - Ratcheteer DX
 - Raven's Hike
 - RAWGL: **RUNNING**
@@ -1221,6 +1231,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Scale the Skull Tower: **RUNNING**
 - Scavenger: **RUNNING**
 - Scavenger of Dunomini
+- Scott Pilgrim EX
 - SDL Bomber
 - SDL Sopwith: **RUNNING**
 - SDLPoP
@@ -1268,6 +1279,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Slay the Spire
 - Slime Crown
 - Slime 3k Demake: **RUNNING**
+- Slipstream
 - Smoothie Galaxy: **RUNNING**
 - SnOut: **RUNNING**
 - Snail World: **RUNNING**
@@ -1375,6 +1387,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Super Methane Brothers: **RUNNING**
 - Super Metroid (Redux Included): **RUNNING**
 - Super Mutant Alien Assault
+- Super Off Road
 - Super Pentagon: **RUNNING**
 - Super Raft Boat Classic
 - Super Robot Ninja Girl: **RUNNING**
@@ -1419,6 +1432,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Binding Of Isaac: Rebirth
 - The Brainvore: **RUNNING**
 - The Caribbean Sail
+- The Citadel
 - The Cosmic Wheel Sisterhood: **RUNNING**
 - The Curruption within
 - The Curse Of Issyos: **RUNNING**
