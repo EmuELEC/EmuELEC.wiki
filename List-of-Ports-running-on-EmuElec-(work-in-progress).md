@@ -230,6 +230,7 @@ Thank you!
 - Carpet Gallery: **RUNNING**
 - Carni-Forest: **RUNNING**
 - Carries' Order Up
+- Cassette Beasts: **RUNNING**
 - Castlevania Tales of Night Moon: **RUNNING**
 - Castlevania 2 Simon's Quest Revamped: **RUNNING**
 - Cat Tactics: **RUNNING**
