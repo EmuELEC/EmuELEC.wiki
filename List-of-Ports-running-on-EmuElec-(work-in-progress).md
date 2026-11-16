@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (15.11.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (16.11.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -465,6 +465,7 @@ export LIBGL_NOEGLERROR=1``
 - Emoji Merge: **RUNNING**
 - Endacopia
 - Endless Dungeon: **RUNNING**
+- Ends of the Earth 2: **RUNNING''
 - Enigma: **RUNNING**
 - EntroPipes: **RUNNING**
 - Environmental Station Alpha
@@ -563,6 +564,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Frogfall: **RUNNING**
 - Frogger 2: **RUNNING**
 - Frozen Bubble: **RUNNING**
+- FTL: Faster Than Light
 - Full Moon Rush
 - Fungus Reaper
 
@@ -629,6 +631,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Gunroar: **RUNNING** / If you experience only a black screen with sound, you need to modify the second last entry in the "Gunroar.sh" file (from "./$BINARY" to "./$BINARY -window")
 - Gunslugs
 - Gunslugs 2
+- Gunslugs 3 Rogue Tactics
 - GUNGUNGUN
 - GUN GODZ: **RUNNING**
 - Guns and Guns: **RUNNING**
@@ -791,6 +794,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Leap Year: March
 - Left Among Dead In Space: **RUNNING**
 - Legbreaker: **RUNNING**
+- Leisure Suit Larry: Love for Sail!: **RUNNING**
 - Librespot: **RUNNING**
 - LieroLibre
 - Lil Tanks
@@ -812,6 +816,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Little Runmo: **RUNNING**
 - LittleGPTracker: **RUNNING**
 - Livid Meadow: **RUNNING**
+- Lix: **RUNNING**
 - Liz & Laz: **RUNNING**
 - Locust USA: **RUNNING**
 - Lode: **RUNNING**
@@ -841,6 +846,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 ### == M ==
 - Mable and the Wood
 - Maccha's World: **RUNNING**
+- Mad Bomber: **RUNNING**
 - Maddening Euphoria
 - Madhouse: **RUNNING**
 - Mage Recall: **RUNNING**
