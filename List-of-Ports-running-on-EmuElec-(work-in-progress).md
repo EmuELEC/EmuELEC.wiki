@@ -1439,7 +1439,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Binding Of Isaac: Rebirth
 - The Brainvore: **RUNNING**
 - The Caribbean Sail
-- The Citadel
+- The Citadel: **RUNNING**
 - The Cosmic Wheel Sisterhood: **RUNNING**
 - The Curruption within
 - The Curse Of Issyos: **RUNNING**
@@ -1479,7 +1479,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Sphinx of Time: **RUNNING**
 - The Starlit Escape: **RUNNING**
 - The Sun and Moon
-- The Swapper
+- The Swapper: **RUNNING** / Install the game with PortMaster first, then download theswapper-emuelec.tar.gz (https://drive.proton.me/urls/7WYJ6CMYTR#TyWhQSIioAAs), copy it to /storage, run ``cd /storage && tar xzf theswapper-emuelec.tar.gz && bash theswapper-emuelec/install.sh`` via ssh and start the game. The first start takes a few minutes for the texture compression.
 - The Sword Witch's Apprentice: **RUNNING**
 - The Treehouse Man
 - The Void Rains Upon Her Heart
