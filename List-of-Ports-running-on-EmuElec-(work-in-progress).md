@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (16.11.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (21.11.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -262,6 +262,7 @@ Thank you!
 - Chip n Dale Rescue Rangers: Remastered: **RUNNING**
 - Chocolate Keen: **RUNNING**
 - Choky Suppression!: **RUNNING**
+- ChooChooTracker: **RUNNING**
 - Chroma: **RUNNING**
 - Chromavescence: **RUNNING**
 - Chromium BSU
@@ -607,6 +608,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Goopty Goo: **RUNNING**
 - Gotcha Gun: **RUNNING**
 - Grafx2: **RUNNING**
+- Grand Theft Auto 2
 - Grand Theft Auto 3: **RUNNING**
 - Grand Theft Auto Vice City: **RUNNING**
 - Gravity Blocks: **RUNNING**
@@ -1057,6 +1059,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Panic Room: **RUNNING**
 - Panzer Paladin: **RUNNING**
 - Papers, Please
+- Papilio
 - PARSEC47: **RUNNING**
 - Passage: **RUNNING**
 - Path of Achra: **RUNNING**
@@ -1192,6 +1195,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Return to Castle Wolfenstein: **RUNNING**
 - Revenge of the Titans 
 - Reverse Bros: **RUNNING**
+- Rez
 - Ri-li: **RUNNING**
 - Rick Dangerous: **RUNNING**
 - Riddled Corpses
@@ -1341,6 +1345,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - -SPROUT-
 - SpruceChat: **RUNNING**
 - Squeek the Meek: **RUNNING**
+- Stacktris
 - Star Wars: Dark Forces
 - Star Wars Jedi Knight: Dark Forces II
 - Star Wars Jedi Knight - Jedi Academy
