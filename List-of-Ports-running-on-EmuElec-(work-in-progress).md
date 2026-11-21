@@ -1345,7 +1345,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - -SPROUT-
 - SpruceChat: **RUNNING**
 - Squeek the Meek: **RUNNING**
-- Stacktris
+- Stacktris: **RUNNING**
 - Star Wars: Dark Forces
 - Star Wars Jedi Knight: Dark Forces II
 - Star Wars Jedi Knight - Jedi Academy
