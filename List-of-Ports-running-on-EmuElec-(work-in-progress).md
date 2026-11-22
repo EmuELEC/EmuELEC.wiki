@@ -368,6 +368,7 @@ Thank you!
 - Demon of Sakura Pass
 - Demonizer
 - Demonstone64
+- Deponia
 - Depths of Limbo
 - Der Clou!
 - Derelict: **RUNNING**
@@ -1524,6 +1525,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - TowerJumper: **RUNNING**
 - Toziuha Night: Dracula's Revenge
 - Toziuha Night - Order of the Alchemists: **RUNNING**
+- Trasmoz Legends Arcade Edition
 - Triangle Run: **RUNNING**
 - Tricky Keys 2: **RUNNING**
 - Tricky Keys: **RUNNING**
