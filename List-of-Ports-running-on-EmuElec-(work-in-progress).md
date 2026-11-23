@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (21.11.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (23.11.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -122,6 +122,7 @@ Thank you!
 - Beatblock: **RUNNING**
 - Beat2x: **RUNNING**
 - Beemis: The Curse of God: **RUNNING**
+- Before We Were Dead: **RUNNING**
 - Bella Wants Blood
 - Belle Boomerang
 - Ben Was Assimilated: **RUNNING**
