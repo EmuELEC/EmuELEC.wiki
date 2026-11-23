@@ -680,6 +680,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Hocoslamfy: **RUNNING**
 - Hojiya: **RUNNING**
 - Holey Hell
+- Hollow Knight 
 - Holonomy: **RUNNING**
 - Holotz Castle
 - Holy Shit: **RUNNING**
