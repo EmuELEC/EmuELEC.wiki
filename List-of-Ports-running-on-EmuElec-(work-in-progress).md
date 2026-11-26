@@ -961,7 +961,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Nanosaur 2: **RUNNING**
 - Ne Touchez Pas 5
 - Nebulus: **RUNNING**
-- Need for Speed: Hot Pursuit 2
+- Need for Speed: Hot Pursuit 2: **RUNNING**
 - Need For Speed II SE: **RUNNING**
 - NEHONOBASA: **RUNNING**
 - Neo-Gensokyo: **RUNNING**
