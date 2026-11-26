@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (23.11.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (26.11.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -874,6 +874,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Maximilien Adventure: **RUNNING**
 - Max Payne
 - Mayhem Mail
+- Maze Burrow
 - Maze Mice
 - Me and My Shadow: **RUNNING**
 - Meander Land: **RUNNING**
@@ -960,6 +961,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Nanosaur 2: **RUNNING**
 - Ne Touchez Pas 5
 - Nebulus: **RUNNING**
+- Need for Speed: Hot Pursuit 2
 - Need For Speed II SE: **RUNNING**
 - NEHONOBASA: **RUNNING**
 - Neo-Gensokyo: **RUNNING**
@@ -1547,6 +1549,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Tux Football: **RUNNING**
 - Tuxedo T. Penguin: A Quest for Herring: **RUNNING**
 - TuxPuck: **RUNNING**
+- Twill Studio: **RUNNING**
 - Two Die
 
 ### == U ==
