@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (26.11.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (29.11.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -40,6 +40,7 @@ Thank you!
 - Aestheta: **RUNNING**
 - Afternoon Stalker: **RUNNING**
 - Air
+- Airline Tycoon Deluxe
 - Alchemy Quest: **RUNNING**
 - Aleph-One Marathon 1: **RUNNING**  / Instructions for all three Marathon games: If the picture is too small, check the "\alephone-marathon\conf\.alephone" folder for the configuration file called "Marathon Preferences" and change the entry: scmode_fullscreen="false" to scmode_fullscreen="true" and then (if needed), also de-select windowed mode in the game preferences under video options
 - Aleph-One Marathon 2: **RUNNING**
@@ -130,6 +131,7 @@ Thank you!
 - Beowulf Classic: **RUNNING**
 - Bermuda Syndrome: **RUNNING**
 - Berusky: **RUNNING**
+- Berusky 2: **RUNNING**
 - Beyond a Total Loss
 - Billy Frontier: **RUNNING**
 - Binarystar Infinity
@@ -754,6 +756,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Jump n Bump: **RUNNING**
 - Jump on Head
 - Just Another Pong: **RUNNING**
+- Jump King
 - Just Kiss her Already: **RUNNING**
 - Just Kiss Him Already: **RUNNING**
 - Juurru: **RUNNING**
@@ -1013,6 +1016,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Once upon a Möbius strip: **RUNNING**
 - one night, hot springs: **RUNNING**
 - Open Chaos
+- Open Golf: **RUNNING**
 - Open Great Giana Sisters: **RUNNING**
 - Open Surge: **RUNNING**
 - Open Tyrian 2000: **RUNNING**
@@ -1273,6 +1277,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Shippy: **RUNNING**
 - Shipwreck: **RUNNING**
 - Shirobi: Metal Ninja: **RUNNING**
+- Shmupacabra: **RUNNING**
 - Shotgun King: The Final Checkmate
 - Shovel Knight Pocket Dungeon
 - Shovel Knight Treasure Trove: **RUNNING** / If you experience lag during gameplay, set NATIVE VIDEO to 800x600P60HZ inm extended game options
@@ -1374,6 +1379,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Stop The Egg Eggspress: **RUNNING**
 - Strange Adventures in Infinite Space: **RUNNING**
 - Streets of Claus: **RUNNING**
+- Streets of Rage 4
 - Strikey Sisters
 - Stunt Car Racers: **RUNNING**
 - Submachine: Legacy
@@ -1439,6 +1445,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Task Force Kampas
 - Techmaniac: **RUNNING**
 - Tecnoballz: **RUNNING**
+- Teeworlds: **RUNNING**
 - Temple of Kashteki
 - Tempus locus: **RUNNING**
 - Tenjutsu
@@ -1455,6 +1462,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Curse Of Issyos: **RUNNING**
 - The Dead Prince: **RUNNING**
 - The Death of Santa: **RUNNING**
+- The Dishwasher: Vampire Smile
 - The Final Boss
 - The Flayed Man: **RUNNING**
 - The founders of [redacted]: **RUNNING**
