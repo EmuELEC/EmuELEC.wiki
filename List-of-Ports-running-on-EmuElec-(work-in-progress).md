@@ -1277,7 +1277,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Shippy: **RUNNING**
 - Shipwreck: **RUNNING**
 - Shirobi: Metal Ninja: **RUNNING**
-- Shmupacabra: **RUNNING**
+- Shmupacabra: **RUNNING** / You need to modify Shmupacabra.sh in /storage/roms/ports_scripts and add the line `export LD_LIBRARY_PATH="$GAMEDIR/libs.${DEVICE_ARCH}:$LD_LIBRARY_PATH"` below the line `BINARY=shmupacabra.${DEVICE_ARCH}`.
 - Shotgun King: The Final Checkmate
 - Shovel Knight Pocket Dungeon
 - Shovel Knight Treasure Trove: **RUNNING** / If you experience lag during gameplay, set NATIVE VIDEO to 800x600P60HZ inm extended game options
