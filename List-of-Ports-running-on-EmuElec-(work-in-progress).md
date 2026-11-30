@@ -589,6 +589,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Geometry Strike: **RUNNING**
 - Ghost Trap: **RUNNING**
 - Ghostris: **RUNNING**
+- Ghostship
 - Gigalomania: **RUNNING**
 - Gish: **RUNNING** - If you experience only a black screen with sound, open the file "config.txt" in "\ROMS\ports\freegish\conf\.freegish" and change the line "fullscreen=0" to "fullscreen=1"
 - Gizmoduck: **RUNNING**
@@ -805,6 +806,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Leisure Suit Larry: Love for Sail!: **RUNNING**
 - Librespot: **RUNNING**
 - LieroLibre
+- Lighthouse
 - Lil Tanks
 - LILT: **RUNNING**
 - Limbo
