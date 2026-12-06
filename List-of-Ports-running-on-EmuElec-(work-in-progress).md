@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (29.11.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (06.12.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -13,6 +13,7 @@ Thank you!
 
 
 ### == 0-9 ==
+- 0RBE: **RUNNING**
 - 100 Lil Jumps: **RUNNING**
 - 2048: **RUNNING**
 - 2048 Plus: **RUNNING**
@@ -206,6 +207,7 @@ Thank you!
 - Bumpers & Broadswords: **RUNNING**
 - Bunny's Flowers
 - Burger Space: **RUNNING**
+- burgert
 - Burst: **RUNNING**
 - Bushido Panda: **RUNNING**
 - Butterfly Soup: **RUNNING**
@@ -417,6 +419,7 @@ Thank you!
 - Doukutsu-rs: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
 - Downwell
 - Dr. Bloodshot: **RUNNING**
+- Draco and the Seven Scales
 - Dracula's Tower: **RUNNING**
 - Dragon vs Hunters
 - Dragon Dragon Fire Fire: **RUNNING**
@@ -671,6 +674,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Heboris C7-EX: **RUNNING**
 - Heirloom
 - hellFIRE: **RUNNING**
+- Hello Charlotte EP1: **RUNNING**
 - HellStar Squadron
 - HELP! NO BRAKE: **RUNNING**
 - Her Name Was Fire
@@ -715,6 +719,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Icy Tower
 - IdleBreakout: **RUNNING**
 - If On A Winter's Night, Four Travelers: **RUNNING**
+- Ignition Reloaded
 - I Gacha Head: **RUNNING**
 - iiChantra: **RUNNING** / If you experience only a black screen with audio, change the entry "fullscreen = 0;" in default.lua into "fullscreen = 1;"
 - iii: **RUNNING** 
@@ -821,6 +826,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - LISA: The Timeless
 - LISA: The Unbreakable
 - LISA: The Undone
+- Little Big Adventure 2
 - Little Busters!
 - Little Frog Game: **RUNNING**
 - Little Runmo: **RUNNING**
@@ -939,6 +945,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Monster Battlegrounds: **RUNNING**
 - Morrowind: **RUNNING** / exiting via the game menu does not work (right now), exit the game by pressing START and SELECT. If you experience a black screen with audio, then use the following .sh file: https://drive.proton.me/urls/QDHTG4TSH8#xF38p9hQyRBP
 - MotionRec
+- Movie Master vs Garbage: **RUNNING**
 - Mr Boom: **RUNNING**
 - Mr. Platformer: **RUNNING**
 - Mr. Rescue: **RUNNING**
@@ -1105,6 +1112,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Planet Merge: **RUNNING**
 - Planet Waves
 - Planetarian
+- Plants of Deliverance
 - Plants vs Zombies Neighborhood Defense: **RUNNING**
 - Plants Vs Zombies Portable
 - Plaque Attack Remake
@@ -1199,6 +1207,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Residual
 - Resistor: **RUNNING**
 - Retro Bowl
+- Retro City Rampage DX
 - Retro Highway
 - Retro Time: **RUNNING**
 - retsend: **RUNNING**
@@ -1258,6 +1267,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - SDL Sopwith: **RUNNING**
 - SDLPoP
 - SDLZombies 
+- Search and Rescue II
 - Secret Tea Garden: **RUNNING**
 - Self: **RUNNING**
 - Septuple: **RUNNING**
@@ -1290,6 +1300,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Simple Sokoban: **RUNNING**
 - Simulation Theory: *RUNNING**
 - Simutrans: **RUNNING**
+- Sin and Punishment: **RUNNING**
 - SINGOU BREAKA シンゴウブレイカ
 - Skautfold: Shrouded in Sanity
 - Skeleton Boomerang
