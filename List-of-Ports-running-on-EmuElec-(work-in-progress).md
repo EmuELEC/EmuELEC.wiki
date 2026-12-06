@@ -207,7 +207,7 @@ Thank you!
 - Bumpers & Broadswords: **RUNNING**
 - Bunny's Flowers
 - Burger Space: **RUNNING**
-- burgert
+- burgert: **RUNNING**
 - Burst: **RUNNING**
 - Bushido Panda: **RUNNING**
 - Butterfly Soup: **RUNNING**
@@ -1112,7 +1112,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Planet Merge: **RUNNING**
 - Planet Waves
 - Planetarian
-- Plants of Deliverance
+- Plants of Deliverance: **RUNNING**
 - Plants vs Zombies Neighborhood Defense: **RUNNING**
 - Plants Vs Zombies Portable
 - Plaque Attack Remake
@@ -1267,7 +1267,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - SDL Sopwith: **RUNNING**
 - SDLPoP
 - SDLZombies 
-- Search and Rescue II
+- Search and Rescue II: **RUNNING**
 - Secret Tea Garden: **RUNNING**
 - Self: **RUNNING**
 - Septuple: **RUNNING**
