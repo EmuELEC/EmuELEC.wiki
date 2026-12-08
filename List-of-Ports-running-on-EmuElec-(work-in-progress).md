@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (06.12.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (08.12.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -419,6 +419,7 @@ Thank you!
 - Doukutsu-rs: **RUNNING** / If you experience only a black screen with sound on the first start, exit the game with emuelec's hotkey-exit combination and start the game again right after, the picture should now be shown on the screen
 - Downwell
 - Dr. Bloodshot: **RUNNING**
+- Dr. Mario Mania: **RUNNING**
 - Draco and the Seven Scales
 - Dracula's Tower: **RUNNING**
 - Dragon vs Hunters
@@ -1394,6 +1395,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Streets of Claus: **RUNNING**
 - Streets of Rage 4
 - Strikey Sisters
+- Stuntraser: **RUNNING**
 - Stunt Car Racers: **RUNNING**
 - Submachine: Legacy
 - SuDokuL: **RUNNING**
