@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (08.12.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (13.12.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -60,6 +60,7 @@ Thank you!
 - AlllCALL: **RUNNING**
 - Alphaman
 - Alruna and the Necro-Industrialists
+- Alto's Adventure
 - Always Surrender
 - AM2R: **RUNNING**
 - Ambidextro 
@@ -144,6 +145,7 @@ Thank you!
 - BitRiot: **RUNNING**
 - BIT.TRIP Presents... Runner2: Future Legend of Rhythm Alien
 - Bitsybox: **RUNNING**
+- Blackmoon Prophecy Remake: **RUNNING**
 - Blackout: **RUNNING**
 - BLACK SOULS
 - BLACK SOULS II
@@ -193,6 +195,7 @@ Thank you!
 - Breaker: **RUNNING**
 - BreakHack: **RUNNING**
 - Brittle Blade: **RUNNING**
+- Broforce
 - Brogue: **RUNNING**
 - Broken Pipes: **RUNNING**
 - Brotato
@@ -439,6 +442,7 @@ export LIBGL_NOEGLERROR=1``
 - Drink'n'Drive: **RUNNING**
 - Driven Out
 - DROID7
+- D-TRK: **RUNNING**
 - Duck Dodge: **RUNNING**
 - Ducklings Maze: **RUNNING**
 - Dudelings: Arcade Sportsball
@@ -479,6 +483,7 @@ export LIBGL_NOEGLERROR=1``
 - EntroPipes: **RUNNING**
 - Environmental Station Alpha
 - Entwined Time: **RUNNING**
+- Epiphany: **RUNNING**
 - Erebos: **RUNNING** 
 - Escape: **RUNNING**
 - ESTIGMA: **RUNNING**
@@ -1010,6 +1015,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Null Drifter
 
 ### == O ==
+- O21
 - OCDA: **RUNNING**
 - Ocean's Heart: **RUNNING** / If the game won't start, make sure to have the directory "saves" inside /emuelec/configs/solarus
 - October Panic
@@ -1077,6 +1083,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Painted Heart: **RUNNING**
 - Panic Room: **RUNNING**
 - Panzer Paladin: **RUNNING**
+- PaperBoat: **RUNNING**
 - Papers, Please
 - Papilio
 - PARSEC47: **RUNNING**
@@ -1395,6 +1402,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Streets of Claus: **RUNNING**
 - Streets of Rage 4
 - Strikey Sisters
+- Stringrolled: **RUNNING**
 - Stuntraser: **RUNNING**
 - Stunt Car Racers: **RUNNING**
 - Submachine: Legacy
@@ -1714,4 +1722,5 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - Znax: **RUNNING**
 - Zniw Adventure: **RUNNING**
 - ZQuest Classic: **RUNNING**
+- Zuma Deluxe
 - ZZT: **RUNNING**
