@@ -347,6 +347,7 @@ Thank you!
 - Dark Deity II
 - Dark Ember: **RUNNING** / If you experience a black screen, you need to add the line `export LIBGL_NOBANNER=1` in Dark Ember.sh (in /storage/roms/ports_scripts) directly above the line `$GPTOKEYB2 "godot471" -x &`
 - Dark Moon: **RUNNING**
+- Dark Reign
 - Dark Sheep
 - Dark Spasm: **RUNNING**
 - Das Erbe: **RUNNING**
@@ -703,6 +704,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Hoopervania: **RUNNING**
 - Hop Owl: **RUNNING**
 - Hostile Lands
+- Hotline Miami
 - Hotline Sanzu
 - Hover!
 - Hovertank 3D
@@ -953,6 +955,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Monster Battlegrounds: **RUNNING**
 - Morrowind: **RUNNING** / exiting via the game menu does not work (right now), exit the game by pressing START and SELECT. If you experience a black screen with audio, then use the following .sh file: https://drive.proton.me/urls/QDHTG4TSH8#xF38p9hQyRBP
 - MotionRec
+- Moto Racer
 - Movie Master vs Garbage: **RUNNING**
 - Mr Boom: **RUNNING**
 - Mr. Platformer: **RUNNING**
@@ -1188,6 +1191,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Race Into Space: **RUNNING**
 - Rafkill: **RUNNING**
 - RagingBlasters
+- Raider Kid and the Ruby Chest
 - Railroad Rampage: **RUNNING**
 - Rakuen: **RUNNING**
 - Ramble Planet: **RUNNING**
@@ -1514,6 +1518,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Legend of Zelda: Zeldo's Challenge
 - The Legend of Zelda: Zeldo's Challenge 2
 - The Night Shift: **RUNNING**
+- The Oregon Trail (Apple II)
 - The Red Strings Club
 - The Rush: **RUNNING**
 - The Saloon: **RUNNING**
