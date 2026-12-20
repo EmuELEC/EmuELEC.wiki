@@ -1,4 +1,4 @@
-This is an overview of all the ports that are currently (19.12.2026) available via Portmaster. 
+This is an overview of all the ports that are currently (20.12.2026) available via Portmaster. 
 
 The idea is to provide a complete and up-to-date list of ports that are definitely **RUNNING** under EmuELEC (tested on an Amlogic s905x2 device and on an Amlogic s905x4 device with EmuELEC v4.8). Sometimes certain modifications have to be made in order to make the game run properly.
 
@@ -479,6 +479,7 @@ export LIBGL_NOEGLERROR=1``
 - Emoji Merge: **RUNNING**
 - Endacopia
 - Endless Dungeon: **RUNNING**
+- Endless Sky: **RUNNING**
 - Ends of the Earth 2: **RUNNING''
 - Enigma: **RUNNING**
 - EntroPipes: **RUNNING**
@@ -642,6 +643,7 @@ if sed 's/\r$//' "$PATCH_FILE" | "$PATCH_TOOL" -p1;` in /storage/roms/ports/evil
 - Guacamelee: **RUNNING** 
 - Guage Of Rage: **RUNNING**
 - Guardian Sphere: **RUNNING**
+- Guess Word: **RUNNING**
 - GUM GIRL Gameboy Edition: **RUNNING**
 - Gumchu Girl: **RUNNING**
 - Gumgem
@@ -1486,6 +1488,7 @@ If you have no sound, make sure that all the .WAV-soundfiles are inside the root
 - The Brainvore: **RUNNING**
 - The Caribbean Sail
 - The Citadel: **RUNNING**
+- The Clayman From Another Dimension Ate My Neighbors: **RUNNING**
 - The Cosmic Wheel Sisterhood: **RUNNING**
 - The Curruption within
 - The Curse Of Issyos: **RUNNING**
